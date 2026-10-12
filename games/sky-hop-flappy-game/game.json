@@ -1,0 +1,16 @@
+{
+  "id": "sky-hop",
+  "name": "Sky Hop",
+  "short": "Find your rhythm in the clouds.",
+  "description": "Guide a cheerful flyer through a bright skyline. Time each boost, thread the gaps and keep your streak alive.",
+  "category": "Casual",
+  "players": "1 player",
+  "difficulty": "Timing",
+  "accent": "#59dcff",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "sky-hop-flappy-game",
+  "order": 2,
+  "module": "game.js",
+  "rewardedRevive": true
+}

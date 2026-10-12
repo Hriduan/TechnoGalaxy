@@ -1,0 +1,1 @@
+GameVerseEngine.register({id:"prism-breaker",type:"breaker",accent:"#68ddeb",controls:"Drag or move the pointer to position the paddle. Left/Right also move it. Tap, Space or Launch serves the ball. Three lost balls end the run."});
