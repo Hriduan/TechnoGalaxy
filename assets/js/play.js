@@ -1,0 +1,181 @@
+// Game startup and every free restart are independent of advertising.
+(async () => {
+  const root = window.GameVerseRoot || new URL('../../', document.currentScript.src);
+  const store = window.GameVerseStorage || {getItem: () => null, setItem() {}};
+  const games = window.GAMEVERSE_GAMES || [];
+  const id = window.GAMEVERSE_GAME_ID || new URLSearchParams(location.search).get('id') || games[0]?.id;
+  const game = games.find(item => item.id === id);
+  const q = selector => document.querySelector(selector);
+  const canvas = q('[data-game-canvas]'), overlay = q('[data-game-overlay]');
+  const start = q('[data-start]'), revive = q('[data-revive]'), pause = q('[data-pause]');
+  const repeat = q('[data-repeat]'), recovery = q('[data-recover]');
+  let engine, state = 'loading', best = 0, revived = false, rewardPending = false;
+  let adActive = false, needsFreshPage = false, repeatTimer = null, generation = 0;
+  const status = text => { q('[data-play-status]').textContent = text; };
+  const message = (title, copy) => {
+    q('[data-overlay-title]').textContent = title;
+    q('[data-overlay-copy]').textContent = copy;
+    overlay.classList.remove('hidden');
+  };
+  const ads = () => window.GameVerseAds;
+  const clearRepeat = () => { clearTimeout(repeatTimer); repeatTimer = null; };
+  function adFreeURL(autoplay = false) {
+    const url = new URL(location.href); url.searchParams.set('ads-off', '1');
+    if (autoplay) url.searchParams.set('play-now', '1');
+    return url.href;
+  }
+  function freshPlay() { location.replace(adFreeURL(true)); }
+  if (recovery) recovery.href = new URL('recover.html?return=' + encodeURIComponent(location.href), root);
+  q('.game-stage').classList.remove('game-await-ready');
+  if (!game) {
+    message('Game not found', 'Choose a game from the library.');
+    start.textContent = 'Open library'; start.disabled = false;
+    start.onclick = () => location.assign(new URL('games.html', root));
+    return;
+  }
+  document.title = `Play ${game.name} — GameVerse`;
+  q('[data-play-title]').textContent = game.name;
+  q('[data-game-info]').href = new URL(game.url, root);
+  store.setItem('gameverse-recent', game.id);
+  best = Number(store.getItem('gameverse-best-' + game.id)) || 0;
+  q('[data-best]').textContent = best;
+  if (repeat) repeat.checked = store.getItem('gameverse-auto-repeat') === 'true';
+  message('Preparing your game', 'Loading game files—not waiting for ads.');
+  async function loadModule() {
+    if (window.GameVerseGames?.[game.id]) return;
+    await new Promise((resolve, reject) => {
+      const script = document.createElement('script');
+      let done = false;
+      const finish = error => {
+        if (done) return; done = true; clearTimeout(timer);
+        if (error) { script.remove(); reject(error); } else resolve();
+      };
+      const timer = setTimeout(() => finish(Error('Game files took too long to load. Try again or refresh the game cache.')), 8000);
+      script.src = new URL(game.module, root);
+      script.onload = () => finish();
+      script.onerror = () => finish(Error('Game files could not load. Check your connection, then retry.'));
+      document.body.append(script);
+    });
+  }
+  function freeControls() {
+    start.disabled = adActive;
+    pause.disabled = state !== 'playing';
+    if (revive) { revive.disabled = rewardPending || adActive; revive.hidden = !game.rewardedRevive || revived || !ads()?.isEnabled?.(); }
+  }
+  function report(score, result) {
+    q('[data-score]').textContent = score;
+    best = Math.max(best, Number(store.getItem('gameverse-best-' + game.id)) || 0);
+    if (score > best) { best = score; store.setItem('gameverse-best-' + game.id, best); }
+    q('[data-best]').textContent = best;
+    if (!result) return;
+    state = 'over';
+    message(result, `Score: ${score}. Your best: ${best}. Restart as often as you like.`);
+    start.textContent = 'Play again'; freeControls(); status('Ready for another run');
+    q('[data-ad-note]').textContent = revive?.hidden ? 'Free restarts. No ad required.' : 'Revive is optional. Play again is always free.';
+    clearRepeat();
+    if (repeat?.checked && !document.hidden && !document.querySelector('dialog[open]')) {
+      revive.hidden = true;
+      status('Next run in a moment · turn off Repeat runs to stop');
+      repeatTimer = setTimeout(() => { if (state === 'over' && !document.hidden && repeat.checked) launch(); }, 900);
+    }
+  }
+  function launch() {
+    clearRepeat();
+    if (!engine || adActive) return;
+    if (rewardPending || needsFreshPage) return freshPlay();
+    generation++;
+    try {
+      revived = false; state = 'playing';
+      engine.start(); overlay.classList.add('hidden'); revive.hidden = true;
+      start.disabled = false; pause.disabled = false;
+      canvas.focus({preventScroll: true}); status('Playing');
+    } catch (error) {
+      state = 'error'; engine.pause?.();
+      message('Let’s retry that run', error.message || 'Reload or refresh the game files.');
+      start.textContent = 'Try again'; start.disabled = false; pause.disabled = true;
+    }
+  }
+  function pauseRun() {
+    clearRepeat();
+    if (state !== 'playing') return;
+    engine.pause(); state = 'paused';
+    message('Paused', 'Your run is safe. Resume when you’re ready.');
+    start.textContent = 'Resume'; start.disabled = false; pause.disabled = true; revive.hidden = true;
+    q('[data-ad-note]').textContent = ''; status('Paused');
+  }
+  start.addEventListener('click', () => {
+    if (adActive) return;
+    if (state === 'error' && !engine) return location.reload();
+    if (state === 'paused') {
+      try { engine.resume(); state = 'playing'; overlay.classList.add('hidden'); pause.disabled = false; status('Playing'); }
+      catch { freshPlay(); }
+      return;
+    }
+    if (state !== 'loading') launch();
+  });
+  pause.addEventListener('click', pauseRun);
+  repeat?.addEventListener('change', () => {
+    store.setItem('gameverse-auto-repeat', repeat.checked);
+    clearRepeat();
+    if (!repeat.checked && state === 'over') status('Ready for another run');
+  });
+  document.addEventListener('gameverse:settings-open', pauseRun);
+  document.addEventListener('visibilitychange', () => { if (document.hidden) pauseRun(); });
+  addEventListener('keydown', event => { if (event.key === 'Escape') pauseRun(); });
+  document.addEventListener('gameverse:ad-start', () => {
+    clearRepeat(); adActive = true; engine?.pause(); start.disabled = true; pause.disabled = true;
+    document.body.classList.add('ad-playing'); status('Optional ad · game paused');
+  });
+  document.addEventListener('gameverse:ad-end', () => {
+    adActive = false; document.body.classList.remove('ad-playing'); freeControls();
+  });
+  document.addEventListener('gameverse:ad-recovery', event => {
+    needsFreshPage = true;
+    q('[data-ad-note]').textContent = 'The ad service stopped responding. Continue ad-free without earning a revive.';
+    if (!event.detail?.active) { adActive = false; freeControls(); status('Play again is available · ads bypassed'); }
+    if (recovery) recovery.hidden = false;
+  });
+  revive?.addEventListener('click', async () => {
+    if (state !== 'over' || rewardPending || revived || !ads()?.isEnabled?.()) return;
+    clearRepeat(); rewardPending = true; revive.disabled = true;
+    const token = generation; let earned = false;
+    status('Checking optional revive · free restart stays available');
+    try {
+      await ads().offerRevive(show => show(), () => { earned = true; });
+      if (earned && generation === token && state === 'over') {
+        revived = true; engine.revive(); state = 'playing'; overlay.classList.add('hidden');
+        status('Revived · score kept');
+      } else if (state === 'over') {
+        q('[data-ad-note]').textContent = 'No completed ad. Restart for free—your best score is saved.';
+        status('Ready for another run');
+      }
+    } catch { needsFreshPage = true; }
+    finally { rewardPending = false; freeControls(); if (state === 'playing') revive.hidden = true; }
+  });
+  q('[data-fullscreen]')?.addEventListener('click', async () => {
+    try { if (document.fullscreenElement) await document.exitFullscreen(); else await q('.game-stage').requestFullscreen(); }
+    catch { status('Full screen is unavailable in this browser.'); }
+  });
+  try {
+    await loadModule();
+    const config = window.GameVerseGames?.[game.id];
+    if (!config || !window.GameVerseEngine?.create) throw Error('The game engine is unavailable. Refresh the game files to get a complete version.');
+    q('[data-controls]').textContent = config.controls;
+    engine = window.GameVerseEngine.create(config, canvas, report);
+    state = 'ready'; start.textContent = 'Start game'; start.disabled = false;
+    message('Ready?', 'Instant play. Unlimited free restarts. No account required.');
+    status('Ready to play');
+    document.dispatchEvent(new Event('gameverse:player-ready'));
+    // Optional banners initialize independently; errors cannot reject game initialization.
+    const initBanner = () => { try { Promise.resolve(ads()?.mountBanner?.(q('[data-banner]'))).catch(() => {}); } catch {} };
+    if (document.readyState === 'complete') initBanner();
+    else addEventListener('load', initBanner, {once: true});
+    if (new URLSearchParams(location.search).get('play-now') === '1') launch();
+  } catch (error) {
+    state = 'error';
+    message('Let’s get this game running', error.message);
+    start.textContent = 'Retry loading'; start.disabled = false;
+    if (recovery) recovery.hidden = false;
+    status('Retry or refresh game files · scores are kept');
+  }
+})();
