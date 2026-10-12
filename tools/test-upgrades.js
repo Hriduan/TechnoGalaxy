@@ -1,0 +1,27 @@
+// Deterministic gameplay tests for the upgrade release. No external packages.
+const fs=require('fs'),vm=require('vm');let now=0,nextId=0,result,seed=.5;
+const queue=new Map(),handlers={};const math=Object.create(Math);math.random=()=>typeof seed==='function'?seed():seed;
+const ctx=new Proxy({createLinearGradient:()=>({addColorStop(){}}),createRadialGradient:()=>({addColorStop(){}})},{get:(o,k)=>o[k]||(()=>{}),set:(o,k,v)=>(o[k]=v,true)});
+const canvas={clientWidth:900,clientHeight:600,getContext:()=>ctx,focus(){},getBoundingClientRect:()=>({left:0,top:0,width:900,height:600}),addEventListener(e,f){handlers[e]=f},removeEventListener(){}};
+const world={console,Math:math,Set,performance:{now:()=>now},devicePixelRatio:1,ResizeObserver:class{observe(){}disconnect(){}},addEventListener(){},document:{querySelector:()=>null,addEventListener(){}},requestAnimationFrame:fn=>{queue.set(++nextId,fn);return nextId},cancelAnimationFrame:id=>queue.delete(id)};world.window=world;vm.createContext(world);vm.runInContext(fs.readFileSync('assets/js/games/engine.js','utf8'),world);
+function game(slug,id=slug){queue.clear();result=null;vm.runInContext(fs.readFileSync(`games/${slug}/game.js`,'utf8'),world);const g=world.GameVerseEngine.create(world.GameVerseGames[id],canvas,(score,message)=>result={score,message});g.start();return g;}
+function tick(n=1){for(let i=0;i<n;i++){now+=1000/60;const list=[...queue.values()];queue.clear();list.forEach(f=>f(now))}}
+function event(name,x,y){handlers[name]?.({clientX:x,clientY:y,pointerId:1,preventDefault(){},target:canvas})}
+function assert(v,m){if(!v)throw Error(m)}
+let g=game('vector-run');g.input('jump');assert(g.inspect().player.jumps===1,'First jump');tick(10);g.input('jump');assert(g.inspect().player.jumps===2&&g.inspect().player.vy<0,'Double jump');const vy=g.inspect().player.vy;g.input('jump');assert(g.inspect().player.jumps===2&&g.inspect().player.vy===vy,'Third jump was permitted');tick(70);assert(g.inspect().player.jumps===0,'Landing did not reset jumps');g.input('jump');assert(g.inspect().player.jumps===1,'Jump after landing');g.destroy();
+console.log('PASS: double jump, blocked third jump, landing reset.');
+let rng=7;seed=()=>{rng=(rng*16807)%2147483647;return rng/2147483647};g=game('fruit-slice-rush','fruit-slice');assert(g.inspect().lives===3,'Fruit does not start with 3 lives');let bombTested=false;
+for(let i=0;i<1200&&g.inspect().running;i++){tick();const st=g.inspect();for(const o of st.items){if(o.y>570||o.y<40)continue;if(!o.bomb&&!st.items.some(b=>b.bomb&&Math.hypot(b.x-o.x,b.y-o.y)<o.r+b.r+35)){event('pointerdown',o.x,o.y);event('pointerup',o.x,o.y);}else if(!bombTested){const before=g.inspect().lives;event('pointerdown',o.x,o.y);event('pointerup',o.x,o.y);assert(g.inspect().lives===before-1&&g.inspect().running,'Bomb should cost one life, not end a fresh run');bombTested=true;}}if(bombTested)break;}
+assert(bombTested,'Bomb did not spawn');assert(g.inspect().lives===2,'Fruit life count');g.destroy();
+seed=.5;g=game('fruit-slice-rush','fruit-slice');for(let i=0;i<600&&g.inspect().running;i++)tick();assert(g.inspect().lives===0&&result.message==='All three lives used','Missed fruit life exhaustion');g.destroy();
+console.log('PASS: 3 fruit lives, one-life bomb damage, missed-fruit game over.');
+for(const [slug,id] of [['apex-neon-car-racing','car-racing'],['volt-rider-bike-racing','bike-racing']]){
+ g=game(slug,id);tick(2);const center=g.inspect().player.x;event('pointerdown',610,480);tick();const x=g.inspect().player.x;assert(x>center&&x<center+80,'Steering snapped/stuck');event('pointerup',610,480);g.pause();g.resume();g.input('boost',true);tick(25);assert(g.inspect().boost<1,'Nitro not consumed');g.input('boost',false);const consumed=g.inspect().boost;tick(10);assert(g.inspect().boost>consumed,'Nitro did not regenerate');g.destroy();
+ g=game(slug,id);for(let i=0;i<1000&&g.inspect().running;i++)tick();assert(g.inspect().lives===0&&result.message.includes('Three collisions'),'Racing collision lives/cooldown');g.destroy();
+}
+console.log('PASS: smooth racing steering, nitro drain/recharge and three-collision runs.');
+g=game('pulse-archery','archery');tick(2);const impact=g.inspect().time+1/2.9;const tx=675+Math.sin(impact*.44)*70-Math.sin(g.inspect().time*.35)*.65*22,ty=288+Math.sin(impact*.86)*100;event('pointerdown',tx,ty);assert(g.inspect().shotsFired===0,'Aim should not fire before release');event('pointerup',tx,ty);assert(g.inspect().shotsFired===1,'Release did not shoot');tick(24);assert(g.inspect().hits===1&&g.inspect().score>=30,'Aimed arrow did not hit');tick(3700);assert(result.message==='Range complete','Archery timed round');g.destroy();
+console.log('PASS: archery drag-release, moving-target impact, scoring and timed completion.');
+g=game('prism-breaker');assert(g.inspect().bricks===36&&g.inspect().ball.waiting,'Breaker setup');g.input('launch');assert(!g.inspect().ball.waiting,'Breaker serve');tick(65);assert(g.inspect().score>0&&g.inspect().bricks<36,'Breaker collision/scoring');g.pause();const snap=g.inspect().ball.y;tick(10);assert(g.inspect().ball.y===snap,'Breaker moved while paused');g.destroy();
+g=game('orbit-defender');tick(180);assert(g.inspect().score>0,'Defender auto-fire did not score');g.input('left',true);const ship=g.inspect().player.x;tick(5);g.input('left',false);assert(g.inspect().player.x<ship,'Defender steering');g.destroy();
+console.log('PASS: new breaker brick physics/serve/pause and defender auto-fire/scoring/movement.');

@@ -1,0 +1,1 @@
+GameVerseEngine.register({"id":"fruit-slice","type":"arcade","accent":"#ff789f","colors":["#f47791","#ffba6a","#b3dc75","#f6d36d"],"controls":"Swipe or drag through fruit. Catch golden fruit for +50. Slice 12 fruits to trigger 6 seconds of slow-motion, bomb-free Frenzy with double points. Three lives: missed fruit or a bomb costs one. Quick chains add combo points."});

@@ -1,0 +1,1 @@
+GameVerseEngine.register({"id":"nova-rally","type":"hockey","accent":"#f4bf72","controls":"Drag your cyan paddle in the lower half, or use Arrow keys and directional buttons. Score through the magenta goal. First to 7 wins; otherwise the leader at 90 seconds wins."});

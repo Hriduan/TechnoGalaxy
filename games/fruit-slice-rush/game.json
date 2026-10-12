@@ -1,0 +1,16 @@
+{
+  "id": "fruit-slice",
+  "name": "Fruit Slice Rush",
+  "short": "Slice fast. Stay sharp.",
+  "description": "Slice hand-painted fruit in a twilight orchard. Chase golden bonuses, glowing blade trails and 12-slice Frenzy bursts with slow-motion double points. Three lives; bombs cost one.",
+  "category": "Arcade",
+  "players": "1 player",
+  "difficulty": "Easy to learn",
+  "accent": "#ff789f",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "fruit-slice-rush",
+  "order": 1,
+  "module": "game.js",
+  "rewardedRevive": true
+}

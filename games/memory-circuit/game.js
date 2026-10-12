@@ -1,0 +1,1 @@
+GameVerseEngine.register({id:"memory-circuit",type:"memory",accent:"#c2a2f6",controls:"Tap two cards to find matching symbols. Arrow keys or directional buttons select a card; Enter or Reveal opens it. Match all 8 pairs in 90 seconds. Wrong pairs close after a short preview."});

@@ -1,0 +1,1 @@
+GameVerseEngine.register({"id":"aurora-glide","type":"glide","accent":"#77e5d8","controls":"Drag or hold Left/Right to steer. Cross gates and collect crystals; avoid rocks and riverbanks. Space or Shield dash grants 1.2 seconds of protection, recharging in 5 seconds. Three hull lives."});
