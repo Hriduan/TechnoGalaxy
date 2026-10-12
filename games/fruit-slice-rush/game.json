@@ -1,0 +1,16 @@
+{
+  "id": "fruit-slice",
+  "name": "Fruit Slice Rush",
+  "short": "Slice fast. Stay sharp.",
+  "description": "Swipe through colorful fruit combos, avoid bombs and keep fruit from falling out of the arena. Three misses end the run.",
+  "category": "Arcade",
+  "players": "1 player",
+  "difficulty": "Easy to learn",
+  "accent": "#ff4fa3",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "fruit-slice-rush",
+  "order": 1,
+  "module": "game.js",
+  "rewardedRevive": true
+}

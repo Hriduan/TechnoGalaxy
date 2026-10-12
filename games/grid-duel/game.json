@@ -1,0 +1,16 @@
+{
+  "id": "tic-tac-toe",
+  "name": "Grid Duel",
+  "short": "Classic rules. Crisp competition.",
+  "description": "Challenge the GameVerse CPU in a polished version of tic-tac-toe with instant rounds and clean feedback.",
+  "category": "Strategy",
+  "players": "1 player",
+  "difficulty": "Quick match",
+  "accent": "#f35dcc",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "grid-duel",
+  "order": 4,
+  "module": "game.js",
+  "rewardedRevive": false
+}
