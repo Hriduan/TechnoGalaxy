@@ -1,0 +1,16 @@
+{
+  "id": "archery",
+  "name": "Pulse Archery",
+  "short": "Breathe. Aim. Release.",
+  "description": "Track moving arena targets and land precise shots before the clock reaches zero.",
+  "category": "Sports",
+  "players": "1 player",
+  "difficulty": "Precision",
+  "accent": "#ffb84d",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "pulse-archery",
+  "order": 5,
+  "module": "game.js",
+  "rewardedRevive": false
+}

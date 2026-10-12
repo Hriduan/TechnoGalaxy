@@ -1,0 +1,16 @@
+{
+  "id": "car-racing",
+  "name": "Apex Neon",
+  "short": "Chase the perfect line.",
+  "description": "Drive a sleek street racer through a luminous city circuit and survive the increasing pace.",
+  "category": "Racing",
+  "players": "1 player",
+  "difficulty": "Fast",
+  "accent": "#dc5cff",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "apex-neon-car-racing",
+  "order": 8,
+  "module": "game.js",
+  "rewardedRevive": true
+}

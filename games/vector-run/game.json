@@ -1,0 +1,16 @@
+{
+  "id": "vector-run",
+  "name": "Vector Run",
+  "short": "Momentum is everything.",
+  "description": "Sprint across a geometric skyline, clear obstacles and build a clean distance record.",
+  "category": "Runner",
+  "players": "1 player",
+  "difficulty": "Reflex",
+  "accent": "#71f6d2",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "vector-run",
+  "order": 6,
+  "module": "game.js",
+  "rewardedRevive": true
+}
