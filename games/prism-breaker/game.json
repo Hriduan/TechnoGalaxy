@@ -1,0 +1,17 @@
+{
+  "id": "prism-breaker",
+  "name": "Prism Breaker",
+  "short": "Find your perfect angle.",
+  "description": "Bounce a luminous ball through colored block formations. Aim rebounds with your paddle and clear escalating waves with three balls. Destroyed targets independently roll a random chance to drop one of five collectable power-ups.",
+  "category": "Arcade",
+  "players": "1 player",
+  "difficulty": "Precision",
+  "accent": "#68ddeb",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "prism-breaker",
+  "order": 9,
+  "module": "game.js",
+  "rewardedRevive": false,
+  "powerups": true
+}

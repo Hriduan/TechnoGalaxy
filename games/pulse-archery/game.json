@@ -1,0 +1,16 @@
+{
+  "id": "archery",
+  "name": "Pulse Archery",
+  "short": "Breathe. Aim. Release.",
+  "description": "Aim and release arrows at a moving five-ring target. Read the wind, lead your shots and chain gold-ring hits in a 60-second round.",
+  "category": "Sports",
+  "players": "1 player",
+  "difficulty": "Precision",
+  "accent": "#ffb84d",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "pulse-archery",
+  "order": 5,
+  "module": "game.js",
+  "rewardedRevive": false
+}

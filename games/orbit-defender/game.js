@@ -1,0 +1,1 @@
+GameVerseEngine.register({id:"orbit-defender",type:"shooter",accent:"#a495f5",controls:"Drag the ship or use Arrow keys and directional buttons to move. Your ship fires automatically. Destroy asteroids and drones; catch random drops: T triple-shot, R rapid-fire, S shield, B overdrive, + repair. Shield absorbs one collision. Three hull hits end a fresh run."});

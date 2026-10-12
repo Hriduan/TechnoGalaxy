@@ -1,0 +1,6 @@
+_site/
+gameverse
+gameverse.exe
+build/
+data/*.jsonl
+.DS_Store

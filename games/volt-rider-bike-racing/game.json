@@ -1,0 +1,16 @@
+{
+  "id": "bike-racing",
+  "name": "Volt Rider",
+  "short": "Own every neon corner.",
+  "description": "Ride a detailed sport bike through flowing three-lane traffic with smooth steering, braking, nitro pickups and close-pass bonuses.",
+  "category": "Racing",
+  "players": "1 player",
+  "difficulty": "Fast",
+  "accent": "#4ce4ef",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "volt-rider-bike-racing",
+  "order": 7,
+  "module": "game.js",
+  "rewardedRevive": true
+}

@@ -1,0 +1,1 @@
+GameVerseEngine.register({id:"prism-breaker",type:"breaker",accent:"#68ddeb",controls:"Drag or move the pointer to position the paddle. Left/Right also move it. Tap, Space or Launch serves the ball. Catch random drops: W wide, S slow, P pierce, L lasers, + extra life. Drops and types roll independently for each destroyed block; 3 lost balls end a fresh run."});
