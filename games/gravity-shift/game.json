@@ -1,0 +1,18 @@
+{
+  "id": "gravity-shift",
+  "name": "Gravity Shift",
+  "short": "Turn the world upside down.",
+  "description": "Switch gravity between two luminous rails, dodge tunnel barriers and collect energy crystals with three energy lives.",
+  "category": "Runner",
+  "players": "1 player",
+  "difficulty": "Reflex",
+  "accent": "#6ddce8",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "gravity-shift",
+  "order": 11,
+  "module": "game.js",
+  "rewardedRevive": false,
+  "isNew": true,
+  "guide": "Switch rails before reaching a barrier. The short flip cooldown rewards decisive timing; collect energy crystals only when the next obstacle leaves a safe path."
+}

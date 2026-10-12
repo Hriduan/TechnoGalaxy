@@ -1,0 +1,1 @@
+GameVerseEngine.register({id:"bike-racing",type:"racing",accent:"#4ce4ef",controls:"Drag horizontally or hold Left/Right to steer smoothly. Hold Brake or Space to slow down; Nitro or Shift boosts while the meter lasts. Pass traffic, collect N canisters; 3 collisions end the run."});

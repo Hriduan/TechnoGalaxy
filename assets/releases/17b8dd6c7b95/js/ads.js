@@ -1,0 +1,246 @@
+// Gameplay never waits for this adapter. Automatic fullscreen placements are retired.
+// Approved rewarded ads are opt-in; the publisher must connect its required CMP.
+window.GameVerseAds = (() => {
+  const settings = {...(window.GAMEVERSE_CONFIG?.ads || {}),...(window.GAMEVERSE_AD_OVERRIDES||{})};
+  // Legacy settings remain readable; all new keys belong in site.config.json.
+  const google = settings.providers?.adsense;
+  const config = {...settings, client: google ? (google.enabled ? google.client : '') : settings.client};
+  const query = new URLSearchParams(location.search);
+  let loadedClient='',needsReload=false;
+  let consent = false, ready = false, loading = null, h5Ready = null, request = null, failed = false;
+  let bypass = query.get('ads-off') === '1';
+  try {
+    if (bypass) sessionStorage.setItem('gv-ad-free-session', 'true');
+    bypass ||= sessionStorage.getItem('gv-ad-free-session') === 'true';
+  } catch {}
+  function allowed() {
+    return !bypass && !failed && config.enabled === true && consent && navigator.onLine !== false &&
+      /^ca-pub-\d{16}$/.test(config.client || '') &&
+      window.GameVerseStorage?.getItem('gameverse-ads-disabled') !== 'true';
+  }
+  function signal(name, detail = {}) { document.dispatchEvent(new CustomEvent(name, {detail})); }
+  function load() {
+    if (!allowed()) return Promise.resolve(false);
+    if (ready) return Promise.resolve(true);
+    if (loading) return loading;
+    loading = new Promise(resolve => {
+      window.adsbygoogle ||= [];
+      const enqueue = value => window.adsbygoogle.push(value);
+      // Keep an existing network integration instead of overwriting its real functions.
+      if (typeof window.adBreak !== 'function') window.adBreak = enqueue;
+      if (typeof window.adConfig !== 'function') window.adConfig = enqueue;
+      let settled = false;
+      const script = document.createElement('script');
+      script.async = true; script.crossOrigin = 'anonymous';
+      script.dataset.adClient = config.client;
+      script.dataset.adFrequencyHint = '120s';
+      if (config.testMode) script.dataset.adbreakTest = 'on';
+      script.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=' + encodeURIComponent(config.client);
+      const finish = ok => {
+        if (settled) return;
+        settled = true; clearTimeout(timer); ready = ok;if(ok)loadedClient=config.client;
+        if (!ok) { failed = true; script.remove(); }
+        resolve(ok);
+      };
+      const timer = setTimeout(() => finish(false), 2500);
+      // Display units only need the downloaded SDK; H5 readiness is checked
+      // separately for a player-requested revive.
+      script.onload = () => finish(allowed());
+      script.onerror = () => finish(false);
+      document.head.append(script);
+    });
+    return loading;
+  }
+  async function rewardReady() {
+    if (!await load() || !allowed()) return false;
+    if (h5Ready) return h5Ready;
+    h5Ready = new Promise(resolve => {
+      let settled = false;
+      const finish = ok => { if (settled) return; settled = true; clearTimeout(timer); resolve(ok); };
+      const timer = setTimeout(() => finish(false), 2500);
+      try { window.adConfig({preloadAdBreaks: 'on', sound: 'off', onReady: () => finish(allowed())}); }
+      catch { finish(false); }
+    });
+    return h5Ready;
+  }
+  function offerRevive(offer, reward) {
+    if (request || config.rewardedEnabled !== true) return Promise.resolve(false);
+    return (async () => {
+      if (!await rewardReady() || !allowed() || request) return false;
+      return new Promise(resolve => {
+        const current = {started: false, earned: false, finished: false, timer: null};
+        request = current;
+        const live = () => request === current && !current.finished;
+        const finish = value => {
+          if (!live()) return;
+          current.finished = true; clearTimeout(current.timer); request = null;
+          if (current.started) signal('gameverse:ad-end');
+          resolve(value);
+        };
+        const timeout = () => {
+          if (!live()) return;
+          failed = true;
+          if (!current.started) {
+            // A malformed SDK might call back late. Request a fresh, ad-free document
+            // before resuming, rather than risking a late ad over a new run.
+            signal('gameverse:ad-recovery', {active: false});
+            finish(false);
+          } else {
+            // Never run the game behind an ad or invent a reward after a timer.
+            signal('gameverse:ad-recovery', {active: true});
+          }
+        };
+        current.timer = setTimeout(timeout, 2500);
+        try {
+          window.adBreak({
+            type: 'reward', name: 'optional_revive',
+            beforeReward(showAd) { if (live() && allowed()) offer(showAd); },
+            beforeAd() {
+              if (!live()) return;
+              current.started = true;
+              clearTimeout(current.timer); current.timer = setTimeout(timeout, 90000);
+              signal('gameverse:ad-start');
+            },
+            adViewed() { if (live() && current.started) current.earned = true; },
+            adDismissed() { if (live()) current.earned = false; },
+            afterAd() {
+              // Some providers omit adBreakDone. afterAd is enough to unlock play,
+              // but only a prior adViewed callback can earn the reward.
+              if (!live()) return;
+              if (current.earned) { try { reward(); } catch {} }
+              finish(current.earned);
+            },
+            adBreakDone() {
+              if (!live()) return;
+              if (current.earned) { try { reward(); } catch {} }
+              finish(current.earned);
+            }
+          });
+        } catch { failed = true; signal('gameverse:ad-recovery', {active: false}); finish(false); }
+      });
+    })().catch(() => false);
+  }
+  const placements = new Map();
+  const escapeHTML = value => String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const safeJSON = value => JSON.stringify(value).replace(/</g,'\\u003c');
+  function https(value) { try { const u=new URL(value);return u.protocol==='https:'?u.href:null; } catch { return null; } }
+  function displayAllowed() {
+    return !bypass && consent && settings.enabled === true && navigator.onLine !== false && window.GameVerseStorage?.getItem('gameverse-ads-disabled') !== 'true';
+  }
+  function placeholder(element, name) {
+    element.replaceChildren(); element.hidden = settings.placeholders === false;
+    if(element.hidden)return;
+    const text=document.createElement('div');text.className='gv-ad-placeholder';
+    const title=document.createElement('span');title.textContent='Ad space · '+(settings.placements?.[name]?.label||name);
+    const note=document.createElement('small');note.textContent='Placeholder — no live ad request';text.append(title,note);element.append(text);
+    element.dataset.adState='placeholder';
+  }
+  function frameFor(provider) {
+    const frame=document.createElement('iframe');frame.title='Advertisement';frame.loading='lazy';frame.referrerPolicy='strict-origin-when-cross-origin';
+    frame.setAttribute('sandbox','allow-scripts allow-popups allow-popups-to-escape-sandbox');
+    frame.width=Math.max(1,Math.min(1200,Number(provider.width)||300));frame.height=Math.max(50,Math.min(600,Number(provider.height)||250));
+    return frame;
+  }
+  async function mountPlacement(element,name='game-bottom') {
+    if(!element)return;
+    const placement=settings.placements?.[name]||{enabled:true};
+    if(placement.enabled===false){element.hidden=true;return;}
+    if(!placements.has(element)){placements.set(element,{name,pending:false,visible:false,version:0,attempted:false});placeholder(element,name);observer?.observe(element);sizeObserver?.observe(element);}
+    const state=placements.get(element);
+    if(!state.visible||state.pending||state.attempted||element.dataset.adState==='live'||!displayAllowed())return;
+    const id=placement.provider||settings.defaultProvider||'adsense';
+    const provider={...(settings.providers?.[id]||{}),...(placement.options||{})};
+    if(provider.enabled!==true)return;
+    state.pending=true;const version=state.version;
+    const live=()=>state.version===version&&displayAllowed();
+    try {
+      if(provider.type==='adsense') {
+        const slot=placement.slot||provider.slots?.[name];
+        if(!/^ca-pub-\d{16}$/.test(provider.client||'')||!/^\d+$/.test(slot||''))return;
+        if(!await load()||!live())return;
+        // Do not enqueue until a visible slot has a measurable width.
+        if(element.getBoundingClientRect().width<50)return;
+        const ins=document.createElement('ins');ins.className='adsbygoogle';ins.style.display='block';
+        ins.dataset.adClient=provider.client;ins.dataset.adSlot=slot;ins.dataset.adFormat='auto';ins.dataset.fullWidthResponsive='true';
+        if(settings.testMode)ins.dataset.adtest='on';
+        state.attempted=true;element.replaceChildren(ins);element.hidden=false;element.dataset.adState='live';
+        // No-fill / blocked SDK falls back to the reserved placeholder.
+        const mutation=new MutationObserver(()=>{if(ins.dataset.adStatus==='unfilled'){mutation.disconnect();if(live())placeholder(element,name)}});
+        mutation.observe(ins,{attributes:true,attributeFilter:['data-ad-status']});
+        window.adsbygoogle.push({});
+        setTimeout(()=>{mutation.disconnect();if(live()&&ins.isConnected&&!ins.dataset.adStatus)placeholder(element,name)},12000);
+      } else if(provider.type==='iframe'||provider.type==='script') {
+        const url=https(provider.type==='iframe'?provider.url:provider.scriptUrl);if(!url||!live())return;
+        const frame=frameFor(provider);
+        // Fixed provider units must fit, not be clipped or squeezed into narrow slots.
+        if(Number(frame.width)>element.clientWidth-24)return;
+        if(provider.type==='iframe') frame.src=url;
+        else {
+          const name=provider.globalName||'atOptions';if(!/^[A-Za-z_$][\w$]*$/.test(name))return;
+          const options={...(provider.options||{}),...(placement.keys||{})};
+          frame.srcdoc='<!doctype html><html><head><meta name="viewport" content="width=device-width,initial-scale=1"></head><body style="margin:0"><script>window['+safeJSON(name)+']='+safeJSON(options)+';<\/script><script async src="'+escapeHTML(url)+'"><\/script></body></html>';
+        }
+        frame.addEventListener('error',()=>{if(live())placeholder(element,state.name)},{once:true});
+        state.attempted=true;element.replaceChildren(frame);element.hidden=false;element.dataset.adState='live';
+      }
+    } catch {if(live())placeholder(element,name);}
+    finally{state.pending=false;}
+  }
+  const observer=typeof IntersectionObserver==='function'?new IntersectionObserver(entries=>{
+    for(const entry of entries){const state=placements.get(entry.target);if(!state)continue;state.visible=entry.isIntersecting;if(state.visible)mountPlacement(entry.target,state.name);}
+  },{rootMargin:'100px'}):null;
+  const sizeObserver=typeof ResizeObserver==='function'?new ResizeObserver(entries=>{
+    for(const entry of entries){const element=entry.target,state=placements.get(element);if(!state)continue;
+      const frame=element.querySelector('iframe');
+      if(frame&&Number(frame.width)>element.clientWidth-24){state.version++;placeholder(element,state.name);}
+      else if(element.dataset.adState!=='live')mountPlacement(element,state.name);
+    }
+  }):null;
+  function refreshPlacements(){
+    for(const [element,state] of placements){
+      if(!displayAllowed()){state.version++;state.pending=false;state.attempted=false;placeholder(element,state.name);}
+      else mountPlacement(element,state.name);
+    }
+  }
+  function applyConfig(next){
+    if(!next||typeof next!=='object')return {applied:false};
+    // Never reload an existing live unit to manufacture extra impressions.
+    const value={...next};if(ready&&next.providers?.adsense?.client!==loadedClient&&next.providers?.adsense?.enabled){needsReload=true;value.providers={...next.providers,adsense:{...settings.providers.adsense}};}
+    Object.assign(settings,value);Object.assign(config,value);for(const [element,state] of placements){if(settings.placements?.[state.name]?.enabled===false){state.version++;state.pending=false;state.attempted=false;placeholder(element,state.name);element.hidden=true;}else if(element.dataset.adState!=='live'){state.version++;state.pending=false;state.attempted=false;}}const google=settings.providers?.adsense;config.client=google?.enabled?google.client:'';
+    refreshPlacements();signal('gameverse:ads-updated',{needsReload});return {applied:true,needsReload};
+  }
+  function bootPlacements(){
+    const main=document.querySelector('main');if(!main)return;
+    const isGame=!!document.querySelector('[data-game-canvas]');
+    const add=(name,where)=>{const slot=document.createElement('aside');slot.className='gv-ad-slot';slot.dataset.adPlacement=name;slot.setAttribute('aria-label','Advertisement');where(slot);};
+    if(!isGame){
+      const sections=Array.from(main.children).filter(e=>e.matches('section,article'));
+      add('site-top',slot=>{const anchor=main.querySelector('[data-ad-top-after]');if(anchor)anchor.after(slot);else main.prepend(slot);});
+      if(sections.length>1&&!['offline.html','privacy.html'].includes(location.pathname.split('/').pop()))add('site-content',slot=>{const anchor=main.querySelector('[data-ad-content-after]');(anchor||sections[Math.floor(sections.length/2)]).after(slot);});
+    }
+    add('site-bottom',slot=>{const footer=document.querySelector('[data-footer]');if(footer)footer.before(slot);else main.append(slot);});
+    document.querySelectorAll('[data-ad-placement]').forEach(element=>{
+      mountPlacement(element,element.dataset.adPlacement);
+      if(!observer){const state=placements.get(element);if(state){state.visible=true;mountPlacement(element,state.name);}}
+    });
+  }
+  document.addEventListener('gameverse:ad-consent', event => {consent=event.detail?.allowed===true;refreshPlacements();});
+  document.addEventListener('gameverse:ad-preference',refreshPlacements);
+  window.addEventListener?.('online',refreshPlacements);window.addEventListener?.('offline',refreshPlacements);
+  if(typeof document.querySelector==='function'){
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',bootPlacements,{once:true});else bootPlacements();
+  }
+  return {
+    setConsent(value) { consent=value===true;refreshPlacements();signal("gameverse:ads-updated"); },
+    mountPlacement, applyConfig, refresh:refreshPlacements,
+    // Kept for compatibility with older integrations; neither can gate play now.
+    preroll: () => Promise.resolve(false),
+    betweenRuns: () => Promise.resolve(false),
+    completeRun() {},
+    isEnabled: () => allowed() && config.rewardedEnabled === true,
+    isBusy: () => !!request,
+    isActive: () => request?.started === true,
+    offerRevive,
+    mountBanner(element) { return mountPlacement(element,'game-bottom'); }
+  };
+})();

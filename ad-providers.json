@@ -1,0 +1,39 @@
+{
+  "mode": "auto",
+  "enabled": true,
+  "pollSeconds": 15,
+  "defaultProvider": "auto",
+  "providers": {
+    "adsense": {
+      "client": "REPLACE_WITH_CA_PUB_ID",
+      "slots": {
+        "site-top": "REPLACE_WITH_TOP_SLOT_ID",
+        "site-content": "REPLACE_WITH_CONTENT_SLOT_ID",
+        "site-bottom": "REPLACE_WITH_BOTTOM_SLOT_ID",
+        "game-bottom": "REPLACE_WITH_GAME_SLOT_ID"
+      }
+    },
+    "adsterra": {
+      "key": "REPLACE_WITH_ADSTERRA_BANNER_KEY",
+      "scriptUrlTemplate": "https://www.highperformanceformat.com/{key}/invoke.js",
+      "width": 300,
+      "height": 250
+    },
+    "metaads": {
+      "url": "REPLACE_WITH_APPROVED_WEB_EMBED_URL",
+      "width": 300,
+      "height": 250
+    },
+    "custom": {
+      "url": "REPLACE_WITH_APPROVED_HTTPS_EMBED_URL",
+      "width": 300,
+      "height": 250
+    }
+  },
+  "placements": {
+    "site-top": {"provider": "auto"},
+    "site-content": {"provider": "auto"},
+    "site-bottom": {"provider": "auto"},
+    "game-bottom": {"provider": "auto"}
+  }
+}
