@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # Target repository URL
-REPO_URL="https://github.com/Hriduan/GameVerse_2.0.git"
+REPO_URL="https://github.com/Hriduan/TechnoGalaxy.git"
 
 # 1. Initialize Git and set main branch
 if [ ! -d ".git" ]; then
