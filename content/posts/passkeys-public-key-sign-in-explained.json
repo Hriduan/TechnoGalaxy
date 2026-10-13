@@ -1,0 +1,125 @@
+{
+  "slug": "passkeys-public-key-sign-in-explained",
+  "title": "Passkeys, without the mystery",
+  "description": "A practical look at the key pair behind passkey sign-ins, where the private key stays, and why account recovery still deserves your attention.",
+  "category": "security",
+  "kind": "explainer",
+  "datePublished": "2026-10-13T17:56:54.453150+00:00",
+  "dateModified": "2026-10-13T17:56:54.453150+00:00",
+  "author": "TechnoGalaxy editorial",
+  "image": "assets/media/security.webp",
+  "thumbnail": "assets/media/security-thumb.webp",
+  "imageAlt": "Conceptual titanium security key beside a laptop",
+  "imageCaption": "AI-generated concept artwork. Not a photograph of a particular product or event.",
+  "keywords": [
+    "passkeys",
+    "public key authentication",
+    "passwordless sign in",
+    "security keys"
+  ],
+  "takeaways": [
+    "A passkey uses a public/private key pair for a particular account and service.",
+    "The service verifies a signed challenge rather than receiving the private key.",
+    "Passkeys may be synchronized or bound to hardware, depending on the authenticator."
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "How passkeys work \u00b7 Passkey Central",
+      "url": "https://www.passkeycentral.org/introduction-to-passkeys/how-passkeys-work",
+      "accessedAt": "2026-10-13",
+      "publisher": "FIDO Alliance"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Two keys, different jobs",
+      "paragraphs": [
+        {
+          "text": "During registration, a credential manager or security key creates a cryptographic key pair. Passkey Central explains that the private key is retained securely by the user's device or security key, while the online service registers the public key.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The private key and the public key serve different roles. The service does not need the private key to verify a sign-in. It uses the registered public key to check the result of a cryptographic operation performed by the authenticator.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What happens when you sign in",
+      "paragraphs": [
+        {
+          "text": "The service sends a random challenge to the user's device. After local approval\u2014such as a device unlock or interaction with a security key\u2014the authenticator signs that challenge with the appropriate private key. The service verifies the returned signature with the public key it has on record.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The local unlock is not the credential sent to the website. Passkey Central notes that biometric measurements and templates remain on the local device; the online service receives the public keys and signatures needed to verify the sign-in.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Not every passkey lives in the same place",
+      "paragraphs": [
+        {
+          "text": "Some passkeys can be synchronized through a credential-manager ecosystem across trusted devices. Others remain tied to particular hardware, such as a security key. The distinction depends on the platform and authenticator type.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Before changing sign-in methods, check how your chosen service and credential manager handle another device, a lost device and account recovery. This article does not promise that every account offers the same recovery path. The cryptographic sign-in mechanism and an individual service's recovery policy are different questions.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A clearer way to evaluate the change",
+      "paragraphs": [
+        {
+          "text": "Think of a passkey as an account-specific cryptographic credential rather than a password with a new name. The private key stays with the authenticator; the service checks a signed challenge. That is the central mechanism described in the linked technical overview.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Read the service's own instructions before deleting an existing recovery option. Hardware-bound and synchronized credentials can create different practical choices, and an explainer cannot substitute for the recovery rules of your particular account.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the website receive my fingerprint?",
+      "answer": "No. Passkey Central explains that biometric measurements stay on the local device.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Are all passkeys synchronized?",
+      "answer": "No. Depending on the platform and authenticator, they may be synchronized or remain bound to particular hardware.",
+      "sourceIds": [
+        1
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "source-linked-launch-explainer",
+    "assistance": "AI-assisted drafting; linked primary documentation; not breaking news",
+    "humanReviewed": false
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "slug": "http3-quic-explained",
+  "title": "HTTP/3 changes the transport, not the web\u2019s meaning",
+  "description": "The web\u2019s requests and responses keep familiar semantics while HTTP/3 maps them onto QUIC. A concise guide to the distinction in RFC 9114.",
+  "category": "web",
+  "kind": "explainer",
+  "datePublished": "2026-10-13T17:56:54.454075+00:00",
+  "dateModified": "2026-10-13T17:56:54.454075+00:00",
+  "author": "TechnoGalaxy editorial",
+  "image": "assets/media/web.webp",
+  "thumbnail": "assets/media/web-thumb.webp",
+  "imageAlt": "Conceptual fiber-optic interconnect in cool blue light",
+  "imageCaption": "AI-generated concept artwork. Not a photograph of a particular product or event.",
+  "keywords": [
+    "HTTP/3",
+    "QUIC",
+    "internet protocols",
+    "web performance"
+  ],
+  "takeaways": [
+    "HTTP/3 maps HTTP semantics onto the QUIC transport protocol.",
+    "QUIC provides stream management and transport protections described by the specification.",
+    "Protocol design alone does not establish a universal speed improvement."
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "RFC 9114 \u00b7 HTTP/3",
+      "url": "https://www.rfc-editor.org/info/rfc9114/",
+      "accessedAt": "2026-10-13",
+      "publisher": "RFC Editor"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A familiar exchange on a new transport",
+      "paragraphs": [
+        {
+          "text": "RFC 9114 defines HTTP/3 as a mapping of HTTP semantics over QUIC. A website's requests and responses retain HTTP's meaning, while the transport and framing beneath those exchanges differ from earlier HTTP versions.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The specification contrasts this with HTTP/2, which has primarily used TLS over TCP. HTTP/3 is not a different content language or a requirement for a new kind of web page; it is a protocol mapping over a different transport.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why the specification delegates to QUIC",
+      "paragraphs": [
+        {
+          "text": "The RFC identifies QUIC features such as stream multiplexing, per-stream flow control and low-latency connection establishment as desirable for HTTP transport. HTTP/3 delegates stream lifetime and flow-control concerns to QUIC.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "It also relies on QUIC for confidentiality and integrity protection, peer authentication and reliable, in-order delivery within each stream. These are transport properties described by the standard, not a blanket security guarantee about every application using it.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Streams are the useful distinction",
+      "paragraphs": [
+        {
+          "text": "The RFC explains that QUIC delivers bytes in order within a stream without guaranteeing the order of bytes between different streams. HTTP data carried on a QUIC stream maps to a particular transaction or to the HTTP/3 connection context.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "That distinction is useful when thinking about concurrent requests. However, a protocol description does not tell you how much faster a specific website will load on a specific network. A performance claim needs an actual measurement with a clear comparison.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Look past the version number",
+      "paragraphs": [
+        {
+          "text": "When investigating a site's networking behavior, separate the protocol in use from the application's own choices. Asset sizes, request patterns and the actual client and server environment all belong in the practical investigation; this guide does not assign a benchmark score to HTTP/3.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The important takeaway from RFC 9114 is the mapping: familiar HTTP semantics, carried over QUIC. Use the specification to understand the design, and measured evidence to evaluate a particular deployment.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does HTTP/3 change HTTP semantics?",
+      "answer": "It supports the same HTTP semantics over a new transport, QUIC.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Does HTTP/3 guarantee every website loads faster?",
+      "answer": "No universal speed improvement is established by the protocol definition. A specific performance claim needs measured evidence.",
+      "sourceIds": [
+        1
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "source-linked-launch-explainer",
+    "assistance": "AI-assisted drafting; linked primary documentation; not breaking news",
+    "humanReviewed": false
+  }
+}

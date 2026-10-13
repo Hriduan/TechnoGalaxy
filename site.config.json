@@ -1,0 +1,34 @@
+{
+  "name": "TechnoGalaxy",
+  "tagline": "Signal. Not noise.",
+  "siteUrl": "https://hriduan.github.io/TechnoGalaxy",
+  "repository": "https://github.com/Hriduan/TechnoGalaxy",
+  "language": "en",
+  "timezone": "Asia/Dhaka",
+  "contactEmail": "",
+  "articlesPerPage": 12,
+  "ads": {"mode": "placeholder", "enabled": true, "networkScripts": []},
+  "automation": {
+    "enabled": true,
+    "mode": "auto",
+    "maxPostsPerDay": 3,
+    "scheduleUTC": "17 2,10,17 * * *",
+    "textModel": "gpt-4.1",
+    "reviewModel": "gpt-4.1",
+    "imageModel": "gpt-image-2.5-flare",
+    "imageQuality": "medium",
+    "minSources": 2,
+    "minIndependentPublishers": 2,
+    "maxAgeHours": 72,
+    "maxCandidates": 6,
+    "maxSourceCharacters": 10000,
+    "sourceUserAgent": "TechnoGalaxyResearch/1.0 (+https://github.com/Hriduan/TechnoGalaxy)"
+  },
+  "categories": {
+    "ai": {"label": "Artificial intelligence", "short": "AI", "accent": "#9da9ff", "description": "Models, tools and the ideas behind intelligent systems."},
+    "computing": {"label": "Computing", "short": "Computing", "accent": "#86baff", "description": "The hardware and software moving computation forward."},
+    "security": {"label": "Security", "short": "Security", "accent": "#eac186", "description": "Privacy, authentication and a more resilient digital world."},
+    "connected": {"label": "Connected world", "short": "Connected", "accent": "#8acfb9", "description": "Standards, smart devices and the systems connecting them."},
+    "web": {"label": "The web", "short": "The web", "accent": "#82cede", "description": "Protocols, platforms and the infrastructure of the internet."}
+  }
+}

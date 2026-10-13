@@ -1,0 +1,125 @@
+{
+  "slug": "why-retrieval-makes-ai-more-useful",
+  "title": "Why retrieval makes AI more useful",
+  "description": "How semantic search connects an AI answer to relevant documents\u2014and why finding a source is only the beginning of checking a claim.",
+  "category": "ai",
+  "kind": "explainer",
+  "datePublished": "2026-10-13T17:56:54.452799+00:00",
+  "dateModified": "2026-10-13T17:56:54.452799+00:00",
+  "author": "TechnoGalaxy editorial",
+  "image": "assets/media/ai.webp",
+  "thumbnail": "assets/media/ai-thumb.webp",
+  "imageAlt": "Conceptual silicon processor on a graphite surface",
+  "imageCaption": "AI-generated concept artwork. Not a photograph of a particular product or event.",
+  "keywords": [
+    "retrieval augmented generation",
+    "semantic search",
+    "vector stores",
+    "AI grounding"
+  ],
+  "takeaways": [
+    "Semantic search can find related passages without matching the same keywords.",
+    "Vector stores organize searchable document chunks.",
+    "Retrieved passages still need to be evaluated before they support an answer."
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Retrieval \u00b7 OpenAI API",
+      "url": "https://developers.openai.com/api/docs/guides/retrieval",
+      "accessedAt": "2026-10-13",
+      "publisher": "OpenAI"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A better starting point than a guess",
+      "paragraphs": [
+        {
+          "text": "Retrieval adds a document-search step to an AI workflow. OpenAI describes semantic search as a way to surface passages with related meaning, even when the query and the document share few keywords. It can be useful on its own or combined with a model to synthesize a response.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "That distinction matters when reading an AI-generated explanation. A fluent answer is one thing; an answer connected to relevant material is another. A retrieval result gives a reader or a system a place to begin checking what an answer says. It is not, by itself, a guarantee that the answer follows from the passage.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What a vector store actually does",
+      "paragraphs": [
+        {
+          "text": "In OpenAI's retrieval system, a vector store acts as an index for supplied data. Added files are split into chunks, embedded and indexed. Search returns relevant chunks together with information such as their similarity scores and file of origin.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The useful unit is often a passage, not an entire document. A long reference manual may cover many topics, while a question concerns just one section. Returning the relevant chunk lets the next stage work with a smaller, more focused piece of source material.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Relevance is a setting, not a verdict",
+      "paragraphs": [
+        {
+          "text": "The retrieval guide describes filters that can restrict results by attributes, such as a date range, and ranking settings that can limit which results are returned. Raising a score threshold may exclude less relevant chunks, but may also exclude material that would have been useful.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The guide also describes hybrid ranking that combines semantic similarity with keyword overlap. This is a reminder that search quality depends on how a system is configured. A result's rank describes its relationship to the query under that configuration, not whether every possible claim about it is true.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Read the source, then the answer",
+      "paragraphs": [
+        {
+          "text": "When a generated answer provides a source, follow it and compare the actual passage with the claim. Ask whether the cited text covers the same subject, date and scope. Those are editorial checks a retrieval-backed workflow should preserve rather than hiding behind a confidence label.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "For TechnoGalaxy, retrieval is part of the research process, not a replacement for evidence. Source links remain visible so readers can inspect the material instead of taking a generated summary on trust.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is semantic search just keyword search?",
+      "answer": "No. It can surface related meaning even with few shared keywords. Hybrid search can combine both approaches.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Does retrieval guarantee a correct answer?",
+      "answer": "No. Relevant documents are a starting point; the final claim still has to match the evidence.",
+      "sourceIds": [
+        1
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "source-linked-launch-explainer",
+    "assistance": "AI-assisted drafting; linked primary documentation; not breaking news",
+    "humanReviewed": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "browserChecks": 381,
+  "routes": 18,
+  "widths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "externalReaderRequests": 0,
+  "browserErrors": [],
+  "apiTesting": "No live API key, paid model generation or GitHub deployment performed"
+}

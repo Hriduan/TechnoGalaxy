@@ -1,0 +1,72 @@
+name: Build, research and publish TechnoGalaxy
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: '17 2,10,17 * * *'
+  workflow_dispatch:
+    inputs:
+      generate:
+        description: 'Research and attempt one new article (API charges apply)'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: technogalaxy-publication
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: tools/requirements.txt
+      - run: pip install -r tools/requirements.txt
+      - name: Check for exposed secrets
+        run: python tools/scan_secrets.py
+      - name: Test source and claim gates
+        run: python -m unittest discover -s tools -p 'test_*.py'
+      - name: Research, draft, check and generate image
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.generate)
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          OPENAI_IMAGE_API_KEY: ${{ secrets.OPENAI_IMAGE_API_KEY }}
+          AUTO_PUBLISH_ENABLED: ${{ vars.AUTO_PUBLISH_ENABLED || 'true' }}
+          TEXT_MODEL: ${{ vars.TEXT_MODEL }}
+          REVIEW_MODEL: ${{ vars.REVIEW_MODEL }}
+          IMAGE_MODEL: ${{ vars.IMAGE_MODEL }}
+        run: python tools/publish.py
+      - name: Build and validate before committing
+        run: |
+          python tools/build.py
+          python tools/check_build.py
+          python tools/scan_secrets.py
+      - name: Save generated articles and static mirrors
+        run: |
+          git config user.name 'TechnoGalaxy publisher'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add content/posts content/drafts assets/media assets/js/public-data.js index.html 404.html feed.xml sitemap.xml robots.txt build.json .nojekyll articles posts topics about editorial privacy contact 404
+          if ! git diff --cached --quiet; then
+            git commit -m 'Publish source-checked TechnoGalaxy edition [skip ci]'
+            git push origin HEAD:main
+          fi
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

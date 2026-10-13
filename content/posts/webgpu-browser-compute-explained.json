@@ -1,0 +1,125 @@
+{
+  "slug": "webgpu-browser-compute-explained",
+  "title": "The browser is becoming a compute platform",
+  "description": "WebGPU gives web applications access to GPU rendering and computation. Here is what that changes\u2014and the compatibility checks developers still need.",
+  "category": "computing",
+  "kind": "explainer",
+  "datePublished": "2026-10-13T17:56:54.453472+00:00",
+  "dateModified": "2026-10-13T17:56:54.453472+00:00",
+  "author": "TechnoGalaxy editorial",
+  "image": "assets/media/computing.webp",
+  "thumbnail": "assets/media/computing-thumb.webp",
+  "imageAlt": "Conceptual graphite laptop with an abstract violet screen",
+  "imageCaption": "AI-generated concept artwork. Not a photograph of a particular product or event.",
+  "keywords": [
+    "WebGPU",
+    "browser GPU compute",
+    "GPU acceleration",
+    "web development"
+  ],
+  "takeaways": [
+    "WebGPU exposes GPU computation and rendering to web applications.",
+    "It requires a secure context in supporting browsers.",
+    "An application must check support and successfully request an adapter."
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "WebGPU API \u00b7 MDN",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API",
+      "accessedAt": "2026-10-13",
+      "publisher": "Mozilla"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "More than drawing pixels",
+      "paragraphs": [
+        {
+          "text": "MDN describes WebGPU as an API that lets web developers use a system's GPU for high-performance computation and complex graphics rendered in the browser. That means the interface is relevant to both rendering work and suitable computational workloads.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "This is an API capability, not a promise about the speed of a particular application. A workload, implementation and available hardware still have to be evaluated. The source documentation does not establish a universal performance multiplier for every task.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Support is part of the application",
+      "paragraphs": [
+        {
+          "text": "The MDN page marks WebGPU as having limited availability and states that the API is restricted to secure contexts in supporting browsers. Developers should check the current compatibility information instead of assuming that every browser and device offers the same support.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Access begins through navigator.gpu, or the corresponding worker interface when used inside a worker. An application requests an adapter, checks that one is available, and requests a device. MDN's example explicitly handles the possibility that the API or an adapter is unavailable.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A shared resource, isolated access",
+      "paragraphs": [
+        {
+          "text": "A physical GPU can be used by multiple applications and processes, including web applications. MDN notes that each web application's access needs isolation for security and logical correctness. Browser access is not the same as handing a page unrestricted control of the graphics hardware.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "When designing an experience, preserve a useful fallback or an honest unsupported state. A reader should not see a benchmark result or an acceleration claim that has not actually been measured on the relevant configuration.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build for capability, not assumptions",
+      "paragraphs": [
+        {
+          "text": "Use the API's support and device checks as part of the product flow. If a required capability is absent, explain that limitation. If a task runs through a different path, label it accurately rather than suggesting that GPU work happened when it did not.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "WebGPU expands what browser applications can attempt. The careful engineering decision is to combine that capability with compatibility checks and evidence from the actual workload, rather than treating the API name as a guarantee of faster computing.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does WebGPU only render graphics?",
+      "answer": "No. It supports computation as well as rendering.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Can a site assume every visitor has WebGPU?",
+      "answer": "No. Check the current browser compatibility information and the result of requesting an adapter.",
+      "sourceIds": [
+        1
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "source-linked-launch-explainer",
+    "assistance": "AI-assisted drafting; linked primary documentation; not breaking news",
+    "humanReviewed": false
+  }
+}
