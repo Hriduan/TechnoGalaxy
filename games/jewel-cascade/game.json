@@ -1,0 +1,17 @@
+{
+  "id": "jewel-cascade",
+  "name": "Jewel Cascade",
+  "short": "Turn one swap into a chain.",
+  "description": "Swap neighboring painted gemstones, make lines of three or more and build cascading chains. Reach 1800 points in 25 moves, with three helpful hints.",
+  "category": "Puzzle",
+  "players": "1 player",
+  "difficulty": "Strategy",
+  "accent": "#80e2be",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "module": "game.js",
+  "order": 16,
+  "isNew": true,
+  "rewardedRevive": false,
+  "guide": "Look for swaps that create two lines at once or start a cascade below other gems. Invalid swaps do not spend moves; hints identify a legal swap but do not promise the best score."
+}
