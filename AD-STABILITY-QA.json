@@ -1,0 +1,34 @@
+{
+  "checks": 52,
+  "results": [
+    {
+      "route": "home",
+      "width": 980,
+      "requests": 3,
+      "storageEvents": 35,
+      "movement": 0
+    },
+    {
+      "route": "games/",
+      "width": 980,
+      "requests": 3,
+      "storageEvents": 51,
+      "movement": 0
+    },
+    {
+      "route": "home",
+      "width": 390,
+      "requests": 3,
+      "storageEvents": 51,
+      "movement": 0
+    },
+    {
+      "route": "games/",
+      "width": 1440,
+      "requests": 3,
+      "storageEvents": 51,
+      "movement": 0
+    }
+  ],
+  "vendorTraffic": "mocked"
+}

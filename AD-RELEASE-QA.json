@@ -1,0 +1,14 @@
+{
+  "architecture": "clean-routes-google-managed-cmp-separate-adsterra-opt-in",
+  "checks": 65,
+  "viewports": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "browserErrors": [],
+  "googleBootstrapBeforeThirdPartyConsent": true,
+  "adsterraBlockedUntilExplicitPermission": true,
+  "liveAccountsTested": false
+}

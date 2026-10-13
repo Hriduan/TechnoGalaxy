@@ -1,0 +1,27 @@
+{
+  "checks": 46,
+  "metrics": [
+    {
+      "width": 1440,
+      "candidates": 7,
+      "eligible": 6
+    },
+    {
+      "width": 768,
+      "candidates": 7,
+      "eligible": 6
+    },
+    {
+      "width": 390,
+      "candidates": 7,
+      "eligible": 6
+    },
+    {
+      "width": 320,
+      "candidates": 7,
+      "eligible": 6
+    }
+  ],
+  "requestsMocked": true,
+  "errors": []
+}

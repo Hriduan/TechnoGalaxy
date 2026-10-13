@@ -1,0 +1,46 @@
+{
+  "checks": 43,
+  "report": [
+    {
+      "mode": "blank",
+      "requests": 2,
+      "state": "collapsed"
+    },
+    {
+      "mode": "blocked",
+      "requests": 2,
+      "state": "collapsed"
+    },
+    {
+      "mode": "blank-inner-frame",
+      "requests": 2,
+      "state": "collapsed"
+    },
+    {
+      "mode": "delayed",
+      "requests": 2,
+      "state": "live"
+    },
+    {
+      "mode": "nested-frame",
+      "requests": 2,
+      "state": "live"
+    },
+    {
+      "mode": "empty-native",
+      "requests": 2,
+      "state": "collapsed"
+    },
+    {
+      "mode": "blank-mobile",
+      "requests": 2,
+      "state": "collapsed"
+    },
+    {
+      "mode": "delayed-mobile",
+      "requests": 1,
+      "state": "live"
+    }
+  ],
+  "vendorTraffic": "mocked"
+}

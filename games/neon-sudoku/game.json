@@ -1,0 +1,17 @@
+{
+  "id": "sudoku",
+  "name": "Neon Sudoku",
+  "short": "A focused number challenge.",
+  "description": "A focused number puzzle with a clear board, fast input and a calm futuristic atmosphere.",
+  "category": "Puzzle",
+  "players": "1 player",
+  "difficulty": "Strategic",
+  "accent": "#8a7dff",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "neon-sudoku",
+  "order": 3,
+  "module": "game.js",
+  "rewardedRevive": false,
+  "guide": "Start with rows, columns or boxes that have few blanks. A digit can appear only once in each row, column and 3×3 box. Use the hint button when you are stuck, and watch the three-mistake limit."
+}
