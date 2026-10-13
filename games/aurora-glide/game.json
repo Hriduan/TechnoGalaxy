@@ -1,0 +1,18 @@
+{
+  "id": "aurora-glide",
+  "name": "Aurora Glide",
+  "short": "Ride the northern lights.",
+  "description": "Skim an aurora-lit alpine river. Dodge rocks, cross golden gates and collect crystals; trigger a short shield dash when the channel gets tight.",
+  "category": "Arcade",
+  "players": "1 player",
+  "difficulty": "Flow",
+  "accent": "#77e5d8",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "aurora-glide",
+  "order": 13,
+  "module": "game.js",
+  "rewardedRevive": false,
+  "isNew": true,
+  "guide": "Follow the river’s next bend instead of steering only around nearby rocks. Consecutive gates increase bonuses, crystals shorten shield-dash recharge, and a dash protects the craft briefly through a tight section."
+}

@@ -1,0 +1,1 @@
+GameVerseEngine.register({"id":"ember-pinball","type":"pinball","accent":"#ffba72","controls":"Space or Launch serves the ball. Hold Left/Right Arrow or the flipper buttons to swing. Hit bumpers for points; each six hits raises the multiplier. Three balls, unlimited free restarts."});

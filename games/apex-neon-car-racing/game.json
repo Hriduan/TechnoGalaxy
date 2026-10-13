@@ -1,0 +1,17 @@
+{
+  "id": "car-racing",
+  "name": "Apex Neon",
+  "short": "Chase the perfect line.",
+  "description": "Drive a detailed sports coupe through a neon city highway. Smooth steering, brakes, nitro and three collision lives keep every run in your hands.",
+  "category": "Racing",
+  "players": "1 player",
+  "difficulty": "Fast",
+  "accent": "#dc5cff",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "apex-neon-car-racing",
+  "order": 8,
+  "module": "game.js",
+  "rewardedRevive": true,
+  "guide": "Look ahead through the next traffic gap. Brake when the lane narrows, reserve nitro for open stretches and avoid steering abruptly across several vehicles."
+}
