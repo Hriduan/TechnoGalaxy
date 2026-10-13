@@ -1,0 +1,36 @@
+<!doctype html>
+<html data-gv-page="recover.html" lang="en">
+<head><base href="../"><meta charset="utf-8"><meta name="google-adsense-account" content="ca-pub-1892650351429755"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#140a27"><meta name="robots" content="noindex"><title>Restore play — GameVerse</title>
+<style>*{box-sizing:border-box}html{color-scheme:dark}body{margin:0;min-height:100dvh;display:grid;place-items:center;padding:24px;background:radial-gradient(ellipse at 80% 10%,#262c4144,transparent 60%),#0b0d13;color:#f3f5fa;font:16px/1.6 system-ui,Arial,sans-serif}main{width:min(100%,720px);border:1px solid #414a5c;background:#131721;padding:clamp(24px,5vw,48px);border-radius:12px;position:relative}main:before{content:'';width:76px;height:4px;background:#c6f878;position:absolute;left:0;top:0}header{display:flex;align-items:center;gap:12px;font-weight:800;font-size:22px}.mark{display:grid;place-items:center;width:44px;height:44px;background:#c6f878;color:#11151c;font-weight:900;clip-path:polygon(0 0,80% 0,100% 20%,100% 100%,20% 100%,0 80%)}.eyebrow{color:#c6f878;font:700 12px/1.5 system-ui;letter-spacing:.15em;margin:30px 0 12px}h1{font-size:clamp(36px,7vw,62px);line-height:1.02;letter-spacing:-.035em;font-weight:950;margin:0 0 20px}p{color:#b7c1d2}button,a{display:inline-flex;justify-content:center;align-items:center;min-height:48px;padding:12px 20px;border:1px solid #657087;border-radius:6px;text-decoration:none;font:750 15px/1.4 system-ui;cursor:pointer;background:#1e2533;color:#edf2fa}button{background:#c6f878;color:#11151c;border-color:#c6f878}button:disabled{opacity:.55}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}.steps{display:grid;gap:12px;border-top:1px solid #3b4658;padding-top:20px;color:#d4deeb}.note{font-size:14px}#feedback{min-height:24px;color:#c6f878}:focus-visible{outline:3px solid #b99bfa;outline-offset:4px}@media(max-width:480px){body{padding:16px}.actions>*{width:100%}}</style><meta name="robots" content="noindex,follow"><script>if(location.pathname.endsWith('/index.html'))location.replace(new URL('./',location.href).href+location.search+location.hash);</script><meta name="gv-build" content="296a79f45ae5"></head>
+<body><main><header><span class="mark">GV</span>GameVerse</header><p class="eyebrow">THE REPAIR BAY</p><h1>GET BACK<br>IN THE GAME.</h1><p>A cached version or a stalled ad service should never keep you out of the arcade.</p><div class="steps"><span>01 · Download fresh game files</span><span>02 · Keep your saved best scores and favorites</span><span>03 · Continue without ad requests for this browser session</span></div><div class="actions"><button id="refresh">Refresh game files</button><a id="skip" href="games/">Play ad-free now</a></div><p class="note">Refreshing removes this website’s offline game cache—not your saved progress. A working connection is needed to download the replacement files.</p><p id="feedback" role="status" aria-live="polite"></p></main>
+<script>
+(() => {
+  const root = new URL('./', document.baseURI), feedback = document.querySelector('#feedback');
+  let target = new URL('games/', root);
+  try { const supplied = new URL(new URLSearchParams(location.search).get('return') || 'games/', root); if (supplied.origin === root.origin && supplied.pathname.startsWith(root.pathname) && !new RegExp('/recover(?:\\.html|/)$').test(supplied.pathname)) target = supplied; } catch {}
+  target.searchParams.set('ads-off', '1');
+  const skip = document.querySelector('#skip'); skip.href = target.href;
+  skip.addEventListener('click', () => { try {sessionStorage.setItem('gv-ad-free-session','true');} catch {} });
+  document.querySelector('#refresh').addEventListener('click', async event => {
+    const button = event.currentTarget; button.disabled = true;
+    feedback.textContent = 'Checking your connection…';
+    try {
+      if (navigator.onLine === false) throw Error('You are offline. Reconnect before refreshing; cached games have not been removed.');
+      const controller = new AbortController();
+      const timeout = setTimeout(() => controller.abort(), 8000);
+      let check;
+      try { check = await fetch(new URL('recover/?gv-network=1', root), {cache:'no-store',signal:controller.signal}); } finally { clearTimeout(timeout); }
+      if (!check.ok) throw Error('Fresh files are not reachable yet. Check the deployment and try again.');
+      feedback.textContent = 'Refreshing only GameVerse files. Saved scores are kept…';
+      if ('serviceWorker' in navigator) for (const registration of await navigator.serviceWorker.getRegistrations()) if (registration.scope === root.href) await registration.unregister();
+      if ('caches' in window) for (const name of await caches.keys()) {
+        if (!name.startsWith('gameverse-offline-')) continue;
+        const cache = await caches.open(name);
+        if (await cache.match(new URL('index.html', root))) await caches.delete(name);
+      }
+      try {sessionStorage.setItem('gv-ad-free-session','true');} catch {}
+      location.replace(target.href);
+    } catch (error) { feedback.textContent = error.message || 'Could not refresh. Try Play ad-free now instead.'; button.disabled = false; }
+  });
+})();
+</script></body></html>

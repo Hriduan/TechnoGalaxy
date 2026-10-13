@@ -1,0 +1,10 @@
+{
+  "exactBannerKeyAndURL": true,
+  "exactNativeURLAndContainer": true,
+  "exactSmartlinkURL": true,
+  "socialDefaultOffAndExcludedFromPlayers": true,
+  "popunderBlockedEvenWhenFlagToggled": true,
+  "unexpectedExternalRequests": 0,
+  "browserErrors": [],
+  "liveAccountsTested": false
+}

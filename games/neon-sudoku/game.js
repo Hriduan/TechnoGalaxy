@@ -1,0 +1,1 @@
+GameVerseEngine.register({id:"sudoku",type:"sudoku",accent:"#8a7dff",controls:"Tap a square or use Arrow keys, then choose a number below or type it. Three mistakes end the puzzle; press H for a hint."});
