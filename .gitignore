@@ -1,0 +1,15 @@
+.git/
+dist/
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.pyc
+.venv/
+.cache/
+*.zip
+.DS_Store
+.tg-migrate-v1
