@@ -1,0 +1,230 @@
+{
+  "status": "PASS",
+  "checks": 551,
+  "providerScripts": "mocked; no live ad serving or paid clicks",
+  "widths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "testedRoutes": [
+    {
+      "route": "/",
+      "slots": 5,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "about/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "support/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/fruit-slice-rush/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/sky-hop-flappy-game/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/neon-sudoku/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/grid-duel/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/pulse-archery/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/vector-run/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/volt-rider-bike-racing/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/apex-neon-car-racing/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/prism-breaker/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/orbit-defender/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/gravity-shift/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/memory-circuit/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/aurora-glide/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/nova-rally/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/ember-pinball/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/jewel-cascade/",
+      "slots": 4,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/fruit-slice-rush/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/sky-hop-flappy-game/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/neon-sudoku/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/grid-duel/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/pulse-archery/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/vector-run/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/volt-rider-bike-racing/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/apex-neon-car-racing/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/prism-breaker/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/orbit-defender/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/gravity-shift/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/memory-circuit/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/aurora-glide/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/nova-rally/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/ember-pinball/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    },
+    {
+      "route": "games/jewel-cascade/play/",
+      "slots": 3,
+      "overflow": false,
+      "live": 0
+    }
+  ],
+  "errors": []
+}

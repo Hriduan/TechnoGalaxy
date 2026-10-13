@@ -1,0 +1,18 @@
+{
+  "id": "nova-rally",
+  "name": "Nova Rally",
+  "short": "Own the next rebound.",
+  "description": "A luminous air-hockey duel against a reactive rival. Defend your goal, angle rebounds and win seven points or lead when the 90-second round ends.",
+  "category": "Sports",
+  "players": "1 player",
+  "difficulty": "Duel",
+  "accent": "#f4bf72",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "nova-rally",
+  "order": 14,
+  "module": "game.js",
+  "rewardedRevive": false,
+  "isNew": true,
+  "guide": "Choose a rival difficulty before the next run. Hit with an off-center paddle angle to open the goal; charge Smash just before contact because the active window lasts one second."
+}

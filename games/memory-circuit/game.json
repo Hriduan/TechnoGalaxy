@@ -1,0 +1,18 @@
+{
+  "id": "memory-circuit",
+  "name": "Memory Circuit",
+  "short": "Make every reveal count.",
+  "description": "Reveal a freshly shuffled grid of geometric symbols, match all eight pairs and complete the circuit before the 90-second timer ends.",
+  "category": "Puzzle",
+  "players": "1 player",
+  "difficulty": "Memory",
+  "accent": "#c2a2f6",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "memory-circuit",
+  "order": 12,
+  "module": "game.js",
+  "rewardedRevive": false,
+  "isNew": true,
+  "guide": "Remember the position of each revealed shape rather than only its color. Check already-seen pairs first and use the keyboard selection highlight for deliberate reveals."
+}

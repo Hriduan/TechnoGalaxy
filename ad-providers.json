@@ -1,0 +1,139 @@
+{
+  "_help": "Public publisher codes only. Joint v3 permission required for both providers. Read DUAL-ADS-UPDATE.md. Manual AdSense units need real dashboard slot IDs; Auto ads need no invented IDs.",
+  "mode": "auto",
+  "enabled": true,
+  "pollSeconds": 60,
+  "defaultProvider": "auto",
+  "placeholders": false,
+  "providers": {
+    "adsense": {
+      "client": "ca-pub-1892650351429755",
+      "slots": {
+        "site-top": "",
+        "site-content": "",
+        "site-bottom": "",
+        "game-bottom": "",
+        "game-side": "",
+        "site-inline": "",
+        "grid-inline": "",
+        "game-content": ""
+      },
+      "autoAds": true
+    },
+    "adsterra": {
+      "_unit": "300x250_1 (ID 31706970)",
+      "key": "63567bb02f6a56d6d28c012dd5596f1d",
+      "scriptUrlTemplate": "https://www.highperformanceformat.com/{key}/invoke.js",
+      "width": 300,
+      "height": 250,
+      "scriptUrl": "https://bauval.org/22/63567bb02f6a56d6d28c012dd5596f1d"
+    },
+    "adsterraNative": {
+      "_unit": "NativeBanner_1 (ID 31706967)",
+      "scriptUrl": "https://bauval.org/21/aaf1199c3a069d7595f05dfd818697ec",
+      "_websiteId": "6119553",
+      "containerId": "container-aaf1199c3a069d7595f05dfd818697ec"
+    },
+    "metaads": {
+      "url": "REPLACE_WITH_APPROVED_WEB_EMBED_URL",
+      "width": 300,
+      "height": 250
+    },
+    "custom": {
+      "url": "REPLACE_WITH_APPROVED_HTTPS_EMBED_URL",
+      "width": 300,
+      "height": 250
+    },
+    "adsterraSmartlink": {
+      "_unit": "Smartlink_1 (ID 31706969)",
+      "enabled": true,
+      "url": "https://araplhn.org/4/b257ff901af137ab555dd5e4d6a26f5e"
+    },
+    "adsterraSocial": {
+      "_unit": "SocialBar_1 (ID 31706968)",
+      "enabled": false,
+      "scriptUrl": "https://bauval.org/14/7faebf83f3f75abe09c3329c4fbb102e",
+      "_note": "Supplied Social Bar code retained; disabled to avoid unverified overlays or flickering. Review before enabling on content pages only."
+    },
+    "adsterraPopunder": {
+      "_unit": "Popunder_1 (ID 31706966)",
+      "enabled": false,
+      "scriptUrl": "https://abscloud.org/1/d1fae77857540926d2126515b6fcb4c8",
+      "_note": "Exact supplied code retained but blocked: incompatible with AdSense popunder policy."
+    }
+  },
+  "placements": {
+    "site-top": {
+      "provider": "auto"
+    },
+    "site-content": {
+      "provider": "adsterraNative",
+      "fallback": [
+        "adsense",
+        "adsterra",
+        "metaads",
+        "custom"
+      ]
+    },
+    "site-bottom": {
+      "provider": "auto"
+    },
+    "game-bottom": {
+      "provider": "auto"
+    },
+    "game-side": {
+      "provider": "adsterraNative",
+      "fallback": [
+        "adsense",
+        "adsterra"
+      ]
+    },
+    "site-inline": {
+      "provider": "auto"
+    },
+    "grid-inline": {
+      "provider": "auto"
+    },
+    "game-content": {
+      "provider": "auto"
+    }
+  },
+  "requireConsent": true,
+  "_dashboardReference": {
+    "websiteId": "6119553",
+    "websiteStatusInScreenshot": "Approved",
+    "units": [
+      {
+        "name": "Popunder_1",
+        "id": "31706966",
+        "statusInScreenshot": "Active",
+        "integration": "Exact code recorded; intentionally blocked in this AdSense-compatible build"
+      },
+      {
+        "name": "NativeBanner_1",
+        "id": "31706967",
+        "statusInScreenshot": "Active",
+        "integration": "Exact script URL and container ID configured; consent required"
+      },
+      {
+        "name": "SocialBar_1",
+        "id": "31706968",
+        "statusInScreenshot": "Active",
+        "integration": "Optional adapter wired; disabled by default; excluded from gameplay"
+      },
+      {
+        "name": "Smartlink_1",
+        "id": "31706969",
+        "statusInScreenshot": "Active",
+        "integration": "Exact sponsored-link URL configured; consent required"
+      },
+      {
+        "name": "300x250_1",
+        "id": "31706970",
+        "statusInScreenshot": "Active",
+        "integration": "Exact key and script URL configured; consent required"
+      }
+    ]
+  },
+  "googleManagedConsent": true
+}
