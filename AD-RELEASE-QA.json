@@ -1,0 +1,13 @@
+{
+  "routes": 50,
+  "checks": 253,
+  "viewports": [
+    320,
+    390,
+    768,
+    1366
+  ],
+  "externalRequestsBeforeConsent": 0,
+  "browserErrors": [],
+  "liveAccountsTested": false
+}
