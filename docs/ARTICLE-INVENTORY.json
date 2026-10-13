@@ -1,0 +1,98 @@
+{
+  "checkedAt": "2026-10-13T18:44:35.931683+00:00",
+  "articleCount": 10,
+  "minimumWords": 1500,
+  "wordCounting": "Whitespace-separated words in section paragraphs only; excludes headings, captions, navigation, sources, FAQs and takeaways.",
+  "articles": [
+    {
+      "slug": "containers-and-kubernetes-different-jobs",
+      "title": "Containers and Kubernetes solve different problems",
+      "bodyWords": 1551,
+      "articleImages": 4,
+      "mobileDiagramVariants": 3,
+      "sourceBundle": "blogposts/containers-and-kubernetes-different-jobs",
+      "publicRoute": "blogposts/containers-and-kubernetes-different-jobs/"
+    },
+    {
+      "slug": "dns-how-domain-names-find-websites",
+      "title": "DNS explained: the route from a name to a website",
+      "bodyWords": 1585,
+      "articleImages": 4,
+      "mobileDiagramVariants": 3,
+      "sourceBundle": "blogposts/dns-how-domain-names-find-websites",
+      "publicRoute": "blogposts/dns-how-domain-names-find-websites/"
+    },
+    {
+      "slug": "http3-quic-explained",
+      "title": "HTTP/3 changes the transport, not the web’s meaning",
+      "bodyWords": 1695,
+      "articleImages": 4,
+      "mobileDiagramVariants": 3,
+      "sourceBundle": "blogposts/http3-quic-explained",
+      "publicRoute": "blogposts/http3-quic-explained/"
+    },
+    {
+      "slug": "matter-smart-home-standard-explained",
+      "title": "What Matter connects—and what to check first",
+      "bodyWords": 1673,
+      "articleImages": 4,
+      "mobileDiagramVariants": 3,
+      "sourceBundle": "blogposts/matter-smart-home-standard-explained",
+      "publicRoute": "blogposts/matter-smart-home-standard-explained/"
+    },
+    {
+      "slug": "passkeys-public-key-sign-in-explained",
+      "title": "Passkeys, without the mystery",
+      "bodyWords": 1733,
+      "articleImages": 4,
+      "mobileDiagramVariants": 3,
+      "sourceBundle": "blogposts/passkeys-public-key-sign-in-explained",
+      "publicRoute": "blogposts/passkeys-public-key-sign-in-explained/"
+    },
+    {
+      "slug": "progressive-web-apps-offline-with-limits",
+      "title": "Progressive web apps: useful offline, honest about limits",
+      "bodyWords": 1577,
+      "articleImages": 4,
+      "mobileDiagramVariants": 3,
+      "sourceBundle": "blogposts/progressive-web-apps-offline-with-limits",
+      "publicRoute": "blogposts/progressive-web-apps-offline-with-limits/"
+    },
+    {
+      "slug": "tls13-what-https-protects",
+      "title": "TLS 1.3: what HTTPS protects—and what it does not",
+      "bodyWords": 1521,
+      "articleImages": 4,
+      "mobileDiagramVariants": 3,
+      "sourceBundle": "blogposts/tls13-what-https-protects",
+      "publicRoute": "blogposts/tls13-what-https-protects/"
+    },
+    {
+      "slug": "webgpu-browser-compute-explained",
+      "title": "The browser is becoming a compute platform",
+      "bodyWords": 1734,
+      "articleImages": 4,
+      "mobileDiagramVariants": 3,
+      "sourceBundle": "blogposts/webgpu-browser-compute-explained",
+      "publicRoute": "blogposts/webgpu-browser-compute-explained/"
+    },
+    {
+      "slug": "why-retrieval-makes-ai-more-useful",
+      "title": "Why retrieval makes AI more useful",
+      "bodyWords": 1824,
+      "articleImages": 4,
+      "mobileDiagramVariants": 3,
+      "sourceBundle": "blogposts/why-retrieval-makes-ai-more-useful",
+      "publicRoute": "blogposts/why-retrieval-makes-ai-more-useful/"
+    },
+    {
+      "slug": "zero-trust-resource-access-explained",
+      "title": "Zero trust starts with the resource—not the office network",
+      "bodyWords": 1526,
+      "articleImages": 4,
+      "mobileDiagramVariants": 3,
+      "sourceBundle": "blogposts/zero-trust-resource-access-explained",
+      "publicRoute": "blogposts/zero-trust-resource-access-explained/"
+    }
+  ]
+}
