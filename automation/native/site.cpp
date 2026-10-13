@@ -1,0 +1,34 @@
+// TechnoGalaxy C++17 public-artifact validator and loopback-only static server.
+// No third-party libraries. This is not a browser runtime or a production hosting service.
+#include <algorithm>
+#include <cctype>
+#include <filesystem>
+#include <fstream>
+#include <iostream>
+#include <map>
+#include <regex>
+#include <sstream>
+#include <string>
+#include <vector>
+#include <sys/socket.h>
+#include <netinet/in.h>
+#include <unistd.h>
+#include <csignal>
+namespace fs=std::filesystem;
+std::string readFile(const fs::path& p){std::ifstream f(p,std::ios::binary);if(!f)throw std::runtime_error("Cannot read "+p.string());return {std::istreambuf_iterator<char>(f),std::istreambuf_iterator<char>()};}
+std::string decode(const std::string& s){std::string out;for(size_t i=0;i<s.size();++i){if(s[i]=='%'&&i+2<s.size()){auto hex=s.substr(i+1,2);if(!std::all_of(hex.begin(),hex.end(),[](unsigned char c){return std::isxdigit(c);}))throw std::runtime_error("Bad URL");out.push_back(static_cast<char>(std::stoi(hex,nullptr,16)));i+=2;}else out.push_back(s[i]);}if(out.find('\0')!=std::string::npos)throw std::runtime_error("NUL path");return out;}
+bool within(const fs::path& root,const fs::path& file){auto r=fs::weakly_canonical(root),f=fs::weakly_canonical(file);auto ri=r.begin(),fi=f.begin();for(;ri!=r.end();++ri,++fi)if(fi==f.end()||*ri!=*fi)return false;return true;}
+int check(const fs::path& root){if(!fs::is_regular_file(root/"index.html"))throw std::runtime_error("Missing root homepage");size_t pages=0,links=0;std::vector<std::string> errors;std::regex attr(R"re(\b(?:href|src|srcset)="([^"]*)")re"),external(R"(^[a-zA-Z][a-zA-Z0-9+.-]*:)"),canonical(R"re(rel="canonical" href="https://[^/]+([^"?#]*)")re");
+std::string prefix="/";std::smatch cm;auto home=readFile(root/"index.html");if(std::regex_search(home,cm,canonical))prefix=cm[1].str();if(prefix.empty()||prefix.back()!='/')prefix+='/';
+for(const auto& entry:fs::recursive_directory_iterator(root)){if(!entry.is_regular_file())continue;const auto p=entry.path();if(p.filename()=="article.json")errors.push_back("Authoring JSON leaked into public artifact");if(p.extension()!=".html")continue;++pages;const auto text=readFile(p);for(const auto& marker:{"<title>","<main","<footer","<h1","application/ld+json"})if(text.find(marker)==std::string::npos)errors.push_back("Missing page landmark: "+p.string());
+for(std::sregex_iterator it(text.begin(),text.end(),attr),end;it!=end;++it){auto url=(*it)[1].str();if(url.empty()||url[0]=='#'||url.rfind("//",0)==0||std::regex_search(url,external))continue;url=url.substr(0,url.find_first_of("?#"));url=decode(url);fs::path target;if(url[0]=='/'){if(url.rfind(prefix,0)!=0){errors.push_back("Wrong project prefix: "+url);continue;}target=root/url.substr(prefix.size());}else target=p.parent_path()/url;if(fs::is_directory(target))target/="index.html";if(!within(root,target)||!fs::is_regular_file(target))errors.push_back("Broken link: "+p.string()+" -> "+url);++links;}}
+for(const auto& error:errors){std::cerr<<error<<'\n';}
+if(!errors.empty())return 1;
+std::cout<<"PASS (C++): "<<pages<<" pages, "<<links<<" local links; public paths contained.\n";return 0;}
+std::string mime(const fs::path& p){static const std::map<std::string,std::string> types={{".html","text/html; charset=utf-8"},{".css","text/css; charset=utf-8"},{".js","text/javascript; charset=utf-8"},{".svg","image/svg+xml"},{".webp","image/webp"},{".png","image/png"},{".jpg","image/jpeg"},{".xml","application/xml"},{".json","application/json"},{".txt","text/plain"}};auto it=types.find(p.extension().string());return it==types.end()?"application/octet-stream":it->second;}
+void sendAll(int fd,const std::string& text){size_t sent=0;while(sent<text.size()){auto n=send(fd,text.data()+sent,text.size()-sent,0);if(n<=0)break;sent+=static_cast<size_t>(n);}}
+int serve(const fs::path& root,int port){if(port<1||port>65535)throw std::runtime_error("Port out of range");if(!fs::is_regular_file(root/"index.html"))throw std::runtime_error("Build the site first");std::signal(SIGPIPE,SIG_IGN);int sock=socket(AF_INET,SOCK_STREAM,0);if(sock<0)throw std::runtime_error("Socket failed");int yes=1;setsockopt(sock,SOL_SOCKET,SO_REUSEADDR,&yes,sizeof yes);sockaddr_in address{};address.sin_family=AF_INET;address.sin_addr.s_addr=htonl(INADDR_LOOPBACK);address.sin_port=htons(static_cast<uint16_t>(port));if(bind(sock,reinterpret_cast<sockaddr*>(&address),sizeof address)!=0||listen(sock,16)!=0){close(sock);throw std::runtime_error("Port unavailable");}std::cout<<"TechnoGalaxy C++ preview: http://127.0.0.1:"<<port<<"/ (public files only)"<<std::endl;
+while(true){int client=accept(sock,nullptr,nullptr);if(client<0)continue;timeval timeout{5,0};setsockopt(client,SOL_SOCKET,SO_RCVTIMEO,&timeout,sizeof timeout);setsockopt(client,SOL_SOCKET,SO_SNDTIMEO,&timeout,sizeof timeout);char buffer[8192];auto n=recv(client,buffer,sizeof buffer,0);if(n<=0){close(client);continue;}std::string request(buffer,static_cast<size_t>(n)),method,target,protocol;std::istringstream line(request);line>>method>>target>>protocol;int status=200;std::string body,type="text/plain",location;
+try{if(method!="GET"&&method!="HEAD"){status=405;body="Method not allowed";}else{auto uri=decode(target.substr(0,target.find_first_of("?#")));if(uri.empty()||uri[0]!='/')throw std::runtime_error("Invalid path");fs::path relative=fs::path(uri).relative_path();for(const auto& component:relative){auto s=component.string();if(s==".."||(!s.empty()&&s[0]=='.'))throw std::runtime_error("Invalid path");}auto file=root/relative;if(!within(root,file))throw std::runtime_error("Invalid path");if(fs::is_directory(file)){if(uri.back()!='/'){status=301;location=uri+'/';body="Redirect";}file/="index.html";}if(status==200){if(!fs::is_regular_file(file)){status=404;file=root/"404/index.html";}body=readFile(file);type=mime(file);}}}catch(...){status=400;body="Invalid request";}
+std::string reason=status==200?"OK":status==301?"Moved Permanently":status==404?"Not Found":status==405?"Method Not Allowed":"Bad Request";std::string header="HTTP/1.1 "+std::to_string(status)+" "+reason+"\r\nContent-Type: "+type+"\r\nContent-Length: "+std::to_string(body.size())+"\r\nConnection: close\r\nCache-Control: no-store\r\nX-Content-Type-Options: nosniff\r\n";if(!location.empty())header+="Location: "+location+"\r\n";header+="\r\n";sendAll(client,header);if(method!="HEAD")sendAll(client,body);close(client);}close(sock);return 0;}
+int main(int argc,char** argv){try{if(argc<3){std::cerr<<"Usage: tg-site --check dist | --serve dist [8080]\n";return 2;}auto root=fs::canonical(argv[2]);if(std::string(argv[1])=="--check")return check(root);if(std::string(argv[1])=="--serve")return serve(root,argc>3?std::stoi(argv[3]):8080);throw std::runtime_error("Unknown option");}catch(const std::exception& e){std::cerr<<e.what()<<'\n';return 1;}}

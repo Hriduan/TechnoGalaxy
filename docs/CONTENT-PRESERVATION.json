@@ -1,0 +1,401 @@
+{
+  "source_archive": "TechnoGalaxy-Root-Homepage.zip",
+  "original_content_files_verified": 98,
+  "article_count": 10,
+  "updater_unchanged": true,
+  "update_ps1_absent": true,
+  "files": [
+    {
+      "path": "blogposts/containers-and-kubernetes-different-jobs/article.json",
+      "sha256": "ce27f59b34414cbfe29486b7d8c141bd5c3915202b2dbcd5d67dfccdbb142ec6"
+    },
+    {
+      "path": "blogposts/containers-and-kubernetes-different-jobs/images/diagram-1-mobile.svg",
+      "sha256": "09c611d18e136d369ddb36cd29a6cd999b3826b3d91fdf870cf671dc4532ac29"
+    },
+    {
+      "path": "blogposts/containers-and-kubernetes-different-jobs/images/diagram-1.svg",
+      "sha256": "6b2bcd98cd08e5e3995259fe7010d13853546ac96d75db746b2e9a3d4d884db5"
+    },
+    {
+      "path": "blogposts/containers-and-kubernetes-different-jobs/images/diagram-2-mobile.svg",
+      "sha256": "4440aa827f510a3f346c93cbf188d991da82057e634fcd8433dfc8c151012bd9"
+    },
+    {
+      "path": "blogposts/containers-and-kubernetes-different-jobs/images/diagram-2.svg",
+      "sha256": "1a80a11c98749841fa19572aff8a5c4e327e0a3c1d10545b63287a6bdea4a348"
+    },
+    {
+      "path": "blogposts/containers-and-kubernetes-different-jobs/images/diagram-3-mobile.svg",
+      "sha256": "8fd6f561b3d200f96d3b3cf0c3cfa30c0b4a13cecc4ef11b0025cfc7d82f3b62"
+    },
+    {
+      "path": "blogposts/containers-and-kubernetes-different-jobs/images/diagram-3.svg",
+      "sha256": "b39435cdb84051e6272c5dbbbc2ff62ece36582361ec4fe1616b715471d09da9"
+    },
+    {
+      "path": "blogposts/containers-and-kubernetes-different-jobs/images/hero.webp",
+      "sha256": "d51b37e661285eaf4e28fee9bc74567c06172a7b5a529f76b9ed220026e3953f"
+    },
+    {
+      "path": "blogposts/containers-and-kubernetes-different-jobs/images/thumbnail.webp",
+      "sha256": "241559f8ce597e8ebe1c8e21cf7b17f4b434ac0f056bcf618cd9783e28b15e13"
+    },
+    {
+      "path": "blogposts/dns-how-domain-names-find-websites/article.json",
+      "sha256": "dff377da257f8423958f26e1415064e54180619a05b20d8df1f7d8d91832381d"
+    },
+    {
+      "path": "blogposts/dns-how-domain-names-find-websites/images/diagram-1-mobile.svg",
+      "sha256": "4dcc89f4ef6720e84e17fce9c495df4fcd49a340ef677bfbf35c64665735737b"
+    },
+    {
+      "path": "blogposts/dns-how-domain-names-find-websites/images/diagram-1.svg",
+      "sha256": "266dd8c25d690e9f3e0f72194020574e2f02a1b60a34504dd02a5c8732dc623c"
+    },
+    {
+      "path": "blogposts/dns-how-domain-names-find-websites/images/diagram-2-mobile.svg",
+      "sha256": "9720a49bbca8deaf399e71874e4c0b8ca77f34e0b61d423f9d257b64906a8e85"
+    },
+    {
+      "path": "blogposts/dns-how-domain-names-find-websites/images/diagram-2.svg",
+      "sha256": "e12a02a71735620355ffe60edc4347576f5c02a97c9eefead93622090270572b"
+    },
+    {
+      "path": "blogposts/dns-how-domain-names-find-websites/images/diagram-3-mobile.svg",
+      "sha256": "956dc754b97e6bb920fb7cf36721101264d2c331ad0fd68e246e5a647ff8788f"
+    },
+    {
+      "path": "blogposts/dns-how-domain-names-find-websites/images/diagram-3.svg",
+      "sha256": "3e19703db0d1d0e4e7358df16372b84b4b8df25870677e49d0d7b82241128e1b"
+    },
+    {
+      "path": "blogposts/dns-how-domain-names-find-websites/images/hero.webp",
+      "sha256": "1820b226a9d53d105a1b567d4af995b2875751f9722a3a1551e31e294859d328"
+    },
+    {
+      "path": "blogposts/dns-how-domain-names-find-websites/images/thumbnail.webp",
+      "sha256": "816def8fb3366e1961b9cc4240f918c88963a75af934dd0f27e653e098723489"
+    },
+    {
+      "path": "blogposts/http3-quic-explained/article.json",
+      "sha256": "80513072f3054a28b43fa6a636fe06aa9f179ce42cd0c72e896d69b965ce8f68"
+    },
+    {
+      "path": "blogposts/http3-quic-explained/images/diagram-1-mobile.svg",
+      "sha256": "8377b703fee170f4209c2801f8ede0a2c01aa1b8daba0c9a39d66a166fb56e8f"
+    },
+    {
+      "path": "blogposts/http3-quic-explained/images/diagram-1.svg",
+      "sha256": "0955910ab4529b337a7d8de3a0d43ea7827792e95db3839d61181d6d79bffdad"
+    },
+    {
+      "path": "blogposts/http3-quic-explained/images/diagram-2-mobile.svg",
+      "sha256": "656218e85f9b8e6868cfa146d3153a45f117198c516c2f0f7c05e5835d7adeb0"
+    },
+    {
+      "path": "blogposts/http3-quic-explained/images/diagram-2.svg",
+      "sha256": "8879ebf77da3ca049fa8aaacf76365d7dfa25aa9b22923f0c1978a9e8ce76c73"
+    },
+    {
+      "path": "blogposts/http3-quic-explained/images/diagram-3-mobile.svg",
+      "sha256": "c55384b492d1934ff3742765db52c2c45bfef4bac568ccd08bffbf9c1782bf48"
+    },
+    {
+      "path": "blogposts/http3-quic-explained/images/diagram-3.svg",
+      "sha256": "474aa15e075d5283f6fde99eeb61b13244dcaa3b1d773bf978674c9281810fa9"
+    },
+    {
+      "path": "blogposts/http3-quic-explained/images/hero.webp",
+      "sha256": "0dca00b54d8024b412cc9ec1196686da83535f4bd12efcef2ecec94874c7bb35"
+    },
+    {
+      "path": "blogposts/http3-quic-explained/images/thumbnail.webp",
+      "sha256": "6fbf0e535027dd12dc2357186f556282891e52a52fe8d5b467f6f988bc21b39b"
+    },
+    {
+      "path": "blogposts/matter-smart-home-standard-explained/article.json",
+      "sha256": "76beb6e14a74760738277f7f420809eacbc03ad133f27d7bd33edad397ecab92"
+    },
+    {
+      "path": "blogposts/matter-smart-home-standard-explained/images/diagram-1-mobile.svg",
+      "sha256": "6e0da5f96e9b0ac7aef61fdcafee48ee7bce1c54aa1f4eb319b1d338983a9593"
+    },
+    {
+      "path": "blogposts/matter-smart-home-standard-explained/images/diagram-1.svg",
+      "sha256": "74f06c5a4238db61a4ab8018006617f82db2713743f0f2de7e2ae724955644f6"
+    },
+    {
+      "path": "blogposts/matter-smart-home-standard-explained/images/diagram-2-mobile.svg",
+      "sha256": "8237abda91bdca157253a645e6a1579cbbad53e3ca3e29899356783e8d4813a0"
+    },
+    {
+      "path": "blogposts/matter-smart-home-standard-explained/images/diagram-2.svg",
+      "sha256": "77f739bf23b3bb0b6aac830db8de982c9d64baaef860581bc2f2145a9d18ee53"
+    },
+    {
+      "path": "blogposts/matter-smart-home-standard-explained/images/diagram-3-mobile.svg",
+      "sha256": "ce998a333bd006a331f3a094ef1c97de18d62b81a0c864b7f2ec1240d207f5e2"
+    },
+    {
+      "path": "blogposts/matter-smart-home-standard-explained/images/diagram-3.svg",
+      "sha256": "ade5ff9faf9979186d42164478627fd1735d24f3a533e3d7eaeda7c7b899f642"
+    },
+    {
+      "path": "blogposts/matter-smart-home-standard-explained/images/hero.webp",
+      "sha256": "02f5d4c269d1484e3a6ea3ce873bedd7081c566bf15629c00f1cd0eb647da639"
+    },
+    {
+      "path": "blogposts/matter-smart-home-standard-explained/images/thumbnail.webp",
+      "sha256": "ade147a5c8ed15840e0767fe23c10c7b304daea5b27c5c6eb4ca66e8d9e245c5"
+    },
+    {
+      "path": "blogposts/passkeys-public-key-sign-in-explained/article.json",
+      "sha256": "57ec4b867be33797a27c7f854b6a21400e4619958bd40ed3eef04bf1a15ea052"
+    },
+    {
+      "path": "blogposts/passkeys-public-key-sign-in-explained/images/diagram-1-mobile.svg",
+      "sha256": "14b227213e2c6b2e1b31757df98942d07e816c81ef782ed6628504c37c508c65"
+    },
+    {
+      "path": "blogposts/passkeys-public-key-sign-in-explained/images/diagram-1.svg",
+      "sha256": "8e2180cb9e2aabadcce6e00c063b4e973aaa2e93c6d803816739571c7d69b41f"
+    },
+    {
+      "path": "blogposts/passkeys-public-key-sign-in-explained/images/diagram-2-mobile.svg",
+      "sha256": "efd03b3539254ab84e852ed2adec32548f1b9bf95515ee149db34289a1f5776a"
+    },
+    {
+      "path": "blogposts/passkeys-public-key-sign-in-explained/images/diagram-2.svg",
+      "sha256": "f3b99d270c9ef409076c18661cd51ed0e46a3faafa172c95a16616b926626d7f"
+    },
+    {
+      "path": "blogposts/passkeys-public-key-sign-in-explained/images/diagram-3-mobile.svg",
+      "sha256": "4d5a95be0050b6cdcc3ba84753749f9890a48798c6bffbca6924f24e6dec8b2d"
+    },
+    {
+      "path": "blogposts/passkeys-public-key-sign-in-explained/images/diagram-3.svg",
+      "sha256": "380fab275eb2eb599777817fca80a6681bf98cc4ad60e554d1eed5e250e00c7c"
+    },
+    {
+      "path": "blogposts/passkeys-public-key-sign-in-explained/images/hero.webp",
+      "sha256": "f35ac043f7052c63be29f958f3800836b9a64a0964cd5dcc1a81ccf78a1ceec9"
+    },
+    {
+      "path": "blogposts/passkeys-public-key-sign-in-explained/images/thumbnail.webp",
+      "sha256": "347917e36ca04dc3497ee4fbf5e98048680995fa4542712d3a9d40464cbb3d2d"
+    },
+    {
+      "path": "blogposts/progressive-web-apps-offline-with-limits/article.json",
+      "sha256": "6528de129de515f29be210a0cce03aa32416ee315262cad93a477baaa5e03260"
+    },
+    {
+      "path": "blogposts/progressive-web-apps-offline-with-limits/images/diagram-1-mobile.svg",
+      "sha256": "f760e3fec64325b93e86167cba38079b1014847ce3326ebb056bf8b1c6508722"
+    },
+    {
+      "path": "blogposts/progressive-web-apps-offline-with-limits/images/diagram-1.svg",
+      "sha256": "0492aa110588bcd8901adb43d476fa06c35839c385c9c5815738763ee5cdcd6b"
+    },
+    {
+      "path": "blogposts/progressive-web-apps-offline-with-limits/images/diagram-2-mobile.svg",
+      "sha256": "070a595232c69394e1b58c9bfd5cd2958d45f08ad7370b68f9114cc2bda4effa"
+    },
+    {
+      "path": "blogposts/progressive-web-apps-offline-with-limits/images/diagram-2.svg",
+      "sha256": "9d45c2041a6aed01b58018439f30d9225dde0d1d33a313d027864286b3b6bdf6"
+    },
+    {
+      "path": "blogposts/progressive-web-apps-offline-with-limits/images/diagram-3-mobile.svg",
+      "sha256": "44fcc6a9bae9811d3b1324ede84c776a9703be8d4ca1b30107c13135acba40df"
+    },
+    {
+      "path": "blogposts/progressive-web-apps-offline-with-limits/images/diagram-3.svg",
+      "sha256": "83743e2aebdbc30bd1cacbadea4fd1db2695a7a43130fc43ace0c348f9391d99"
+    },
+    {
+      "path": "blogposts/progressive-web-apps-offline-with-limits/images/hero.webp",
+      "sha256": "ab54a60d34662032b3ecece3ff90786223233209eb46244ae8081345a6c1e0ac"
+    },
+    {
+      "path": "blogposts/progressive-web-apps-offline-with-limits/images/thumbnail.webp",
+      "sha256": "226215af89170099ff47d4ec9f3d6d8dfd4b6db265fe5ae82eec11a89d9d4e8a"
+    },
+    {
+      "path": "blogposts/tls13-what-https-protects/article.json",
+      "sha256": "cf6fea68c5169a5ae1d72904258fb81e0a4cd415b6323f85736e16566c5aaf5f"
+    },
+    {
+      "path": "blogposts/tls13-what-https-protects/images/diagram-1-mobile.svg",
+      "sha256": "a5cb2a2c20198fc41035a37a866492aabc3bc054428aae8a82d5a0a59ef7ed01"
+    },
+    {
+      "path": "blogposts/tls13-what-https-protects/images/diagram-1.svg",
+      "sha256": "390e2dfbd9678fd21bf31208d82179e9e185566d79a7c0b8ad0935f32ff6fd91"
+    },
+    {
+      "path": "blogposts/tls13-what-https-protects/images/diagram-2-mobile.svg",
+      "sha256": "02b7c368ae5a5fc7dea357b1bf7318b2afaa9aa1ed6216ffec03819a89e20db0"
+    },
+    {
+      "path": "blogposts/tls13-what-https-protects/images/diagram-2.svg",
+      "sha256": "629a7185c6f5475ed6b1805ec574cd21d6ba0aaca266d3c1ddb8f4d24518852a"
+    },
+    {
+      "path": "blogposts/tls13-what-https-protects/images/diagram-3-mobile.svg",
+      "sha256": "a5e3d48920d24d04e8948e54fb6ae070d0923930067245f400529b61f9029d77"
+    },
+    {
+      "path": "blogposts/tls13-what-https-protects/images/diagram-3.svg",
+      "sha256": "a7cea9827aa517d4df54ae34f42f37ace04be44b4d1e878865b471369d36f93a"
+    },
+    {
+      "path": "blogposts/tls13-what-https-protects/images/hero.webp",
+      "sha256": "7626e72d16df878c7cb8db836e0aee4d2ec81449952a77679940f4bb1889201e"
+    },
+    {
+      "path": "blogposts/tls13-what-https-protects/images/thumbnail.webp",
+      "sha256": "ceb8216d1e6038584fbcee4d276c2175409077b988f69af73087d3ef46e7a601"
+    },
+    {
+      "path": "blogposts/webgpu-browser-compute-explained/article.json",
+      "sha256": "dc14e7d3916f64b4d9a4462eaf7d4cef73c61e3cbb0de336e3d79bbe8b3d4952"
+    },
+    {
+      "path": "blogposts/webgpu-browser-compute-explained/images/diagram-1-mobile.svg",
+      "sha256": "21d2a6d4291ed48f18a1fac0ee29babc478f27a158c46d3f36caf9f7743a1f0c"
+    },
+    {
+      "path": "blogposts/webgpu-browser-compute-explained/images/diagram-1.svg",
+      "sha256": "547d4ad733c9a48e9500caff38a96f2b8dd9709f8cb6e785192b5a8e651902d3"
+    },
+    {
+      "path": "blogposts/webgpu-browser-compute-explained/images/diagram-2-mobile.svg",
+      "sha256": "28686b9936e05cb704de2e09fb7254e36d0731b8f6e1782876d198a099eee92d"
+    },
+    {
+      "path": "blogposts/webgpu-browser-compute-explained/images/diagram-2.svg",
+      "sha256": "c0183b77790b2f666a01ee1387af00d10cd3cb2dab076703a12496ebf61169b8"
+    },
+    {
+      "path": "blogposts/webgpu-browser-compute-explained/images/diagram-3-mobile.svg",
+      "sha256": "bc9fb8765e5bbe6ea018a52053761e983370e2a6c6d70fb4533a8fc427d4a6ad"
+    },
+    {
+      "path": "blogposts/webgpu-browser-compute-explained/images/diagram-3.svg",
+      "sha256": "0bd4c4234dea6d4564c7b614cbe76d035633f37c3fc27202ba7caf995a475915"
+    },
+    {
+      "path": "blogposts/webgpu-browser-compute-explained/images/hero.webp",
+      "sha256": "5aef8a7aabe8832eec9dcde82075746e18cf970d37b79bacad19f5e593d69b96"
+    },
+    {
+      "path": "blogposts/webgpu-browser-compute-explained/images/thumbnail.webp",
+      "sha256": "c55704f7854587fc0a7103b085ef9211605dd1490a93b1bf35b9f17624a51b6f"
+    },
+    {
+      "path": "blogposts/why-retrieval-makes-ai-more-useful/article.json",
+      "sha256": "b0cdc927039fd5f67ef6973cf6b56af4e579009405d5c03d3d70d8e14cac8cec"
+    },
+    {
+      "path": "blogposts/why-retrieval-makes-ai-more-useful/images/diagram-1-mobile.svg",
+      "sha256": "1b157aa4a66d504b76faa41fd79f3c9bd350982a5da6741076716773df88edc4"
+    },
+    {
+      "path": "blogposts/why-retrieval-makes-ai-more-useful/images/diagram-1.svg",
+      "sha256": "091d1b21d6f1bf96b9ee8c0fe9df2a9b5f321f45b67a52b27eeaa613105720f8"
+    },
+    {
+      "path": "blogposts/why-retrieval-makes-ai-more-useful/images/diagram-2-mobile.svg",
+      "sha256": "f25d5b611c3192ea133928f26fff13cfaf11e25a3d9d7692b62257b0d81cdd74"
+    },
+    {
+      "path": "blogposts/why-retrieval-makes-ai-more-useful/images/diagram-2.svg",
+      "sha256": "cfcfe58dcd53f1b8aba677ff58ebaca4c342af92047ee3e6cae6f95f18d2a59c"
+    },
+    {
+      "path": "blogposts/why-retrieval-makes-ai-more-useful/images/diagram-3-mobile.svg",
+      "sha256": "77cd935d083dfd7b5b60b516f657c2693c86dc2cc63a41d9d76b5232557aefd9"
+    },
+    {
+      "path": "blogposts/why-retrieval-makes-ai-more-useful/images/diagram-3.svg",
+      "sha256": "598f838195537c9ec17167fb20971a98670c6d47fed3651e619149347c56b34f"
+    },
+    {
+      "path": "blogposts/why-retrieval-makes-ai-more-useful/images/hero.webp",
+      "sha256": "074bc44677ca44ca5e480bc3c4f28e8938fbf22da9135eed751859b1b1243bd0"
+    },
+    {
+      "path": "blogposts/why-retrieval-makes-ai-more-useful/images/thumbnail.webp",
+      "sha256": "9e780ec845e5f27b7865b6b5f7d85d96ca3f514a3ad4407138f4186d64b6d006"
+    },
+    {
+      "path": "blogposts/zero-trust-resource-access-explained/article.json",
+      "sha256": "15dd0f425710d808c1e73f86ce2dad4ef5d380f8769a3d153e49acd32046a1af"
+    },
+    {
+      "path": "blogposts/zero-trust-resource-access-explained/images/diagram-1-mobile.svg",
+      "sha256": "29af7c8a5a15ea1b41d8e62b42db5051ad8b46081a10d1cff77cf29aeb2d3a35"
+    },
+    {
+      "path": "blogposts/zero-trust-resource-access-explained/images/diagram-1.svg",
+      "sha256": "20f30039bee98d8054270ddac1bf165a2becfabd1349ac3c3b5a53dfbfa9b1b1"
+    },
+    {
+      "path": "blogposts/zero-trust-resource-access-explained/images/diagram-2-mobile.svg",
+      "sha256": "33c126b1df018abc67bd4ef16b1c6913bbac9d5326a24cd39431e38e1c619760"
+    },
+    {
+      "path": "blogposts/zero-trust-resource-access-explained/images/diagram-2.svg",
+      "sha256": "8082dd907bb504ce2d124affa0c72c2279160dbd924d510ec55de1714efde704"
+    },
+    {
+      "path": "blogposts/zero-trust-resource-access-explained/images/diagram-3-mobile.svg",
+      "sha256": "53015dcf55e7a85d55101207d28026991713fc3ec949ccdb340c792e54c8bce2"
+    },
+    {
+      "path": "blogposts/zero-trust-resource-access-explained/images/diagram-3.svg",
+      "sha256": "6957db5adb41e01b4bd1009cefe96748a529ab294269efa5ebf5001cfd7f61a9"
+    },
+    {
+      "path": "blogposts/zero-trust-resource-access-explained/images/hero.webp",
+      "sha256": "09c09b7c38c6c95f030527bb2a541aca631cb923b8c87a3a73e024bc369644b2"
+    },
+    {
+      "path": "blogposts/zero-trust-resource-access-explained/images/thumbnail.webp",
+      "sha256": "455db392d67f7578dbecd275839f5c576af002cdcae124f4f586fd57113cc61b"
+    },
+    {
+      "path": "drafts/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/assets/css/styles.css",
+      "sha256": "98f6e562d047a8001cd0c7634adf0c118e52fda55f78006a7340c486c41ea91a"
+    },
+    {
+      "path": "src/assets/icons/mark.svg",
+      "sha256": "e2db0f80edc3d8296a88a380c03831a8cd9859908daf6a07743ffeee81664477"
+    },
+    {
+      "path": "src/assets/js/app.js",
+      "sha256": "54ad072059bcdd8a7d6c6ce3629e260d064e88ee7132cfdfae18d7adb6d28ada"
+    },
+    {
+      "path": "src/config.json",
+      "sha256": "c38b77ab3e069161adbd58b4cc130d4e375c9b6267960bc6482ac034f66595e5"
+    },
+    {
+      "path": "src/feeds.json",
+      "sha256": "8d702313316256b8bdc2cd3ee2f74f4ea6a832d95759f86b2b5995bca5a97ff3"
+    },
+    {
+      "path": "src/pages.json",
+      "sha256": "d2e7ab221df25d952fc1b938719855c9f3526245f49df028f76f5f8fab6f92aa"
+    },
+    {
+      "path": "src/templates/layout.html",
+      "sha256": "9d42050bf9e3fdce767f59e8241eaf40a30a2bd89cff2a634252c95546635b6e"
+    }
+  ]
+}
