@@ -1,0 +1,68 @@
+{
+  "feeds": [
+    {
+      "name": "Ars Technica",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "publisher": "Ars Technica"
+    },
+    {
+      "name": "The Verge",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "publisher": "The Verge"
+    },
+    {
+      "name": "Google Research",
+      "url": "https://research.google/blog/rss/",
+      "publisher": "Google"
+    },
+    {
+      "name": "GitHub Blog",
+      "url": "https://github.blog/feed/",
+      "publisher": "GitHub"
+    },
+    {
+      "name": "Cloudflare Blog",
+      "url": "https://blog.cloudflare.com/rss/",
+      "publisher": "Cloudflare"
+    },
+    {
+      "name": "Mozilla Hacks",
+      "url": "https://hacks.mozilla.org/feed/",
+      "publisher": "Mozilla"
+    }
+  ],
+  "allowedDomains": [
+    "feeds.arstechnica.com",
+    "arstechnica.com",
+    "theverge.com",
+    "research.google",
+    "github.blog",
+    "blog.cloudflare.com",
+    "hacks.mozilla.org",
+    "www.theverge.com",
+    "www.arstechnica.com"
+  ],
+  "note": "These are monitored publisher feeds, not a global search-trends API. Reachability and robots rules are checked at runtime. Unavailable feeds are skipped, never replaced with invented sources.",
+  "publisherDomains": {
+    "Ars Technica": [
+      "arstechnica.com",
+      "www.arstechnica.com"
+    ],
+    "The Verge": [
+      "theverge.com",
+      "www.theverge.com"
+    ],
+    "Google": [
+      "research.google"
+    ],
+    "GitHub": [
+      "github.blog"
+    ],
+    "Cloudflare": [
+      "blog.cloudflare.com"
+    ],
+    "Mozilla": [
+      "hacks.mozilla.org"
+    ]
+  }
+}
