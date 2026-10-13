@@ -1,0 +1,81 @@
+{
+  "name": "GameVerse",
+  "siteUrl": "https://game-verse.live",
+  "description": "Original browser games. One tap to play, no accounts required.",
+  "ads": {
+    "enabled": false,
+    "placeholders": false,
+    "testMode": false,
+    "rewardedEnabled": false,
+    "defaultProvider": "adsense",
+    "providers": {
+      "adsense": {
+        "type": "adsense",
+        "enabled": false,
+        "client": "",
+        "slots": {
+          "site-top": "",
+          "site-content": "",
+          "site-bottom": "",
+          "game-bottom": ""
+        }
+      },
+      "adsterra": {
+        "type": "script",
+        "enabled": false,
+        "scriptUrl": "",
+        "globalName": "atOptions",
+        "options": {
+          "key": "",
+          "format": "iframe",
+          "width": 300,
+          "height": 250,
+          "params": {}
+        },
+        "width": 300,
+        "height": 250
+      },
+      "metaads": {
+        "type": "iframe",
+        "enabled": false,
+        "url": "",
+        "width": 300,
+        "height": 250
+      },
+      "custom": {
+        "type": "iframe",
+        "enabled": false,
+        "url": "",
+        "width": 300,
+        "height": 250
+      }
+    },
+    "placements": {
+      "site-top": {
+        "enabled": true,
+        "provider": "",
+        "label": "Top banner"
+      },
+      "site-content": {
+        "enabled": true,
+        "provider": "",
+        "label": "Content banner"
+      },
+      "site-bottom": {
+        "enabled": true,
+        "provider": "",
+        "label": "Bottom banner"
+      },
+      "game-bottom": {
+        "enabled": true,
+        "provider": "",
+        "label": "Game banner"
+      },
+      "game-side": {
+        "enabled": true,
+        "provider": "",
+        "label": "Sidebar recommendations"
+      }
+    }
+  }
+}

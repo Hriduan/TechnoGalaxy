@@ -1,0 +1,18 @@
+{
+  "id": "orbit-defender",
+  "name": "Orbit Defender",
+  "short": "Hold the line in deep space.",
+  "description": "Pilot a compact interceptor through asteroids and enemy drones. Auto-fire handles shooting while you dodge, score and protect three hull lives. Destroyed targets independently roll a random chance to drop one of five collectable power-ups.",
+  "category": "Arcade",
+  "players": "1 player",
+  "difficulty": "Survival",
+  "accent": "#a495f5",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "slug": "orbit-defender",
+  "order": 10,
+  "module": "game.js",
+  "rewardedRevive": false,
+  "powerups": true,
+  "guide": "Drag relative to your initial touch so your finger does not cover the ship. Release to stop, keep a clear escape lane and collect shields before dense enemy waves."
+}

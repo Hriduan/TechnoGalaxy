@@ -1,0 +1,17 @@
+{
+  "id": "ember-pinball",
+  "name": "Ember Pinball",
+  "short": "Light up the next rebound.",
+  "description": "Launch a golden ball into a volcanic pinball arena. Time both flippers, strike glowing bumpers and climb the score multiplier with three balls per run.",
+  "category": "Arcade",
+  "players": "1 player",
+  "difficulty": "Timing",
+  "accent": "#ffba72",
+  "cover": "images/cover.jpg",
+  "card": "images/card.jpg",
+  "module": "game.js",
+  "order": 15,
+  "isNew": true,
+  "rewardedRevive": false,
+  "guide": "Wait until the ball approaches a flipper before holding it up. Time both flippers to send the ball back toward the three bumpers; every six bumper hits increases the score multiplier."
+}

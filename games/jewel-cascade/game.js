@@ -1,0 +1,1 @@
+GameVerseEngine.register({"id":"jewel-cascade","type":"match3","accent":"#80e2be","controls":"Tap two neighboring gems to swap. Arrows select; Enter or Select chooses; H or Hint highlights a legal move. Match three or more; cascades add bonuses. Reach 1800 points in 25 moves."});

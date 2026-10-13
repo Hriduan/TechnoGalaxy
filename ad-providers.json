@@ -1,0 +1,60 @@
+{
+  "_help": "Paste your public ad codes below, commit, done. No rebuild needed. Values containing REPLACE are ignored safely. See AD-CONFIGURATION.md.",
+  "mode": "auto",
+  "enabled": true,
+  "pollSeconds": 60,
+  "defaultProvider": "auto",
+  "placeholders": false,
+  "providers": {
+    "adsense": {
+      "client": "ca-pub-1892650351429755",
+      "slots": {
+        "site-top": "REPLACE_WITH_TOP_SLOT_ID",
+        "site-content": "REPLACE_WITH_CONTENT_SLOT_ID",
+        "site-bottom": "REPLACE_WITH_BOTTOM_SLOT_ID",
+        "game-bottom": "REPLACE_WITH_GAME_SLOT_ID"
+      }
+    },
+    "adsterra": {
+      "_unit": "300x250_1 (ID 31706970)",
+      "key": "REPLACE_WITH_ADSTERRA_300x250_KEY",
+      "scriptUrlTemplate": "https://www.highperformanceformat.com/{key}/invoke.js",
+      "width": 300,
+      "height": 250
+    },
+    "adsterraNative": {
+      "_unit": "NativeBanner_1 (ID 31706967)",
+      "scriptUrl": "REPLACE_WITH_NATIVE_BANNER_SCRIPT_SRC"
+    },
+    "metaads": {
+      "url": "REPLACE_WITH_APPROVED_WEB_EMBED_URL",
+      "width": 300,
+      "height": 250
+    },
+    "custom": {
+      "url": "REPLACE_WITH_APPROVED_HTTPS_EMBED_URL",
+      "width": 300,
+      "height": 250
+    }
+  },
+  "placements": {
+    "site-top": {
+      "provider": "auto"
+    },
+    "site-content": {
+      "provider": "auto"
+    },
+    "site-bottom": {
+      "provider": "auto"
+    },
+    "game-bottom": {
+      "provider": "auto"
+    },
+    "game-side": {
+      "provider": "adsterraNative",
+      "fallback": [
+        "adsterra"
+      ]
+    }
+  }
+}

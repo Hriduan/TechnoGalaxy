@@ -1,0 +1,1 @@
+GameVerseEngine.register({id:"vector-run",type:"runner",accent:"#71f6d2",controls:"Tap, Space or Up to jump; press again in the air for one double jump. Hold Down or Duck for low flying drones. Two jumps reset on landing."});
