@@ -1,0 +1,1 @@
+GameVerseEngine.register({id:"archery",type:"target",accent:"#ffb84d",duration:60,controls:"Move or drag to aim; release to shoot. Tap aims and fires. Arrow keys adjust aim; Space or Fire shoots. Lead the moving target and account for wind. Gold hits earn 50 points."});

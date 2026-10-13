@@ -1,0 +1,1 @@
+GameVerseEngine.register({id:"gravity-shift",type:"gravity",accent:"#6ddce8",controls:"Tap, Space or Flip gravity reverses your pull. Switch rails before barriers arrive; collect gold energy crystals. Three collisions end the run."});
