@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "adc-sampling-aliasing-and-antialias-filters",
+    "paragraphsRevised": 17,
+    "bodyWords": 1592,
+    "sourcesRetained": true,
+    "beforeBodySha256": "a3788d58080bd99285b0526f26dde5e54d3024b4155a2668849fae0ee53d00dc",
+    "afterBodySha256": "67cca5aa8ebda4a3fd09f5cd8d3226deacac4c6150cad9a04b52333dd00df1cd"
+  },
+  {
+    "slug": "ai-predictive-maintenance-sensors-to-decisions",
+    "paragraphsRevised": 17,
+    "bodyWords": 1541,
+    "sourcesRetained": true,
+    "beforeBodySha256": "3985d296695de59ae60942a044002876045f61e0236ac071c4a2fcd86051f028",
+    "afterBodySha256": "a1f810ee6169a3fb9fcf215a6ec2516435c2d4454e94910ebf7fa8ad35400f1f"
+  },
+  {
+    "slug": "ai-quantization-memory-precision-tradeoffs",
+    "paragraphsRevised": 21,
+    "bodyWords": 1622,
+    "sourcesRetained": true,
+    "beforeBodySha256": "8ddcf5b192bbbb3e67fd2aa5b7f83e45eec80be0a06de3846e5378f6f284ee8c",
+    "afterBodySha256": "17c094a5fdc6917681b5edbae27066b2af68145556e41fa47af5c52cbab97212"
+  },
+  {
+    "slug": "avif-smaller-images-without-blind-tradeoffs",
+    "paragraphsRevised": 20,
+    "bodyWords": 1569,
+    "sourcesRetained": true,
+    "beforeBodySha256": "a036e225b9601664575376acbdbab061bd6cc8bb78f7c84765690d6181b6ab09",
+    "afterBodySha256": "44b76ec3276eee36a955819d489d7e913cea5c9a3f85e01f6512c52357daf785"
+  },
+  {
+    "slug": "containers-and-kubernetes-different-jobs",
+    "paragraphsRevised": 20,
+    "bodyWords": 1551,
+    "sourcesRetained": true,
+    "beforeBodySha256": "3fa2cee8f458aaaeeb5f078c5969e52d78004f135c29410307582a22fafac940",
+    "afterBodySha256": "d5db8239ccf2d44bea9a8b6ecf3161bd3f2b568e7881c55f7bef40d8ecde0514"
+  },
+  {
+    "slug": "dns-how-domain-names-find-websites",
+    "paragraphsRevised": 20,
+    "bodyWords": 1562,
+    "sourcesRetained": true,
+    "beforeBodySha256": "4a44d77acb919217201c005e52f32ec225481507d0f555071eaca00a5b354567",
+    "afterBodySha256": "10e6da072e39f86a31b57bc46a9a2daaa4db17202c6a3b370f4109e702560633"
+  },
+  {
+    "slug": "http3-quic-explained",
+    "paragraphsRevised": 26,
+    "bodyWords": 1652,
+    "sourcesRetained": true,
+    "beforeBodySha256": "9d1309a116c714f71afee80fdb6cba21de1f896976b6fc7b2638bad84cd3232e",
+    "afterBodySha256": "7413821b62f7af1b6d627cf765f7c59535dabb727dc5dd82428307ddab282a6a"
+  },
+  {
+    "slug": "matter-smart-home-standard-explained",
+    "paragraphsRevised": 26,
+    "bodyWords": 1618,
+    "sourcesRetained": true,
+    "beforeBodySha256": "586a9786cb45f16ba6f372ff28f6c9f0355351faea84c3121f2ca14378d159a5",
+    "afterBodySha256": "12bd28ea4e2bc702b96d0a7e111508c06c1c8f8ce63ba1ddef5d63b1e40edbc9"
+  },
+  {
+    "slug": "nvme-m2-ssd-buying-without-confusion",
+    "paragraphsRevised": 20,
+    "bodyWords": 1512,
+    "sourcesRetained": true,
+    "beforeBodySha256": "8fc11db7c7203ee7ac071b99329eed0f3706d5e3e3e366f4bc988616e9c29dd7",
+    "afterBodySha256": "109fd817e9dacda217c3355a28a0c3e485d5f1cced10114a102a24c92884cfb1"
+  },
+  {
+    "slug": "oauth-pkce-why-authorization-codes-need-proof",
+    "paragraphsRevised": 20,
+    "bodyWords": 1546,
+    "sourcesRetained": true,
+    "beforeBodySha256": "3d9e0010276b0b9ddcb5780087e5297c073249f66fcdd26f8ef3c9f65ccf2f03",
+    "afterBodySha256": "007888ccf924be6c554fa8a49dc23a96238047f829c4df37ac4bce42fc70838d"
+  },
+  {
+    "slug": "passkeys-public-key-sign-in-explained",
+    "paragraphsRevised": 26,
+    "bodyWords": 1690,
+    "sourcesRetained": true,
+    "beforeBodySha256": "26a674d962fbbeea9cb4a15b5991cbbbc1f86068103ca0fc575e674e3cd6a2de",
+    "afterBodySha256": "5881df554feae630ae1ec48e87a84c03b6fca753d9543a98fbd4792291adfe77"
+  },
+  {
+    "slug": "progressive-web-apps-offline-with-limits",
+    "paragraphsRevised": 20,
+    "bodyWords": 1543,
+    "sourcesRetained": true,
+    "beforeBodySha256": "426b65d74b69198814732ee1c7991f1eb02c4a5d0174476f2ed5fc626d2c3ff4",
+    "afterBodySha256": "ecd24311be6c27989154d29503cfedbbc8947ff7c9f30697231fe53c2c876c37"
+  },
+  {
+    "slug": "rag-evaluation-retrieval-groundedness-completeness",
+    "paragraphsRevised": 17,
+    "bodyWords": 1518,
+    "sourcesRetained": true,
+    "beforeBodySha256": "ee53ee1273b8f35d6d26c31b58bb0b4eb018cde7e567e24b17aa696912b04ca9",
+    "afterBodySha256": "fff503612f5ebdd04acd51ec61a99c9f34eb630e8aaf5b0475a6317f1dfdfcf3"
+  },
+  {
+    "slug": "solar-mppt-operating-point-explained",
+    "paragraphsRevised": 17,
+    "bodyWords": 1561,
+    "sourcesRetained": true,
+    "beforeBodySha256": "f12aff606f7ff9d1cdd0b3dc1ae4df53d73054414b857857ec5152c7059ca46a",
+    "afterBodySha256": "ac1266e26c982db2b9a3c5c206b3fcba904d4bf4fe7da2558bd7a0ff99551750"
+  },
+  {
+    "slug": "tls13-what-https-protects",
+    "paragraphsRevised": 20,
+    "bodyWords": 1509,
+    "sourcesRetained": true,
+    "beforeBodySha256": "7d5e002c8d20c9c4eb8cf8d958081518826390fc10edbc2880e48a734b35f92b",
+    "afterBodySha256": "d0ee0e951c4b0bb751682d04b0145e92bab22bb7613f707991aaf6944696e809"
+  },
+  {
+    "slug": "transformer-efficiency-core-and-copper-losses",
+    "paragraphsRevised": 17,
+    "bodyWords": 1537,
+    "sourcesRetained": true,
+    "beforeBodySha256": "964b18642c1d87e6f6c7a324d3f678836b4c2d0d1dcef75dbc773664e41eaf02",
+    "afterBodySha256": "0cb87828bac92ae72c9b735d83f05e16953929011fdda56452659df870a1e8c9"
+  },
+  {
+    "slug": "webgpu-browser-compute-explained",
+    "paragraphsRevised": 26,
+    "bodyWords": 1677,
+    "sourcesRetained": true,
+    "beforeBodySha256": "3fed7c09420c219eff66e0cb62dbbf48fb70fa41c00a84ae9398e784dd2a4cba",
+    "afterBodySha256": "fe35d6cf2d35c107cd30d19f81b60fd42a5049f9bc0d00de24da0411310f4d98"
+  },
+  {
+    "slug": "why-retrieval-makes-ai-more-useful",
+    "paragraphsRevised": 26,
+    "bodyWords": 1782,
+    "sourcesRetained": true,
+    "beforeBodySha256": "ab995288e8e3f9e5a4b11627c680fb50cdefac39f54ae701d24a2155c2c08530",
+    "afterBodySha256": "45110f2718c49b86cb91c3eefb0911f49b744eca3b95664ba8d80375b88b84a2"
+  },
+  {
+    "slug": "wifi7-multi-link-real-world-benefits",
+    "paragraphsRevised": 20,
+    "bodyWords": 1586,
+    "sourcesRetained": true,
+    "beforeBodySha256": "69c82f71454338deb56558626c8489838ba4b1ce61af25465d232f1196e65ea8",
+    "afterBodySha256": "a33346e08a8079dc225594567b2f07ec1d362b3b0c728cd26893732a4cc8045b"
+  },
+  {
+    "slug": "zero-trust-resource-access-explained",
+    "paragraphsRevised": 20,
+    "bodyWords": 1502,
+    "sourcesRetained": true,
+    "beforeBodySha256": "2dce754209ae3870429084dd49e99fc546efc71437ff17363e159a4c4f8f7f02",
+    "afterBodySha256": "c88216160bb5e95dd2d19edeb03e5d29f19dd07b09760d8715ec68e64717c9f5"
+  }
+]

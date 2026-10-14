@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "browserChecks": 657,
+  "routes": 23,
+  "widths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "externalReaderRequests": 0,
+  "browserErrors": [],
+  "apiTesting": "No owner-configured publishing API, Docker execution, Git push or Pages deployment performed"
+}

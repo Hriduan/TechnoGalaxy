@@ -1,0 +1,227 @@
+[
+  {
+    "slug": "ai-probability-calibration-confidence-reliability",
+    "title": "AI confidence: when an 80% prediction should mean something",
+    "category": "ai",
+    "datePublished": "2026-10-14T06:30:00+06:00",
+    "bodyWords": 1792,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "content-security-policy-nonces-hashes-report-only",
+    "title": "Content Security Policy: make script trust explicit",
+    "category": "security",
+    "datePublished": "2026-10-13T07:00:00+06:00",
+    "bodyWords": 1743,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "title": "DDR5 on-die ECC: useful protection, but not the whole memory path",
+    "category": "computing",
+    "datePublished": "2026-10-13T06:30:00+06:00",
+    "bodyWords": 1733,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "op-amp-negative-feedback-virtual-short-limits",
+    "title": "Op-amp feedback: why a virtual short is not a real connection",
+    "category": "eee",
+    "datePublished": "2026-10-12T07:00:00+06:00",
+    "bodyWords": 1705,
+    "sources": 3,
+    "illustrations": 4
+  },
+  {
+    "slug": "buck-converter-duty-cycle-current-ripple",
+    "title": "Buck converters: the current ripple behind a lower voltage",
+    "category": "eee",
+    "datePublished": "2026-10-12T06:30:00+06:00",
+    "bodyWords": 1620,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "ai-predictive-maintenance-sensors-to-decisions",
+    "title": "AI predictive maintenance: turn sensor data into a defensible decision",
+    "category": "ai",
+    "datePublished": "2026-10-11T07:00:00+06:00",
+    "bodyWords": 1541,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "rag-evaluation-retrieval-groundedness-completeness",
+    "title": "Evaluating RAG: retrieval, groundedness and completeness are different tests",
+    "category": "ai",
+    "datePublished": "2026-10-11T06:30:00+06:00",
+    "bodyWords": 1518,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "solar-mppt-operating-point-explained",
+    "title": "Solar MPPT: finding an operating point, not creating extra power",
+    "category": "eee",
+    "datePublished": "2026-10-10T07:00:00+06:00",
+    "bodyWords": 1561,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "adc-sampling-aliasing-and-antialias-filters",
+    "title": "ADC sampling: why a clean waveform can still be wrong",
+    "category": "eee",
+    "datePublished": "2026-10-10T06:30:00+06:00",
+    "bodyWords": 1592,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "transformer-efficiency-core-and-copper-losses",
+    "title": "Transformer efficiency: follow the core, the coils and the load",
+    "category": "eee",
+    "datePublished": "2026-10-09T07:00:00+06:00",
+    "bodyWords": 1537,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "wifi7-multi-link-real-world-benefits",
+    "title": "Wi-Fi 7: better connections, not just a bigger speed number",
+    "category": "connected",
+    "datePublished": "2026-10-09T06:30:00+06:00",
+    "bodyWords": 1586,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "oauth-pkce-why-authorization-codes-need-proof",
+    "title": "OAuth PKCE: why an authorization code is not enough",
+    "category": "security",
+    "datePublished": "2026-10-08T07:00:00+06:00",
+    "bodyWords": 1546,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "nvme-m2-ssd-buying-without-confusion",
+    "title": "NVMe, M.2 and SSD: three labels, three different questions",
+    "category": "computing",
+    "datePublished": "2026-10-08T06:30:00+06:00",
+    "bodyWords": 1512,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "avif-smaller-images-without-blind-tradeoffs",
+    "title": "AVIF: smaller web images, with quality still in the frame",
+    "category": "web",
+    "datePublished": "2026-10-07T07:00:00+06:00",
+    "bodyWords": 1569,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "ai-quantization-memory-precision-tradeoffs",
+    "title": "AI quantization: making a model smaller without skipping the checks",
+    "category": "ai",
+    "datePublished": "2026-10-07T06:30:00+06:00",
+    "bodyWords": 1622,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "zero-trust-resource-access-explained",
+    "title": "Zero trust starts with the resource—not the office network",
+    "category": "security",
+    "datePublished": "2026-10-06T07:00:00+06:00",
+    "bodyWords": 1502,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "tls13-what-https-protects",
+    "title": "TLS 1.3: what HTTPS protects—and what it does not",
+    "category": "security",
+    "datePublished": "2026-10-06T06:30:00+06:00",
+    "bodyWords": 1509,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "progressive-web-apps-offline-with-limits",
+    "title": "Progressive web apps: useful offline, honest about limits",
+    "category": "web",
+    "datePublished": "2026-10-05T07:00:00+06:00",
+    "bodyWords": 1543,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "dns-how-domain-names-find-websites",
+    "title": "DNS explained: the route from a name to a website",
+    "category": "web",
+    "datePublished": "2026-10-05T06:30:00+06:00",
+    "bodyWords": 1562,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "containers-and-kubernetes-different-jobs",
+    "title": "Containers and Kubernetes solve different problems",
+    "category": "computing",
+    "datePublished": "2026-10-04T07:00:00+06:00",
+    "bodyWords": 1551,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "http3-quic-explained",
+    "title": "HTTP/3 changes the transport, not the web’s meaning",
+    "category": "web",
+    "datePublished": "2026-10-04T06:30:00+06:00",
+    "bodyWords": 1652,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "matter-smart-home-standard-explained",
+    "title": "What Matter connects—and what to check first",
+    "category": "connected",
+    "datePublished": "2026-10-03T07:00:00+06:00",
+    "bodyWords": 1618,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "webgpu-browser-compute-explained",
+    "title": "The browser is becoming a compute platform",
+    "category": "computing",
+    "datePublished": "2026-10-03T06:30:00+06:00",
+    "bodyWords": 1677,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "passkeys-public-key-sign-in-explained",
+    "title": "Passkeys, without the mystery",
+    "category": "security",
+    "datePublished": "2026-10-02T07:00:00+06:00",
+    "bodyWords": 1690,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "why-retrieval-makes-ai-more-useful",
+    "title": "Why retrieval makes AI more useful",
+    "category": "ai",
+    "datePublished": "2026-10-02T06:30:00+06:00",
+    "bodyWords": 1782,
+    "sources": 1,
+    "illustrations": 4
+  }
+]
