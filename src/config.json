@@ -1,0 +1,208 @@
+{
+  "name": "TechnoGalaxy",
+  "tagline": "Signal. Not noise.",
+  "siteUrl": "https://technogalaxy.tech",
+  "repository": "https://github.com/Hriduan/TechnoGalaxy",
+  "language": "en",
+  "timezone": "Asia/Dhaka",
+  "contactEmail": "",
+  "articlesPerPage": 12,
+  "ads": {
+    "mode": "consent-gated",
+    "enabled": true,
+    "networkScripts": [],
+    "note": "Auto ads plus owner-supplied responsive display unit TechnoGalaxy01 / 7642305346 in spaced content placements. All manual units use one shared Google script, genuine Google CMP permission and one push per element. Separate explicit Adsterra permission with one original banner per page. No app-driven refresh, popunders, fabricated consent or guaranteed fill. Error/contact pages excluded.",
+    "design": "reader-first-reserved",
+    "maxInArticleBody": 2,
+    "bodyBreaksAfterSections": [
+      4,
+      8
+    ],
+    "noAboveHero": true,
+    "lazyEligibilityMargin": "200px",
+    "autoRefresh": false,
+    "sticky": false,
+    "consentVersion": "ad-delivery-v2",
+    "consentMaxAgeDays": 180,
+    "requireCertifiedCmp": true,
+    "adsense": {
+      "enabled": true,
+      "clientId": "ca-pub-1892650351429755",
+      "vendorId": 755,
+      "slots": {
+        "page-close": "7642305346",
+        "collection-3": "7642305346",
+        "collection-6": "7642305346",
+        "collection-12": "7642305346",
+        "collection-18": "7642305346",
+        "article-after-cover": "7642305346",
+        "article-section-8": "7642305346",
+        "article-after-reading": "7642305346"
+      },
+      "autoAds": true,
+      "consentIntegration": "google-privacy-messaging",
+      "bootstrapPaused": true,
+      "displayUnitName": "TechnoGalaxy01",
+      "displayFormat": "auto",
+      "fullWidthResponsive": true
+    },
+    "adsterra": {
+      "enabled": true,
+      "vendorId": null,
+      "slots": {
+        "article-section-4": {
+          "kind": "banner",
+          "enabled": true,
+          "key": "4ed24a8172e21a1539492270f947efd2",
+          "scriptUrl": "https://bicea.org/22/4ed24a8172e21a1539492270f947efd2",
+          "width": 300,
+          "height": 250
+        },
+        "page-close": {
+          "kind": "banner",
+          "enabled": true,
+          "key": "4ed24a8172e21a1539492270f947efd2",
+          "scriptUrl": "https://bicea.org/22/4ed24a8172e21a1539492270f947efd2",
+          "width": 300,
+          "height": 250
+        },
+        "article-after-reading": {
+          "kind": "native",
+          "enabled": false,
+          "key": "2eda836bfd3e92d1bec1f8b77bffb565",
+          "scriptUrl": "https://bicea.org/21/2eda836bfd3e92d1bec1f8b77bffb565",
+          "containerId": "container-2eda836bfd3e92d1bec1f8b77bffb565",
+          "width": 300,
+          "height": 250,
+          "note": "Native tag retained but inactive. Obtain provider-confirmed responsive placement before enabling; no wrapper iframe is used."
+        },
+        "home-after-feature": {
+          "kind": "banner",
+          "enabled": true,
+          "key": "4ed24a8172e21a1539492270f947efd2",
+          "scriptUrl": "https://bicea.org/22/4ed24a8172e21a1539492270f947efd2",
+          "width": 300,
+          "height": 250
+        },
+        "updates-after-rss": {
+          "kind": "banner",
+          "enabled": true,
+          "key": "4ed24a8172e21a1539492270f947efd2",
+          "scriptUrl": "https://bicea.org/22/4ed24a8172e21a1539492270f947efd2",
+          "width": 300,
+          "height": 250
+        },
+        "collection-6": {
+          "kind": "banner",
+          "enabled": true,
+          "key": "4ed24a8172e21a1539492270f947efd2",
+          "scriptUrl": "https://bicea.org/22/4ed24a8172e21a1539492270f947efd2",
+          "width": 300,
+          "height": 250
+        },
+        "topics-after-categories": {
+          "kind": "banner",
+          "enabled": true,
+          "key": "4ed24a8172e21a1539492270f947efd2",
+          "scriptUrl": "https://bicea.org/22/4ed24a8172e21a1539492270f947efd2",
+          "width": 300,
+          "height": 250
+        }
+      },
+      "approvedScriptHosts": [
+        "www.highperformanceformat.com",
+        "www.profitabledisplaynetwork.com",
+        "bicea.org"
+      ],
+      "consentIntegration": "publisher-explicit-opt-in",
+      "rendering": "original-display-tag",
+      "privacyUrl": "https://adsterra.com/privacy-policy-managed/"
+    },
+    "placementNetworks": {
+      "home-after-feature": "adsterra",
+      "updates-after-rss": "adsterra",
+      "article-section-4": "adsterra",
+      "topics-after-categories": "adsterra"
+    },
+    "defaultNetwork": "adsense",
+    "excludedRoutes": [
+      "404/",
+      "contact/"
+    ]
+  },
+  "automation": {
+    "enabled": true,
+    "mode": "auto",
+    "maxPostsPerDay": 3,
+    "scheduleUTC": "17 2,10,17 * * *",
+    "textModel": "free-router:text",
+    "reviewModel": "free-router:review",
+    "imageModel": "free-router:image",
+    "imageQuality": "free",
+    "minSources": 2,
+    "minIndependentPublishers": 2,
+    "maxAgeHours": 72,
+    "maxCandidates": 6,
+    "maxSourceCharacters": 10000,
+    "sourceUserAgent": "TechnoGalaxyResearch/1.0 (+https://technogalaxy.tech/editorial/)",
+    "minimumArticleWords": 1500,
+    "requiredImages": 4,
+    "writingTargetWords": "1700-2200",
+    "minimumDistinctClaims": 12,
+    "preferredCategories": [
+      "eee",
+      "ai"
+    ],
+    "imagePolicy": "Use only relevant objects, circuitry, equipment, architecture or nonliving abstract concepts. No real, imaginary or AI-generated people, faces, hands, animals, plants or other living creatures. No text, logos or misleading technical diagrams.",
+    "minimumDailyTarget": 1,
+    "note": "Only owner-confirmed nonbillable free accounts. Target 1–3 articles daily, never guaranteed. Persistent local quotas plus provider limits may skip all attempts; no paid fallback, upgrades, paid search or unreviewed visuals.",
+    "editorialPolicy": "src/editorial-policy.json",
+    "policyVersion": "natural-editorial-v2",
+    "visionModel": "free-router:vision",
+    "requireImageReview": true,
+    "requireSemanticNoveltyReview": true,
+    "requireStyleEdit": true,
+    "maxEditorialRevisions": 2,
+    "costPolicy": "free-only-v1",
+    "freeProviderConfig": "src/free-providers.json",
+    "generatorRevision": "evidence-first-v3"
+  },
+  "categories": {
+    "ai": {
+      "label": "Artificial intelligence",
+      "short": "AI",
+      "accent": "#9da9ff",
+      "description": "Models, tools and the ideas behind intelligent systems."
+    },
+    "computing": {
+      "label": "Computing",
+      "short": "Computing",
+      "accent": "#86baff",
+      "description": "The hardware and software moving computation forward."
+    },
+    "security": {
+      "label": "Security",
+      "short": "Security",
+      "accent": "#eac186",
+      "description": "Privacy, authentication and a more resilient digital world."
+    },
+    "connected": {
+      "label": "Connected world",
+      "short": "Connected",
+      "accent": "#8acfb9",
+      "description": "Standards, smart devices and the systems connecting them."
+    },
+    "web": {
+      "label": "The web",
+      "short": "The web",
+      "accent": "#82cede",
+      "description": "Protocols, platforms and the infrastructure of the internet."
+    },
+    "eee": {
+      "label": "Electrical & electronic engineering",
+      "short": "EEE",
+      "accent": "#b5a77e",
+      "description": "Circuits, electrical machines, power electronics and the measurement behind intelligent systems."
+    }
+  }
+}

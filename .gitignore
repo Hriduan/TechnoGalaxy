@@ -1,0 +1,22 @@
+.git/
+dist/
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+__pycache__/
+*.pyc
+.venv/
+.cache/
+*.zip
+.DS_Store
+.tg-migrate-v1
+
+# Native preview binaries are machine-specific; compile locally.
+automation/native/tg-site
+automation/native/tg-site.exe
+
+# Optional local browser-test output
+qa-previews/

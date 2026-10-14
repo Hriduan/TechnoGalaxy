@@ -1,0 +1,14 @@
+{
+  "checks": 224,
+  "htmlPages": 69,
+  "exactSnippetInEveryHead": true,
+  "inertBeforeConsent": true,
+  "matchingPreparedScriptCloned": true,
+  "oneLibraryPerPage": true,
+  "withdrawalVerified": true,
+  "gpcVerified": true,
+  "realGoogleRequests": 0,
+  "productionCmpUnconfigured": true,
+  "actualAdDelivery": "Not tested; all external requests intercepted",
+  "errors": []
+}

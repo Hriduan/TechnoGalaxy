@@ -1,0 +1,81 @@
+{
+  "checks": 247,
+  "cases": [
+    {
+      "route": "blogposts/buck-converter-duty-cycle-current-ripple/",
+      "width": 320,
+      "googleManualUnits": 4
+    },
+    {
+      "route": "blogposts/buck-converter-duty-cycle-current-ripple/",
+      "width": 390,
+      "googleManualUnits": 4
+    },
+    {
+      "route": "blogposts/buck-converter-duty-cycle-current-ripple/",
+      "width": 768,
+      "googleManualUnits": 4
+    },
+    {
+      "route": "blogposts/buck-converter-duty-cycle-current-ripple/",
+      "width": 1440,
+      "googleManualUnits": 4
+    },
+    {
+      "route": "",
+      "width": 390,
+      "googleManualUnits": 2
+    },
+    {
+      "route": "articles/",
+      "width": 390,
+      "googleManualUnits": 2
+    },
+    {
+      "route": "topics/eee/",
+      "width": 390,
+      "googleManualUnits": 2
+    },
+    {
+      "route": "updates/",
+      "width": 390,
+      "googleManualUnits": 4
+    },
+    {
+      "route": "topics/",
+      "width": 390,
+      "googleManualUnits": 1
+    },
+    {
+      "route": "",
+      "width": 1440,
+      "googleManualUnits": 2
+    },
+    {
+      "route": "articles/",
+      "width": 1440,
+      "googleManualUnits": 2
+    },
+    {
+      "route": "topics/eee/",
+      "width": 1440,
+      "googleManualUnits": 2
+    },
+    {
+      "route": "updates/",
+      "width": 1440,
+      "googleManualUnits": 4
+    },
+    {
+      "route": "topics/",
+      "width": 1440,
+      "googleManualUnits": 1
+    }
+  ],
+  "interceptedProviderScripts": 18,
+  "actualProviderRequests": 0,
+  "unit": "7642305346",
+  "publisher": "ca-pub-1892650351429755",
+  "errors": [],
+  "limits": "Tests use simulated scripts and CMP callbacks; they do not establish live fill, approval, earnings, certified CMP compliance or zero real-world layout shift. Auto ads can independently add placements and handle orientation changes."
+}

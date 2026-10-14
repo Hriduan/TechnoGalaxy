@@ -1,0 +1,208 @@
+{
+  "coverCount": 25,
+  "diagramPairs": 20,
+  "diagramTextOverflow": [],
+  "articleCoverChanges": [
+    {
+      "slug": "adc-sampling-aliasing-and-antialias-filters",
+      "sourceImage": "blogposts/adc-sampling-aliasing-and-antialias-filters/images/hero.webp",
+      "cover": "blogposts/adc-sampling-aliasing-and-antialias-filters/images/cover.webp",
+      "thumbnail": "blogposts/adc-sampling-aliasing-and-antialias-filters/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "ai-predictive-maintenance-sensors-to-decisions",
+      "sourceImage": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/hero.webp",
+      "cover": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/cover.webp",
+      "thumbnail": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "ai-probability-calibration-confidence-reliability",
+      "sourceImage": "blogposts/ai-probability-calibration-confidence-reliability/images/hero.webp",
+      "cover": "blogposts/ai-probability-calibration-confidence-reliability/images/cover.webp",
+      "thumbnail": "blogposts/ai-probability-calibration-confidence-reliability/images/cover-thumb.webp",
+      "conceptualCover": true,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "ai-quantization-memory-precision-tradeoffs",
+      "sourceImage": "blogposts/ai-quantization-memory-precision-tradeoffs/images/hero.webp",
+      "cover": "blogposts/ai-quantization-memory-precision-tradeoffs/images/cover.webp",
+      "thumbnail": "blogposts/ai-quantization-memory-precision-tradeoffs/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "avif-smaller-images-without-blind-tradeoffs",
+      "sourceImage": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/hero.webp",
+      "cover": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/cover.webp",
+      "thumbnail": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "buck-converter-duty-cycle-current-ripple",
+      "sourceImage": "blogposts/buck-converter-duty-cycle-current-ripple/images/hero.webp",
+      "cover": "blogposts/buck-converter-duty-cycle-current-ripple/images/cover.webp",
+      "thumbnail": "blogposts/buck-converter-duty-cycle-current-ripple/images/cover-thumb.webp",
+      "conceptualCover": true,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "containers-and-kubernetes-different-jobs",
+      "sourceImage": "blogposts/containers-and-kubernetes-different-jobs/images/hero.webp",
+      "cover": "blogposts/containers-and-kubernetes-different-jobs/images/cover.webp",
+      "thumbnail": "blogposts/containers-and-kubernetes-different-jobs/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "content-security-policy-nonces-hashes-report-only",
+      "sourceImage": "blogposts/content-security-policy-nonces-hashes-report-only/images/hero.webp",
+      "cover": "blogposts/content-security-policy-nonces-hashes-report-only/images/cover.webp",
+      "thumbnail": "blogposts/content-security-policy-nonces-hashes-report-only/images/cover-thumb.webp",
+      "conceptualCover": true,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "ddr5-on-die-ecc-memory-protection-boundaries",
+      "sourceImage": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/hero.webp",
+      "cover": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/cover.webp",
+      "thumbnail": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/cover-thumb.webp",
+      "conceptualCover": true,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "dns-how-domain-names-find-websites",
+      "sourceImage": "blogposts/dns-how-domain-names-find-websites/images/hero.webp",
+      "cover": "blogposts/dns-how-domain-names-find-websites/images/cover.webp",
+      "thumbnail": "blogposts/dns-how-domain-names-find-websites/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "http3-quic-explained",
+      "sourceImage": "blogposts/http3-quic-explained/images/hero.webp",
+      "cover": "blogposts/http3-quic-explained/images/cover.webp",
+      "thumbnail": "blogposts/http3-quic-explained/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "matter-smart-home-standard-explained",
+      "sourceImage": "blogposts/matter-smart-home-standard-explained/images/hero.webp",
+      "cover": "blogposts/matter-smart-home-standard-explained/images/cover.webp",
+      "thumbnail": "blogposts/matter-smart-home-standard-explained/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "nvme-m2-ssd-buying-without-confusion",
+      "sourceImage": "blogposts/nvme-m2-ssd-buying-without-confusion/images/hero.webp",
+      "cover": "blogposts/nvme-m2-ssd-buying-without-confusion/images/cover.webp",
+      "thumbnail": "blogposts/nvme-m2-ssd-buying-without-confusion/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "oauth-pkce-why-authorization-codes-need-proof",
+      "sourceImage": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/hero.webp",
+      "cover": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/cover.webp",
+      "thumbnail": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "op-amp-negative-feedback-virtual-short-limits",
+      "sourceImage": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/hero.webp",
+      "cover": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/cover.webp",
+      "thumbnail": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/cover-thumb.webp",
+      "conceptualCover": true,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "passkeys-public-key-sign-in-explained",
+      "sourceImage": "blogposts/passkeys-public-key-sign-in-explained/images/hero.webp",
+      "cover": "blogposts/passkeys-public-key-sign-in-explained/images/cover.webp",
+      "thumbnail": "blogposts/passkeys-public-key-sign-in-explained/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "progressive-web-apps-offline-with-limits",
+      "sourceImage": "blogposts/progressive-web-apps-offline-with-limits/images/hero.webp",
+      "cover": "blogposts/progressive-web-apps-offline-with-limits/images/cover.webp",
+      "thumbnail": "blogposts/progressive-web-apps-offline-with-limits/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "rag-evaluation-retrieval-groundedness-completeness",
+      "sourceImage": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/hero.webp",
+      "cover": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/cover.webp",
+      "thumbnail": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "solar-mppt-operating-point-explained",
+      "sourceImage": "blogposts/solar-mppt-operating-point-explained/images/hero.webp",
+      "cover": "blogposts/solar-mppt-operating-point-explained/images/cover.webp",
+      "thumbnail": "blogposts/solar-mppt-operating-point-explained/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "tls13-what-https-protects",
+      "sourceImage": "blogposts/tls13-what-https-protects/images/hero.webp",
+      "cover": "blogposts/tls13-what-https-protects/images/cover.webp",
+      "thumbnail": "blogposts/tls13-what-https-protects/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "transformer-efficiency-core-and-copper-losses",
+      "sourceImage": "blogposts/transformer-efficiency-core-and-copper-losses/images/hero.webp",
+      "cover": "blogposts/transformer-efficiency-core-and-copper-losses/images/cover.webp",
+      "thumbnail": "blogposts/transformer-efficiency-core-and-copper-losses/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "webgpu-browser-compute-explained",
+      "sourceImage": "blogposts/webgpu-browser-compute-explained/images/hero.webp",
+      "cover": "blogposts/webgpu-browser-compute-explained/images/cover.webp",
+      "thumbnail": "blogposts/webgpu-browser-compute-explained/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "why-retrieval-makes-ai-more-useful",
+      "sourceImage": "blogposts/why-retrieval-makes-ai-more-useful/images/hero.webp",
+      "cover": "blogposts/why-retrieval-makes-ai-more-useful/images/cover.webp",
+      "thumbnail": "blogposts/why-retrieval-makes-ai-more-useful/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "wifi7-multi-link-real-world-benefits",
+      "sourceImage": "blogposts/wifi7-multi-link-real-world-benefits/images/hero.webp",
+      "cover": "blogposts/wifi7-multi-link-real-world-benefits/images/cover.webp",
+      "thumbnail": "blogposts/wifi7-multi-link-real-world-benefits/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    },
+    {
+      "slug": "zero-trust-resource-access-explained",
+      "sourceImage": "blogposts/zero-trust-resource-access-explained/images/hero.webp",
+      "cover": "blogposts/zero-trust-resource-access-explained/images/cover.webp",
+      "thumbnail": "blogposts/zero-trust-resource-access-explained/images/cover-thumb.webp",
+      "conceptualCover": false,
+      "bodyAndSourcesChanged": false
+    }
+  ],
+  "bodyAndSourcesPreserved": true
+}

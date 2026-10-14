@@ -1,0 +1,50 @@
+{
+  "checkedAt": "2026-10-14T07:19:54.946518+00:00",
+  "release": "AdSense ads.txt authorization + Private/Public Publishing",
+  "siteBuild": {
+    "revision": "4461f819a23f",
+    "postCount": 25,
+    "routeCount": 43,
+    "siteUrl": "https://technogalaxy.tech",
+    "engine": "JavaScript + C++ validation",
+    "design": "TechnoGalaxy Mint Prism",
+    "styleDelivery": "inline full design system",
+    "scriptDelivery": "content-versioned filenames"
+  },
+  "adsTxt": {
+    "record": "google.com, pub-1892650351429755, DIRECT, f08c47fec0942fa0",
+    "source": "src/ads.txt",
+    "generated": [
+      "ads.txt",
+      "dist/ads.txt"
+    ],
+    "localHttpStatus": 200,
+    "localContentType": "text/plain",
+    "exactCopies": true,
+    "publicManifestContainsFile": true,
+    "futureBuildPreservesAuthorization": true
+  },
+  "adsense": {
+    "publisherClientId": "ca-pub-1892650351429755",
+    "enabled": false,
+    "adUnitIdsProvided": false,
+    "realCmpConfigured": false,
+    "liveAdDeliveryVerified": false
+  },
+  "unitTestsPassed": 101,
+  "browserChecks": {
+    "adsterra": 54,
+    "consent": 92,
+    "orbital": 632,
+    "mint": 518
+  },
+  "totalBrowserChecks": 1296,
+  "nativeCppCheck": "passed",
+  "rootDistPublicPaths": 346,
+  "secretScan": "passed; not a guarantee of every possible pattern",
+  "articlesAndMediaComparedByteForByte": 285,
+  "privatePublicGeneratorPreserved": true,
+  "deploymentPerformed": false,
+  "realProviderCalls": 0,
+  "limitations": "The record authorizes a seller; it does not display ads or confer account/site approval. Owner must deploy, wait for crawl, provide approved units and complete real consent/CMP setup."
+}

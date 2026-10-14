@@ -1,0 +1,71 @@
+{
+  "checkedAt": "2026-10-14T06:56:39.736668+00:00",
+  "release": {
+    "revision": "bf9a651f7275",
+    "postCount": 25,
+    "routeCount": 43,
+    "siteUrl": "https://technogalaxy.tech",
+    "engine": "JavaScript + C++ validation",
+    "design": "TechnoGalaxy Mint Prism",
+    "styleDelivery": "inline full design system",
+    "scriptDelivery": "content-versioned filenames"
+  },
+  "unitTests": {
+    "passed": 79,
+    "realProviderCalls": 0,
+    "providerResponses": "mocked"
+  },
+  "browserFixtures": {
+    "counts": {
+      "adsterra": 54,
+      "consent": 92,
+      "orbital": 632,
+      "mint": 518
+    },
+    "passed": 1296,
+    "realAdDeliveryVerified": false
+  },
+  "buildAndLinkChecks": {
+    "passed": true,
+    "htmlPages": 69,
+    "localLinks": 3249,
+    "articles": 25,
+    "publicPaths": 345,
+    "nativeCppPassed": true,
+    "rootDistSynchronized": true
+  },
+  "workflow": {
+    "yamlParsed": true,
+    "bashSyntaxBlocksPassed": 9,
+    "diagnosticOptIn": true,
+    "diagnosticPublishesArticle": false,
+    "privateRepositoriesSkipped": true
+  },
+  "offlineDiagnostic": {
+    "passed": true,
+    "providerCalls": 0
+  },
+  "preservation": {
+    "existingArticleJsonComparedByteForByteWithPreviousZip": 25,
+    "allUnchanged": true
+  },
+  "liveObservations": {
+    "site": "https://technogalaxy.tech",
+    "buildEndpointStatus": 200,
+    "observedRevision": "6f53ccb122f4",
+    "observedPostCount": 25,
+    "observation": "Earlier release; not proof the latest archive is deployed.",
+    "anonymousGithubApiStatus": 404,
+    "meaning": "Repository/Actions inaccessible anonymously; may be private. No authenticated workflow results inspected."
+  },
+  "notVerified": [
+    "Actual stored secret values",
+    "Actual provider authentication/model availability/quota",
+    "Full real article generation and deployment",
+    "Real advertising delivery or CMP certification"
+  ],
+  "deploymentPerformed": false,
+  "limitations": "Passing local tests is not a guarantee of permanent error-free third-party operation. Preserve existing usage counters and newer bundles when merging.",
+  "historical": true,
+  "supersededBy": "PRIVATE-REPOSITORY-QA.json"
+}
