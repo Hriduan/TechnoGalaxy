@@ -1,0 +1,722 @@
+[
+  {
+    "article": "containers-and-kubernetes-different-jobs",
+    "role": "hero",
+    "file": "blogposts/containers-and-kubernetes-different-jobs/images/hero.webp",
+    "alt": "Engineer working beside data-center server racks",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "9f07c5d101a247019d0b8760aafc468572a8fb189e0f7a9be92fc10a2c724de9",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "containers-and-kubernetes-different-jobs",
+    "role": "inline-1",
+    "file": "blogposts/containers-and-kubernetes-different-jobs/images/editorial-1.webp",
+    "alt": "Developer workstation with a physical server",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "6ed6c354fab519b602b4596f2d47067fcc4bd486f50f8db0afdbde2d59788728",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "containers-and-kubernetes-different-jobs",
+    "role": "inline-2",
+    "file": "blogposts/containers-and-kubernetes-different-jobs/images/editorial-2.webp",
+    "alt": "Technician inspecting coordinated server infrastructure",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "370f517f0b3402d07bf9c0e66201584609efff408c3509bc37abece2c88c54b6",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "containers-and-kubernetes-different-jobs",
+    "role": "inline-3",
+    "file": "blogposts/containers-and-kubernetes-different-jobs/images/editorial-3.webp",
+    "alt": "Technician servicing a rack-mounted storage device",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "a13db81dffb9e0131e3538f38669cbba16ce3a9040cc0bc0ac959b08776c7db8",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "dns-how-domain-names-find-websites",
+    "role": "hero",
+    "file": "blogposts/dns-how-domain-names-find-websites/images/hero.webp",
+    "alt": "Laptop and network rack on a systems engineer\u2019s desk",
+    "size": [
+      575,
+      391
+    ],
+    "sha256": "fc26cfe1e07d361ac38cefa0bf44f921dcc50b10ceca1cd48f88e4a06c7d5deb",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "dns-how-domain-names-find-websites",
+    "role": "inline-1",
+    "file": "blogposts/dns-how-domain-names-find-websites/images/editorial-1.webp",
+    "alt": "Ethernet patch cables connected to a network switch",
+    "size": [
+      576,
+      391
+    ],
+    "sha256": "950b790a4d7684a072c50636b89cf45c6b20e25218de1b1cd91a83fac6bfaa8f",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "dns-how-domain-names-find-websites",
+    "role": "inline-2",
+    "file": "blogposts/dns-how-domain-names-find-websites/images/editorial-2.webp",
+    "alt": "Technician checking a tablet beside server racks",
+    "size": [
+      575,
+      390
+    ],
+    "sha256": "65303254002b7657456eb30efec04077f64a3faafe82e39a208ab4883e94d95f",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "dns-how-domain-names-find-websites",
+    "role": "inline-3",
+    "file": "blogposts/dns-how-domain-names-find-websites/images/editorial-3.webp",
+    "alt": "Engineer troubleshooting with laptops, router and a cable",
+    "size": [
+      576,
+      390
+    ],
+    "sha256": "f8d326561940cec77309956add0d0ee83487d255e3c28db828294ed97fc93ecb",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "http3-quic-explained",
+    "role": "hero",
+    "file": "blogposts/http3-quic-explained/images/hero.webp",
+    "alt": "Laptop browser and physical fiber-network equipment",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "dbd800211d8e572b6dd46554dd332b442d4cb7a1b7165a05f0c5fe2a739bf3d9",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "http3-quic-explained",
+    "role": "inline-1",
+    "file": "blogposts/http3-quic-explained/images/editorial-1.webp",
+    "alt": "Fiber-optic transceivers in an organized network cabinet",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "fb7910534730bcff8ecec232590870d756236c80ab1314d26a3ea6dc6f6f07f3",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "http3-quic-explained",
+    "role": "inline-2",
+    "file": "blogposts/http3-quic-explained/images/editorial-2.webp",
+    "alt": "Traveler using a phone beside a railway platform",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "fbbc4a4c6d2b841015d9cc195de43017ee674bdc5ec43ce71ba905f261f12002",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "http3-quic-explained",
+    "role": "inline-3",
+    "file": "blogposts/http3-quic-explained/images/editorial-3.webp",
+    "alt": "Engineer reviewing a network test setup",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "526c1c5b4149d26451f94178ff4eecc0b899ee9c61fedc767368728b6fa2630f",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "matter-smart-home-standard-explained",
+    "role": "hero",
+    "file": "blogposts/matter-smart-home-standard-explained/images/hero.webp",
+    "alt": "Person controlling a lamp in a connected living room",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "b9f8cd6aef38734f8046a466dd8748cbfad5fbb06bfc1e25fed10484149a5c5a",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "matter-smart-home-standard-explained",
+    "role": "inline-1",
+    "file": "blogposts/matter-smart-home-standard-explained/images/editorial-1.webp",
+    "alt": "Smart bulb, compact home hub and phone on a wooden desk",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "3a774a7456bbd908d4446d105532a34a2e380c0133a48562be4e606219d010f8",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "matter-smart-home-standard-explained",
+    "role": "inline-2",
+    "file": "blogposts/matter-smart-home-standard-explained/images/editorial-2.webp",
+    "alt": "Homeowner positioning a smart sensor near a doorway",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "5b008df12f77c9f9b7bb20eca762d630582372ae9cbb174499720105446f6eac",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "matter-smart-home-standard-explained",
+    "role": "inline-3",
+    "file": "blogposts/matter-smart-home-standard-explained/images/editorial-3.webp",
+    "alt": "Home router and controller in a tidy living space",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "2a4080f40003f3df6da63b5aa4d409688e71899beea1e6188d07f3e893b5f956",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "passkeys-public-key-sign-in-explained",
+    "role": "hero",
+    "file": "blogposts/passkeys-public-key-sign-in-explained/images/hero.webp",
+    "alt": "USB-C security key beside a laptop and phone",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "5eb20a8eadee2b21000dea80ad6046e01a478a4978e94f5b981aeba3f9b93ed0",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "passkeys-public-key-sign-in-explained",
+    "role": "inline-1",
+    "file": "blogposts/passkeys-public-key-sign-in-explained/images/editorial-1.webp",
+    "alt": "Finger touching a laptop\u2019s fingerprint-sensor area",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "359e5e8b0873fbe65fbc12e159d7b9a253140a94ea481720bcf0dc589c708ca4",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "passkeys-public-key-sign-in-explained",
+    "role": "inline-2",
+    "file": "blogposts/passkeys-public-key-sign-in-explained/images/editorial-2.webp",
+    "alt": "Phone, laptop and hardware credential device",
+    "size": [
+      497,
+      416
+    ],
+    "sha256": "ba7f16ea525b422df574c33c4d6aa6c6eca8819c6b9175aa0382b82dddf464ca",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "passkeys-public-key-sign-in-explained",
+    "role": "inline-3",
+    "file": "blogposts/passkeys-public-key-sign-in-explained/images/editorial-3.webp",
+    "alt": "Person unlocking a smartphone in a home office",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "736381f1c8b03444aebcc9ab4f75a86c359a680331e19b0131e280aa2cb18520",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "progressive-web-apps-offline-with-limits",
+    "role": "hero",
+    "file": "blogposts/progressive-web-apps-offline-with-limits/images/hero.webp",
+    "alt": "Reader using a tablet beside a laptop in a cafe",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "2639831dca47a9a7a703515d6a389e0815293c6b3e454bd5d4423eab6e733c18",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "progressive-web-apps-offline-with-limits",
+    "role": "inline-1",
+    "file": "blogposts/progressive-web-apps-offline-with-limits/images/editorial-1.webp",
+    "alt": "App-like interfaces on a laptop and phone",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "ec37c19052ace70610ad558ff8208e90b5662b7587a6f7666ffb803b75ab1f7f",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "progressive-web-apps-offline-with-limits",
+    "role": "inline-2",
+    "file": "blogposts/progressive-web-apps-offline-with-limits/images/editorial-2.webp",
+    "alt": "Traveler working on a laptop in a train carriage",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "efbf2ef8755aa06f2e670ba1fd3051168f38e7d207a90b6a47882d15da14957c",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "progressive-web-apps-offline-with-limits",
+    "role": "inline-3",
+    "file": "blogposts/progressive-web-apps-offline-with-limits/images/editorial-3.webp",
+    "alt": "Developer checking an app on a tablet near a disconnected router",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "a27b4424a7f3ef724c76f66fa2695f14998df121b6df44a43e4090ab7fa501d3",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "tls13-what-https-protects",
+    "role": "hero",
+    "file": "blogposts/tls13-what-https-protects/images/hero.webp",
+    "alt": "Person browsing on a laptop beside network hardware",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "50020b4854ff8156146e0e5e7f8f6b0aa01bc88b1e9955f3e11e7cb9ba4933e1",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "tls13-what-https-protects",
+    "role": "inline-1",
+    "file": "blogposts/tls13-what-https-protects/images/editorial-1.webp",
+    "alt": "Network transceivers and cables in a server cabinet",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "defb67f645db57f434e7498d915be96e5d7eb64a9e7dc108a5c14f1c9150cbdd",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "tls13-what-https-protects",
+    "role": "inline-2",
+    "file": "blogposts/tls13-what-https-protects/images/editorial-2.webp",
+    "alt": "Reader critically reviewing a website on a monitor",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "76d62cb6a2a3b0c38f56fbdd00786b4681152ba211a5883941f84cdff0f005dd",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "tls13-what-https-protects",
+    "role": "inline-3",
+    "file": "blogposts/tls13-what-https-protects/images/editorial-3.webp",
+    "alt": "Security engineer reviewing a network test bench",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "a4be81a212c50f0c96dd92e3058385081091af87fedb98e56268baa44b37a134",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "webgpu-browser-compute-explained",
+    "role": "hero",
+    "file": "blogposts/webgpu-browser-compute-explained/images/hero.webp",
+    "alt": "Laptop displaying a rendered scene beside a graphics card",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "e3a10bbaa31517cc32b6c24ab5ddef69dbc72cd4bb2503bcd149920ecafedbc7",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "webgpu-browser-compute-explained",
+    "role": "inline-1",
+    "file": "blogposts/webgpu-browser-compute-explained/images/editorial-1.webp",
+    "alt": "Detailed graphics-processing circuit board and cooling fins",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "27536e7b14dd9f62ff875d52b162729e56e5514956ce26366ed72342600f3211",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "webgpu-browser-compute-explained",
+    "role": "inline-2",
+    "file": "blogposts/webgpu-browser-compute-explained/images/editorial-2.webp",
+    "alt": "Developer reviewing a particle rendering on a workstation",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "b4c4a4789a8b1fa71b8393c22a1f174c37a033bcb67b72fb28ca50778680b791",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "webgpu-browser-compute-explained",
+    "role": "inline-3",
+    "file": "blogposts/webgpu-browser-compute-explained/images/editorial-3.webp",
+    "alt": "Laptop and tablet used for graphics-capability testing",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "c421a03534929b5aa9ed852ca73e520db3be0fc4302f1fa4c26d077666fe71c5",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "why-retrieval-makes-ai-more-useful",
+    "role": "hero",
+    "file": "blogposts/why-retrieval-makes-ai-more-useful/images/hero.webp",
+    "alt": "Researcher comparing documents beside a laptop",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "c204e1e257ced5852c204186132995b4e4838a042c2a7092dda89b801d39d4e5",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "why-retrieval-makes-ai-more-useful",
+    "role": "inline-1",
+    "file": "blogposts/why-retrieval-makes-ai-more-useful/images/editorial-1.webp",
+    "alt": "Hand selecting a page from an organized document folder",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "fcbe87ef53f74b84b84c848c12a238d193ae6c240a99e270f83a5c65deb47f83",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "why-retrieval-makes-ai-more-useful",
+    "role": "inline-2",
+    "file": "blogposts/why-retrieval-makes-ai-more-useful/images/editorial-2.webp",
+    "alt": "Researcher checking a laptop answer against a printed source",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "8ed7446db3e10d3a23bb041c90773faa08645c56a5839fc00016873c5081d4c1",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "why-retrieval-makes-ai-more-useful",
+    "role": "inline-3",
+    "file": "blogposts/why-retrieval-makes-ai-more-useful/images/editorial-3.webp",
+    "alt": "Archivist organizing a maintained collection of books and folders",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "5ec73baada9cf6649c369f3069288c0742d0bdc8435188f1b3d10e39ca9d2045",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "zero-trust-resource-access-explained",
+    "role": "hero",
+    "file": "blogposts/zero-trust-resource-access-explained/images/hero.webp",
+    "alt": "Security administrator beside a controlled server-room entrance",
+    "size": [
+      540,
+      364
+    ],
+    "sha256": "51ff2fd5be71deeaa697a9c3f1494fdc3b5e75d30facc7533d6bf10592cae410",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "zero-trust-resource-access-explained",
+    "role": "inline-1",
+    "file": "blogposts/zero-trust-resource-access-explained/images/editorial-1.webp",
+    "alt": "Employee card being presented to an office access reader",
+    "size": [
+      540,
+      364
+    ],
+    "sha256": "97aad1c525a32e2a4fe1d480554fbb92358456ee90f1931c68e3ba4cb59e7cc9",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "zero-trust-resource-access-explained",
+    "role": "inline-2",
+    "file": "blogposts/zero-trust-resource-access-explained/images/editorial-2.webp",
+    "alt": "Administrator checking a managed laptop and smartphone",
+    "size": [
+      540,
+      365
+    ],
+    "sha256": "a7feb7aa57e5aa8bdbc98c6844fbc0fbf985f28facffae893505476a3bd251b7",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "zero-trust-resource-access-explained",
+    "role": "inline-3",
+    "file": "blogposts/zero-trust-resource-access-explained/images/editorial-3.webp",
+    "alt": "Separate workstations beside a server room behind glass",
+    "size": [
+      540,
+      365
+    ],
+    "sha256": "4ef41e8fddecc966b8f61f641bf4422870e06913629d346f93b5a93f1bffff49",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "wifi7-multi-link-real-world-benefits",
+    "role": "hero",
+    "file": "blogposts/wifi7-multi-link-real-world-benefits/images/hero.webp",
+    "alt": "Wi-Fi router, laptop and smartphone in a home workspace",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "7ce41c978ab97dec9ee13aebdc7915dd64ef8aacadab43f23928a2ca32a024c4",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "wifi7-multi-link-real-world-benefits",
+    "role": "inline-1",
+    "file": "blogposts/wifi7-multi-link-real-world-benefits/images/editorial-1.webp",
+    "alt": "Close view of router antennas, ports and network cables",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "97058be500dc4a80a1ea71919a9af8ba95e359f890b7051eccd98ae0fd771fb5",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "wifi7-multi-link-real-world-benefits",
+    "role": "inline-2",
+    "file": "blogposts/wifi7-multi-link-real-world-benefits/images/editorial-2.webp",
+    "alt": "Installer positioning a ceiling-mounted wireless access point",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "5776c41add572e0f9bc4361d60f46a2be69ec1e52ab3b69165b64370205adfdd",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "wifi7-multi-link-real-world-benefits",
+    "role": "inline-3",
+    "file": "blogposts/wifi7-multi-link-real-world-benefits/images/editorial-3.webp",
+    "alt": "Person checking laptop connectivity across an interior doorway",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "c6ea4bb5e7f6b2624c14b796a7b31bf5ce376513e4a8e508891a6b735dcaf44a",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "nvme-m2-ssd-buying-without-confusion",
+    "role": "hero",
+    "file": "blogposts/nvme-m2-ssd-buying-without-confusion/images/hero.webp",
+    "alt": "M.2 storage module beside an opened laptop",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "b10cd9e4ea67386efc5c3b839cb2c7c5282a181740df7e4106662d5f96323e47",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "nvme-m2-ssd-buying-without-confusion",
+    "role": "inline-1",
+    "file": "blogposts/nvme-m2-ssd-buying-without-confusion/images/editorial-1.webp",
+    "alt": "Small M.2 module and larger 2.5-inch storage enclosure",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "ce08faaa936cfa2f5c50d9bd7855db578dd6bc13fa001dbad1b297bcb7bfa7fd",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "nvme-m2-ssd-buying-without-confusion",
+    "role": "inline-2",
+    "file": "blogposts/nvme-m2-ssd-buying-without-confusion/images/editorial-2.webp",
+    "alt": "Technician positioning a storage module on a motherboard",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "b3b6d05fec7b531083e123a3a2c175214d6e4beac621c2b79c3d4819574e0d23",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "nvme-m2-ssd-buying-without-confusion",
+    "role": "inline-3",
+    "file": "blogposts/nvme-m2-ssd-buying-without-confusion/images/editorial-3.webp",
+    "alt": "Storage cooling hardware inside a desktop computer",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "b40f4d24b2b188405887a14a2ebde249d594e4c3c122b7003c7bcbc3c124c29a",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "oauth-pkce-why-authorization-codes-need-proof",
+    "role": "hero",
+    "file": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/hero.webp",
+    "alt": "Person reviewing a phone\u2019s permission-style interface beside a laptop",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "fc200e349f78d1000e9a482afc8284b8081c0d83196794c9f2ccb74c884384fe",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "oauth-pkce-why-authorization-codes-need-proof",
+    "role": "inline-1",
+    "file": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/editorial-1.webp",
+    "alt": "Developer using a laptop with a phone nearby",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "602107a03c6c9ce87ec090c14221969c5a576c69de5892be84d215b2e4d2a40b",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "oauth-pkce-why-authorization-codes-need-proof",
+    "role": "inline-2",
+    "file": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/editorial-2.webp",
+    "alt": "Person considering a generic app-permission prompt",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "777e62d26786df443b4023b9eb45947d7889613d934124c84bee4a6fb3313ccb",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "oauth-pkce-why-authorization-codes-need-proof",
+    "role": "inline-3",
+    "file": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/editorial-3.webp",
+    "alt": "Colleagues reviewing an application-security checklist",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "d6e6f1dada11727a9ee40eb9fe02085ef40302d442ffc0da021295270ab5e622",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "avif-smaller-images-without-blind-tradeoffs",
+    "role": "hero",
+    "file": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/hero.webp",
+    "alt": "Photographer editing a landscape image on a monitor",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "d6782e00b1b21cbe378f9b3838eec37478b8d1a5d705660b8eda50069c8b16e1",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "avif-smaller-images-without-blind-tradeoffs",
+    "role": "inline-1",
+    "file": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/editorial-1.webp",
+    "alt": "Camera lens and memory card on a work surface",
+    "size": [
+      513,
+      416
+    ],
+    "sha256": "97ca77e0b526ee464010e933eaff7dc9a3d492f6d8aa39df70e73589f0d36459",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "avif-smaller-images-without-blind-tradeoffs",
+    "role": "inline-2",
+    "file": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/editorial-2.webp",
+    "alt": "Photo editor comparing an image on a monitor and tablet",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "943faf7fed4fe665703126ea2b2acb68124029c49c428720f8c3f69a3e72799d",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "avif-smaller-images-without-blind-tradeoffs",
+    "role": "inline-3",
+    "file": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/editorial-3.webp",
+    "alt": "Laptop and phone displaying a responsive photographic gallery",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "c2c63d9d7b158832e27528eace61d125fdfd2d47f91d00144dd1f450adc6dae1",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "ai-quantization-memory-precision-tradeoffs",
+    "role": "hero",
+    "file": "blogposts/ai-quantization-memory-precision-tradeoffs/images/hero.webp",
+    "alt": "Developer working beside GPU hardware and memory modules",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "3cbba462a7a0e8be7359045fd09cdd1d88540570a4afc7db0f2b1f8237c88686",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "ai-quantization-memory-precision-tradeoffs",
+    "role": "inline-1",
+    "file": "blogposts/ai-quantization-memory-precision-tradeoffs/images/editorial-1.webp",
+    "alt": "Memory modules and cooling hardware on an anti-static mat",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "2db2fb9327ca822fe3f2cdcb25082e73c0ba37955a29d478448919c43b9b225e",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "ai-quantization-memory-precision-tradeoffs",
+    "role": "inline-2",
+    "file": "blogposts/ai-quantization-memory-precision-tradeoffs/images/editorial-2.webp",
+    "alt": "Engineer comparing model-output displays and notes",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "a27184439244383878e35c029fff620b25d22e69dac0ff950329ec13313ba41f",
+    "origin": "AI-generated topic-specific editorial illustration"
+  },
+  {
+    "article": "ai-quantization-memory-precision-tradeoffs",
+    "role": "inline-3",
+    "file": "blogposts/ai-quantization-memory-precision-tradeoffs/images/editorial-3.webp",
+    "alt": "Small single-board computer beside a tablet in a lab",
+    "size": [
+      624,
+      416
+    ],
+    "sha256": "9c9225c12a9935c75e8ee693078eadb866c73f3f7849a7d54b454ab2b189ec17",
+    "origin": "AI-generated topic-specific editorial illustration"
+  }
+]

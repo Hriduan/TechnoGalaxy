@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "dns-how-domain-names-find-websites",
+    "title": "DNS explained: the route from a name to a website",
+    "category": "web",
+    "bodyWords": 1585,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "progressive-web-apps-offline-with-limits",
+    "title": "Progressive web apps: useful offline, honest about limits",
+    "category": "web",
+    "bodyWords": 1577,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "zero-trust-resource-access-explained",
+    "title": "Zero trust starts with the resource\u2014not the office network",
+    "category": "security",
+    "bodyWords": 1526,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "http3-quic-explained",
+    "title": "HTTP/3 changes the transport, not the web\u2019s meaning",
+    "category": "web",
+    "bodyWords": 1695,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "tls13-what-https-protects",
+    "title": "TLS 1.3: what HTTPS protects\u2014and what it does not",
+    "category": "security",
+    "bodyWords": 1521,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "matter-smart-home-standard-explained",
+    "title": "What Matter connects\u2014and what to check first",
+    "category": "connected",
+    "bodyWords": 1673,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "webgpu-browser-compute-explained",
+    "title": "The browser is becoming a compute platform",
+    "category": "computing",
+    "bodyWords": 1734,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "containers-and-kubernetes-different-jobs",
+    "title": "Containers and Kubernetes solve different problems",
+    "category": "computing",
+    "bodyWords": 1551,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "passkeys-public-key-sign-in-explained",
+    "title": "Passkeys, without the mystery",
+    "category": "security",
+    "bodyWords": 1733,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "why-retrieval-makes-ai-more-useful",
+    "title": "Why retrieval makes AI more useful",
+    "category": "ai",
+    "bodyWords": 1824,
+    "sources": 1,
+    "illustrations": 4
+  },
+  {
+    "slug": "wifi7-multi-link-real-world-benefits",
+    "title": "Wi-Fi 7: better connections, not just a bigger speed number",
+    "category": "connected",
+    "bodyWords": 1589,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "nvme-m2-ssd-buying-without-confusion",
+    "title": "NVMe, M.2 and SSD: three labels, three different questions",
+    "category": "computing",
+    "bodyWords": 1558,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "oauth-pkce-why-authorization-codes-need-proof",
+    "title": "OAuth PKCE: why an authorization code is not enough",
+    "category": "security",
+    "bodyWords": 1597,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "avif-smaller-images-without-blind-tradeoffs",
+    "title": "AVIF: smaller web images, with quality still in the frame",
+    "category": "web",
+    "bodyWords": 1607,
+    "sources": 2,
+    "illustrations": 4
+  },
+  {
+    "slug": "ai-quantization-memory-precision-tradeoffs",
+    "title": "AI quantization: making a model smaller without skipping the checks",
+    "category": "ai",
+    "bodyWords": 1606,
+    "sources": 2,
+    "illustrations": 4
+  }
+]

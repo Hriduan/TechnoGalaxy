@@ -1,0 +1,262 @@
+{
+  "slug": "progressive-web-apps-offline-with-limits",
+  "title": "Progressive web apps: useful offline, honest about limits",
+  "description": "Learn how manifests, service workers and caches support app-like web experiences, and why offline availability needs deliberate design.",
+  "category": "web",
+  "keywords": [
+    "progressive web app",
+    "PWA",
+    "service worker",
+    "offline cache",
+    "web app manifest"
+  ],
+  "takeaways": [
+    "Installation, caching and synchronization are distinct capabilities.",
+    "Cached information needs a deliberate freshness policy.",
+    "Locally saved and server-delivered actions must be labeled differently."
+  ],
+  "kind": "explainer",
+  "datePublished": "2026-10-13T18:26:12.422357+00:00",
+  "dateModified": "2026-10-13T23:58:16.036752+00:00",
+  "author": "TechnoGalaxy editorial",
+  "image": "blogposts/progressive-web-apps-offline-with-limits/images/hero.webp",
+  "thumbnail": "blogposts/progressive-web-apps-offline-with-limits/images/thumbnail.webp",
+  "imageAlt": "Reader using a tablet beside a laptop in a cafe",
+  "imageCaption": "Reader using a tablet beside a laptop in a cafe. AI-generated editorial illustration—not a documentary photograph, product endorsement or measured result.",
+  "sources": [
+    {
+      "id": 1,
+      "title": "MDN · Progressive web apps",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps",
+      "publisher": "MDN",
+      "accessedAt": "2026-10-13"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "App-like behavior is a set of capabilities",
+      "paragraphs": [
+        {
+          "text": "MDN describes a progressive web app as an application built with web technologies that can provide an experience resembling a platform-specific app. Depending on the implementation and environment, it can be installed, operate offline or in the background, and integrate with the device. Those are capabilities to design and test, not a guarantee that every website becomes a native application merely by adding one file or displaying an install button.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Start with the user task. A reading app might need previously opened articles offline. A planning tool might need a reliable way to preserve local edits until a connection returns. These needs are different from simply giving a website an icon on a home screen. This guide separates appearance, installation, caching and synchronization so the reader can evaluate the actual experience. TechnoGalaxy itself does not install a service worker in this release; the article explains the technology rather than implying that this site's offline behavior has been implemented or tested.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The manifest describes the experience",
+      "paragraphs": [
+        {
+          "text": "A web app manifest supplies information a supporting environment can use to describe and present the application. MDN documents manifest members that customize appearance and integration. The manifest can help define aspects such as the application's name and launch experience, but it is not the application's data model or offline engine. A well-formed description does not prove that a user can complete important tasks without connectivity.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "A suggested starting exercise is to compare the manifest's promises with the application that actually opens. Does the name match? Are icons appropriate and readable? Does the launch route lead to useful content? Check the behavior on the browsers and devices you target rather than assuming every installation interface uses the same rules. This is a product-quality checklist, not a claim that all platforms expose identical options. Describing an application accurately is one layer of a good experience; making its core tasks reliable is another.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A service worker is a separate execution context",
+      "paragraphs": [
+        {
+          "text": "A service worker can participate in handling requests and other supported events for its scope. MDN documents communication with clients, cache access and fetch events as parts of the platform. It is not simply a script that runs continuously in an open browser tab. Its lifecycle and event-driven behavior affect how an application should organize work and state. Read the relevant lifecycle documentation before relying on it for durable background activity.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The separation is useful because the page's interface and the worker's responsibilities are not identical. A page can display progress while a worker handles a request path, but neither should pretend that a background task will run at an exact time on every device. Treat supported background capabilities as features with environment-specific constraints. A suggested learning exercise is to trace which code handles a page event and which code handles a worker event. This makes debugging less mysterious and discourages designs that depend on a permanently running background loop.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cached responses are deliberately selected copies",
+      "paragraphs": [
+        {
+          "text": "The Cache API provides storage for responses that an application can reuse. MDN explains how a service worker's fetch handling can return a network response or a cached response. This gives developers flexibility, but it also creates a decision about freshness. A cached article is a copy from a particular point in time. It should not be silently presented as newly fetched information if the application has not actually checked for updates.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Decide which resources deserve caching and why. Static layout assets, previously read articles and user-specific responses can have very different privacy and correctness implications. This is a suggested design distinction, not a universal cache policy. Avoid placing sensitive account content in a broadly accessible local cache without understanding the application's access model. A useful offline experience tells the user which information is available, how old it may be and what will happen when connectivity returns. Storage alone is not the same thing as a trustworthy offline mode.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Choose a strategy for each resource",
+      "paragraphs": [
+        {
+          "text": "A service worker can prefer the network, prefer the cache or use a more nuanced update strategy depending on the resource. MDN's learning materials discuss caching and stale-cache management. The important principle is intentional behavior. A site's logo can tolerate a different freshness policy from a security notice or account balance. Applying one rule to every response because it made a demo work can create misleading or broken results in production.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "For a reading application, a suggested approach is to distinguish the application shell from article content and any rapidly changing information. Document what happens when the network is unavailable and when a cached copy exists. Do not promise an always-current offline view, because freshness and offline availability can conflict. This article does not prescribe code for a specific framework. It provides the questions a developer should answer before choosing a strategy: what is cached, when is it replaced, and how does the interface explain the state to the user?",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Updates need lifecycle planning",
+      "paragraphs": [
+        {
+          "text": "A newer service worker and older open pages can coexist during parts of the update process. The exact lifecycle rules are documented by the platform, and they matter when cached resources and application code change together. An update should not assume that every user's open tab instantly switches to an identical version at deployment time. If incompatible assets are mixed, the result can be confusing even though each individual resource is valid.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "A suggested release test keeps an older session open while a new version is deployed in a controlled environment. Observe how the worker, cached assets and page experience change. Check the cleanup behavior for obsolete caches and the user's path to refreshing safely. This is practical testing advice, not a claim that a particular lifecycle shortcut is always appropriate. The goal is a predictable transition that protects ongoing work. A smooth animation cannot compensate for losing a user's draft during an update that the application did not explain.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Offline interaction is more than an error screen",
+      "paragraphs": [
+        {
+          "text": "For a genuinely useful offline experience, identify what the person can accomplish without a network and what requires one. A cached reading view may be sufficient for an article archive. A form submission requires a separate decision about preserving input and communicating delivery status. The application should distinguish saved locally from received by the server. These states are different, and confusing them can mislead the user about whether their work is complete.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "A suggested interface presents the available task, the connection state and any pending action in plain language. Avoid a success message that merely means a button was pressed. If an operation must wait, retain the user's input where appropriate and explain the next step. This is product design guidance rather than a browser guarantee. Audience retention comes from a dependable experience: readers stay when the application helps them understand what happened, not when an offline badge conceals unavailable content or silently discards their actions.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Background features vary by environment",
+      "paragraphs": [
+        {
+          "text": "MDN lists background synchronization and periodic background synchronization among relevant APIs. Their availability and execution behavior are not uniform across every browser and platform. A specification or reference page describing a feature does not establish that the feature is available in every visitor's environment or runs whenever the application wants. Capability checks and current compatibility documentation are necessary for a real project.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "For critical work, provide a foreground path that can complete or retry the operation when the user returns. Do not make an exact-time reminder or an important submission depend solely on an assumed browser scheduling guarantee. This is a recommended resilience principle, not a statement that every background API is unsuitable. The useful distinction is between opportunistic background assistance and a service-level promise. Test on the devices you support and state the limits clearly, especially where operating-system power management or browser policy may affect the experience.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Local storage creates privacy responsibilities",
+      "paragraphs": [
+        {
+          "text": "Keeping content on a device changes where information may remain after the network session ends. A cached public article and a cached personal document have different sensitivities. A user on a shared device may not expect their account-specific responses or drafts to remain available to someone else using the same profile. Design sign-out, deletion and account changes with those copies in mind instead of assuming that closing the page removes everything.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "A suggested privacy review lists the locally stored resources, their purpose and the mechanism for removing them. Explain whether saved content is synchronized or confined to the device. Avoid describing a cache as anonymous merely because it is local; it can still reveal a person's interests or work. These are recommended privacy-design questions, not jurisdiction-specific legal advice. The application should make its data behavior understandable to ordinary users. Offline convenience is most valuable when people can control the information that persists after they finish a task.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Test the uncomfortable cases",
+      "paragraphs": [
+        {
+          "text": "A useful PWA test plan goes beyond installing the app on one connected phone. Test a first visit without a cache, a later visit offline, a failed update, interrupted connectivity, exhausted storage and a shared-device sign-out. Use a safe environment and identify which scenarios are supported rather than assuming every failure must be hidden. Clear limitations can be a better user experience than a polished screen that gives the wrong impression of success.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The lasting model has several layers: the manifest describes the app, the page provides the interface, the service worker handles supported events, and caches supply deliberately retained responses. Synchronization and privacy remain explicit application responsibilities. Keep those layers visible when evaluating a product claim. A progressive web app can offer a useful bridge between websites and app-like workflows, but its quality depends on thoughtful resource selection, honest status messages and tested recovery paths. Those practical details retain an audience more effectively than an install prompt that promises more than the application can deliver.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does a manifest make every page work offline?",
+      "answer": "No. Offline behavior requires deliberately implemented and tested resource handling.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Does this release of TechnoGalaxy use a service worker?",
+      "answer": "No. This article explains PWAs; the released site does not register a service worker.",
+      "sourceIds": [
+        1
+      ]
+    }
+  ],
+  "editorial": {
+    "status": "source-linked-launch-explainer",
+    "humanReviewed": false,
+    "assistance": "AI-assisted original explanation. Practical exercises are editorial suggestions, not documented benchmark results.",
+    "minimumWords": 1500,
+    "imageCount": 4,
+    "retentionFocus": "Clear answers, navigation, visual explanations, practical examples and honest limits; no filler or fabricated engagement."
+  },
+  "images": [
+    {
+      "src": "blogposts/progressive-web-apps-offline-with-limits/images/editorial-1.webp",
+      "alt": "App-like interfaces on a laptop and phone",
+      "caption": "App-like interfaces on a laptop and phone. AI-generated editorial illustration; contextual artwork, not product-test evidence or a technical schematic.",
+      "afterSection": 2,
+      "width": 624,
+      "height": 416,
+      "kind": "ai-editorial-illustration"
+    },
+    {
+      "src": "blogposts/progressive-web-apps-offline-with-limits/images/editorial-2.webp",
+      "alt": "Traveler working on a laptop in a train carriage",
+      "caption": "Traveler working on a laptop in a train carriage. AI-generated editorial illustration; contextual artwork, not product-test evidence or a technical schematic.",
+      "afterSection": 5,
+      "width": 624,
+      "height": 416,
+      "kind": "ai-editorial-illustration"
+    },
+    {
+      "src": "blogposts/progressive-web-apps-offline-with-limits/images/editorial-3.webp",
+      "alt": "Developer checking an app on a tablet near a disconnected router",
+      "caption": "Developer checking an app on a tablet near a disconnected router. AI-generated editorial illustration; contextual artwork, not product-test evidence or a technical schematic.",
+      "afterSection": 8,
+      "width": 624,
+      "height": 416,
+      "kind": "ai-editorial-illustration"
+    }
+  ],
+  "imageWidth": 624,
+  "imageHeight": 416
+}
