@@ -1,0 +1,44 @@
+{
+  "release": "Adsterra supplied tags + Midnight Lagoon",
+  "build": "bf9a651f7275",
+  "siteUrl": "https://technogalaxy.tech",
+  "checkedAt": "2026-10-14T06:19:45.516026+00:00",
+  "unitTestsPassed": 68,
+  "browserChecksPassed": 1296,
+  "htmlPages": 69,
+  "canonicalRoutes": 43,
+  "localLinksValidated": 3249,
+  "publicStagingPaths": 345,
+  "articlesPreserved": 25,
+  "liveAiCallsPerformed": 0,
+  "liveCreativeExecutionsPerformed": 0,
+  "staticAdScriptInspections": {
+    "requests": 3,
+    "host": "bicea.org",
+    "status": 200,
+    "bodyBytesEach": 0,
+    "scriptsExecuted": false
+  },
+  "adStatus": {
+    "banner": "Configured behind mandatory real-CMP gate; actual delivery unverified",
+    "native": "Prepared and paused pending verified layout and real delivery",
+    "unidentifiedScript": "Not executed",
+    "directLink": "Not executed",
+    "realCmpConfigured": false,
+    "vendorIdInvented": false
+  },
+  "darkTheme": {
+    "name": "Midnight Lagoon",
+    "background": "#0b171b",
+    "surface": "#112329",
+    "minimumMeasuredMutedTextContrastOnReadingSurfaces": 6.47,
+    "lightModeUnchanged": true
+  },
+  "liveDeploymentPerformed": false,
+  "secretsIncluded": false,
+  "limits": [
+    "Offline tests are not proof of live API authentication, account billing status, real consent or ad delivery.",
+    "A connected domain does not activate AI publishing. Add genuine free-account keys and flags in GitHub Actions if not already configured.",
+    "Native layout, unidentified tag behavior and direct-link purpose are unverified; do not remove sandbox protections to force delivery."
+  ]
+}

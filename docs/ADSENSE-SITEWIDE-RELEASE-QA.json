@@ -1,0 +1,49 @@
+{
+  "release": "Sitewide AdSense header snippet",
+  "checkedAt": "2026-10-14T08:26:17.669026+00:00",
+  "build": {
+    "revision": "11c6ef131a4e",
+    "postCount": 25,
+    "routeCount": 43,
+    "siteUrl": "https://technogalaxy.tech",
+    "engine": "JavaScript + C++ validation",
+    "design": "TechnoGalaxy Mint Prism",
+    "styleDelivery": "inline full design system",
+    "scriptDelivery": "content-versioned filenames"
+  },
+  "header": {
+    "pages": 69,
+    "allIncludeExactlyOnePreparedSnippet": true,
+    "scriptUrl": "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1892650351429755",
+    "async": true,
+    "crossorigin": "anonymous",
+    "inertTemplateBeforeConsent": true,
+    "futureGeneratedPages": "Shared layout includes snippet automatically; build checker requires it in every head",
+    "activeBehavior": "Existing consent/real-CMP/enabled approved unit gates; matching prepared script cloned once per page"
+  },
+  "pythonUnitTestsPassed": 104,
+  "browserChecks": {
+    "header": 224,
+    "adsterra": 54,
+    "consent": 92,
+    "orbital": 632,
+    "mint": 518
+  },
+  "totalBrowserChecks": 1520,
+  "otherChecks": {
+    "nativeCpp": "passed",
+    "rootDist": "synchronized",
+    "secretScan": "passed; supplements careful handling",
+    "adsTxt": "preserved",
+    "articleSourceAndMediaComparedByteForByte": 285
+  },
+  "privatePublicGeneratorSupport": "preserved",
+  "productionStatus": {
+    "adsenseEnabled": false,
+    "approvedAdUnitIdsSupplied": false,
+    "realCmpConfigured": false,
+    "realGoogleAdDeliveryTested": false,
+    "deploymentPerformed": false
+  },
+  "limitations": "An inert snippet is not an unconditional verification/ad script. Account/site approval, real units, intentional placements and real consent/CMP remain required. No Auto ads or unrestricted overlays enabled."
+}
