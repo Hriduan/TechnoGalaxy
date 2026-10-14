@@ -1,0 +1,98 @@
+{
+  "name": "TechnoGalaxy",
+  "tagline": "Signal. Not noise.",
+  "siteUrl": "https://hriduan.github.io/TechnoGalaxy",
+  "repository": "https://github.com/Hriduan/TechnoGalaxy",
+  "language": "en",
+  "timezone": "Asia/Dhaka",
+  "contactEmail": "",
+  "articlesPerPage": 12,
+  "ads": {
+    "mode": "placeholder",
+    "enabled": true,
+    "networkScripts": [],
+    "note": "Reservations only; no live ad requests or revenue. No overlays, autoplay, refresh or title/hero obstruction. Target reader experience before ad density. Provider IDs, approved formats and required consent remain to be configured.",
+    "design": "reader-first-reserved",
+    "maxInArticleBody": 2,
+    "bodyBreaksAfterSections": [
+      4,
+      8
+    ],
+    "noAboveHero": true,
+    "lazyEligibilityMargin": "200px",
+    "autoRefresh": false,
+    "sticky": false
+  },
+  "automation": {
+    "enabled": true,
+    "mode": "auto",
+    "maxPostsPerDay": 3,
+    "scheduleUTC": "17 2,10,17 * * *",
+    "textModel": "gpt-4.1",
+    "reviewModel": "gpt-4.1",
+    "imageModel": "gpt-image-1",
+    "imageQuality": "medium",
+    "minSources": 2,
+    "minIndependentPublishers": 2,
+    "maxAgeHours": 72,
+    "maxCandidates": 6,
+    "maxSourceCharacters": 10000,
+    "sourceUserAgent": "TechnoGalaxyResearch/1.0 (+https://github.com/Hriduan/TechnoGalaxy)",
+    "minimumArticleWords": 1500,
+    "requiredImages": 4,
+    "writingTargetWords": "1700-2200",
+    "minimumDistinctClaims": 12,
+    "preferredCategories": [
+      "eee",
+      "ai"
+    ],
+    "imagePolicy": "Use only relevant objects, circuitry, equipment, architecture or nonliving abstract concepts. No real, imaginary or AI-generated people, faces, hands, animals, plants or other living creatures. No text, logos or misleading technical diagrams.",
+    "minimumDailyTarget": 1,
+    "note": "Target 1\u20133 posts per Asia/Dhaka calendar day. Never weaken source, uniqueness or quality gates to fill the minimum; insufficient evidence or unavailable services may produce zero posts.",
+    "editorialPolicy": "src/editorial-policy.json",
+    "policyVersion": "natural-editorial-v2",
+    "visionModel": "gpt-4.1",
+    "requireImageReview": true,
+    "requireSemanticNoveltyReview": true,
+    "requireStyleEdit": true,
+    "maxEditorialRevisions": 2
+  },
+  "categories": {
+    "ai": {
+      "label": "Artificial intelligence",
+      "short": "AI",
+      "accent": "#9da9ff",
+      "description": "Models, tools and the ideas behind intelligent systems."
+    },
+    "computing": {
+      "label": "Computing",
+      "short": "Computing",
+      "accent": "#86baff",
+      "description": "The hardware and software moving computation forward."
+    },
+    "security": {
+      "label": "Security",
+      "short": "Security",
+      "accent": "#eac186",
+      "description": "Privacy, authentication and a more resilient digital world."
+    },
+    "connected": {
+      "label": "Connected world",
+      "short": "Connected",
+      "accent": "#8acfb9",
+      "description": "Standards, smart devices and the systems connecting them."
+    },
+    "web": {
+      "label": "The web",
+      "short": "The web",
+      "accent": "#82cede",
+      "description": "Protocols, platforms and the infrastructure of the internet."
+    },
+    "eee": {
+      "label": "Electrical & electronic engineering",
+      "short": "EEE",
+      "accent": "#b5a77e",
+      "description": "Circuits, electrical machines, power electronics and the measurement behind intelligent systems."
+    }
+  }
+}

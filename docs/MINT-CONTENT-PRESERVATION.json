@@ -1,0 +1,114 @@
+{
+  "fields": [
+    "title",
+    "description",
+    "sections",
+    "sources",
+    "takeaways",
+    "faq",
+    "datePublished",
+    "dateModified"
+  ],
+  "articles": [
+    {
+      "slug": "adc-sampling-aliasing-and-antialias-filters",
+      "protectedContentSha256": "71126505dfc5aa7a2b0a716308ffd515c9acb2b0d307d35b7e223eb5be3c9dd8"
+    },
+    {
+      "slug": "ai-predictive-maintenance-sensors-to-decisions",
+      "protectedContentSha256": "3c06091515bd0cdd945a4c414600381eca673de45472412545425dba8a8a6f0b"
+    },
+    {
+      "slug": "ai-probability-calibration-confidence-reliability",
+      "protectedContentSha256": "4d8d440817d56e7d60d3bc60150f1aca79cf20a4a1a531564cf87034b449f687"
+    },
+    {
+      "slug": "ai-quantization-memory-precision-tradeoffs",
+      "protectedContentSha256": "3f69c23fb6ef6ec781fa48d5f4f86313be362ee53cb2df0011052cfa444d8245"
+    },
+    {
+      "slug": "avif-smaller-images-without-blind-tradeoffs",
+      "protectedContentSha256": "7556ca66b30944adc80811bd662aa662ec6446308324d4d3e397f5e49543bbee"
+    },
+    {
+      "slug": "buck-converter-duty-cycle-current-ripple",
+      "protectedContentSha256": "383d2fcdbbf8ded8cf9347aa90e2b02c73692e8b821294839e0a93b7f6042bc6"
+    },
+    {
+      "slug": "containers-and-kubernetes-different-jobs",
+      "protectedContentSha256": "3c5d379603b9979b01c4e702594eaf0dfccc1fb02982335dd7248e16fe5c5a35"
+    },
+    {
+      "slug": "content-security-policy-nonces-hashes-report-only",
+      "protectedContentSha256": "d54891a9f2bac91be9b0939c3e55430c664533da02ef1af1637bdfa17037aad7"
+    },
+    {
+      "slug": "ddr5-on-die-ecc-memory-protection-boundaries",
+      "protectedContentSha256": "87b28e26cf7343dfdb5edc23ee7313458773f7851bc06450ca549fdf915ef3fe"
+    },
+    {
+      "slug": "dns-how-domain-names-find-websites",
+      "protectedContentSha256": "b5c42e4c246ead592c3e66012c9af9240c4f48c57f8ce17c2e679d1467664e90"
+    },
+    {
+      "slug": "http3-quic-explained",
+      "protectedContentSha256": "6f56bf673c091602718711b4f4452291159bf3eec4c4ec2585e15878f8d1334b"
+    },
+    {
+      "slug": "matter-smart-home-standard-explained",
+      "protectedContentSha256": "a14a9e106ee6e79a994b366d251933dbcb3c2ffb5637e2d778020b3d6fc85284"
+    },
+    {
+      "slug": "nvme-m2-ssd-buying-without-confusion",
+      "protectedContentSha256": "0bd71655dee95e3014b29127d910599e329369adeb8d454d0a3c724c420040ca"
+    },
+    {
+      "slug": "oauth-pkce-why-authorization-codes-need-proof",
+      "protectedContentSha256": "cba182b0c6b232581ed32d4aea24aa048d52e67a8c68bd242f678bc5d3405a44"
+    },
+    {
+      "slug": "op-amp-negative-feedback-virtual-short-limits",
+      "protectedContentSha256": "23304b24695a398723c34ac394a6be2b896f4c045fb7a9feebdb0f06ac6d5a6b"
+    },
+    {
+      "slug": "passkeys-public-key-sign-in-explained",
+      "protectedContentSha256": "48b7a3632be277a671f4391c294fc6bef0a86e23222eeebeea38fc2a44dc5d6c"
+    },
+    {
+      "slug": "progressive-web-apps-offline-with-limits",
+      "protectedContentSha256": "39fc16587ab32f9a3af0744519085f80d9c51984718851dfb8a93c5b0b4263ea"
+    },
+    {
+      "slug": "rag-evaluation-retrieval-groundedness-completeness",
+      "protectedContentSha256": "700cf6acf59eb96874d374252bf03cc8a9aceac4d7e2e879c34eac88e1eb8530"
+    },
+    {
+      "slug": "solar-mppt-operating-point-explained",
+      "protectedContentSha256": "30d3c9425ddaf93243262906e62a64075b9cda488d79a7b1cb60fab9ce79deeb"
+    },
+    {
+      "slug": "tls13-what-https-protects",
+      "protectedContentSha256": "6295fef2c82c0175f91ccbe07f6b6168ea84fe6aec16b7ad924434592475fd04"
+    },
+    {
+      "slug": "transformer-efficiency-core-and-copper-losses",
+      "protectedContentSha256": "ba2754167384889170b338454399103615445b1e85fc89a76eec2a135a5d46fd"
+    },
+    {
+      "slug": "webgpu-browser-compute-explained",
+      "protectedContentSha256": "21e342c1044fc5ce61597153d315bc276c2408c8bba9b7645f47d7a9129204fd"
+    },
+    {
+      "slug": "why-retrieval-makes-ai-more-useful",
+      "protectedContentSha256": "9f3cf3cd842c0abee343107637ebd70b99a00f63b946e82db011ad0f0ad4babf"
+    },
+    {
+      "slug": "wifi7-multi-link-real-world-benefits",
+      "protectedContentSha256": "d5948622f32e60d06a519c1179648458451ee08f8eb940fe803a09d095c659ce"
+    },
+    {
+      "slug": "zero-trust-resource-access-explained",
+      "protectedContentSha256": "22bddaaa082e5c2532b522142f32f4a00c446b047627cce3f21a2469577ad3eb"
+    }
+  ]
+}

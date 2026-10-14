@@ -1,0 +1,91 @@
+{
+  "version": "natural-editorial-v2",
+  "priorities": [
+    "Supported accurate information",
+    "Distinct useful contribution",
+    "Clear professional natural prose",
+    "Precisely relevant informative nonliving images",
+    "Cadence"
+  ],
+  "voice": {
+    "do": [
+      "Lead with the reader\u2019s real question.",
+      "Use direct verbs, varied sentence lengths and purposeful transitions.",
+      "Explain technical terms without replacing them with misleading synonyms.",
+      "Mark hypothetical calculations and suggested practices explicitly.",
+      "Keep necessary qualifications and uncertainty.",
+      "Retain visible AI-assistance disclosure."
+    ],
+    "avoid": [
+      "Generic scene-setting and stock conclusions",
+      "Hype and empty adjectives",
+      "Repeated warnings or restated sections used to reach length",
+      "Invented personal experience, tests, interviews or human authorship claims",
+      "Keyword stuffing",
+      "Writing to evade AI detectors"
+    ]
+  },
+  "length": {
+    "hardMinimumBodyWords": 1500,
+    "targetBodyWords": [
+      1700,
+      2200
+    ],
+    "maximumBodyWords": 3000,
+    "countOnly": "Whitespace-delimited words in section paragraph text; exclude headings, captions, FAQs, takeaways and navigation.",
+    "insufficientSubstance": "Skip rather than pad."
+  },
+  "originality": {
+    "archiveUse": "Read previous articles to identify unanswered questions, not to republish their answers.",
+    "reject": [
+      "Existing normalized title or slug",
+      "Copied body or substantial recycled passages",
+      "Same central question with only a changed title, date or wording",
+      "Shuffled sections or reworked takeaways without a materially new contribution"
+    ],
+    "allowed": "Necessary technical terminology and brief prerequisite context with a distinct new question and evidence.",
+    "layers": [
+      "Archive briefs before research",
+      "Archive-wide seven-word overlap and paragraph checks",
+      "Independent semantic review against archive briefs and closest full articles",
+      "No overwrites during generation and promotion"
+    ],
+    "limits": "Automated screening reduces duplication risk but cannot prove universal uniqueness."
+  },
+  "evidence": {
+    "reportedUpdates": "At least two named publisher domains supporting every extracted factual claim; quotes must occur in fetched permitted text.",
+    "editorial": "Primary documentation may ground an evergreen explainer; distinguish it from a corroborated reported update.",
+    "reject": [
+      "Invented quotes, specifications, measurements or dates",
+      "Evidence that shares keywords without supporting the claim",
+      "Unsupported speculation or product endorsements"
+    ]
+  },
+  "images": {
+    "count": 4,
+    "require": "Four different precise nonliving subjects, each linked to claim IDs and an explicit explanatory purpose.",
+    "reject": "People, humanoids, faces, hands, animals, plants or any living creature; unrelated decorative imagery; incorrect schematics; invented chart values or pseudo-text.",
+    "verification": "Each generated image requires an independent vision review; unavailable or uncertain review fails closed.",
+    "caption": "Describe actual content; label concept art, simplified diagrams and hypothetical data clearly; never imply photography or testing.",
+    "coverDirection": "One recognizable, exactly relevant focal subject; premium emerald/mint/graphite palette with restrained copper; readable thumbnail-scale composition, no exaggerated claims, generic bait or generated pseudo-text. Improve click appeal through clarity, never misrepresentation.",
+    "diagramDirection": "Only source-grounded code-drawn explanatory diagrams for exact relationships. Retain qualifications, hypothetical labels and source notes; provide legible light/dark variants, editable SVGs and full-size links. Do not rely on an image model for technical schematics."
+  },
+  "schedule": {
+    "timezone": "Asia/Dhaka",
+    "targetMinimumPerDay": 1,
+    "hardMaximumPerDay": 3,
+    "allArticlesCount": true,
+    "attemptsPerDay": 3,
+    "truthOverQuota": true,
+    "skipReasons": [
+      "Insufficient corroborated material",
+      "Repeated topic",
+      "Insufficient substantive words",
+      "Failed writing or visual review",
+      "Missing credentials",
+      "Service or network failure"
+    ],
+    "noGuarantee": "The target minimum is not a guarantee; do not fabricate, recycle or weaken review to fill a day."
+  },
+  "maintenance": "Policy improvements are explicit versioned changes with regression tests. The software does not autonomously rewrite its own rules or guarantee continuous improvement."
+}
