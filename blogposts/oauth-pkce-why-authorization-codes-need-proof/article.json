@@ -1,0 +1,300 @@
+{
+  "slug": "oauth-pkce-why-authorization-codes-need-proof",
+  "title": "OAuth PKCE: why an authorization code is not enough",
+  "description": "Follow the verifier-and-challenge mechanism that binds an OAuth code exchange to the client that started it—and understand its limits.",
+  "category": "security",
+  "keywords": [
+    "OAuth",
+    "PKCE",
+    "authorization code",
+    "S256",
+    "code verifier",
+    "API authorization"
+  ],
+  "kind": "explainer",
+  "datePublished": "2026-10-11T07:00:00+06:00",
+  "dateModified": "2026-10-14T07:10:00+06:00",
+  "author": "TechnoGalaxy editorial",
+  "image": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/hero.webp",
+  "thumbnail": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/thumbnail.webp",
+  "imageAlt": "Laptop, phone, padlock and security token",
+  "imageCaption": "Laptop, phone, padlock and security token. AI-generated editorial illustration; not a documentary photograph, exact circuit diagram or measured result.",
+  "takeaways": [
+    "PKCE binds a code exchange to a fresh transaction-specific verifier.",
+    "S256 sends a derived challenge instead of exposing the verifier in the authorization request.",
+    "The server must enforce the stored challenge and reject incorrect or downgraded exchanges.",
+    "PKCE complements redirect validation and the wider OAuth security design."
+  ],
+  "sections": [
+    {
+      "heading": "Authorization is a handoff, not a shared password",
+      "paragraphs": [
+        {
+          "text": "An OAuth authorization-code flow moves through more than one step. The client initiates an authorization request, receives an authorization code, then presents that code at a token endpoint. The code is part of a handoff; it is not intended to stand in for every security check. RFC 7636 describes a problem affecting public clients: an attacker who intercepts the returned code may attempt to redeem it and obtain an access token.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Proof Key for Code Exchange, usually called PKCE and pronounced “pixy,” adds a transaction-specific proof to that exchange. Its mechanism is different from choosing a stronger account password or replacing a password with a passkey. It protects a relationship between an authorization request and the later code redemption. This guide explains that relationship at a conceptual level. It is not a complete OAuth implementation recipe, a provider-specific integration guide or a claim that adding one parameter makes an application secure.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The client creates a fresh verifier",
+      "paragraphs": [
+        {
+          "text": "Before starting the authorization request, the client creates a cryptographically random string called the code verifier. RFC 7636 requires a high-entropy value and specifies its permitted character set and length. It also recommends a method using random octets encoded in a URL-safe form. The core property is not that the string looks complicated to a person; it is that an attacker cannot feasibly learn or guess the value used for that transaction.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Freshness matters. The standard describes a unique verifier for every authorization request, while RFC 9700 emphasizes transaction-specific binding. Reusing a constant string would undermine the idea of proving possession of a secret created for the particular handoff. Production software should use an appropriate cryptographic random source and a maintained protocol library rather than an improvised naming scheme. A date, a user name or an easily predicted counter does not become a suitable verifier merely because it is placed in a field with the correct name.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The challenge can travel without exposing the verifier",
+      "paragraphs": [
+        {
+          "text": "The client derives a code challenge from the verifier and sends the challenge with the authorization request. With the S256 method, the challenge is a base64url-encoded SHA-256 hash of the verifier. The authorization server associates that challenge and its method with the authorization code it later issues. This gives the server something to check when the code is redeemed, without placing the verifier itself in the initial authorization request.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "RFC 7636 defines a plain method for compatibility, but requires a client capable of S256 to use S256. RFC 9700 further recommends methods that do not expose the verifier in the authorization request and identifies S256 as the available method with that property. This is why “we sent a challenge” is an incomplete security description. The transformation method and the server's enforcement determine whether observing the authorization request also reveals the proof needed to redeem the code.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Redemption checks the stored relationship",
+      "paragraphs": [
+        {
+          "text": "At the token endpoint, the client sends the authorization code together with the original code verifier. The server transforms the received verifier using the method associated with that code, then compares the result with the recorded challenge. RFC 7636 describes denying access when the values do not match. The useful mental model is an explicit relationship among one request, its issued code and the proof supplied for redemption.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "An attacker who obtains the code alone lacks the verifier needed for the matching exchange, under the assumptions described by the standard. This is not encryption of the authorization code, and the verifier is not a reusable account credential. It is proof connected to that authorization transaction. Implementations must preserve that connection correctly on both sides. A client that computes a valid challenge is not protected by a server that quietly skips the comparison or associates the value with the wrong request.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Modern guidance is broader than the original motivation",
+      "paragraphs": [
+        {
+          "text": "RFC 7636 was motivated by interception risks in public clients, including native applications. The later OAuth security best-current-practice document, RFC 9700, requires public clients to use PKCE and recommends it for confidential clients as well. It also discusses authorization-code injection. In that situation, binding a code to the correct challenge helps stop a different code from being substituted into the client's transaction.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Do not read an older phrase such as “for public clients” as permission to ignore later security guidance in a different deployment. The current best-practice document addresses a larger collection of attacks and countermeasures. At the same time, PKCE does not eliminate the other responsibilities of a confidential client or turn a public client into one. The classification, credentials and provider behavior still need to be understood separately. Use the guidance appropriate to the complete flow rather than copying only the part that mentions your application type.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Redirects and request binding remain security decisions",
+      "paragraphs": [
+        {
+          "text": "RFC 9700 requires exact matching of registered redirect URIs, with a specified exception for localhost port numbers in native applications. The redirect determines where an authorization response is delivered. A proof used at the token endpoint does not make arbitrary redirect destinations acceptable. Similarly, the document discusses binding the challenge securely to the client and user agent in which the transaction began.",
+          "sourceIds": [
+            2
+          ]
+        },
+        {
+          "text": "The best-current-practice document also qualifies how PKCE can provide CSRF protection: clients must ensure the authorization server supports it before relying on that protection. Other flows or circumstances require appropriate state or nonce handling as described by the protocol guidance. Avoid a slogan that PKCE universally replaces every use of state. Application state integrity, provider support and transaction binding are separate questions. A maintained library helps with mechanics, but its configuration still needs review against the intended authorization flow.",
+          "sourceIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Downgrade protection belongs on the server too",
+      "paragraphs": [
+        {
+          "text": "A server that supports PKCE must enforce correct verifier use when the authorization request supplied a challenge. RFC 9700 also addresses downgrade attacks: a token request containing a verifier must not be accepted as though PKCE were valid when the corresponding authorization request had no challenge. Otherwise, an implementation can create a misleading appearance of protection around a transaction that was never correctly bound.",
+          "sourceIds": [
+            2
+          ]
+        },
+        {
+          "text": "This is a useful review question for an integration: does the provider document support, advertise the permitted challenge methods and reject mismatched or improperly bound exchanges? Do not test with a real user's sensitive credentials just to explore error cases. Use the provider's supported development environment and a legitimate test client. The point is to verify the security relationship, not merely see a successful sign-in screen. Success on the happy path does not show that incorrect verifiers or downgrade conditions are rejected.",
+          "sourceIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Review the exchange as one connected transaction",
+      "paragraphs": [
+        {
+          "text": "For an implementation review, walk through one complete authorization transaction rather than checking only that a parameter named code_challenge exists. Identify where the fresh verifier is created, where it is retained for the pending transaction, how the challenge is derived, and where the corresponding method is sent. RFC 7636 defines the relationship between these values. The server must associate the authorization request's challenge with the authorization code that it later issues. A challenge copied into a log or added to an unrelated request does not establish that relationship. The security property comes from the connected exchange, not the mere appearance of familiar names in an example URL.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Continue the review through redemption. The client presents the verifier when exchanging its code, and the authorization server checks it against the stored challenge according to the chosen method. For S256, the documented transformation uses SHA-256 and base64url encoding without padding. These are implementation details to follow exactly, not approximate formatting choices. Use a maintained OAuth library where appropriate, and verify its documentation and configuration rather than designing an improvised substitute. A code example in an article cannot establish that your application's storage, redirects and error handling are correct. Treat the standard and provider documentation as the authoritative references for the actual integration.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Make negative tests part of the review",
+      "paragraphs": [
+        {
+          "text": "A successful sign-in shows that an intended path can work; it does not show that invalid paths are rejected. In a controlled test environment, review the server behavior for a wrong verifier, a missing verifier where one is required, and a request that tries to change the expected challenge method. The relevant expected property is rejection of an exchange that does not satisfy the established relationship. Do not perform these checks against accounts or systems you are not authorized to test. The point is to confirm your own implementation's enforcement, not to turn a conceptual explainer into an instruction to probe someone else's service.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "RFC 9700 places PKCE within a broader set of OAuth security practices, including attention to downgrade resistance and redirect handling. Keep those concerns in the same review without claiming that PKCE alone solves them. A correctly checked verifier does not prove that the user understood a permission request, that the requested scope was appropriate, or that tokens are handled safely after issuance. Record each security control and its intended failure mode separately. This makes it possible to say precisely what a test established: for example, an invalid verifier was rejected. That is stronger and more honest than declaring an entire login system secure because one PKCE-enabled happy path completed.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The mechanism has a boundary",
+      "paragraphs": [
+        {
+          "text": "PKCE strengthens the authorization-code exchange, but it does not certify an application's intentions or protect every later use of an issued token. RFC 9700 separately covers redirect validation, token leakage and other threats because the flow has multiple security boundaries. An application still needs an appropriate token-handling design and the protections required for its platform and authorization server.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "For readers evaluating an app, the practical question is whether authorization is limited, understandable and revocable through the provider's normal controls. For developers, it is whether the whole flow follows current guidance and is implemented with maintained components. Neither audience should treat PKCE as a decorative checkbox or a substitute for review. Its value comes from a precise, enforced proof: the party redeeming this code must possess the verifier associated with the request that produced it.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is PKCE the same as a passkey?",
+      "answer": "No. PKCE is a proof used in an OAuth code exchange; a passkey is a public-key credential used for account authentication.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Is the verifier a permanent client secret?",
+      "answer": "No. RFC 7636 describes a fresh high-entropy verifier for each authorization request.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Should new clients use the plain challenge method?",
+      "answer": "A client capable of S256 must use it under RFC 7636. RFC 9700 recommends challenge methods that do not expose the verifier in the authorization request.",
+      "sourceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "question": "Does PKCE remove all need for state checks?",
+      "answer": "No blanket claim is appropriate. RFC 9700 qualifies reliance on PKCE for CSRF protection and separately discusses transaction binding and state integrity.",
+      "sourceIds": [
+        2
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "RFC 7636: Proof Key for Code Exchange",
+      "url": "https://datatracker.ietf.org/doc/html/rfc7636",
+      "publisher": "IETF",
+      "accessedAt": "2026-10-13"
+    },
+    {
+      "id": 2,
+      "title": "RFC 9700: Best Current Practice for OAuth 2.0 Security",
+      "url": "https://www.rfc-editor.org/rfc/rfc9700.html",
+      "publisher": "IETF / RFC Editor",
+      "accessedAt": "2026-10-13"
+    }
+  ],
+  "images": [
+    {
+      "src": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/editorial-1.webp",
+      "alt": "Unmarked key and lock-shaped tokens",
+      "caption": "Unmarked key and lock-shaped tokens. AI-generated illustrative artwork, not technical evidence or a product endorsement.",
+      "afterSection": 1,
+      "width": 354,
+      "height": 267,
+      "kind": "ai-editorial"
+    },
+    {
+      "src": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/editorial-2.webp",
+      "alt": "Hardware security token beside a laptop",
+      "caption": "Hardware security token beside a laptop. AI-generated illustrative artwork, not technical evidence or a product endorsement.",
+      "afterSection": 3,
+      "width": 354,
+      "height": 267,
+      "kind": "ai-editorial"
+    },
+    {
+      "src": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/editorial-3.webp",
+      "alt": "Server, padlock and two different security tokens",
+      "caption": "Server, padlock and two different security tokens. AI-generated illustrative artwork, not technical evidence or a product endorsement.",
+      "afterSection": 5,
+      "width": 354,
+      "height": 266,
+      "kind": "ai-editorial"
+    }
+  ],
+  "editorial": {
+    "status": "source-linked-expansion-explainer",
+    "humanReviewed": false,
+    "assistance": "AI-assisted original explanation grounded in the linked sources. Practical checklists are editorial suggestions, not measured test results.",
+    "imageCount": 4,
+    "archiveDateAdjusted": true,
+    "originalDatePublished": "2026-10-13T23:57:06.877087+00:00"
+  },
+  "imageWidth": 1376,
+  "imageHeight": 768
+}

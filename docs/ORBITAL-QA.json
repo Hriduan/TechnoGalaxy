@@ -1,0 +1,30 @@
+{
+  "canonicalPages": 36,
+  "viewports": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "checks": 528,
+  "errors": [],
+  "externalRequests": [],
+  "features": [
+    "Search and empty state",
+    "Mobile navigation",
+    "Bookmarks and empty reading list",
+    "EEE category filter",
+    "Dark theme",
+    "Expanded FAQ",
+    "Chronological search index",
+    "Orbital animation navigation",
+    "Reduced motion",
+    "Public-only preview boundary"
+  ],
+  "pythonTests": 22,
+  "buildCheck": "PASS: 57 HTML pages, 2400 local links, 20 articles and 416 exact paragraphs",
+  "originalArticleTextPreserved": 15,
+  "publicationDays": 10,
+  "postsPerDay": 2,
+  "secretScan": "PASS"
+}

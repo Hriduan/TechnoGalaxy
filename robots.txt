@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hriduan.github.io/TechnoGalaxy/sitemap.xml
