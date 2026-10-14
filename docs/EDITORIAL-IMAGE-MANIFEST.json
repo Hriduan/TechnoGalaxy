@@ -1,0 +1,1752 @@
+[
+  {
+    "article": "adc-sampling-aliasing-and-antialias-filters",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/adc-sampling-aliasing-and-antialias-filters/images/cover.webp",
+    "alt": "Graphic editorial cover: Clean signal. Wrong picture?. Oscilloscope, ADC board and probe cables",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "763e9a87f074d339402f6dac5ea195aa4d5cefd928e597fdbc27caf4e42c501f",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "adc-sampling-aliasing-and-antialias-filters",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/adc-sampling-aliasing-and-antialias-filters/images/editorial-1.webp",
+    "alt": "Close-up of a converter chip and circuit components",
+    "size": [
+      406,
+      298
+    ],
+    "sha256": "48773a436454d0e30ef91f48cd97f0be79cceed49fafebe7410c0b9450f2921d",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "adc-sampling-aliasing-and-antialias-filters",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/adc-sampling-aliasing-and-antialias-filters/images/editorial-2.webp",
+    "alt": "Analog filter circuit with coils and passive components",
+    "size": [
+      406,
+      298
+    ],
+    "sha256": "6c37e7b94bfd8a3fcd9bc2657c16520c5a6440abf178c6cf38d9064d12095529",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "adc-sampling-aliasing-and-antialias-filters",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/adc-sampling-aliasing-and-antialias-filters/images/editorial-3.webp",
+    "alt": "ADC evaluation board and signal-generator probe",
+    "size": [
+      406,
+      152
+    ],
+    "sha256": "334b766f8fa34dad3c36a513789852528a0387b6de84663a525f7d160f945bc9",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-predictive-maintenance-sensors-to-decisions",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/cover.webp",
+    "alt": "Graphic editorial cover: From vibration. to a defensible. decision.. Industrial electric motor, sensor and data acquisition board on a laboratory bench",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "4361bfed8e632015ebd30f27342159482fdefccc36fdb19d2f2a86a3a017a7d5",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-predictive-maintenance-sensors-to-decisions",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/editorial-1.webp",
+    "alt": "Close-up of industrial motor cooling fins and metal housing",
+    "size": [
+      157,
+      258
+    ],
+    "sha256": "c0fee51875465e03df1c436ce535ace0d8c9d7cbedad9457aa6605c336f712fb",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-predictive-maintenance-sensors-to-decisions",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/editorial-2.webp",
+    "alt": "Motor beside a compact data acquisition device",
+    "size": [
+      366,
+      258
+    ],
+    "sha256": "e040d3c7a0626dd1239ac76927d747f001cff49927535cb73b51af053ac6d492",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-predictive-maintenance-sensors-to-decisions",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/editorial-3.webp",
+    "alt": "Mechanical bearing beside a compact sensor",
+    "size": [
+      366,
+      258
+    ],
+    "sha256": "2bb66ad75f94bc7bec890459238edda03afc20f44146f65f4f090408a53658d9",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-probability-calibration-confidence-reliability",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/ai-probability-calibration-confidence-reliability/images/cover.webp",
+    "alt": "Graphic editorial cover: 80% confident. But is it. calibrated?. Conceptual topic-specific illustration.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "25104650e6ea6d2f5d320fc71a6e546ae743364d439351f30ae5463ae6b5b11c",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-probability-calibration-confidence-reliability",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/ai-probability-calibration-confidence-reliability/images/hero.webp",
+    "alt": "Does the probability match the outcomes?: Reliability diagrams compare predicted probabilities with observed frequencies.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "9bc96f0533aca36abb858e342115e8518a8f8a707a41028817e36e332410593e",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-probability-calibration-confidence-reliability",
+    "role": "inline-1",
+    "variant": "dark",
+    "file": "blogposts/ai-probability-calibration-confidence-reliability/images/hero-dark.webp",
+    "alt": "Does the probability match the outcomes?: Reliability diagrams compare predicted probabilities with observed frequencies.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "c748ad0be40bc9166d2d6717e8b4d56fecc11175100e9c99c5eb47d2d59872e5",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-probability-calibration-confidence-reliability",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/ai-probability-calibration-confidence-reliability/images/editorial-1.webp",
+    "alt": "An 80% group needs outcome evidence: Hypothetical group: 100 cases assigned probabilities close to 0.8.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "937ed4f69ccdf0fca78fc852cb9fb6d29323316d5e0862bff205df1d5a180d8f",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-probability-calibration-confidence-reliability",
+    "role": "inline-2",
+    "variant": "dark",
+    "file": "blogposts/ai-probability-calibration-confidence-reliability/images/editorial-1-dark.webp",
+    "alt": "An 80% group needs outcome evidence: Hypothetical group: 100 cases assigned probabilities close to 0.8.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "0b54fd192b1b70e7d01b5adc05d8d90300daf23520b7ccd087301470bb7bf7fc",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-probability-calibration-confidence-reliability",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/ai-probability-calibration-confidence-reliability/images/editorial-2.webp",
+    "alt": "Separate three data roles: Calibration is learned; final evaluation must remain meaningful.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "3632ab6e166e7715488f51f66d196fb6ca97189d4520e0b825368daf91549049",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-probability-calibration-confidence-reliability",
+    "role": "inline-3",
+    "variant": "dark",
+    "file": "blogposts/ai-probability-calibration-confidence-reliability/images/editorial-2-dark.webp",
+    "alt": "Separate three data roles: Calibration is learned; final evaluation must remain meaningful.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "6738d4d59f4b87469e8aa7c4d53caf48eb38ca6389f6b9e521652f8c03a297cf",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-probability-calibration-confidence-reliability",
+    "role": "inline-4",
+    "variant": "light",
+    "file": "blogposts/ai-probability-calibration-confidence-reliability/images/editorial-3.webp",
+    "alt": "Calibration is not one aggregate score: A lower Brier loss alone does not isolate improved calibration.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "af8bdc1f77efc8e46f81fa829f396c6956b7dccb305ba5b8c70459d2395e5a29",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-probability-calibration-confidence-reliability",
+    "role": "inline-4",
+    "variant": "dark",
+    "file": "blogposts/ai-probability-calibration-confidence-reliability/images/editorial-3-dark.webp",
+    "alt": "Calibration is not one aggregate score: A lower Brier loss alone does not isolate improved calibration.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "fae28dd4c803046908279e8e85027cbf20be27c3559e1b747ff1a66a25149def",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-quantization-memory-precision-tradeoffs",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/ai-quantization-memory-precision-tradeoffs/images/cover.webp",
+    "alt": "Graphic editorial cover: Smaller models. Smarter checks.. Large and small memory boards arranged side by side",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "1ffd35defc22352c53608200886ffcfb21ea13d08cc566e7c028800a466c5885",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-quantization-memory-precision-tradeoffs",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/ai-quantization-memory-precision-tradeoffs/images/editorial-1.webp",
+    "alt": "Memory chips beside a copper heatsink",
+    "size": [
+      386,
+      278
+    ],
+    "sha256": "7a32a008e972693cd7b33eb01091b36671a9886d7fc1601ccbe73cfd30ea125a",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-quantization-memory-precision-tradeoffs",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/ai-quantization-memory-precision-tradeoffs/images/editorial-2.webp",
+    "alt": "Small inference board with organized electronic components",
+    "size": [
+      386,
+      278
+    ],
+    "sha256": "bbd1bb79712fca6b8c80faf824304031c126698499ed25aa3463996b39b28aa2",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-quantization-memory-precision-tradeoffs",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/ai-quantization-memory-precision-tradeoffs/images/editorial-3.webp",
+    "alt": "Two compact memory boards on a desk",
+    "size": [
+      386,
+      278
+    ],
+    "sha256": "c3dacfd686d6a15deb14a291978ccc118aa053d2197855142c43d07f48716e73",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "avif-smaller-images-without-blind-tradeoffs",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/cover.webp",
+    "alt": "Graphic editorial cover: Better images. Fewer bytes.. Camera lens and memory card beside a laptop",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "1dd9b398891d242572c7522f32d779c2e09465041180effe3da120dd53ce9a17",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "avif-smaller-images-without-blind-tradeoffs",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/editorial-1.webp",
+    "alt": "Optical lens glass beside a memory card",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "7a078e67126d05df48ba96a77d9af2a827bec04e6802e379ee8c62068f4e43fe",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "avif-smaller-images-without-blind-tradeoffs",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/editorial-2.webp",
+    "alt": "Two tablets beside a camera lens",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "875e08a631a99467fff8d4e21572ea5118e70ff80f6953e9c9557f1e1c4a0d64",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "avif-smaller-images-without-blind-tradeoffs",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/editorial-3.webp",
+    "alt": "Camera, solid-state drive and coiled cable",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "13431f3065ff96bc39fa9e2bb4763b2c16494abf0382c9a731e2016dd96124da",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "buck-converter-duty-cycle-current-ripple",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/buck-converter-duty-cycle-current-ripple/images/cover.webp",
+    "alt": "Graphic editorial cover: Lower voltage. Follow the. current ripple.. Conceptual topic-specific illustration.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "0afdf7dc9f79a37880462a7d85465c3cf17f3652cb4ff77db27daee26060824f",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "buck-converter-duty-cycle-current-ripple",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/buck-converter-duty-cycle-current-ripple/images/hero.webp",
+    "alt": "The buck power stage: Follow the energy path; feedback regulates within component limits.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "fe92c3587c43911f25a2443011eac62aac0c00e358c3578612867199cc76ada4",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "buck-converter-duty-cycle-current-ripple",
+    "role": "inline-1",
+    "variant": "dark",
+    "file": "blogposts/buck-converter-duty-cycle-current-ripple/images/hero-dark.webp",
+    "alt": "The buck power stage: Follow the energy path; feedback regulates within component limits.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "cfc7dbaa779f3f4cf1fc7c27586db0ee04a901b8b163c8be40fe1eba86ba2551",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "buck-converter-duty-cycle-current-ripple",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/buck-converter-duty-cycle-current-ripple/images/editorial-1.webp",
+    "alt": "Duty cycle is a fraction of time: Ideal steady-state continuous conduction: Vout / Vin = D.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "3df5df1cfeb409a6e5914d0ab65059713f10e74e28683fa3a8eb8c83231e34d0",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "buck-converter-duty-cycle-current-ripple",
+    "role": "inline-2",
+    "variant": "dark",
+    "file": "blogposts/buck-converter-duty-cycle-current-ripple/images/editorial-1-dark.webp",
+    "alt": "Duty cycle is a fraction of time: Ideal steady-state continuous conduction: Vout / Vin = D.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "43b653c36f84fbced886a9611ef16b776baaeb590f258d0563d806008b4c9636",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "buck-converter-duty-cycle-current-ripple",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/buck-converter-duty-cycle-current-ripple/images/editorial-2.webp",
+    "alt": "Average current is not peak current: Illustrative CCM waveform: 2 A average, 0.6 A peak-to-peak ripple.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "9a823f1552fc5102525a80977fad7eff48562037a8bccedac876850994035d62",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "buck-converter-duty-cycle-current-ripple",
+    "role": "inline-3",
+    "variant": "dark",
+    "file": "blogposts/buck-converter-duty-cycle-current-ripple/images/editorial-2-dark.webp",
+    "alt": "Average current is not peak current: Illustrative CCM waveform: 2 A average, 0.6 A peak-to-peak ripple.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "31985b7b22ce6c2bc3dd626e3e830db413380cb13504b951faf413dadd6db229",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "buck-converter-duty-cycle-current-ripple",
+    "role": "inline-4",
+    "variant": "light",
+    "file": "blogposts/buck-converter-duty-cycle-current-ripple/images/editorial-3.webp",
+    "alt": "Check the whole power stage: A component list needs operating conditions, not just nominal values.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "e1930fa088210a79d61d6af56123400e8638a0b00892a970824559a7be332554",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "buck-converter-duty-cycle-current-ripple",
+    "role": "inline-4",
+    "variant": "dark",
+    "file": "blogposts/buck-converter-duty-cycle-current-ripple/images/editorial-3-dark.webp",
+    "alt": "Check the whole power stage: A component list needs operating conditions, not just nominal values.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "e5af69f7caa5eb00ceae08867e40c163f8bf622318029fecc7648345a3f4fdfe",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "containers-and-kubernetes-different-jobs",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/containers-and-kubernetes-different-jobs/images/cover.webp",
+    "alt": "Graphic editorial cover: Package it. Orchestrate it.. Three modular server enclosures, including an open chassis showing its components",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "2eff9bf2f956f24d6afdf5ba869ee3e019dcf3a20b2cfe65a8a29110817c7b00",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "containers-and-kubernetes-different-jobs",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/containers-and-kubernetes-different-jobs/images/editorial-1.webp",
+    "alt": "An open server module with internal hardware",
+    "size": [
+      408,
+      300
+    ],
+    "sha256": "96d6bbd1ad0de93c4ac6e853467ff7b5efa57173893f2ac5c6171eaba5b66329",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "containers-and-kubernetes-different-jobs",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/containers-and-kubernetes-different-jobs/images/editorial-2.webp",
+    "alt": "Coordinated server racks and network cabling",
+    "size": [
+      408,
+      300
+    ],
+    "sha256": "9222e4e2aac5bc9f985eee5f4d5ae834df8f4178f5f581e69bc3ce0320bcb22f",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "containers-and-kubernetes-different-jobs",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/containers-and-kubernetes-different-jobs/images/editorial-3.webp",
+    "alt": "Server modules arranged into a compute cluster",
+    "size": [
+      408,
+      300
+    ],
+    "sha256": "94aeedc61c7288f4e7075074a4c6e13eb5d34f5c63a382be12ccd5a7b0cbccda",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "content-security-policy-nonces-hashes-report-only",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/content-security-policy-nonces-hashes-report-only/images/cover.webp",
+    "alt": "Graphic editorial cover: Script trust. Make it. explicit.. Conceptual topic-specific illustration.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "1323e55674b4157e3dc8dec9d363f0113307c3dbef65565d9489c628134d932e",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "content-security-policy-nonces-hashes-report-only",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/content-security-policy-nonces-hashes-report-only/images/hero.webp",
+    "alt": "Make script permission explicit: CSP is defense in depth, not a replacement for safe input handling.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "d9ae0735956535ab1c6ca966aaf834365f223e61dd0e126af30826bb46fab787",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "content-security-policy-nonces-hashes-report-only",
+    "role": "inline-1",
+    "variant": "dark",
+    "file": "blogposts/content-security-policy-nonces-hashes-report-only/images/hero-dark.webp",
+    "alt": "Make script permission explicit: CSP is defense in depth, not a replacement for safe input handling.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "aa7bf327b00bc108ca7a5c952e764eb85fc56a3b86ae6d0ce3080fc1fd4ff307",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "content-security-policy-nonces-hashes-report-only",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/content-security-policy-nonces-hashes-report-only/images/editorial-1.webp",
+    "alt": "Nonce values belong to a response: Unpredictable and fresh on every response; authorize only intended scripts.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "fce13219e78bd3a11d64b90e8287e4e2fe71c107ba5de88c6b430a9c2e21683c",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "content-security-policy-nonces-hashes-report-only",
+    "role": "inline-2",
+    "variant": "dark",
+    "file": "blogposts/content-security-policy-nonces-hashes-report-only/images/editorial-1-dark.webp",
+    "alt": "Nonce values belong to a response: Unpredictable and fresh on every response; authorize only intended scripts.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "107ce803fe806eb252a41f805b835353fac4932d235e080ec5c7e06d52a7c125",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "content-security-policy-nonces-hashes-report-only",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/content-security-policy-nonces-hashes-report-only/images/editorial-2.webp",
+    "alt": "Hashes bind permission to content: Unchanged bytes retain the hash; changed bytes need an updated policy.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "4af2db784bbfc80b7b4ae372f8687c682efef213b437054ee0020a1de81de54a",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "content-security-policy-nonces-hashes-report-only",
+    "role": "inline-3",
+    "variant": "dark",
+    "file": "blogposts/content-security-policy-nonces-hashes-report-only/images/editorial-2-dark.webp",
+    "alt": "Hashes bind permission to content: Unchanged bytes retain the hash; changed bytes need an updated policy.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "ed34d409d19f98543ac599b149db33f22ce160718cc5af125b07ff22868f5579",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "content-security-policy-nonces-hashes-report-only",
+    "role": "inline-4",
+    "variant": "light",
+    "file": "blogposts/content-security-policy-nonces-hashes-report-only/images/editorial-3.webp",
+    "alt": "Report-only is not blocking: Use the two modes deliberately and label them clearly.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "f562443845a9c319e16133306b8ae0cb597975d2ef4fa1bb16aab03bf63f2176",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "content-security-policy-nonces-hashes-report-only",
+    "role": "inline-4",
+    "variant": "dark",
+    "file": "blogposts/content-security-policy-nonces-hashes-report-only/images/editorial-3-dark.webp",
+    "alt": "Report-only is not blocking: Use the two modes deliberately and label them clearly.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "5dc5793dcd9c2f6ac021a9e62f74e461c4eb1b393e60cbf8763dc9ce6e093a23",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/cover.webp",
+    "alt": "Graphic editorial cover: DDR5 ECC. Know the. boundary.. Conceptual topic-specific illustration.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "f51372fdc9a34d8bbba578195cdbaaa423159ab973fcb937fa93373fab350dd6",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/hero.webp",
+    "alt": "Locate the ECC boundary: Micron describes correction inside the DRAM before read data leaves the device.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "e8fb23a8f43b0d3c3bd72029efd24fd3361916c6c8c43f1ed04c81560e714a00",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "role": "inline-1",
+    "variant": "dark",
+    "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/hero-dark.webp",
+    "alt": "Locate the ECC boundary: Micron describes correction inside the DRAM before read data leaves the device.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "8060404b55458944f4c561219ea35f34bf2b505f7d935bac9725d1d6bcab6652",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/editorial-1.webp",
+    "alt": "Single-error correction has a scope: The described on-die code corrects a single-bit error in its codeword.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "6582777aad3df12021c8412ad91cb40901813e59c4f69bf1e219fd001c1c8947",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "role": "inline-2",
+    "variant": "dark",
+    "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/editorial-1-dark.webp",
+    "alt": "Single-error correction has a scope: The described on-die code corrects a single-bit error in its codeword.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "86b29116a4f50b8d8f419797bba78f0766d8d2813098b0b91b165e29f8af0599",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/editorial-2.webp",
+    "alt": "Scrubbing updates retained contents: ECS is different from merely returning a corrected read value.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "0ab36f0553e58520370d85181dda81abd7da9ff0af62f5c87428f6ad5dd58c80",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "role": "inline-3",
+    "variant": "dark",
+    "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/editorial-2-dark.webp",
+    "alt": "Scrubbing updates retained contents: ECS is different from merely returning a corrected read value.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "41b0fa53003d85a7dffe86b2a89ecd7cb958c6b04dec2fd6a69b9c51362ae14d",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "role": "inline-4",
+    "variant": "light",
+    "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/editorial-3.webp",
+    "alt": "Reliability features do different jobs: Correction, scrubbing, repair and reporting should not be treated as synonyms.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "c95a100bb6e54dc59251bb0e030cb08e137844c558de107cff7e03edb90dd7f2",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "role": "inline-4",
+    "variant": "dark",
+    "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/editorial-3-dark.webp",
+    "alt": "Reliability features do different jobs: Correction, scrubbing, repair and reporting should not be treated as synonyms.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "2ae3a5ec85ef93f495aebc2f3dbbd6fe268316597e43b7d957c7687d02365483",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "dns-how-domain-names-find-websites",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/dns-how-domain-names-find-websites/images/cover.webp",
+    "alt": "Graphic editorial cover: A name. A route. A website.. Laptop, router and server linked by network cables",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "424fb84cde72560451a9601f167efd89422514073c12d8943e8467d9709cb56f",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "dns-how-domain-names-find-websites",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/dns-how-domain-names-find-websites/images/editorial-1.webp",
+    "alt": "Optical patch panel with organized fiber connections",
+    "size": [
+      408,
+      300
+    ],
+    "sha256": "e11158582c5274ff3be63d38cbf5a99315910b40a0da1f904754e3f69879547f",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "dns-how-domain-names-find-websites",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/dns-how-domain-names-find-websites/images/editorial-2.webp",
+    "alt": "Close-up of Ethernet ports and cable connectors",
+    "size": [
+      408,
+      300
+    ],
+    "sha256": "45f8a523a06223773811432463b57b5f291541872d35ab526d82970077e38321",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "dns-how-domain-names-find-websites",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/dns-how-domain-names-find-websites/images/editorial-3.webp",
+    "alt": "Router, switch and server connected on a tabletop",
+    "size": [
+      408,
+      300
+    ],
+    "sha256": "93d5d9f0027201cbb6c8e932d2255659c524646892cd90f93409a02a52ecbfc9",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "http3-quic-explained",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/http3-quic-explained/images/cover.webp",
+    "alt": "Graphic editorial cover: HTTP/3. A different. connection.. Laptop, phone and router with network cabling",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "48698d7196399ec71c839e8e13f8388b19b3a5f8d6ef2e0fe2adcf738ed8258d",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "http3-quic-explained",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/http3-quic-explained/images/editorial-1.webp",
+    "alt": "Two cable connections on a network switch",
+    "size": [
+      372,
+      264
+    ],
+    "sha256": "a2da46518887c114cb70f6084bd6d5099024f6945ea7dc27b2cb7d9a7cfe9d4b",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "http3-quic-explained",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/http3-quic-explained/images/editorial-2.webp",
+    "alt": "Network connectors and Ethernet ports",
+    "size": [
+      372,
+      264
+    ],
+    "sha256": "df7d9b342db787e40da1671ce1c3e7eb276fab8347d952cd005f7ba7e2a92d89",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "http3-quic-explained",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/http3-quic-explained/images/editorial-3.webp",
+    "alt": "Servers linked through a compact router",
+    "size": [
+      372,
+      264
+    ],
+    "sha256": "2404dfed6aa8e80fe25c05b4fa175c17b3686406fa7835870abe0f89c9fc6411",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "matter-smart-home-standard-explained",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/matter-smart-home-standard-explained/images/cover.webp",
+    "alt": "Graphic editorial cover: What Matter. connects.. Smart plug, connected hub, switch module and illuminated lamp socket",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "1d6f2d531641aafce120339932ce0a44e57ea4e3b584f6802097e06d292b6f2b",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "matter-smart-home-standard-explained",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/matter-smart-home-standard-explained/images/editorial-1.webp",
+    "alt": "Circuit board inside an unbranded connected plug",
+    "size": [
+      376,
+      268
+    ],
+    "sha256": "c10ab26f9fe8d60261103e03e382ec311034c00866582e8051f0033a2cca41fd",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "matter-smart-home-standard-explained",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/matter-smart-home-standard-explained/images/editorial-2.webp",
+    "alt": "Router beside a compact smart-home hub",
+    "size": [
+      376,
+      268
+    ],
+    "sha256": "0a16fda8c030ce7dfcb949c5dfe0ed8d799ec1e346dfb545930e8eb25369e7ca",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "matter-smart-home-standard-explained",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/matter-smart-home-standard-explained/images/editorial-3.webp",
+    "alt": "Smart switches, outlets and hub arranged together",
+    "size": [
+      376,
+      268
+    ],
+    "sha256": "2df2c80426bf8d72f0ab6951b332aa8fb16903fbcfeded7a76a83aeb242f3b23",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "nvme-m2-ssd-buying-without-confusion",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/nvme-m2-ssd-buying-without-confusion/images/cover.webp",
+    "alt": "Graphic editorial cover: Storage,. without the. confusion.. M.2 storage drives beside a 2.5-inch SSD",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "b0b11b8f9a21994d2a78b1254b07da914364dfbe3de6dd1d9f2cf3c7e495c6d6",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "nvme-m2-ssd-buying-without-confusion",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/nvme-m2-ssd-buying-without-confusion/images/editorial-1.webp",
+    "alt": "Gold M.2 connector contacts and notch",
+    "size": [
+      354,
+      267
+    ],
+    "sha256": "0b2a275ffe4b624a5b6b922a24e5219a9ec8f80a6912daf9311c869230d055ea",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "nvme-m2-ssd-buying-without-confusion",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/nvme-m2-ssd-buying-without-confusion/images/editorial-2.webp",
+    "alt": "Storage drive beside an exposed laptop motherboard",
+    "size": [
+      354,
+      267
+    ],
+    "sha256": "6bf591b233916c5208c812cb99ca72798420d7143254ce7e33c74dd8cc3792af",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "nvme-m2-ssd-buying-without-confusion",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/nvme-m2-ssd-buying-without-confusion/images/editorial-3.webp",
+    "alt": "M.2 drive beside a detached copper heatsink",
+    "size": [
+      354,
+      266
+    ],
+    "sha256": "305b1ae7d2d4d9daf4bb460301ae2126e72155f751b9ca0602b78f573b9369eb",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "oauth-pkce-why-authorization-codes-need-proof",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/cover.webp",
+    "alt": "Graphic editorial cover: An OAuth code. needs proof.. Laptop, phone, padlock and security token",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "cbb55eb98e14ec489f3b9f66729579001c9cd4e24248e0db993bd5f882941554",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "oauth-pkce-why-authorization-codes-need-proof",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/editorial-1.webp",
+    "alt": "Unmarked key and lock-shaped tokens",
+    "size": [
+      354,
+      267
+    ],
+    "sha256": "842cdde4cabf90f506b49b8442dc33ea934d6d51125eeb8af4cce1cc236e2e40",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "oauth-pkce-why-authorization-codes-need-proof",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/editorial-2.webp",
+    "alt": "Hardware security token beside a laptop",
+    "size": [
+      354,
+      267
+    ],
+    "sha256": "837e24978e06ac59d27aadd7ea263a1ef246b1c2eaedee499a3cc1cd5d969f60",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "oauth-pkce-why-authorization-codes-need-proof",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/editorial-3.webp",
+    "alt": "Server, padlock and two different security tokens",
+    "size": [
+      354,
+      266
+    ],
+    "sha256": "6472728aa173547a8eef9813cfc5fd437add0f37154d37af99763cc5f4477af2",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "op-amp-negative-feedback-virtual-short-limits",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/cover.webp",
+    "alt": "Graphic editorial cover: The feedback. behind the. virtual short.. Conceptual topic-specific illustration.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "d3da7b277bb8f910a57c57ea237e11bf5f1f4e49d3add7d61cc05a69db13cb07",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "op-amp-negative-feedback-virtual-short-limits",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/hero.webp",
+    "alt": "Negative feedback is a corrective loop: Near-equal input voltages are an operating result, not a physical short.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "9df0bae9319927d98f741ce2c7b9deb67c684eb203086cc518b5bfcd3f3ff7f3",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "op-amp-negative-feedback-virtual-short-limits",
+    "role": "inline-1",
+    "variant": "dark",
+    "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/hero-dark.webp",
+    "alt": "Negative feedback is a corrective loop: Near-equal input voltages are an operating result, not a physical short.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "fca03c4381c51646c8dee86865e087a3d655689f3a707ab3d138848eb0a34bda",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "op-amp-negative-feedback-virtual-short-limits",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/editorial-1.webp",
+    "alt": "A small difference can produce an output: Simplified low-frequency relation: Vout = A × (V+ − V−).",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "55cdcc3e64c34385d701ccf1a84dd492202d1d1dc4a95004c8707adcac7c5d81",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "op-amp-negative-feedback-virtual-short-limits",
+    "role": "inline-2",
+    "variant": "dark",
+    "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/editorial-1-dark.webp",
+    "alt": "A small difference can produce an output: Simplified low-frequency relation: Vout = A × (V+ − V−).",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "603d0c3cd525bf985ba5f1f4f43562b33bbe787967f6410df862855cd8b3c7e9",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "op-amp-negative-feedback-virtual-short-limits",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/editorial-2.webp",
+    "alt": "Output limits interrupt ideal following: Conceptual follower response with a hypothetical ±2 V output limit.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "a678483d6a622e72d35aab52fbe4dd426b046849c486eb25bd65c9c58b60839c",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "op-amp-negative-feedback-virtual-short-limits",
+    "role": "inline-3",
+    "variant": "dark",
+    "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/editorial-2-dark.webp",
+    "alt": "Output limits interrupt ideal following: Conceptual follower response with a hypothetical ±2 V output limit.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "a2e055a029747c7104a91b9979f05be986856f657cdb9c9b6cf7e78f989a3081",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "op-amp-negative-feedback-virtual-short-limits",
+    "role": "inline-4",
+    "variant": "light",
+    "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/editorial-3.webp",
+    "alt": "Three checks before the shortcut: Do not apply “V+ ≈ V−” without checking the operating conditions.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "8177de21df222160b5f302362a662642032b0e480450121a463be7554f51e5bc",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "op-amp-negative-feedback-virtual-short-limits",
+    "role": "inline-4",
+    "variant": "dark",
+    "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/editorial-3-dark.webp",
+    "alt": "Three checks before the shortcut: Do not apply “V+ ≈ V−” without checking the operating conditions.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "8c495309cfd919dde8729a03a099a795b06281033152b8e669b6358c20425c39",
+    "origin": "Original code-drawn source-linked explanatory diagram",
+    "livingCreatures": false
+  },
+  {
+    "article": "passkeys-public-key-sign-in-explained",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/passkeys-public-key-sign-in-explained/images/cover.webp",
+    "alt": "Graphic editorial cover: Passkeys. Keys, not. passwords.. Laptop, phone and hardware security key",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "06cb6c1b12ee75eb9afa4acf0f7c3f64ca0d266705ff8eb7190bcaaf3fbb4825",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "passkeys-public-key-sign-in-explained",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/passkeys-public-key-sign-in-explained/images/editorial-1.webp",
+    "alt": "USB security token resting beside a laptop",
+    "size": [
+      376,
+      268
+    ],
+    "sha256": "caced7251cd54f68ff64e8666cca95f202a882916985efb93c2342246913959a",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "passkeys-public-key-sign-in-explained",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/passkeys-public-key-sign-in-explained/images/editorial-2.webp",
+    "alt": "Phone beside an unbranded security token",
+    "size": [
+      376,
+      268
+    ],
+    "sha256": "02b59c6d5767ed8b7ceb2b3b242a307002d5d7fa8e359e705949117907ed6bcf",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "passkeys-public-key-sign-in-explained",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/passkeys-public-key-sign-in-explained/images/editorial-3.webp",
+    "alt": "Metal padlock and hardware security token",
+    "size": [
+      376,
+      268
+    ],
+    "sha256": "81d10eeefb3917c05ac319b6078a43ad0b7a4b2b919b66f192baa05d21669183",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "progressive-web-apps-offline-with-limits",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/progressive-web-apps-offline-with-limits/images/cover.webp",
+    "alt": "Graphic editorial cover: The web. Even offline.. Tablet and laptop beside local storage",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "ac2a562921f423b5f62e7d497f55b2f42126fec51d1b86d5f14381419b42be08",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "progressive-web-apps-offline-with-limits",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/progressive-web-apps-offline-with-limits/images/editorial-1.webp",
+    "alt": "Phone beside external storage devices",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "84bb7d953cf3904ed23acff87abcc9891016524e13d7453ff017183120a0f4bd",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "progressive-web-apps-offline-with-limits",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/progressive-web-apps-offline-with-limits/images/editorial-2.webp",
+    "alt": "USB storage drive beside a laptop",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "bfa638e74f4bba55746f75b7e0225619c7000086ffa93631ada7a3c039d241ac",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "progressive-web-apps-offline-with-limits",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/progressive-web-apps-offline-with-limits/images/editorial-3.webp",
+    "alt": "Tablet, external drive and router",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "386615bd7fcac93a0d95af249eb67924aa933bef9cde6128b53d1cab8a5b7e63",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "rag-evaluation-retrieval-groundedness-completeness",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/cover.webp",
+    "alt": "Graphic editorial cover: RAG quality. Three different. questions.. Compute appliance beside two trays of evidence cards and a magnifying glass",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "9fe0ebae12b2d253f97e97028612aa8956c7bcda0b3c06d6188b473145f1bd07",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "rag-evaluation-retrieval-groundedness-completeness",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/editorial-1.webp",
+    "alt": "Storage modules arranged in parallel comparison rows",
+    "size": [
+      366,
+      258
+    ],
+    "sha256": "f96cf430fb2b53f3bbe07cac03ecbbc25fdc4fbf2911ecff6c38bf0debe36576",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "rag-evaluation-retrieval-groundedness-completeness",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/editorial-2.webp",
+    "alt": "Blank documents and magnifying glass beside a compute module",
+    "size": [
+      366,
+      258
+    ],
+    "sha256": "e7027f3d65ab6d70f9938f4c9397888d228ce970dae2e9f75b36563dc6eec6d3",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "rag-evaluation-retrieval-groundedness-completeness",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/editorial-3.webp",
+    "alt": "Processor board beside two trays of evidence cards",
+    "size": [
+      366,
+      258
+    ],
+    "sha256": "4b54b270a045a39a2235f70f87e2d7f109a981e28b124751b2e919a122be3f73",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "solar-mppt-operating-point-explained",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/solar-mppt-operating-point-explained/images/cover.webp",
+    "alt": "Graphic editorial cover: Solar power. Find the. operating point.. Photovoltaic panel beside a power converter board with copper inductor",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "29c03872ab31715a3d1253562e6db2a4e25d8bdfb46b0c814361b9fffc736c5b",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "solar-mppt-operating-point-explained",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/solar-mppt-operating-point-explained/images/editorial-1.webp",
+    "alt": "Close-up of an individual photovoltaic cell",
+    "size": [
+      406,
+      298
+    ],
+    "sha256": "a29923a67cd2c4198d7af0ed03bef48b8016cad9a70282c13f18f4c225707255",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "solar-mppt-operating-point-explained",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/solar-mppt-operating-point-explained/images/editorial-2.webp",
+    "alt": "DC-DC converter with copper coil beside a small panel",
+    "size": [
+      406,
+      298
+    ],
+    "sha256": "e48e097961902a03842ec3c3f561cca6c9e18fb67d3dc8cf73932cbd52b80abf",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "solar-mppt-operating-point-explained",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/solar-mppt-operating-point-explained/images/editorial-3.webp",
+    "alt": "Solar panel array against an empty sky",
+    "size": [
+      406,
+      298
+    ],
+    "sha256": "82ace087d7521f516e2c834327fab37022dadc295ba060a72c6252d7b3294f0c",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "tls13-what-https-protects",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/tls13-what-https-protects/images/cover.webp",
+    "alt": "Graphic editorial cover: Inside the. HTTPS shield.. Laptop, network cable and closed metal padlock",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "912409746b2d5559681676183f97666fe60cdf96298a8c6885e033937d147e40",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "tls13-what-https-protects",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/tls13-what-https-protects/images/editorial-1.webp",
+    "alt": "Network adapter beside a brass locking mechanism",
+    "size": [
+      372,
+      264
+    ],
+    "sha256": "58cc5c0f6940377a0ca2d5e83ec26e5d827c80c1b922d924698a05d9573900b8",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "tls13-what-https-protects",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/tls13-what-https-protects/images/editorial-2.webp",
+    "alt": "Small server beside a closed padlock",
+    "size": [
+      372,
+      264
+    ],
+    "sha256": "363a965f1d75e716ff61fae03c3f171c775586810becad464a79724d0d52899c",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "tls13-what-https-protects",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/tls13-what-https-protects/images/editorial-3.webp",
+    "alt": "Optical cable endpoints arranged beside a padlock",
+    "size": [
+      372,
+      264
+    ],
+    "sha256": "80c5ff83cfe48f7238ad9f64a97826e097fb47bc160d0ce2ee065444d2b307a8",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "transformer-efficiency-core-and-copper-losses",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/transformer-efficiency-core-and-copper-losses/images/cover.webp",
+    "alt": "Graphic editorial cover: Follow the. copper. Find the losses.. Electrical transformer with copper coils and laminated core",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "04b8af099ea222cfad50e52b1350bad8a2a5ad0918bd106fb6860ce940315bc6",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "transformer-efficiency-core-and-copper-losses",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/transformer-efficiency-core-and-copper-losses/images/editorial-1.webp",
+    "alt": "Copper winding around a laminated magnetic core",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "d5e3e29ae6919366b6d5028e01b511a3b10373cbf022ad11b43f515f3ce39083",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "transformer-efficiency-core-and-copper-losses",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/transformer-efficiency-core-and-copper-losses/images/editorial-2.webp",
+    "alt": "Three-coil electrical transformer assembly",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "76feb3bdf1d02999b6a3c6d8b558bd8a5190015aa024f66d7f8cbd5c1cf0acb8",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "transformer-efficiency-core-and-copper-losses",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/transformer-efficiency-core-and-copper-losses/images/editorial-3.webp",
+    "alt": "Two transformers with different copper winding arrangements",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "69708299ae0094ba21f409e2e7d63d6eef927f48d6700f9810f0ea683eb1dc92",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "webgpu-browser-compute-explained",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/webgpu-browser-compute-explained/images/cover.webp",
+    "alt": "Graphic editorial cover: Your browser. GPU-powered.. Laptop beside a dedicated graphics card",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "4faebd650a8908252fb8d927f0bb514b765a4a6a0f4dc25fd75ea55b638a51f2",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "webgpu-browser-compute-explained",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/webgpu-browser-compute-explained/images/editorial-1.webp",
+    "alt": "Graphics processor and copper heatsinks on a circuit board",
+    "size": [
+      414,
+      306
+    ],
+    "sha256": "1cbd2f5c77e90fc267bfd36df064acbeda5a15cc3b9397e73bb88ba21100f904",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "webgpu-browser-compute-explained",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/webgpu-browser-compute-explained/images/editorial-2.webp",
+    "alt": "Graphics memory chips on a processor board",
+    "size": [
+      414,
+      306
+    ],
+    "sha256": "17398ea8a2061f8e6acb94cf4370256ce3cc3ff9b14efb95530a3805a64a44ce",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "webgpu-browser-compute-explained",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/webgpu-browser-compute-explained/images/editorial-3.webp",
+    "alt": "Laptop and graphics hardware arranged together",
+    "size": [
+      414,
+      306
+    ],
+    "sha256": "ae6a686d57d05006236024fe8c6b6c7ae3be8c4c68dbb8a3ac1dfa87929766f0",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "why-retrieval-makes-ai-more-useful",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/why-retrieval-makes-ai-more-useful/images/cover.webp",
+    "alt": "Graphic editorial cover: AI answers. Grounded in. documents.. AI compute appliance beside paper records and storage cartridges",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "ee9fc1a4155346f259fe5c2b7608863255cf7bbfe700e823cc9a79cbbccfa190",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "why-retrieval-makes-ai-more-useful",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/why-retrieval-makes-ai-more-useful/images/editorial-1.webp",
+    "alt": "Compute server and removable storage modules",
+    "size": [
+      386,
+      278
+    ],
+    "sha256": "6fc571c95bd29ee2002f5f72322f64799d546190438ba433293d933546eaefa4",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "why-retrieval-makes-ai-more-useful",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/why-retrieval-makes-ai-more-useful/images/editorial-2.webp",
+    "alt": "Blank index cards grouped beside a processor board",
+    "size": [
+      386,
+      278
+    ],
+    "sha256": "12df9a7286876104d308fb650b56239c767f10e87e7d75d426a2cf5bd4e3d4df",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "why-retrieval-makes-ai-more-useful",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/why-retrieval-makes-ai-more-useful/images/editorial-3.webp",
+    "alt": "Storage cartridges connected to a compact compute device",
+    "size": [
+      386,
+      278
+    ],
+    "sha256": "729384d0c9674f3971d10f5bc3d7aff2ad92aacfa5fb32af4f706d06374cb155",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "wifi7-multi-link-real-world-benefits",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/wifi7-multi-link-real-world-benefits/images/cover.webp",
+    "alt": "Graphic editorial cover: Wi-Fi 7. Beyond the. speed number.. Wireless router and access point on an empty shelf",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "ed2d08f1c26bf9c5d9488aafd69222105285b2c899208fca3802a56e62ddbefb",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "wifi7-multi-link-real-world-benefits",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/wifi7-multi-link-real-world-benefits/images/editorial-1.webp",
+    "alt": "Two network devices linked by an Ethernet cable",
+    "size": [
+      414,
+      306
+    ],
+    "sha256": "823322d6d49c1400906c4a53b6d2c1ad93f0a4cc39d9353d4d411d763538912b",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "wifi7-multi-link-real-world-benefits",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/wifi7-multi-link-real-world-benefits/images/editorial-2.webp",
+    "alt": "Wireless router antennas and network ports",
+    "size": [
+      414,
+      306
+    ],
+    "sha256": "72dd97ebf295e632f654c369587903d5bad80b3c88e18c7b24689b6b7cb4aa0e",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "wifi7-multi-link-real-world-benefits",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/wifi7-multi-link-real-world-benefits/images/editorial-3.webp",
+    "alt": "Access point and network switch on a desk",
+    "size": [
+      414,
+      306
+    ],
+    "sha256": "21ea6c95f842d6654a6310fec59ca63afc942caa1f0df23a2eb6ec53f79e85e5",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "zero-trust-resource-access-explained",
+    "role": "hero",
+    "variant": "light",
+    "file": "blogposts/zero-trust-resource-access-explained/images/cover.webp",
+    "alt": "Graphic editorial cover: Trust the check. Not the network.. Separate server groups with an access gateway, security tokens and selective connections",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "1a3bfbf51a0a33d30cf10241e5458a42c2aac0d59228ae60136d326151605de5",
+    "origin": "Mint Prism editorial cover; original conceptual vector artwork or graphic treatment of prior AI-assisted nonliving topic artwork",
+    "livingCreatures": false
+  },
+  {
+    "article": "zero-trust-resource-access-explained",
+    "role": "inline-1",
+    "variant": "light",
+    "file": "blogposts/zero-trust-resource-access-explained/images/editorial-1.webp",
+    "alt": "Network gateway beside a closed metal padlock",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "8cab73f8dd05b7f88f494848f28f475e6ebe91513c82a7f323311efae055a442",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "zero-trust-resource-access-explained",
+    "role": "inline-2",
+    "variant": "light",
+    "file": "blogposts/zero-trust-resource-access-explained/images/editorial-2.webp",
+    "alt": "Close-up of a security token and gateway enclosure",
+    "size": [
+      412,
+      113
+    ],
+    "sha256": "220cb992666e3565ebc5f6b8fe517946ecd6c1855b54537fba96ca2aab642b3f",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  },
+  {
+    "article": "zero-trust-resource-access-explained",
+    "role": "inline-3",
+    "variant": "light",
+    "file": "blogposts/zero-trust-resource-access-explained/images/editorial-3.webp",
+    "alt": "Separated server clusters with selective network links",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "62a78bce2e698a5c326f52d9dae41c9cab3e2db3f3af4822b3a5cfd3bfea9264",
+    "origin": "Prior AI-generated nonliving topic illustration",
+    "livingCreatures": false
+  }
+]

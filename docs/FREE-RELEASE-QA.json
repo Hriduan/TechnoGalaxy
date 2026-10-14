@@ -1,0 +1,29 @@
+{
+  "release": "Free-Only & Consent",
+  "build": "9e2904a84dfb",
+  "checkedAt": "2026-10-14T05:41:30.028924+00:00",
+  "unitTestsPassed": 57,
+  "browserChecksPassed": 1225,
+  "canonicalRoutes": 43,
+  "htmlPages": 69,
+  "validatedLocalLinks": 3249,
+  "articlesPreservedByteForByte": 25,
+  "workflowYamlParsed": true,
+  "secretScanPassed": true,
+  "nativeLinkCheckPassed": true,
+  "liveAiRequests": 0,
+  "liveAdProviderRequests": 0,
+  "liveDeploymentPerformed": false,
+  "activationRequired": [
+    "Verified nonbillable provider accounts, API keys and owner free-plan flags",
+    "Public-repository standard GitHub Actions runner and quota/storage budget checks",
+    "Actual approved ad publisher and slot IDs",
+    "Real certified CMP installation and configuration",
+    "Real Adsterra delivery QA before enabling"
+  ],
+  "limits": [
+    "Free quotas and daily publication are not guaranteed. No paid fallback or automatic billing upgrades.",
+    "Adsterra consent/sandbox/frame markup verified; actual external creative delivery remains unverified.",
+    "Custom consent panel is not a certified CMP or legal certification."
+  ]
+}

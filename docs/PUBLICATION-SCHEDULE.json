@@ -1,0 +1,106 @@
+{
+  "timezone": "Asia/Dhaka",
+  "note": "25 archive dates editorially reassigned at user request, 2\u201314 October 2026. One or two per day, never over three. Not original reporting timestamps.",
+  "posts": [
+    {
+      "slug": "why-retrieval-makes-ai-more-useful",
+      "published": "2026-10-02T06:30:00+06:00"
+    },
+    {
+      "slug": "passkeys-public-key-sign-in-explained",
+      "published": "2026-10-02T07:00:00+06:00"
+    },
+    {
+      "slug": "webgpu-browser-compute-explained",
+      "published": "2026-10-03T06:30:00+06:00"
+    },
+    {
+      "slug": "matter-smart-home-standard-explained",
+      "published": "2026-10-03T07:00:00+06:00"
+    },
+    {
+      "slug": "http3-quic-explained",
+      "published": "2026-10-04T06:30:00+06:00"
+    },
+    {
+      "slug": "containers-and-kubernetes-different-jobs",
+      "published": "2026-10-04T07:00:00+06:00"
+    },
+    {
+      "slug": "dns-how-domain-names-find-websites",
+      "published": "2026-10-05T06:30:00+06:00"
+    },
+    {
+      "slug": "progressive-web-apps-offline-with-limits",
+      "published": "2026-10-05T07:00:00+06:00"
+    },
+    {
+      "slug": "tls13-what-https-protects",
+      "published": "2026-10-06T06:30:00+06:00"
+    },
+    {
+      "slug": "zero-trust-resource-access-explained",
+      "published": "2026-10-06T07:00:00+06:00"
+    },
+    {
+      "slug": "ai-quantization-memory-precision-tradeoffs",
+      "published": "2026-10-07T06:30:00+06:00"
+    },
+    {
+      "slug": "avif-smaller-images-without-blind-tradeoffs",
+      "published": "2026-10-07T07:00:00+06:00"
+    },
+    {
+      "slug": "nvme-m2-ssd-buying-without-confusion",
+      "published": "2026-10-08T06:30:00+06:00"
+    },
+    {
+      "slug": "oauth-pkce-why-authorization-codes-need-proof",
+      "published": "2026-10-08T07:00:00+06:00"
+    },
+    {
+      "slug": "wifi7-multi-link-real-world-benefits",
+      "published": "2026-10-09T06:30:00+06:00"
+    },
+    {
+      "slug": "transformer-efficiency-core-and-copper-losses",
+      "published": "2026-10-09T07:00:00+06:00"
+    },
+    {
+      "slug": "adc-sampling-aliasing-and-antialias-filters",
+      "published": "2026-10-10T06:30:00+06:00"
+    },
+    {
+      "slug": "solar-mppt-operating-point-explained",
+      "published": "2026-10-10T07:00:00+06:00"
+    },
+    {
+      "slug": "rag-evaluation-retrieval-groundedness-completeness",
+      "published": "2026-10-11T06:30:00+06:00"
+    },
+    {
+      "slug": "ai-predictive-maintenance-sensors-to-decisions",
+      "published": "2026-10-11T07:00:00+06:00"
+    },
+    {
+      "slug": "buck-converter-duty-cycle-current-ripple",
+      "published": "2026-10-12T06:30:00+06:00"
+    },
+    {
+      "slug": "op-amp-negative-feedback-virtual-short-limits",
+      "published": "2026-10-12T07:00:00+06:00"
+    },
+    {
+      "slug": "ddr5-on-die-ecc-memory-protection-boundaries",
+      "published": "2026-10-13T06:30:00+06:00"
+    },
+    {
+      "slug": "content-security-policy-nonces-hashes-report-only",
+      "published": "2026-10-13T07:00:00+06:00"
+    },
+    {
+      "slug": "ai-probability-calibration-confidence-reliability",
+      "published": "2026-10-14T06:30:00+06:00"
+    }
+  ]
+}
