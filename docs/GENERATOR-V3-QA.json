@@ -1,0 +1,36 @@
+{
+  "release": "Generator v3 + custom domain + consent studio",
+  "build": "6f53ccb122f4",
+  "siteUrl": "https://technogalaxy.tech",
+  "checkedAt": "2026-10-14T05:51:29.773916+00:00",
+  "unitTestsPassed": 68,
+  "browserChecksPassed": 1242,
+  "consentChecksIncludingDarkAndButtonLabels": 92,
+  "generalBrowserChecks": 632,
+  "adAndThemeChecks": 518,
+  "htmlPages": 69,
+  "canonicalRoutes": 43,
+  "localLinksValidated": 3249,
+  "publicStagingPathsValidated": 345,
+  "articleJsonPreservedByteForByte": 25,
+  "secretScanPassed": true,
+  "nativeLinkCheckPassed": true,
+  "workflowYamlParsed": true,
+  "liveAiRequests": 0,
+  "liveAdRequests": 0,
+  "dnsChanged": false,
+  "githubSettingsChanged": false,
+  "liveDeploymentPerformed": false,
+  "manualSteps": [
+    "Upload package contents and enable Pages with GitHub Actions",
+    "Verify domain ownership, set Pages custom domain, update DNS and enforce HTTPS",
+    "Add real free-account secrets/flags, verify account quotas, enable/review publishing",
+    "Configure approved ad IDs and a real certified CMP; test Adsterra delivery",
+    "Supply actual operator/contact/legal disclosures"
+  ],
+  "limits": [
+    "Free tiers and daily publication are not guaranteed.",
+    "Adsterra delivery is unverified; frame/consent/sandbox tests are not provider certification.",
+    "Local readiness cannot inspect account billing or remote DNS."
+  ]
+}

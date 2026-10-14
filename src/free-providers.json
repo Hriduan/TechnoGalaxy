@@ -1,0 +1,36 @@
+{
+  "policy": "free-only-v1",
+  "requireOwnerFreePlanConfirmation": true,
+  "requirePublicGitHubRepository": true,
+  "verificationMaximumAgeDays": 30,
+  "textOrder": [
+    {"provider":"gemini","model":"gemini-3.1-flash-lite"},
+    {"provider":"groq","model":"openai/gpt-oss-120b"},
+    {"provider":"gemini","model":"gemini-2.5-flash"},
+    {"provider":"groq","model":"openai/gpt-oss-20b"}
+  ],
+  "visionOrder": [
+    {"provider":"gemini","model":"gemini-3.1-flash-lite"},
+    {"provider":"gemini","model":"gemini-2.5-flash"}
+  ],
+  "imageOrder": ["@cf/black-forest-labs/flux-1-schnell", "@cf/bytedance/stable-diffusion-xl-lightning", "local-evidence-graphic"],
+  "budgets": {
+    "gemini":{"requestsPerDay":20,"requestsPerMinute":2,"reservedTokensPerDay":1000000,"reservedTokensPerMinute":200000},
+    "groq":{"requestsPerDay":20,"requestsPerMinute":1,"reservedTokensPerDay":150000,"reservedTokensPerMinute":7500},
+    "cloudflare":{"requestsPerDay":8,"requestsPerMinute":2,"neuronsPerDay":8192,"reservedNeuronsPerImage":1024}
+  },
+  "maxOutputTokens": 10000,
+  "maxVisionOutputTokens": 1800,
+  "visionImageEdge": 768,
+  "visionReservedInputTokens": 8192,
+  "providerTimeoutSeconds":180,
+  "dailyQuotaReset":"UTC",
+  "localFallback":true,
+  "notes":[
+    "These are local conservative ceilings, not a statement of the account's actual free quotas. Owner must confirm provider free/nonbillable plans and set lower account-specific ceilings before activation.",
+    "Same-provider models share a ledger. A 429 blocks the whole provider until the next UTC day; do not rotate keys/accounts to bypass quota.",
+    "Tokens are reserved conservatively before requests and never refunded on failure. Image neuron reservations are safety allowances, not live billing measurements.",
+    "Never enable paid plans, AI Gateway credits, automatic top-ups, paid search/grounding or OpenAI-hosted APIs. Groq hosts the listed open-weight gpt-oss models on its own endpoint; the model publisher name is not an OpenAI API dependency.",
+    "Model availability, limits and terms change. Verification expires after at most 30 days. No daily publication, permanent free service or guaranteed zero bills on misconfigured paid accounts is promised."
+  ]
+}
