@@ -1,0 +1,371 @@
+{
+  "checks": 518,
+  "htmlPagesWithReservations": 69,
+  "inventory": [
+    {
+      "file": "404.html",
+      "slots": 1,
+      "redirect": false
+    },
+    {
+      "file": "404/index.html",
+      "slots": 1,
+      "redirect": false
+    },
+    {
+      "file": "about/index.html",
+      "slots": 2,
+      "redirect": false
+    },
+    {
+      "file": "articles/index.html",
+      "slots": 2,
+      "redirect": false
+    },
+    {
+      "file": "articles/page/2/index.html",
+      "slots": 2,
+      "redirect": false
+    },
+    {
+      "file": "articles/page/3/index.html",
+      "slots": 1,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/adc-sampling-aliasing-and-antialias-filters/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/ai-predictive-maintenance-sensors-to-decisions/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/ai-probability-calibration-confidence-reliability/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/ai-quantization-memory-precision-tradeoffs/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/avif-smaller-images-without-blind-tradeoffs/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/buck-converter-duty-cycle-current-ripple/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/containers-and-kubernetes-different-jobs/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/content-security-policy-nonces-hashes-report-only/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/dns-how-domain-names-find-websites/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/http3-quic-explained/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/matter-smart-home-standard-explained/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/nvme-m2-ssd-buying-without-confusion/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/oauth-pkce-why-authorization-codes-need-proof/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/passkeys-public-key-sign-in-explained/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/progressive-web-apps-offline-with-limits/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/rag-evaluation-retrieval-groundedness-completeness/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/solar-mppt-operating-point-explained/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/tls13-what-https-protects/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/transformer-efficiency-core-and-copper-losses/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/webgpu-browser-compute-explained/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/why-retrieval-makes-ai-more-useful/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/wifi7-multi-link-real-world-benefits/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "blogposts/zero-trust-resource-access-explained/index.html",
+      "slots": 6,
+      "redirect": false
+    },
+    {
+      "file": "contact/index.html",
+      "slots": 2,
+      "redirect": false
+    },
+    {
+      "file": "editorial/index.html",
+      "slots": 2,
+      "redirect": false
+    },
+    {
+      "file": "index.html",
+      "slots": 4,
+      "redirect": false
+    },
+    {
+      "file": "posts/adc-sampling-aliasing-and-antialias-filters/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/ai-predictive-maintenance-sensors-to-decisions/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/ai-probability-calibration-confidence-reliability/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/ai-quantization-memory-precision-tradeoffs/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/avif-smaller-images-without-blind-tradeoffs/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/buck-converter-duty-cycle-current-ripple/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/containers-and-kubernetes-different-jobs/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/content-security-policy-nonces-hashes-report-only/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/ddr5-on-die-ecc-memory-protection-boundaries/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/dns-how-domain-names-find-websites/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/http3-quic-explained/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/matter-smart-home-standard-explained/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/nvme-m2-ssd-buying-without-confusion/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/oauth-pkce-why-authorization-codes-need-proof/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/op-amp-negative-feedback-virtual-short-limits/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/passkeys-public-key-sign-in-explained/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/progressive-web-apps-offline-with-limits/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/rag-evaluation-retrieval-groundedness-completeness/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/solar-mppt-operating-point-explained/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/tls13-what-https-protects/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/transformer-efficiency-core-and-copper-losses/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/webgpu-browser-compute-explained/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/why-retrieval-makes-ai-more-useful/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/wifi7-multi-link-real-world-benefits/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "posts/zero-trust-resource-access-explained/index.html",
+      "slots": 1,
+      "redirect": true
+    },
+    {
+      "file": "privacy/index.html",
+      "slots": 2,
+      "redirect": false
+    },
+    {
+      "file": "terms/index.html",
+      "slots": 2,
+      "redirect": false
+    },
+    {
+      "file": "topics/ai/index.html",
+      "slots": 1,
+      "redirect": false
+    },
+    {
+      "file": "topics/computing/index.html",
+      "slots": 1,
+      "redirect": false
+    },
+    {
+      "file": "topics/connected/index.html",
+      "slots": 1,
+      "redirect": false
+    },
+    {
+      "file": "topics/eee/index.html",
+      "slots": 1,
+      "redirect": false
+    },
+    {
+      "file": "topics/index.html",
+      "slots": 1,
+      "redirect": false
+    },
+    {
+      "file": "topics/security/index.html",
+      "slots": 1,
+      "redirect": false
+    },
+    {
+      "file": "topics/web/index.html",
+      "slots": 1,
+      "redirect": false
+    },
+    {
+      "file": "updates/index.html",
+      "slots": 4,
+      "redirect": false
+    }
+  ],
+  "articleDesktopSlots": 6,
+  "articleMobileSlots": 5,
+  "inBodySlots": 2,
+  "covers": 25,
+  "pairedDiagrams": 20,
+  "preservedArticles": 25,
+  "viewports": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "noJsDarkFallback": true,
+  "themeSwitchVerified": true,
+  "geometryStableWithTestCreative": true,
+  "noAdOverlays": true,
+  "noProviderRequests": true,
+  "errors": [],
+  "externalRequests": [],
+  "limits": "Reservations only; unknown live-provider creatives, ad consent, performance, revenue and visitor retention require real integration testing."
+}

@@ -1,0 +1,15 @@
+{
+  "checksPassed": 9,
+  "cases": [
+    "click .brand-mark animates both parts then navigates home",
+    "click .brand-name animates both parts then navigates home",
+    "keyboard identity activation",
+    "home click scroll-to-top",
+    "identity removes query on return home",
+    "modified click remains native",
+    "reduced motion immediate native navigation",
+    "15 unique titles, 60 distinct image paths, no old SVG diagrams",
+    "original ten article texts, FAQs, sources, takeaways, policies and updater preserved"
+  ],
+  "javascriptErrors": []
+}

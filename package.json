@@ -1,0 +1,16 @@
+{
+  "name": "technogalaxy",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node automation/build.mjs",
+    "check": "node automation/check.mjs",
+    "serve": "node automation/serve.mjs",
+    "test": "npm run build && npm run check",
+    "native:build": "c++ -std=c++17 -O2 -Wall -Wextra automation/native/site.cpp -o automation/native/tg-site",
+    "native:check": "automation/native/tg-site --check dist",
+    "native:serve": "automation/native/tg-site --serve dist 8080"
+  }
+}

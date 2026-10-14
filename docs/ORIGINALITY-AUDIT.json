@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "buck-converter-duty-cycle-current-ripple",
+    "newCentralQuestion": "Buck converters: the current ripple behind a lower voltage",
+    "screen": {
+      "checkedArticles": 24,
+      "largestMatches": [
+        {
+          "slug": "ai-quantization-memory-precision-tradeoffs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "avif-smaller-images-without-blind-tradeoffs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "containers-and-kubernetes-different-jobs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "dns-how-domain-names-find-websites",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "http3-quic-explained",
+          "candidateSevenWordOverlap": 0.0
+        }
+      ]
+    },
+    "scope": "Deterministic archive-wide prose screen, plus editorial review of distinct technical questions. No proof of universal originality."
+  },
+  {
+    "slug": "op-amp-negative-feedback-virtual-short-limits",
+    "newCentralQuestion": "Op-amp feedback: why a virtual short is not a real connection",
+    "screen": {
+      "checkedArticles": 24,
+      "largestMatches": [
+        {
+          "slug": "ai-quantization-memory-precision-tradeoffs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "avif-smaller-images-without-blind-tradeoffs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "containers-and-kubernetes-different-jobs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "dns-how-domain-names-find-websites",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "http3-quic-explained",
+          "candidateSevenWordOverlap": 0.0
+        }
+      ]
+    },
+    "scope": "Deterministic archive-wide prose screen, plus editorial review of distinct technical questions. No proof of universal originality."
+  },
+  {
+    "slug": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "newCentralQuestion": "DDR5 on-die ECC: useful protection, but not the whole memory path",
+    "screen": {
+      "checkedArticles": 24,
+      "largestMatches": [
+        {
+          "slug": "ai-quantization-memory-precision-tradeoffs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "avif-smaller-images-without-blind-tradeoffs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "containers-and-kubernetes-different-jobs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "dns-how-domain-names-find-websites",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "http3-quic-explained",
+          "candidateSevenWordOverlap": 0.0
+        }
+      ]
+    },
+    "scope": "Deterministic archive-wide prose screen, plus editorial review of distinct technical questions. No proof of universal originality."
+  },
+  {
+    "slug": "content-security-policy-nonces-hashes-report-only",
+    "newCentralQuestion": "Content Security Policy: make script trust explicit",
+    "screen": {
+      "checkedArticles": 24,
+      "largestMatches": [
+        {
+          "slug": "ai-quantization-memory-precision-tradeoffs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "avif-smaller-images-without-blind-tradeoffs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "containers-and-kubernetes-different-jobs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "dns-how-domain-names-find-websites",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "http3-quic-explained",
+          "candidateSevenWordOverlap": 0.0
+        }
+      ]
+    },
+    "scope": "Deterministic archive-wide prose screen, plus editorial review of distinct technical questions. No proof of universal originality."
+  },
+  {
+    "slug": "ai-probability-calibration-confidence-reliability",
+    "newCentralQuestion": "AI confidence: when an 80% prediction should mean something",
+    "screen": {
+      "checkedArticles": 24,
+      "largestMatches": [
+        {
+          "slug": "ai-quantization-memory-precision-tradeoffs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "avif-smaller-images-without-blind-tradeoffs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "containers-and-kubernetes-different-jobs",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "dns-how-domain-names-find-websites",
+          "candidateSevenWordOverlap": 0.0
+        },
+        {
+          "slug": "http3-quic-explained",
+          "candidateSevenWordOverlap": 0.0
+        }
+      ]
+    },
+    "scope": "Deterministic archive-wide prose screen, plus editorial review of distinct technical questions. No proof of universal originality."
+  }
+]
