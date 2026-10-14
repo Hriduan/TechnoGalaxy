@@ -1,0 +1,1302 @@
+[
+  {
+    "article": "containers-and-kubernetes-different-jobs",
+    "role": "hero",
+    "file": "blogposts/containers-and-kubernetes-different-jobs/images/hero.webp",
+    "alt": "Three modular server enclosures, including an open chassis showing its components",
+    "size": [
+      1584,
+      672
+    ],
+    "sha256": "328416f95066cfe345e32a35112e8b8f5e437e12e75e4a31cd7efda9d0b75e81",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "containers-and-kubernetes-different-jobs",
+    "role": "inline-1",
+    "file": "blogposts/containers-and-kubernetes-different-jobs/images/editorial-1.webp",
+    "alt": "An open server module with internal hardware",
+    "size": [
+      408,
+      300
+    ],
+    "sha256": "96d6bbd1ad0de93c4ac6e853467ff7b5efa57173893f2ac5c6171eaba5b66329",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "containers-and-kubernetes-different-jobs",
+    "role": "inline-2",
+    "file": "blogposts/containers-and-kubernetes-different-jobs/images/editorial-2.webp",
+    "alt": "Coordinated server racks and network cabling",
+    "size": [
+      408,
+      300
+    ],
+    "sha256": "9222e4e2aac5bc9f985eee5f4d5ae834df8f4178f5f581e69bc3ce0320bcb22f",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "containers-and-kubernetes-different-jobs",
+    "role": "inline-3",
+    "file": "blogposts/containers-and-kubernetes-different-jobs/images/editorial-3.webp",
+    "alt": "Server modules arranged into a compute cluster",
+    "size": [
+      408,
+      300
+    ],
+    "sha256": "94aeedc61c7288f4e7075074a4c6e13eb5d34f5c63a382be12ccd5a7b0cbccda",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "dns-how-domain-names-find-websites",
+    "role": "hero",
+    "file": "blogposts/dns-how-domain-names-find-websites/images/hero.webp",
+    "alt": "Laptop, router and server linked by network cables",
+    "size": [
+      1584,
+      672
+    ],
+    "sha256": "db837c8f602cec1fd58be510936ba85f13368952578ecb11279755b5daa54577",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "dns-how-domain-names-find-websites",
+    "role": "inline-1",
+    "file": "blogposts/dns-how-domain-names-find-websites/images/editorial-1.webp",
+    "alt": "Optical patch panel with organized fiber connections",
+    "size": [
+      408,
+      300
+    ],
+    "sha256": "e11158582c5274ff3be63d38cbf5a99315910b40a0da1f904754e3f69879547f",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "dns-how-domain-names-find-websites",
+    "role": "inline-2",
+    "file": "blogposts/dns-how-domain-names-find-websites/images/editorial-2.webp",
+    "alt": "Close-up of Ethernet ports and cable connectors",
+    "size": [
+      408,
+      300
+    ],
+    "sha256": "45f8a523a06223773811432463b57b5f291541872d35ab526d82970077e38321",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "dns-how-domain-names-find-websites",
+    "role": "inline-3",
+    "file": "blogposts/dns-how-domain-names-find-websites/images/editorial-3.webp",
+    "alt": "Router, switch and server connected on a tabletop",
+    "size": [
+      408,
+      300
+    ],
+    "sha256": "93d5d9f0027201cbb6c8e932d2255659c524646892cd90f93409a02a52ecbfc9",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "webgpu-browser-compute-explained",
+    "role": "hero",
+    "file": "blogposts/webgpu-browser-compute-explained/images/hero.webp",
+    "alt": "Laptop beside a dedicated graphics card",
+    "size": [
+      1584,
+      672
+    ],
+    "sha256": "e327abd898208249ac023d158520a07bdc0d0a08a0ac5183de02ef77f914b8b9",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "webgpu-browser-compute-explained",
+    "role": "inline-1",
+    "file": "blogposts/webgpu-browser-compute-explained/images/editorial-1.webp",
+    "alt": "Graphics processor and copper heatsinks on a circuit board",
+    "size": [
+      414,
+      306
+    ],
+    "sha256": "1cbd2f5c77e90fc267bfd36df064acbeda5a15cc3b9397e73bb88ba21100f904",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "webgpu-browser-compute-explained",
+    "role": "inline-2",
+    "file": "blogposts/webgpu-browser-compute-explained/images/editorial-2.webp",
+    "alt": "Graphics memory chips on a processor board",
+    "size": [
+      414,
+      306
+    ],
+    "sha256": "17398ea8a2061f8e6acb94cf4370256ce3cc3ff9b14efb95530a3805a64a44ce",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "webgpu-browser-compute-explained",
+    "role": "inline-3",
+    "file": "blogposts/webgpu-browser-compute-explained/images/editorial-3.webp",
+    "alt": "Laptop and graphics hardware arranged together",
+    "size": [
+      414,
+      306
+    ],
+    "sha256": "ae6a686d57d05006236024fe8c6b6c7ae3be8c4c68dbb8a3ac1dfa87929766f0",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "wifi7-multi-link-real-world-benefits",
+    "role": "hero",
+    "file": "blogposts/wifi7-multi-link-real-world-benefits/images/hero.webp",
+    "alt": "Wireless router and access point on an empty shelf",
+    "size": [
+      1584,
+      672
+    ],
+    "sha256": "93905e56c3fa33843b25b570efdcd1f37f11a55e5bbba2bd15e0ab1321fd426c",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "wifi7-multi-link-real-world-benefits",
+    "role": "inline-1",
+    "file": "blogposts/wifi7-multi-link-real-world-benefits/images/editorial-1.webp",
+    "alt": "Two network devices linked by an Ethernet cable",
+    "size": [
+      414,
+      306
+    ],
+    "sha256": "823322d6d49c1400906c4a53b6d2c1ad93f0a4cc39d9353d4d411d763538912b",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "wifi7-multi-link-real-world-benefits",
+    "role": "inline-2",
+    "file": "blogposts/wifi7-multi-link-real-world-benefits/images/editorial-2.webp",
+    "alt": "Wireless router antennas and network ports",
+    "size": [
+      414,
+      306
+    ],
+    "sha256": "72dd97ebf295e632f654c369587903d5bad80b3c88e18c7b24689b6b7cb4aa0e",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "wifi7-multi-link-real-world-benefits",
+    "role": "inline-3",
+    "file": "blogposts/wifi7-multi-link-real-world-benefits/images/editorial-3.webp",
+    "alt": "Access point and network switch on a desk",
+    "size": [
+      414,
+      306
+    ],
+    "sha256": "21ea6c95f842d6654a6310fec59ca63afc942caa1f0df23a2eb6ec53f79e85e5",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "matter-smart-home-standard-explained",
+    "role": "hero",
+    "file": "blogposts/matter-smart-home-standard-explained/images/hero.webp",
+    "alt": "Smart plug, connected hub, switch module and illuminated lamp socket",
+    "size": [
+      1584,
+      672
+    ],
+    "sha256": "3c02542f012334b72929e5f77decbbd66823d3267f31ea83c6be5947ec6621ff",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "matter-smart-home-standard-explained",
+    "role": "inline-1",
+    "file": "blogposts/matter-smart-home-standard-explained/images/editorial-1.webp",
+    "alt": "Circuit board inside an unbranded connected plug",
+    "size": [
+      376,
+      268
+    ],
+    "sha256": "c10ab26f9fe8d60261103e03e382ec311034c00866582e8051f0033a2cca41fd",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "matter-smart-home-standard-explained",
+    "role": "inline-2",
+    "file": "blogposts/matter-smart-home-standard-explained/images/editorial-2.webp",
+    "alt": "Router beside a compact smart-home hub",
+    "size": [
+      376,
+      268
+    ],
+    "sha256": "0a16fda8c030ce7dfcb949c5dfe0ed8d799ec1e346dfb545930e8eb25369e7ca",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "matter-smart-home-standard-explained",
+    "role": "inline-3",
+    "file": "blogposts/matter-smart-home-standard-explained/images/editorial-3.webp",
+    "alt": "Smart switches, outlets and hub arranged together",
+    "size": [
+      376,
+      268
+    ],
+    "sha256": "2df2c80426bf8d72f0ab6951b332aa8fb16903fbcfeded7a76a83aeb242f3b23",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "passkeys-public-key-sign-in-explained",
+    "role": "hero",
+    "file": "blogposts/passkeys-public-key-sign-in-explained/images/hero.webp",
+    "alt": "Laptop, phone and hardware security key",
+    "size": [
+      1584,
+      672
+    ],
+    "sha256": "54ff35a91f199454035d260a26384313109443283f9fafeb8f1f226b2df17b80",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "passkeys-public-key-sign-in-explained",
+    "role": "inline-1",
+    "file": "blogposts/passkeys-public-key-sign-in-explained/images/editorial-1.webp",
+    "alt": "USB security token resting beside a laptop",
+    "size": [
+      376,
+      268
+    ],
+    "sha256": "caced7251cd54f68ff64e8666cca95f202a882916985efb93c2342246913959a",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "passkeys-public-key-sign-in-explained",
+    "role": "inline-2",
+    "file": "blogposts/passkeys-public-key-sign-in-explained/images/editorial-2.webp",
+    "alt": "Phone beside an unbranded security token",
+    "size": [
+      376,
+      268
+    ],
+    "sha256": "02b59c6d5767ed8b7ceb2b3b242a307002d5d7fa8e359e705949117907ed6bcf",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "passkeys-public-key-sign-in-explained",
+    "role": "inline-3",
+    "file": "blogposts/passkeys-public-key-sign-in-explained/images/editorial-3.webp",
+    "alt": "Metal padlock and hardware security token",
+    "size": [
+      376,
+      268
+    ],
+    "sha256": "81d10eeefb3917c05ac319b6078a43ad0b7a4b2b919b66f192baa05d21669183",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "http3-quic-explained",
+    "role": "hero",
+    "file": "blogposts/http3-quic-explained/images/hero.webp",
+    "alt": "Laptop, phone and router with network cabling",
+    "size": [
+      1584,
+      672
+    ],
+    "sha256": "6613f05553a7632f85b23e946ecabaf198710db39198392105b90b6e295b7b16",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "http3-quic-explained",
+    "role": "inline-1",
+    "file": "blogposts/http3-quic-explained/images/editorial-1.webp",
+    "alt": "Two cable connections on a network switch",
+    "size": [
+      372,
+      264
+    ],
+    "sha256": "a2da46518887c114cb70f6084bd6d5099024f6945ea7dc27b2cb7d9a7cfe9d4b",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "http3-quic-explained",
+    "role": "inline-2",
+    "file": "blogposts/http3-quic-explained/images/editorial-2.webp",
+    "alt": "Network connectors and Ethernet ports",
+    "size": [
+      372,
+      264
+    ],
+    "sha256": "df7d9b342db787e40da1671ce1c3e7eb276fab8347d952cd005f7ba7e2a92d89",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "http3-quic-explained",
+    "role": "inline-3",
+    "file": "blogposts/http3-quic-explained/images/editorial-3.webp",
+    "alt": "Servers linked through a compact router",
+    "size": [
+      372,
+      264
+    ],
+    "sha256": "2404dfed6aa8e80fe25c05b4fa175c17b3686406fa7835870abe0f89c9fc6411",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "tls13-what-https-protects",
+    "role": "hero",
+    "file": "blogposts/tls13-what-https-protects/images/hero.webp",
+    "alt": "Laptop, network cable and closed metal padlock",
+    "size": [
+      1376,
+      768
+    ],
+    "sha256": "96d7dbea4a5dcae624b5df1151892cff0775194490b261274e113ef17e913852",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "tls13-what-https-protects",
+    "role": "inline-1",
+    "file": "blogposts/tls13-what-https-protects/images/editorial-1.webp",
+    "alt": "Network adapter beside a brass locking mechanism",
+    "size": [
+      372,
+      264
+    ],
+    "sha256": "58cc5c0f6940377a0ca2d5e83ec26e5d827c80c1b922d924698a05d9573900b8",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "tls13-what-https-protects",
+    "role": "inline-2",
+    "file": "blogposts/tls13-what-https-protects/images/editorial-2.webp",
+    "alt": "Small server beside a closed padlock",
+    "size": [
+      372,
+      264
+    ],
+    "sha256": "363a965f1d75e716ff61fae03c3f171c775586810becad464a79724d0d52899c",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "tls13-what-https-protects",
+    "role": "inline-3",
+    "file": "blogposts/tls13-what-https-protects/images/editorial-3.webp",
+    "alt": "Optical cable endpoints arranged beside a padlock",
+    "size": [
+      372,
+      264
+    ],
+    "sha256": "80c5ff83cfe48f7238ad9f64a97826e097fb47bc160d0ce2ee065444d2b307a8",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "progressive-web-apps-offline-with-limits",
+    "role": "hero",
+    "file": "blogposts/progressive-web-apps-offline-with-limits/images/hero.webp",
+    "alt": "Tablet and laptop beside local storage",
+    "size": [
+      1584,
+      672
+    ],
+    "sha256": "14c4304a2a1de81ec2de59de133affd846b4c5dcb6d7bee2c9bf2fc21115cd62",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "progressive-web-apps-offline-with-limits",
+    "role": "inline-1",
+    "file": "blogposts/progressive-web-apps-offline-with-limits/images/editorial-1.webp",
+    "alt": "Phone beside external storage devices",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "84bb7d953cf3904ed23acff87abcc9891016524e13d7453ff017183120a0f4bd",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "progressive-web-apps-offline-with-limits",
+    "role": "inline-2",
+    "file": "blogposts/progressive-web-apps-offline-with-limits/images/editorial-2.webp",
+    "alt": "USB storage drive beside a laptop",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "bfa638e74f4bba55746f75b7e0225619c7000086ffa93631ada7a3c039d241ac",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "progressive-web-apps-offline-with-limits",
+    "role": "inline-3",
+    "file": "blogposts/progressive-web-apps-offline-with-limits/images/editorial-3.webp",
+    "alt": "Tablet, external drive and router",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "386615bd7fcac93a0d95af249eb67924aa933bef9cde6128b53d1cab8a5b7e63",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "zero-trust-resource-access-explained",
+    "role": "hero",
+    "file": "blogposts/zero-trust-resource-access-explained/images/hero.webp",
+    "alt": "Separate server groups with an access gateway, security tokens and selective connections",
+    "size": [
+      1584,
+      672
+    ],
+    "sha256": "50f48b39e4dac522a35785ca361e069e2f9143a6d06891447ae6ec74234492d5",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "zero-trust-resource-access-explained",
+    "role": "inline-1",
+    "file": "blogposts/zero-trust-resource-access-explained/images/editorial-1.webp",
+    "alt": "Network gateway beside a closed metal padlock",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "8cab73f8dd05b7f88f494848f28f475e6ebe91513c82a7f323311efae055a442",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "zero-trust-resource-access-explained",
+    "role": "inline-2",
+    "file": "blogposts/zero-trust-resource-access-explained/images/editorial-2.webp",
+    "alt": "Close-up of a security token and gateway enclosure",
+    "size": [
+      412,
+      113
+    ],
+    "sha256": "220cb992666e3565ebc5f6b8fe517946ecd6c1855b54537fba96ca2aab642b3f",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "zero-trust-resource-access-explained",
+    "role": "inline-3",
+    "file": "blogposts/zero-trust-resource-access-explained/images/editorial-3.webp",
+    "alt": "Separated server clusters with selective network links",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "62a78bce2e698a5c326f52d9dae41c9cab3e2db3f3af4822b3a5cfd3bfea9264",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "why-retrieval-makes-ai-more-useful",
+    "role": "hero",
+    "file": "blogposts/why-retrieval-makes-ai-more-useful/images/hero.webp",
+    "alt": "AI compute appliance beside paper records and storage cartridges",
+    "size": [
+      1584,
+      672
+    ],
+    "sha256": "db6ff00dcbc1d065aceb5abe0f408f934eea6b6c2dd3349889d12a9ec038eac6",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "why-retrieval-makes-ai-more-useful",
+    "role": "inline-1",
+    "file": "blogposts/why-retrieval-makes-ai-more-useful/images/editorial-1.webp",
+    "alt": "Compute server and removable storage modules",
+    "size": [
+      386,
+      278
+    ],
+    "sha256": "6fc571c95bd29ee2002f5f72322f64799d546190438ba433293d933546eaefa4",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "why-retrieval-makes-ai-more-useful",
+    "role": "inline-2",
+    "file": "blogposts/why-retrieval-makes-ai-more-useful/images/editorial-2.webp",
+    "alt": "Blank index cards grouped beside a processor board",
+    "size": [
+      386,
+      278
+    ],
+    "sha256": "12df9a7286876104d308fb650b56239c767f10e87e7d75d426a2cf5bd4e3d4df",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "why-retrieval-makes-ai-more-useful",
+    "role": "inline-3",
+    "file": "blogposts/why-retrieval-makes-ai-more-useful/images/editorial-3.webp",
+    "alt": "Storage cartridges connected to a compact compute device",
+    "size": [
+      386,
+      278
+    ],
+    "sha256": "729384d0c9674f3971d10f5bc3d7aff2ad92aacfa5fb32af4f706d06374cb155",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-quantization-memory-precision-tradeoffs",
+    "role": "hero",
+    "file": "blogposts/ai-quantization-memory-precision-tradeoffs/images/hero.webp",
+    "alt": "Large and small memory boards arranged side by side",
+    "size": [
+      1584,
+      672
+    ],
+    "sha256": "dc99af0f7c70eba0f5acb712971c274cd401fd3acb5cc23d37ce39a68c934bc0",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-quantization-memory-precision-tradeoffs",
+    "role": "inline-1",
+    "file": "blogposts/ai-quantization-memory-precision-tradeoffs/images/editorial-1.webp",
+    "alt": "Memory chips beside a copper heatsink",
+    "size": [
+      386,
+      278
+    ],
+    "sha256": "7a32a008e972693cd7b33eb01091b36671a9886d7fc1601ccbe73cfd30ea125a",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-quantization-memory-precision-tradeoffs",
+    "role": "inline-2",
+    "file": "blogposts/ai-quantization-memory-precision-tradeoffs/images/editorial-2.webp",
+    "alt": "Small inference board with organized electronic components",
+    "size": [
+      386,
+      278
+    ],
+    "sha256": "bbd1bb79712fca6b8c80faf824304031c126698499ed25aa3463996b39b28aa2",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-quantization-memory-precision-tradeoffs",
+    "role": "inline-3",
+    "file": "blogposts/ai-quantization-memory-precision-tradeoffs/images/editorial-3.webp",
+    "alt": "Two compact memory boards on a desk",
+    "size": [
+      386,
+      278
+    ],
+    "sha256": "c3dacfd686d6a15deb14a291978ccc118aa053d2197855142c43d07f48716e73",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "nvme-m2-ssd-buying-without-confusion",
+    "role": "hero",
+    "file": "blogposts/nvme-m2-ssd-buying-without-confusion/images/hero.webp",
+    "alt": "M.2 storage drives beside a 2.5-inch SSD",
+    "size": [
+      1376,
+      768
+    ],
+    "sha256": "e29365ac696e57244b7d527fdad1926739cc192928ba9eaec22b5848ba36937b",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "nvme-m2-ssd-buying-without-confusion",
+    "role": "inline-1",
+    "file": "blogposts/nvme-m2-ssd-buying-without-confusion/images/editorial-1.webp",
+    "alt": "Gold M.2 connector contacts and notch",
+    "size": [
+      354,
+      267
+    ],
+    "sha256": "0b2a275ffe4b624a5b6b922a24e5219a9ec8f80a6912daf9311c869230d055ea",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "nvme-m2-ssd-buying-without-confusion",
+    "role": "inline-2",
+    "file": "blogposts/nvme-m2-ssd-buying-without-confusion/images/editorial-2.webp",
+    "alt": "Storage drive beside an exposed laptop motherboard",
+    "size": [
+      354,
+      267
+    ],
+    "sha256": "6bf591b233916c5208c812cb99ca72798420d7143254ce7e33c74dd8cc3792af",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "nvme-m2-ssd-buying-without-confusion",
+    "role": "inline-3",
+    "file": "blogposts/nvme-m2-ssd-buying-without-confusion/images/editorial-3.webp",
+    "alt": "M.2 drive beside a detached copper heatsink",
+    "size": [
+      354,
+      266
+    ],
+    "sha256": "305b1ae7d2d4d9daf4bb460301ae2126e72155f751b9ca0602b78f573b9369eb",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "oauth-pkce-why-authorization-codes-need-proof",
+    "role": "hero",
+    "file": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/hero.webp",
+    "alt": "Laptop, phone, padlock and security token",
+    "size": [
+      1376,
+      768
+    ],
+    "sha256": "df13df3559440b68ba2dad898e697228ae071e6ec93d0f298bbb49efd8dd91f0",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "oauth-pkce-why-authorization-codes-need-proof",
+    "role": "inline-1",
+    "file": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/editorial-1.webp",
+    "alt": "Unmarked key and lock-shaped tokens",
+    "size": [
+      354,
+      267
+    ],
+    "sha256": "842cdde4cabf90f506b49b8442dc33ea934d6d51125eeb8af4cce1cc236e2e40",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "oauth-pkce-why-authorization-codes-need-proof",
+    "role": "inline-2",
+    "file": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/editorial-2.webp",
+    "alt": "Hardware security token beside a laptop",
+    "size": [
+      354,
+      267
+    ],
+    "sha256": "837e24978e06ac59d27aadd7ea263a1ef246b1c2eaedee499a3cc1cd5d969f60",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "oauth-pkce-why-authorization-codes-need-proof",
+    "role": "inline-3",
+    "file": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/editorial-3.webp",
+    "alt": "Server, padlock and two different security tokens",
+    "size": [
+      354,
+      266
+    ],
+    "sha256": "6472728aa173547a8eef9813cfc5fd437add0f37154d37af99763cc5f4477af2",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "avif-smaller-images-without-blind-tradeoffs",
+    "role": "hero",
+    "file": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/hero.webp",
+    "alt": "Camera lens and memory card beside a laptop",
+    "size": [
+      1376,
+      768
+    ],
+    "sha256": "b812520805fe7a99e4165974b2523f6f816da6d84e39ed1e564a3e59c8a97270",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "avif-smaller-images-without-blind-tradeoffs",
+    "role": "inline-1",
+    "file": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/editorial-1.webp",
+    "alt": "Optical lens glass beside a memory card",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "7a078e67126d05df48ba96a77d9af2a827bec04e6802e379ee8c62068f4e43fe",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "avif-smaller-images-without-blind-tradeoffs",
+    "role": "inline-2",
+    "file": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/editorial-2.webp",
+    "alt": "Two tablets beside a camera lens",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "875e08a631a99467fff8d4e21572ea5118e70ff80f6953e9c9557f1e1c4a0d64",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "avif-smaller-images-without-blind-tradeoffs",
+    "role": "inline-3",
+    "file": "blogposts/avif-smaller-images-without-blind-tradeoffs/images/editorial-3.webp",
+    "alt": "Camera, solid-state drive and coiled cable",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "13431f3065ff96bc39fa9e2bb4763b2c16494abf0382c9a731e2016dd96124da",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "transformer-efficiency-core-and-copper-losses",
+    "role": "hero",
+    "file": "blogposts/transformer-efficiency-core-and-copper-losses/images/hero.webp",
+    "alt": "Electrical transformer with copper coils and laminated core",
+    "size": [
+      1584,
+      672
+    ],
+    "sha256": "c408c78f8c9954ce0d26b802aa2935524d4f020fec2517048ac7c6d964f993c6",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "transformer-efficiency-core-and-copper-losses",
+    "role": "inline-1",
+    "file": "blogposts/transformer-efficiency-core-and-copper-losses/images/editorial-1.webp",
+    "alt": "Copper winding around a laminated magnetic core",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "d5e3e29ae6919366b6d5028e01b511a3b10373cbf022ad11b43f515f3ce39083",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "transformer-efficiency-core-and-copper-losses",
+    "role": "inline-2",
+    "file": "blogposts/transformer-efficiency-core-and-copper-losses/images/editorial-2.webp",
+    "alt": "Three-coil electrical transformer assembly",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "76feb3bdf1d02999b6a3c6d8b558bd8a5190015aa024f66d7f8cbd5c1cf0acb8",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "transformer-efficiency-core-and-copper-losses",
+    "role": "inline-3",
+    "file": "blogposts/transformer-efficiency-core-and-copper-losses/images/editorial-3.webp",
+    "alt": "Two transformers with different copper winding arrangements",
+    "size": [
+      412,
+      304
+    ],
+    "sha256": "69708299ae0094ba21f409e2e7d63d6eef927f48d6700f9810f0ea683eb1dc92",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "adc-sampling-aliasing-and-antialias-filters",
+    "role": "hero",
+    "file": "blogposts/adc-sampling-aliasing-and-antialias-filters/images/hero.webp",
+    "alt": "Oscilloscope, ADC board and probe cables",
+    "size": [
+      1376,
+      768
+    ],
+    "sha256": "bd9515b81bf893ad58ff55ea8c7efcba57464bc6c32925fb3ff9b4b345b6e237",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "adc-sampling-aliasing-and-antialias-filters",
+    "role": "inline-1",
+    "file": "blogposts/adc-sampling-aliasing-and-antialias-filters/images/editorial-1.webp",
+    "alt": "Close-up of a converter chip and circuit components",
+    "size": [
+      406,
+      298
+    ],
+    "sha256": "48773a436454d0e30ef91f48cd97f0be79cceed49fafebe7410c0b9450f2921d",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "adc-sampling-aliasing-and-antialias-filters",
+    "role": "inline-2",
+    "file": "blogposts/adc-sampling-aliasing-and-antialias-filters/images/editorial-2.webp",
+    "alt": "Analog filter circuit with coils and passive components",
+    "size": [
+      406,
+      298
+    ],
+    "sha256": "6c37e7b94bfd8a3fcd9bc2657c16520c5a6440abf178c6cf38d9064d12095529",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "adc-sampling-aliasing-and-antialias-filters",
+    "role": "inline-3",
+    "file": "blogposts/adc-sampling-aliasing-and-antialias-filters/images/editorial-3.webp",
+    "alt": "ADC evaluation board and signal-generator probe",
+    "size": [
+      406,
+      152
+    ],
+    "sha256": "334b766f8fa34dad3c36a513789852528a0387b6de84663a525f7d160f945bc9",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "solar-mppt-operating-point-explained",
+    "role": "hero",
+    "file": "blogposts/solar-mppt-operating-point-explained/images/hero.webp",
+    "alt": "Photovoltaic panel beside a power converter board with copper inductor",
+    "size": [
+      1584,
+      672
+    ],
+    "sha256": "c852d4caaded54ffc0019477b8078ff6159127b84447158102d607a5e4d69fee",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "solar-mppt-operating-point-explained",
+    "role": "inline-1",
+    "file": "blogposts/solar-mppt-operating-point-explained/images/editorial-1.webp",
+    "alt": "Close-up of an individual photovoltaic cell",
+    "size": [
+      406,
+      298
+    ],
+    "sha256": "a29923a67cd2c4198d7af0ed03bef48b8016cad9a70282c13f18f4c225707255",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "solar-mppt-operating-point-explained",
+    "role": "inline-2",
+    "file": "blogposts/solar-mppt-operating-point-explained/images/editorial-2.webp",
+    "alt": "DC-DC converter with copper coil beside a small panel",
+    "size": [
+      406,
+      298
+    ],
+    "sha256": "e48e097961902a03842ec3c3f561cca6c9e18fb67d3dc8cf73932cbd52b80abf",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "solar-mppt-operating-point-explained",
+    "role": "inline-3",
+    "file": "blogposts/solar-mppt-operating-point-explained/images/editorial-3.webp",
+    "alt": "Solar panel array against an empty sky",
+    "size": [
+      406,
+      298
+    ],
+    "sha256": "82ace087d7521f516e2c834327fab37022dadc295ba060a72c6252d7b3294f0c",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "rag-evaluation-retrieval-groundedness-completeness",
+    "role": "hero",
+    "file": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/hero.webp",
+    "alt": "Compute appliance beside two trays of evidence cards and a magnifying glass",
+    "size": [
+      1376,
+      768
+    ],
+    "sha256": "491359b670db792f3b22c98b0ea8f9b8c862e2b064e9006ecd07bad0853cc70c",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "rag-evaluation-retrieval-groundedness-completeness",
+    "role": "inline-1",
+    "file": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/editorial-1.webp",
+    "alt": "Storage modules arranged in parallel comparison rows",
+    "size": [
+      366,
+      258
+    ],
+    "sha256": "f96cf430fb2b53f3bbe07cac03ecbbc25fdc4fbf2911ecff6c38bf0debe36576",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "rag-evaluation-retrieval-groundedness-completeness",
+    "role": "inline-2",
+    "file": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/editorial-2.webp",
+    "alt": "Blank documents and magnifying glass beside a compute module",
+    "size": [
+      366,
+      258
+    ],
+    "sha256": "e7027f3d65ab6d70f9938f4c9397888d228ce970dae2e9f75b36563dc6eec6d3",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "rag-evaluation-retrieval-groundedness-completeness",
+    "role": "inline-3",
+    "file": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/editorial-3.webp",
+    "alt": "Processor board beside two trays of evidence cards",
+    "size": [
+      366,
+      258
+    ],
+    "sha256": "4b54b270a045a39a2235f70f87e2d7f109a981e28b124751b2e919a122be3f73",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-predictive-maintenance-sensors-to-decisions",
+    "role": "hero",
+    "file": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/hero.webp",
+    "alt": "Industrial electric motor, sensor and data acquisition board on a laboratory bench",
+    "size": [
+      1376,
+      768
+    ],
+    "sha256": "ec82f02ef436e05bae35e5f4a35a40836ec78d1e7f821bde3bc06a313f78de6b",
+    "origin": "AI-generated people-free topic-specific editorial cover, standalone landscape composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-predictive-maintenance-sensors-to-decisions",
+    "role": "inline-1",
+    "file": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/editorial-1.webp",
+    "alt": "Close-up of industrial motor cooling fins and metal housing",
+    "size": [
+      157,
+      258
+    ],
+    "sha256": "c0fee51875465e03df1c436ce535ace0d8c9d7cbedad9457aa6605c336f712fb",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-predictive-maintenance-sensors-to-decisions",
+    "role": "inline-2",
+    "file": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/editorial-2.webp",
+    "alt": "Motor beside a compact data acquisition device",
+    "size": [
+      366,
+      258
+    ],
+    "sha256": "e040d3c7a0626dd1239ac76927d747f001cff49927535cb73b51af053ac6d492",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-predictive-maintenance-sensors-to-decisions",
+    "role": "inline-3",
+    "file": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/editorial-3.webp",
+    "alt": "Mechanical bearing beside a compact sensor",
+    "size": [
+      366,
+      258
+    ],
+    "sha256": "2bb66ad75f94bc7bec890459238edda03afc20f44146f65f4f090408a53658d9",
+    "origin": "AI-generated people-free topic-specific editorial illustration; independently cropped composition",
+    "livingCreatures": false
+  },
+  {
+    "article": "buck-converter-duty-cycle-current-ripple",
+    "role": "hero",
+    "file": "blogposts/buck-converter-duty-cycle-current-ripple/images/hero.webp",
+    "alt": "The buck power stage: Follow the energy path; feedback regulates within component limits.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "2e33bef919f31e49b83693ed128244b140ce3879e65b1a2a723470a051a18129",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "buck-converter-duty-cycle-current-ripple",
+    "role": "inline-1",
+    "file": "blogposts/buck-converter-duty-cycle-current-ripple/images/editorial-1.webp",
+    "alt": "Duty cycle is a fraction of time: Ideal steady-state continuous conduction: Vout / Vin = D.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "906980b094e62c28ae78b116ad7effbaf0fdda68d937d27d3fedbd411c3e4bdd",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "buck-converter-duty-cycle-current-ripple",
+    "role": "inline-2",
+    "file": "blogposts/buck-converter-duty-cycle-current-ripple/images/editorial-2.webp",
+    "alt": "Average current is not peak current: Illustrative CCM waveform: 2 A average, 0.6 A peak-to-peak ripple.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "87d5a71a1c24935be85868ff745ae3d1e53969ac11eb592b76410665766b6625",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "buck-converter-duty-cycle-current-ripple",
+    "role": "inline-3",
+    "file": "blogposts/buck-converter-duty-cycle-current-ripple/images/editorial-3.webp",
+    "alt": "Check the whole power stage: A component list needs operating conditions, not just nominal values.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "a0fdc3b9bf2c44f421547bc3c959ae05eed21733e870dc64e1f0670e5fd80671",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "op-amp-negative-feedback-virtual-short-limits",
+    "role": "hero",
+    "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/hero.webp",
+    "alt": "Negative feedback is a corrective loop: Near-equal input voltages are an operating result, not a physical short.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "da3f9076a3d5c732c66622446bf91ac51bc706608322a2bf4d5646829eec8b49",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "op-amp-negative-feedback-virtual-short-limits",
+    "role": "inline-1",
+    "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/editorial-1.webp",
+    "alt": "A small difference can produce an output: Simplified low-frequency relation: Vout = A × (V+ − V−).",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "20f7bc99f36fbeb5e9941adc32f775f2fb08971c5f148084d5a0fb4d899ccf78",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "op-amp-negative-feedback-virtual-short-limits",
+    "role": "inline-2",
+    "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/editorial-2.webp",
+    "alt": "Output limits interrupt ideal following: Conceptual follower response with a hypothetical ±2 V output limit.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "0a784401f4fda10ec0aa2ba7f6a485f45b89d6b1fd51bc7fa224cee8cc45b7db",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "op-amp-negative-feedback-virtual-short-limits",
+    "role": "inline-3",
+    "file": "blogposts/op-amp-negative-feedback-virtual-short-limits/images/editorial-3.webp",
+    "alt": "Three checks before the shortcut: Do not apply “V+ ≈ V−” without checking the operating conditions.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "2d5f9e5049a9fddf495bd0e4aa4d124c8f6bc4aa789aa02c3cc184df1cea4083",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "role": "hero",
+    "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/hero.webp",
+    "alt": "Locate the ECC boundary: Micron describes correction inside the DRAM before read data leaves the device.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "e1fb78ad8ed7f7abd4199d593647662455dcc0713ae105c57942dee81f972afd",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "role": "inline-1",
+    "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/editorial-1.webp",
+    "alt": "Single-error correction has a scope: The described on-die code corrects a single-bit error in its codeword.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "3b25434711ea40f101f651d74c37798bb23c79035f1be41655e83eb3a1368533",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "role": "inline-2",
+    "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/editorial-2.webp",
+    "alt": "Scrubbing updates retained contents: ECS is different from merely returning a corrected read value.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "aaeaefb91380e7dd2244ea85ab67932fb7a86f6288e87d9eb9c6dfa0dd18cc95",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "ddr5-on-die-ecc-memory-protection-boundaries",
+    "role": "inline-3",
+    "file": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/editorial-3.webp",
+    "alt": "Reliability features do different jobs: Correction, scrubbing, repair and reporting should not be treated as synonyms.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "914f3ae6af453eff39a8c9bb16f0cafb937b3372f9c4961f20c87389522b31a9",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "content-security-policy-nonces-hashes-report-only",
+    "role": "hero",
+    "file": "blogposts/content-security-policy-nonces-hashes-report-only/images/hero.webp",
+    "alt": "Make script permission explicit: CSP is defense in depth, not a replacement for safe input handling.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "667166f351da0eebc10588e3f2827a946b8ce80aa8eaf53dd72fe946dfef675d",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "content-security-policy-nonces-hashes-report-only",
+    "role": "inline-1",
+    "file": "blogposts/content-security-policy-nonces-hashes-report-only/images/editorial-1.webp",
+    "alt": "Nonce values belong to a response: Unpredictable and fresh on every response; authorize only intended scripts.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "c73cf2eb88bf65e0f56992743121cfa1e5dd3273d5f4e6b2f7c11e6f85430d73",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "content-security-policy-nonces-hashes-report-only",
+    "role": "inline-2",
+    "file": "blogposts/content-security-policy-nonces-hashes-report-only/images/editorial-2.webp",
+    "alt": "Hashes bind permission to content: Unchanged bytes retain the hash; changed bytes need an updated policy.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "2b2854411845aac00f34076ee27e3322cd012cae993221e9089efc9b751e4b78",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "content-security-policy-nonces-hashes-report-only",
+    "role": "inline-3",
+    "file": "blogposts/content-security-policy-nonces-hashes-report-only/images/editorial-3.webp",
+    "alt": "Report-only is not blocking: Use the two modes deliberately and label them clearly.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "ed7bd725dc65bcc8cfb4d3fcc1db52ac2b03bb6104cc008320dfdcc222adfd77",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-probability-calibration-confidence-reliability",
+    "role": "hero",
+    "file": "blogposts/ai-probability-calibration-confidence-reliability/images/hero.webp",
+    "alt": "Does the probability match the outcomes?: Reliability diagrams compare predicted probabilities with observed frequencies.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "1788f07cdea8fdc169196c18654d9cdbafe17a9ce6633558c4a24c94877af0f7",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-probability-calibration-confidence-reliability",
+    "role": "inline-1",
+    "file": "blogposts/ai-probability-calibration-confidence-reliability/images/editorial-1.webp",
+    "alt": "An 80% group needs outcome evidence: Hypothetical group: 100 cases assigned probabilities close to 0.8.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "14905d23b76fb3f4d96b64c82a2bd32275d611f90b616fa356f04fc92460d7bb",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-probability-calibration-confidence-reliability",
+    "role": "inline-2",
+    "file": "blogposts/ai-probability-calibration-confidence-reliability/images/editorial-2.webp",
+    "alt": "Separate three data roles: Calibration is learned; final evaluation must remain meaningful.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "83f7cc30a922f28b32b64788ddd9c9c7ca1dacb6315a3a1da3d38e9d6810a448",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  },
+  {
+    "article": "ai-probability-calibration-confidence-reliability",
+    "role": "inline-3",
+    "file": "blogposts/ai-probability-calibration-confidence-reliability/images/editorial-3.webp",
+    "alt": "Calibration is not one aggregate score: A lower Brier loss alone does not isolate improved calibration.",
+    "size": [
+      1600,
+      900
+    ],
+    "sha256": "919a5d691426c10d2aa870a14b7647ed1a616bdaf0d1f9c5a48bfcc2b5d03ede",
+    "origin": "Original code-drawn explanatory diagram, grounded in article sources",
+    "livingCreatures": false
+  }
+]
