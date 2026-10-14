@@ -1,0 +1,70 @@
+{
+  "release": "Private + Public Publishing",
+  "checkedAt": "2026-10-14T07:07:03.612697+00:00",
+  "siteBuild": {
+    "revision": "bf9a651f7275",
+    "postCount": 25,
+    "routeCount": 43,
+    "siteUrl": "https://technogalaxy.tech",
+    "engine": "JavaScript + C++ validation",
+    "design": "TechnoGalaxy Mint Prism",
+    "styleDelivery": "inline full design system",
+    "scriptDelivery": "content-versioned filenames"
+  },
+  "pythonUnitTests": {
+    "passed": 97,
+    "realProviderCalls": 0,
+    "includes": [
+      "Public/local eligibility",
+      "Private/internal verified eligibility",
+      "Unconfirmed, expired, future and unknown visibility rejection",
+      "Private/public full mocked bundle generation and failure atomicity",
+      "Private diagnostic parity",
+      "Provider quotas, editorial rules and output boundaries"
+    ]
+  },
+  "browserTests": {
+    "passed": 1296,
+    "suites": {
+      "adsterra": 54,
+      "consent": 92,
+      "orbital": 632,
+      "mint": 518
+    },
+    "scope": "Local fixture checks, not live advertising or provider authentication"
+  },
+  "validation": {
+    "htmlPages": 69,
+    "localLinks": 3249,
+    "publicPaths": 345,
+    "nativeCpp": "passed",
+    "rootDist": "synchronized",
+    "secretScan": "passed; not a guarantee of all possible secret patterns",
+    "workflowJobs": [
+      "publish",
+      "deploy"
+    ],
+    "shellBlocksSyntaxPassed": 10,
+    "readmeLocalLinksAndImages": "passed"
+  },
+  "preserved": {
+    "articleJson": 25,
+    "articleSourceAndMediaFiles": 285,
+    "comparison": "Byte-for-byte against prior Activation Diagnostics ZIP"
+  },
+  "privateSetup": {
+    "requiredVariable": "TG_ACTIONS_FREE_ONLY_CONFIRMED=true only after actual account-side verification",
+    "verificationDate": "TG_FREE_VERIFIED_AT, actual UTC date at most 30 days old",
+    "billingVerifiedByCode": false,
+    "privatePagesPlanEligibility": "Owner must verify supported GitHub plan",
+    "optionalPagesSwitch": "TG_PAGES_DEPLOY_ENABLED=false skips Pages only"
+  },
+  "notPerformed": [
+    "Authenticated access to private GitHub repo",
+    "Changing billing, plan, budget or repository settings",
+    "Real-key API generation or diagnostics",
+    "Git commit/push or live deployment",
+    "Real CMP certification or ad delivery"
+  ],
+  "limitations": "No guarantee of perfect operation, uninterrupted daily output, permanent free quotas or account-wide zero bills. Free capacity or source/quality failure can safely stop publication."
+}

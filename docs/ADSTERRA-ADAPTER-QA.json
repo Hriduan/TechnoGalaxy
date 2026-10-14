@@ -1,0 +1,12 @@
+{
+  "checks": 54,
+  "actualCreativeDelivery": "UNVERIFIED: no live creatives or real CMP were used",
+  "allHttpsIntercepted": true,
+  "biceaBannerFrame": true,
+  "nativeFrameFixtureOnly": true,
+  "oneUnitInitializationPerPage": true,
+  "narrowMobileSkipped": true,
+  "unidentifiedAndDirectLinkBlocked": true,
+  "productionCmpUnconfigured": true,
+  "errors": []
+}
