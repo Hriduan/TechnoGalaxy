@@ -1,0 +1,20 @@
+{
+  "name": "technogalaxy-restricted-admin",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "login": "wrangler login",
+    "setup": "node scripts/setup.mjs",
+    "accounts": "node scripts/accounts.mjs",
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.151.1"
+  },
+  "engines": {
+    "node": ">=22.15"
+  }
+}

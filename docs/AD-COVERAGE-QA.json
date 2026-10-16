@@ -1,0 +1,698 @@
+{
+  "assertions": 124,
+  "cases": [
+    {
+      "name": "desktop-both",
+      "slots": [
+        {
+          "id": "article-after-cover",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "article-section-4",
+          "state": "creative-present",
+          "network": "adsterra",
+          "attempted": "adsterra",
+          "visible": true,
+          "format": "rectangle"
+        },
+        {
+          "id": "article-section-8",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "article-sidebar",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "article-after-reading",
+          "state": "creative-present",
+          "network": "adsterra",
+          "attempted": "adsterra",
+          "visible": true,
+          "format": "native"
+        },
+        {
+          "id": "page-close",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        }
+      ],
+      "google": 4,
+      "banner": 1,
+      "native": 1,
+      "overflow": false,
+      "containers": 1,
+      "interceptedRequests": 3
+    },
+    {
+      "name": "mobile-both",
+      "slots": [
+        {
+          "id": "article-after-cover",
+          "state": "creative-present",
+          "network": "adsterra",
+          "attempted": "adsterra",
+          "visible": true,
+          "format": "rectangle"
+        },
+        {
+          "id": "article-section-4",
+          "state": "creative-present",
+          "network": "adsterra",
+          "attempted": "adsterra",
+          "visible": true,
+          "format": "native"
+        },
+        {
+          "id": "article-section-8",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "article-sidebar",
+          "state": "ready",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-after-reading",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "page-close",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        }
+      ],
+      "google": 3,
+      "banner": 1,
+      "native": 1,
+      "overflow": false,
+      "containers": 1,
+      "interceptedRequests": 3
+    },
+    {
+      "name": "narrow-google",
+      "slots": [
+        {
+          "id": "article-after-cover",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "article-section-4",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "article-section-8",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "article-sidebar",
+          "state": "ready",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-after-reading",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "page-close",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        }
+      ],
+      "google": 5,
+      "banner": 0,
+      "native": 0,
+      "overflow": false,
+      "containers": 0,
+      "interceptedRequests": 1
+    },
+    {
+      "name": "desktop-google",
+      "slots": [
+        {
+          "id": "article-after-cover",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "article-section-4",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "article-section-8",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "article-sidebar",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "article-after-reading",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "page-close",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        }
+      ],
+      "google": 6,
+      "banner": 0,
+      "native": 0,
+      "overflow": false,
+      "containers": 0,
+      "interceptedRequests": 1
+    },
+    {
+      "name": "adsterra-only",
+      "slots": [
+        {
+          "id": "article-after-cover",
+          "state": "creative-present",
+          "network": "adsterra",
+          "attempted": "adsterra",
+          "visible": true,
+          "format": "rectangle"
+        },
+        {
+          "id": "article-section-4",
+          "state": "creative-present",
+          "network": "adsterra",
+          "attempted": "adsterra",
+          "visible": true,
+          "format": "native"
+        },
+        {
+          "id": "article-section-8",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-sidebar",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-after-reading",
+          "state": "consent-required",
+          "visible": false,
+          "format": "native"
+        },
+        {
+          "id": "page-close",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        }
+      ],
+      "google": 0,
+      "banner": 1,
+      "native": 1,
+      "overflow": false,
+      "containers": 1,
+      "interceptedRequests": 2
+    },
+    {
+      "name": "google-unfilled",
+      "slots": [
+        {
+          "id": "article-after-cover",
+          "state": "creative-present",
+          "network": "adsterra",
+          "attempted": "adsense,adsterra",
+          "visible": true,
+          "format": "rectangle"
+        },
+        {
+          "id": "article-section-4",
+          "state": "creative-present",
+          "network": "adsterra",
+          "attempted": "adsterra",
+          "visible": true,
+          "format": "native"
+        },
+        {
+          "id": "article-section-8",
+          "state": "unavailable",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-sidebar",
+          "state": "unavailable",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-after-reading",
+          "state": "unavailable",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "page-close",
+          "state": "unavailable",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": false,
+          "format": "responsive"
+        }
+      ],
+      "google": 5,
+      "banner": 1,
+      "native": 1,
+      "overflow": false,
+      "containers": 1,
+      "interceptedRequests": 3
+    },
+    {
+      "name": "google-blocked",
+      "slots": [
+        {
+          "id": "article-after-cover",
+          "state": "creative-present",
+          "network": "adsterra",
+          "attempted": "adsterra",
+          "visible": true,
+          "format": "rectangle"
+        },
+        {
+          "id": "article-section-4",
+          "state": "creative-present",
+          "network": "adsterra",
+          "attempted": "adsterra",
+          "visible": true,
+          "format": "native"
+        },
+        {
+          "id": "article-section-8",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-sidebar",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-after-reading",
+          "state": "consent-required",
+          "visible": false,
+          "format": "native"
+        },
+        {
+          "id": "page-close",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        }
+      ],
+      "google": 0,
+      "banner": 1,
+      "native": 1,
+      "overflow": false,
+      "containers": 1,
+      "interceptedRequests": 3
+    },
+    {
+      "name": "rejected",
+      "slots": [
+        {
+          "id": "article-after-cover",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-section-4",
+          "state": "consent-required",
+          "visible": false,
+          "format": "rectangle"
+        },
+        {
+          "id": "article-section-8",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-sidebar",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-after-reading",
+          "state": "consent-required",
+          "visible": false,
+          "format": "native"
+        },
+        {
+          "id": "page-close",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        }
+      ],
+      "google": 0,
+      "banner": 0,
+      "native": 0,
+      "overflow": false,
+      "containers": 0,
+      "interceptedRequests": 0
+    },
+    {
+      "name": "privacy-signal",
+      "slots": [
+        {
+          "id": "article-after-cover",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-section-4",
+          "state": "consent-required",
+          "visible": false,
+          "format": "rectangle"
+        },
+        {
+          "id": "article-section-8",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-sidebar",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "article-after-reading",
+          "state": "consent-required",
+          "visible": false,
+          "format": "native"
+        },
+        {
+          "id": "page-close",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        }
+      ],
+      "google": 0,
+      "banner": 0,
+      "native": 0,
+      "overflow": false,
+      "containers": 0,
+      "interceptedRequests": 0
+    },
+    {
+      "name": "route-home",
+      "slots": [
+        {
+          "id": "home-after-feature",
+          "state": "creative-present",
+          "network": "adsterra",
+          "attempted": "adsterra",
+          "visible": true,
+          "format": "rectangle"
+        },
+        {
+          "id": "collection-6",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "collection-12",
+          "state": "ready",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "collection-18",
+          "state": "ready",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "page-close",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        }
+      ],
+      "google": 2,
+      "banner": 1,
+      "native": 0,
+      "overflow": false,
+      "containers": 0,
+      "interceptedRequests": 2
+    },
+    {
+      "name": "route-articles/",
+      "slots": [
+        {
+          "id": "collection-6",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "page-close",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        }
+      ],
+      "google": 2,
+      "banner": 0,
+      "native": 0,
+      "overflow": false,
+      "containers": 0,
+      "interceptedRequests": 1
+    },
+    {
+      "name": "route-topics/",
+      "slots": [
+        {
+          "id": "topics-after-categories",
+          "state": "creative-present",
+          "network": "adsterra",
+          "attempted": "adsterra",
+          "visible": true,
+          "format": "rectangle"
+        },
+        {
+          "id": "page-close",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        }
+      ],
+      "google": 1,
+      "banner": 1,
+      "native": 0,
+      "overflow": false,
+      "containers": 0,
+      "interceptedRequests": 2
+    },
+    {
+      "name": "route-updates/",
+      "slots": [
+        {
+          "id": "updates-after-rss",
+          "state": "creative-present",
+          "network": "adsterra",
+          "attempted": "adsterra",
+          "visible": true,
+          "format": "rectangle"
+        },
+        {
+          "id": "collection-6",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "collection-12",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "collection-18",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        },
+        {
+          "id": "page-close",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        }
+      ],
+      "google": 4,
+      "banner": 1,
+      "native": 0,
+      "overflow": false,
+      "containers": 0,
+      "interceptedRequests": 2
+    },
+    {
+      "name": "route-about/",
+      "slots": [
+        {
+          "id": "information-sidebar",
+          "state": "ready",
+          "visible": false,
+          "format": "responsive"
+        },
+        {
+          "id": "page-close",
+          "state": "filled",
+          "network": "adsense",
+          "attempted": "adsense",
+          "visible": true,
+          "format": "responsive"
+        }
+      ],
+      "google": 1,
+      "banner": 0,
+      "native": 0,
+      "overflow": false,
+      "containers": 0,
+      "interceptedRequests": 1
+    },
+    {
+      "name": "contact-excluded",
+      "slots": [
+        {
+          "id": "information-sidebar",
+          "state": "consent-required",
+          "visible": false,
+          "format": "responsive"
+        }
+      ],
+      "google": 0,
+      "banner": 0,
+      "native": 0,
+      "overflow": false,
+      "containers": 0,
+      "interceptedRequests": 0
+    },
+    {
+      "name": "404-excluded",
+      "slots": [],
+      "google": 0,
+      "banner": 0,
+      "native": 0,
+      "overflow": false,
+      "containers": 0,
+      "interceptedRequests": 0
+    }
+  ],
+  "actualProviderRequests": 0,
+  "limitations": "Isolated mock delivery only. Does not prove real fill, account approval, provider policy compliance, regional CMP availability or earnings."
+}

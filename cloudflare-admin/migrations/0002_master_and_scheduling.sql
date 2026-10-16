@@ -1,0 +1,12 @@
+ALTER TABLE posts ADD COLUMN source_json TEXT;
+ALTER TABLE posts ADD COLUMN title TEXT;
+ALTER TABLE posts ADD COLUMN scheduled_at INTEGER;
+ALTER TABLE posts ADD COLUMN schedule_version INTEGER;
+ALTER TABLE posts ADD COLUMN schedule_actor_id TEXT;
+ALTER TABLE posts ADD COLUMN schedule_state TEXT NOT NULL DEFAULT 'none';
+ALTER TABLE posts ADD COLUMN schedule_error TEXT;
+ALTER TABLE posts ADD COLUMN schedule_attempts INTEGER NOT NULL DEFAULT 0;
+ALTER TABLE posts ADD COLUMN next_attempt_at INTEGER;
+ALTER TABLE posts ADD COLUMN deleted_at TEXT;
+UPDATE posts SET title = json_extract(body, '$.title');
+CREATE INDEX IF NOT EXISTS posts_due ON posts(schedule_state, next_attempt_at);

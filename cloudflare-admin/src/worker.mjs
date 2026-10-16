@@ -1,0 +1,250 @@
+import page from './admin.html';
+import { PREFIX, CATEGORIES, HttpError, fail, equal, random, sha256, passwordHash, validatePost, imageOptions, editableArticle, assertPublishable } from './security.mjs';
+import { publishToGitHub, readArticle, catalog, deleteFromGitHub } from './github.mjs';
+const COOKIE = '__Secure-tg_editor';
+const TTL = 8 * 60 * 60;
+const MAX_BODY = 1500000;
+const json = (value, status = 200, headers = {}) => new Response(JSON.stringify(value), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', ...headers } });
+async function body(request, max = MAX_BODY) {
+  if (!request.headers.get('content-type')?.toLowerCase().startsWith('application/json')) fail(415, 'Use JSON requests.');
+  if (Number(request.headers.get('content-length')) > max) fail(413, 'Request too large.');
+  if (!request.body) fail(400, 'A request body is required.');
+  const reader = request.body.getReader(), chunks = []; let size = 0;
+  while (true) { const { value, done } = await reader.read(); if (done) break; size += value.byteLength; if (size > max) { await reader.cancel(); fail(413, 'Request too large.'); } chunks.push(value); }
+  const data = new Uint8Array(size); let offset = 0; for (const chunk of chunks) { data.set(chunk, offset); offset += chunk.byteLength; }
+  try { return JSON.parse(new TextDecoder().decode(data)); } catch { fail(400, 'Invalid JSON.'); }
+}
+function accounts(env) {
+  let values; try { values = JSON.parse(env.ADMIN_USERS_JSON || '[]'); } catch { fail(503, 'Admin accounts are not configured.'); }
+  if (!Array.isArray(values) || !values.length || values.length > 50 || values.some(u => !/^[a-zA-Z0-9_-]{3,50}$/.test(u.id || '') || !/^[a-zA-Z0-9_.-]{3,60}$/.test(u.username || '') || !/^[a-f0-9]{64}$/.test(u.passwordHash || '') || !/^[a-f0-9]{32,64}$/.test(u.salt || '') || typeof u.displayName !== 'string' || u.displayName.length < 2 || u.displayName.length > 100) || new Set(values.map(u => u.id)).size !== values.length || new Set(values.map(u => u.username)).size !== values.length) fail(503, 'The owner must configure valid editor accounts.');
+  if (values.some(u => u.role && !['editor', 'master'].includes(u.role))) fail(503, 'Invalid account roles.');
+  return values.map(u => ({ ...u, role: u.role || 'editor' }));
+}
+const cookie = (token, age) => `${COOKIE}=${token}; Path=${PREFIX}/; HttpOnly; Secure; SameSite=Strict; Max-Age=${age}`;
+async function authenticate(request, env, users) {
+  const token = request.headers.get('cookie')?.split(';').map(x => x.trim()).find(x => x.startsWith(COOKIE + '='))?.slice(COOKIE.length + 1);
+  if (!token || !/^[a-f0-9]{64}$/.test(token)) fail(401, 'Please sign in.');
+  const tokenHash = await sha256(token);
+  const session = await env.DB.prepare('SELECT * FROM sessions WHERE token_hash = ? AND expires_at > ?').bind(tokenHash, Date.now()).first();
+  const user = session && users.find(u => u.id === session.owner_id);
+  if (!user || !equal(session.credential_version, await sha256(user.passwordHash + ':' + user.role))) fail(401, 'Your session expired. Please sign in again.');
+  return { user, session, tokenHash };
+}
+function requireMaster(user) { if (user.role !== 'master') fail(403, 'Only the master admin can do this.'); }
+async function ownPost(env, id, user) {
+  if (!/^[a-f0-9-]{36}$/.test(id)) fail(404, 'Post not found.');
+  const statement = user.role === 'master'
+    ? env.DB.prepare('SELECT * FROM posts WHERE id = ? AND deleted_at IS NULL').bind(id)
+    : env.DB.prepare('SELECT * FROM posts WHERE id = ? AND owner_id = ? AND deleted_at IS NULL').bind(id, user.id);
+  const row = await statement.first();
+  if (!row) fail(404, 'Post not found.');
+  return row;
+}
+function unlocked(row) {
+  if (['scheduled', 'processing'].includes(row.schedule_state)) fail(409, 'Cancel this post’s schedule before editing or publishing it now.');
+}
+const postView = row => ({ id: row.id, slug: row.slug, ownerId: row.owner_id, version: row.version,
+  publishedAt: row.published_at, imageLimit: imageOptions(row).imageLimit,
+  scheduledAt: row.scheduled_at, scheduleState: row.schedule_state, scheduleError: row.schedule_error,
+  post: JSON.parse(row.body) });
+async function lockPost(env, row) {
+  const lock = Date.now() + 120000;
+  const changed = await env.DB.prepare('UPDATE posts SET lock_until = ? WHERE id = ? AND version = ? AND lock_until < ? AND deleted_at IS NULL')
+    .bind(lock, row.id, row.version, Date.now()).run();
+  if (!changed.meta.changes) fail(409, 'The post is busy or has changed. Reload and try again.');
+  return lock;
+}
+async function release(env, row, lock) { await env.DB.prepare('UPDATE posts SET lock_until = 0 WHERE id = ? AND lock_until = ?').bind(row.id, lock).run(); }
+async function publishRow(env, row, actor, users, githubFetch) {
+  const author = users.find(u => u.id === row.owner_id)?.displayName || actor.displayName;
+  return publishToGitHub(env, row, assertPublishable(validatePost(JSON.parse(row.body), imageOptions(row))), author, githubFetch, actor);
+}
+async function route(request, env, githubFetch) {
+  const url = new URL(request.url), pathname = url.pathname;
+  if (url.origin !== env.SITE_ORIGIN) fail(404, 'Not found.');
+  if (pathname === PREFIX && request.method === 'GET') return new Response(null, { status: 308, headers: { Location: PREFIX + '/' } });
+  if (!pathname.startsWith(PREFIX + '/')) fail(404, 'Not found.');
+  if (!env.DB) fail(503, 'The owner must configure the private database.');
+  if (request.method !== 'GET') {
+    if (request.method !== 'POST') fail(405, 'Method not allowed.');
+    if (request.headers.get('origin') !== env.SITE_ORIGIN) fail(403, 'Requests must originate from this website.');
+  }
+  if (request.method === 'GET' && pathname === PREFIX + '/') {
+    const nonce = random();
+    return new Response(page.replaceAll('__NONCE__', nonce), { headers: {
+      'Content-Type': 'text/html; charset=utf-8',
+      'Content-Security-Policy': `default-src 'none'; script-src 'nonce-${nonce}'; style-src 'nonce-${nonce}'; img-src data: blob: https://technogalaxy.tech; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'`
+    } });
+  }
+  const users = accounts(env);
+  if (pathname === PREFIX + '/api/login' && request.method === 'POST') {
+    const input = await body(request, 2048);
+    if (typeof input.username !== 'string' || typeof input.password !== 'string' || input.username.length > 80 || input.password.length > 256) fail(400, 'Enter a valid username and password.');
+    const now = Date.now(), ip = request.headers.get('CF-Connecting-IP') || 'unknown';
+    const keys = ['ip:' + await sha256(ip), 'account:' + await sha256(input.username.toLowerCase())];
+    for (let i = 0; i < keys.length; i++) {
+      const counter = await env.DB.prepare(`INSERT INTO login_limits (key, attempts, expires_at) VALUES (?, 1, ?)
+        ON CONFLICT(key) DO UPDATE SET attempts = CASE WHEN expires_at < ? THEN 1 ELSE attempts + 1 END,
+        expires_at = CASE WHEN expires_at < ? THEN excluded.expires_at ELSE expires_at END RETURNING attempts`).bind(keys[i], now + 900000, now, now).first();
+      if (counter.attempts > (i === 0 ? 8 : 30)) return json({ error: 'Too many sign-in attempts. Try again in 15 minutes.' }, 429, { 'Retry-After': '900' });
+    }
+    const user = users.find(u => equal(u.username, input.username));
+    const expected = user?.passwordHash || '0'.repeat(64), salt = user?.salt || '0'.repeat(32);
+    const valid = equal(await passwordHash(input.password, salt), expected);
+    if (!user || !valid) fail(401, 'Incorrect username or password.');
+    const token = random(), csrf = random();
+    await env.DB.prepare('INSERT INTO sessions (token_hash, owner_id, credential_version, csrf, expires_at) VALUES (?, ?, ?, ?, ?)')
+      .bind(await sha256(token), user.id, await sha256(user.passwordHash + ':' + user.role), csrf, now + TTL * 1000).run();
+    return json({ ok: true }, 200, { 'Set-Cookie': cookie(token, TTL) });
+  }
+  const { user, session, tokenHash } = await authenticate(request, env, users);
+  if (request.method === 'POST' && !equal(request.headers.get('x-csrf-token'), session.csrf)) fail(403, 'Security token expired. Reload the editor.');
+  if (pathname === PREFIX + '/api/me' && request.method === 'GET') return json({ username: user.username, displayName: user.displayName, role: user.role, csrf: session.csrf, categories: CATEGORIES });
+  if (pathname === PREFIX + '/api/logout' && request.method === 'POST') {
+    await env.DB.prepare('DELETE FROM sessions WHERE token_hash = ?').bind(tokenHash).run();
+    return json({ ok: true }, 200, { 'Set-Cookie': cookie('', 0) });
+  }
+  if (pathname === PREFIX + '/api/catalog' && request.method === 'GET') {
+    requireMaster(user);
+    const items = await catalog(env, githubFetch);
+    const managed = await env.DB.prepare('SELECT slug FROM posts WHERE deleted_at IS NULL').all();
+    const known = new Set(managed.results.map(x => x.slug));
+    return json({ posts: items.filter(x => !known.has(x.slug)) });
+  }
+  if (pathname === PREFIX + '/api/import' && request.method === 'POST') {
+    requireMaster(user); const input = await body(request, 2048);
+    const article = await readArticle(env, input.slug, githubFetch);
+    const existing = await env.DB.prepare('SELECT * FROM posts WHERE slug = ?').bind(article.slug).first();
+    if (existing && !existing.deleted_at) return json({ id: existing.id });
+    if (existing?.lock_until > Date.now()) fail(409, 'The post is busy. Try again shortly.');
+    const paths = [article.image, article.thumbnail, ...(article.images || []).flatMap(i => [i.src, i.mobileSrc, i.darkSrc].filter(Boolean))];
+    if (paths.some(p => typeof p !== 'string' || !p.startsWith(`blogposts/${article.slug}/images/`) || p.includes('..'))) fail(400, 'Unsupported image paths in this article.');
+    const source = JSON.stringify(article), id = existing?.id || crypto.randomUUID();
+    const row = { source_json: source }, post = validatePost(editableArticle(article), imageOptions(row));
+    const now = new Date().toISOString();
+    if (existing) {
+      await env.DB.prepare(`UPDATE posts SET body = ?, source_json = ?, title = ?, published_at = ?, deleted_at = NULL,
+        version = version + 1, published_version = version + 1, updated_at = ?, lock_until = 0, schedule_state = 'none' WHERE id = ?`)
+        .bind(JSON.stringify(post), source, post.title, article.datePublished, now, id).run();
+    } else {
+      await env.DB.prepare('INSERT INTO posts (id, owner_id, slug, body, source_json, title, created_at, updated_at, published_at, published_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 1)')
+        .bind(id, user.id, article.slug, JSON.stringify(post), source, post.title, now, now, article.datePublished).run();
+    }
+    return json({ id }, 201);
+  }
+  if (pathname === PREFIX + '/api/posts' && request.method === 'GET') {
+    const offset = Number(url.searchParams.get('offset') || 0);
+    if (!Number.isInteger(offset) || offset < 0 || offset > 100000) fail(400, 'Invalid list offset.');
+    const fields = 'id, owner_id, slug, title, version, created_at, updated_at, published_at, published_version, commit_sha, scheduled_at, schedule_state, schedule_error';
+    const result = user.role === 'master'
+      ? await env.DB.prepare(`SELECT ${fields} FROM posts WHERE deleted_at IS NULL ORDER BY updated_at DESC, id LIMIT 101 OFFSET ?`).bind(offset).all()
+      : await env.DB.prepare(`SELECT ${fields} FROM posts WHERE owner_id = ? AND deleted_at IS NULL ORDER BY updated_at DESC, id LIMIT 101 OFFSET ?`).bind(user.id, offset).all();
+    return json({ posts: result.results.slice(0, 100), nextOffset: result.results.length > 100 ? offset + 100 : null });
+  }
+  if (pathname === PREFIX + '/api/posts' && request.method === 'POST') {
+    const input = await body(request), post = validatePost(input.post);
+    const total = await env.DB.prepare('SELECT COUNT(*) AS total FROM posts WHERE owner_id = ? AND deleted_at IS NULL').bind(user.id).first();
+    if (total.total >= (user.role === 'master' ? 2000 : 200)) fail(400, 'Your account has reached its stored-post limit. Contact the site owner.');
+    const id = crypto.randomUUID(), titlePart = post.title.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 55).replace(/-$/g, '') || 'story';
+    const slug = `admin-${titlePart}-${id.slice(0, 8)}`, now = new Date().toISOString();
+    await env.DB.prepare('INSERT INTO posts (id, owner_id, slug, title, body, created_at, updated_at) VALUES (?, ?, ?, ?, ?, ?, ?)').bind(id, user.id, slug, post.title, JSON.stringify(post), now, now).run();
+    return json({ id, slug, version: 1 }, 201);
+  }
+  const match = pathname.match(/^\/muser_faw\/api\/posts\/([a-f0-9-]{36})(?:\/(publish|schedule|cancel-schedule|delete))?$/);
+  if (match) {
+    const row = await ownPost(env, match[1], user), operation = match[2];
+    if (request.method === 'GET' && !operation) return json(postView(row));
+    if (request.method === 'POST') {
+      const input = await body(request);
+      if (!Number.isInteger(input.version) || input.version !== row.version) fail(409, 'This post changed in another tab. Reload it before saving.');
+      if (operation === 'cancel-schedule') {
+        const result = await env.DB.prepare(`UPDATE posts SET schedule_state = 'cancelled', scheduled_at = NULL, next_attempt_at = NULL,
+          schedule_version = NULL, schedule_actor_id = NULL, schedule_error = NULL WHERE id = ? AND version = ? AND lock_until < ? AND deleted_at IS NULL`)
+          .bind(row.id, row.version, Date.now()).run();
+        if (!result.meta.changes) fail(409, 'Publication is already running. Wait, then reload.');
+        return json({ ok: true });
+      }
+      if (!operation) {
+        unlocked(row); const post = validatePost(input.post, imageOptions(row));
+        const result = await env.DB.prepare(`UPDATE posts SET body = ?, title = ?, version = version + 1, updated_at = ?, schedule_state = 'none', schedule_error = NULL
+          WHERE id = ? AND version = ? AND lock_until < ? AND deleted_at IS NULL AND schedule_state NOT IN ('scheduled', 'processing')`)
+          .bind(JSON.stringify(post), post.title, new Date().toISOString(), row.id, row.version, Date.now()).run();
+        if (!result.meta.changes) fail(409, 'The post is being published or has changed. Please reload.');
+        return json({ id: row.id, slug: row.slug, version: row.version + 1 });
+      }
+      if (input.confirmed !== true) fail(400, 'Confirm your permission for this publication or removal.');
+      if (operation === 'schedule') {
+        unlocked(row); assertPublishable(validatePost(JSON.parse(row.body), imageOptions(row)));
+        const when = typeof input.scheduledAt === 'string' ? Date.parse(input.scheduledAt) : NaN;
+        if (!Number.isFinite(when) || when < Date.now() + 60000 || when > Date.now() + 366 * 86400000) fail(400, 'Choose a publication time at least one minute and at most one year ahead.');
+        const result = await env.DB.prepare(`UPDATE posts SET scheduled_at = ?, next_attempt_at = ?, schedule_version = version, schedule_actor_id = ?,
+          schedule_state = 'scheduled', schedule_error = NULL, schedule_attempts = 0 WHERE id = ? AND version = ? AND lock_until < ? AND deleted_at IS NULL AND schedule_state NOT IN ('scheduled', 'processing')`)
+          .bind(when, when, user.id, row.id, row.version, Date.now()).run();
+        if (!result.meta.changes) fail(409, 'The post changed or is busy. Reload and try again.');
+        return json({ scheduledAt: when, message: 'Scheduled. Publication starts after the chosen time; the GitHub deployment adds a further delay.' });
+      }
+      if (operation !== 'delete') unlocked(row);
+      if (operation === 'delete' && input.confirmSlug !== row.slug) fail(400, 'Confirm the exact post being removed.');
+      const lock = await lockPost(env, row);
+      try {
+        if (operation === 'delete') {
+          const result = await deleteFromGitHub(env, row, user, githubFetch);
+          await env.DB.prepare(`UPDATE posts SET deleted_at = ?, schedule_state = 'cancelled', scheduled_at = NULL, next_attempt_at = NULL, lock_until = 0 WHERE id = ? AND lock_until = ?`)
+            .bind(new Date().toISOString(), row.id, lock).run();
+          return json({ ...result, message: 'Post removed from the source repository. It disappears from the live site after the next successful GitHub Pages deployment.' });
+        }
+        const result = await publishRow(env, row, user, users, githubFetch);
+        await env.DB.prepare(`UPDATE posts SET published_at = ?, commit_sha = ?, published_version = version, lock_until = 0,
+          schedule_state = 'none', schedule_error = NULL WHERE id = ? AND lock_until = ?`).bind(result.publishedAt, result.commit, row.id, lock).run();
+        return json({ ...result, message: 'Committed to GitHub. The article becomes live after the GitHub Pages build succeeds.' });
+      } finally { await release(env, row, lock); }
+    }
+  }
+  fail(404, 'Not found.');
+}
+export async function handleRequest(request, env, githubFetch = fetch) {
+  let response;
+  try { response = await route(request, env, githubFetch); }
+  catch (error) {
+    response = json({ error: error instanceof HttpError ? error.message : 'The editorial service is unavailable. Contact the site owner.' }, error instanceof HttpError ? error.status : 503);
+  }
+  const headers = new Headers(response.headers);
+  for (const [key, value] of Object.entries({
+    'Cache-Control': 'private, no-store, max-age=0', 'CDN-Cache-Control': 'no-store',
+    'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'no-referrer',
+    'X-Robots-Tag': 'noindex, nofollow, noarchive', 'Permissions-Policy': 'camera=(), microphone=(), geolocation=()'
+  })) headers.set(key, value);
+  return new Response(response.body, { status: response.status, headers });
+}
+export async function runScheduled(env, githubFetch = fetch, now = Date.now()) {
+  const users = accounts(env);
+  const due = await env.DB.prepare(`SELECT * FROM posts WHERE deleted_at IS NULL AND schedule_state IN ('scheduled', 'processing')
+    AND scheduled_at <= ? AND next_attempt_at <= ? AND lock_until < ? ORDER BY scheduled_at ASC LIMIT 2`).bind(now, now, now).all();
+  for (const row of due.results) {
+    const lease = now + 120000;
+    const claim = await env.DB.prepare(`UPDATE posts SET lock_until = ?, schedule_state = 'processing' WHERE id = ? AND version = ?
+      AND deleted_at IS NULL AND schedule_state IN ('scheduled', 'processing') AND lock_until < ?`).bind(lease, row.id, row.version, now).run();
+    if (!claim.meta.changes) continue;
+    try {
+      const actor = users.find(u => u.id === row.schedule_actor_id);
+      if (!actor || (actor.role !== 'master' && actor.id !== row.owner_id)) fail(403, 'The account that scheduled this post no longer has permission.');
+      if (row.schedule_version !== row.version) fail(409, 'The scheduled draft changed. Review and schedule it again.');
+      const result = await publishRow(env, { ...row, planned_date: new Date(row.scheduled_at).toISOString() }, actor, users, githubFetch);
+      await env.DB.prepare(`UPDATE posts SET published_at = ?, commit_sha = ?, published_version = version, schedule_state = 'published',
+        schedule_error = NULL, next_attempt_at = NULL, lock_until = 0 WHERE id = ? AND lock_until = ?`).bind(result.publishedAt, result.commit, row.id, lease).run();
+    } catch (error) {
+      const attempts = row.schedule_attempts + 1, retry = attempts < 5 && (!(error instanceof HttpError) || [409, 502, 503].includes(error.status));
+      const message = error instanceof HttpError ? error.message : 'Scheduled publication failed. The owner should check the database and GitHub connection.';
+      await env.DB.prepare(`UPDATE posts SET schedule_state = ?, schedule_error = ?, schedule_attempts = ?, next_attempt_at = ?, lock_until = 0 WHERE id = ? AND lock_until = ?`)
+        .bind(retry ? 'scheduled' : 'failed', message, attempts, retry ? now + (2 ** (attempts - 1)) * 60000 : null, row.id, lease).run();
+    }
+  }
+  await env.DB.batch([
+    env.DB.prepare('DELETE FROM sessions WHERE expires_at < ?').bind(now),
+    env.DB.prepare('DELETE FROM login_limits WHERE expires_at < ?').bind(now)
+  ]);
+}
+export default {
+  fetch(request, env) { return handleRequest(request, env); },
+  async scheduled(_event, env) { await runScheduled(env); }
+};

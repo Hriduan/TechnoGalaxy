@@ -1,0 +1,45 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "technogalaxy-restricted-admin",
+  "main": "src/worker.mjs",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    {
+      "pattern": "technogalaxy.tech/muser_faw*",
+      "zone_name": "technogalaxy.tech"
+    }
+  ],
+  "vars": {
+    "SITE_ORIGIN": "https://technogalaxy.tech",
+    "GITHUB_OWNER": "Hriduan",
+    "GITHUB_REPO": "TechnoGalaxy",
+    "GITHUB_BRANCH": "main"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "technogalaxy-admin",
+      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "rules": [
+    {
+      "type": "Text",
+      "globs": [
+        "**/*.html"
+      ],
+      "fallthrough": true
+    }
+  ],
+  "triggers": {
+    "crons": [
+      "* * * * *"
+    ]
+  },
+  "observability": {
+    "enabled": false
+  }
+}

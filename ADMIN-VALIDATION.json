@@ -1,0 +1,51 @@
+{
+  "release": "master-contributor-scheduling-v2",
+  "status": "local-checks-passed-not-live-deployed",
+  "originalArticles": 25,
+  "originalArticleAndImageFilesVerified": 285,
+  "originalArticleAndImageFilesChanged": 0,
+  "adminTestsPassed": 37,
+  "legacyPythonTestsPassed": 121,
+  "legacyTestMode": "test-only in-memory enabled fixture; production configuration remains disabled",
+  "publicHTMLPagesValidated": 69,
+  "publicLocalLinksValidated": 3248,
+  "publicParagraphsPreserved": 516,
+  "fixedAdSlotsPerArticle": [
+    "article-after-cover",
+    "article-section-4",
+    "article-section-8",
+    "article-sidebar",
+    "article-after-reading",
+    "page-close"
+  ],
+  "allOriginalArticlesHaveEachSlotExactlyOnce": true,
+  "cloudflareDryRun": "passed",
+  "realCloudflareRuntimeLocalTest": "passed",
+  "browserChecks": {
+    "result": "PASS",
+    "originalLibrary": 25,
+    "originalEditorImagesFaq": true,
+    "bothRolesScheduleCancel": true,
+    "contributorUploadSaveReloadPublishDelete": true,
+    "mobileOverflow": 0,
+    "pageErrors": 0
+  },
+  "otherChecks": [
+    "all 25 originals round-trip paragraph citations/FAQ/image variants/author/date unchanged",
+    "master original import and contributor-post management",
+    "contributor own-post removal only",
+    "master original removal only within article bundle/redirect",
+    "both-role scheduling, cancellation, revoked permission, retry and idempotency",
+    "short publication rejected to retain section4/section8 ad slots",
+    "empty journal builds and validates",
+    "frozen historical JSON fixtures isolate CI from live master changes",
+    "desktop and 390px modern social buttons directly below slogan",
+    "local visual inspection of master editor and scheduling states"
+  ],
+  "legacyGeneratorEnabled": false,
+  "liveAccountAccessUsed": false,
+  "realGitHubPublicationPerformed": false,
+  "cloudflareDeployed": false,
+  "deploymentGuide": "ADMIN-START-HERE.md",
+  "note": "Local tests use simulated accounts and mocked GitHub calls. They are not a security audit or live deployment verification. Complete owner setup and test real publication/scheduling before production."
+}

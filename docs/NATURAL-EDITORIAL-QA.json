@@ -1,0 +1,51 @@
+{
+  "canonicalPages": 42,
+  "viewports": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "checks": 620,
+  "errors": [],
+  "externalRequests": [],
+  "features": [
+    "Search and empty state",
+    "Mobile navigation",
+    "Bookmarks and empty reading list",
+    "EEE category filter",
+    "Dark theme",
+    "Expanded FAQ",
+    "Chronological search index",
+    "Orbital animation navigation",
+    "Reduced motion",
+    "Public-only preview boundary"
+  ],
+  "pythonUnitTestsPassed": 34,
+  "articleCount": 25,
+  "minimumBodyWords": 1502,
+  "maximumBodyWords": 1792,
+  "priorArticlesLineEdited": 20,
+  "priorParagraphsLineEdited": 416,
+  "newArticles": 5,
+  "uniqueImageRoles": 100,
+  "newExplanatoryDiagrams": 20,
+  "publicationDays": 13,
+  "minimumArchiveArticlesPerDay": 1,
+  "maximumArchiveArticlesPerDay": 2,
+  "productionValidation": {
+    "htmlPages": 68,
+    "localLinks": 2915,
+    "exactParagraphs": 516,
+    "rootDistSync": true,
+    "nativeCppValidation": true,
+    "secretScanPassed": true
+  },
+  "diagramLayoutTextOverflowCount": 0,
+  "paidGenerationCallsDuringPreparation": 0,
+  "notes": [
+    "Automated checks reduce risk; they do not prove factual truth or universal originality.",
+    "Future daily minimum is a target; evidence and quality failures skip publication.",
+    "AI assistance remains disclosed; natural-tone editing is not a claim of human authorship."
+  ]
+}

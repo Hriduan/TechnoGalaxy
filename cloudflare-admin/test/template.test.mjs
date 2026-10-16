@@ -1,0 +1,64 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import os from 'node:os';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+import { fixture } from './harness.mjs';
+import { validatePost, articleFiles } from '../src/security.mjs';
+
+test('Admin-authored stories use the unchanged public template and stay out of admin discovery', () => {
+  const source = fileURLToPath(new URL('../../', import.meta.url));
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'tg-template-'));
+  try {
+    for (const item of ['src', 'blogposts']) if (fs.existsSync(path.join(source, item))) fs.cpSync(path.join(source, item), path.join(dir, item), { recursive: true });
+    fs.mkdirSync(path.join(dir, 'automation'));
+    for (const file of ['build.mjs', 'check.mjs']) fs.copyFileSync(path.join(source, 'automation', file), path.join(dir, 'automation', file));
+    const input = fixture(); input.title = 'Example <script>alert("unsafe")</script> story';
+    const row = { slug: 'admin-template-test-12345678', id: '12345678-1234-1234-1234-123456789abc', owner_id: 'editor_one' };
+    for (const file of articleFiles(row, validatePost(input), 'First contributor', '2026-10-10T10:30:00.000Z')) {
+      const destination = path.join(dir, file.path); fs.mkdirSync(path.dirname(destination), { recursive: true }); fs.writeFileSync(destination, file.content, file.encoding === 'base64' ? 'base64' : 'utf8');
+    }
+    execFileSync(process.execPath, ['automation/build.mjs'], { cwd: dir });
+    execFileSync(process.execPath, ['automation/check.mjs'], { cwd: dir });
+    const html = fs.readFileSync(path.join(dir, 'dist/blogposts', row.slug, 'index.html'), 'utf8');
+    for (const marker of ['class="article-head"', 'class="article-layout"', 'class="article-body"', 'class="sources"', 'class="takeaways"', 'class="reading-aside"']) assert(html.includes(marker));
+    assert(html.includes('Contributor-authored · source-linked')); assert(html.includes('First contributor'));
+    assert(!html.includes('<script>alert("unsafe")</script>')); assert(html.includes('&lt;script&gt;'));
+    for (const file of ['index.html', 'articles/index.html', 'updates/index.html', 'feed.xml', 'sitemap.xml', 'assets/js/public-data.js']) {
+      const text = fs.readFileSync(path.join(dir, 'dist', file), 'utf8'); assert(text.includes(row.slug), `Missing public integration in ${file}`); assert(!text.includes('/muser_faw'));
+    }
+    for (const route of ['index.html', 'about/index.html', 'contact/index.html', `blogposts/${row.slug}/index.html`]) {
+      const text = fs.readFileSync(path.join(dir, 'dist', route), 'utf8');
+      assert(text.includes('https://www.facebook.com/profile.php?id=61595187130938'));
+      assert(text.includes('https://www.instagram.com/thetechnogalaxy/'));
+    }
+    const adSlots = ['article-after-cover', 'article-section-4', 'article-section-8', 'article-sidebar', 'article-after-reading', 'page-close'];
+    for (const slug of fs.readdirSync(path.join(dir, 'dist/blogposts'))) {
+      const text = fs.readFileSync(path.join(dir, 'dist/blogposts', slug, 'index.html'), 'utf8');
+      for (const slot of adSlots) assert.equal(text.split('data-ad-slot="' + slot + '"').length - 1, 1, slug + ': fixed ad ' + slot);
+      const footer = text.slice(text.indexOf('<footer'));
+      assert(footer.indexOf('Independent context. Visible evidence.') < footer.indexOf('class="social-actions"'));
+      assert(footer.indexOf('class="social-actions"') < footer.indexOf('class="footer-links"'));
+      assert.equal((footer.match(/social-facebook/g) || []).length, 1);
+    }
+    assert(!fs.existsSync(path.join(dir, 'dist/cloudflare-admin')));
+    fs.rmSync(path.join(dir, 'blogposts'), { recursive: true, force: true });
+    execFileSync(process.execPath, ['automation/build.mjs'], { cwd: dir });
+    execFileSync(process.execPath, ['automation/check.mjs'], { cwd: dir });
+    assert.equal(JSON.parse(fs.readFileSync(path.join(dir, 'dist/build.json'))).postCount, 0);
+    assert(fs.readFileSync(path.join(dir, 'dist/index.html'), 'utf8').includes('A new chapter is on its way.'));
+
+  } finally { fs.rmSync(dir, { recursive: true, force: true }); }
+});
+
+
+test('Legacy automatic generation stays present but disabled', () => {
+  const root = fileURLToPath(new URL('../../', import.meta.url));
+  const cfg = JSON.parse(fs.readFileSync(path.join(root, 'src/config.json')));
+  assert.equal(cfg.automation.enabled, false);
+  const workflow = fs.readFileSync(path.join(root, '.github/workflows/publish.yml'), 'utf8');
+  assert(!/^  schedule:/m.test(workflow)); assert(workflow.includes('TG_LEGACY_GENERATOR_ENABLED'));
+  for (const file of ['automation/publish.py', 'automation/free_ai.py', 'docs/LEGACY-publish.yml.disabled']) assert(fs.existsSync(path.join(root, file)));
+});
