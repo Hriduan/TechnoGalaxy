@@ -1,0 +1,11 @@
+TECHNOGALAXY — AD COVERAGE UPDATE
+
+Copy the CONTENTS of this TechnoGalaxy folder into your GitHub repository root (not a nested subfolder). Include hidden .github and .nojekyll files. Merge carefully: preserve newer content, automation/state/free-usage.json, .git, private environment files and GitHub secrets. Commit/push and let the existing Actions deployment finish. Public output is in dist/ and synchronized in the root.
+
+Read docs/AD-COVERAGE-UPDATE.md for changes, provider limits and deployment checks.
+
+Every generated slot has the supplied responsive Google unit configured. The supplied Adsterra banner/native tags can serve once each per page with consent-aware fallback. Consent, actual inventory and provider approval still determine delivery. Empty/no-fill slots collapse; no forced refreshes, redirects or automatic clicks are installed. Smartlink and Social Bar are not in-page banners and remain disabled.
+
+A published genuine Google CMP/Privacy & messaging setup is required by this site's Google consent gate. Google is intentionally NOT unblocked by guessed geography or fabricated consent. More unique Adsterra placement codes may be needed for an Adsterra-only page with many slots.
+
+Tests use simulated ads, not live impressions. No changes have been deployed to the live website by this package.

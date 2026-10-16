@@ -1,0 +1,20 @@
+{
+  "checks": 92,
+  "viewports": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "firstVisit": true,
+  "separateProviderChoices": true,
+  "noPreselectedConsent": true,
+  "rejectionAndWithdrawal": true,
+  "expiryAndScopeChange": true,
+  "globalPrivacyControl": true,
+  "actualProviderRequests": 0,
+  "adSenseAndAdsterraFixtures": "AdSense initialization uses an intercepted dummy script. Adsterra consent/sandbox/frame markup verified; this test browser did not fetch external scripts from the opaque sandbox, so actual Adsterra delivery remains unverified. Zero live-provider calls. Not ad-network approval or legal/CMP certification.",
+  "cmpGateBeforeAds": true,
+  "loadedCodeRemovedOnWithdrawal": true,
+  "errors": []
+}

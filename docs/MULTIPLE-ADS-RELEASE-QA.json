@@ -1,0 +1,44 @@
+{
+  "revision": "407fc91bb63c",
+  "publisher": "ca-pub-1892650351429755",
+  "responsiveDisplayUnit": "7642305346",
+  "unitName": "TechnoGalaxy01",
+  "unitTests": 121,
+  "browserChecks": 1787,
+  "browserBreakdown": {
+    "multiple": 247,
+    "consent": 390,
+    "theme": 518,
+    "routes": 632
+  },
+  "htmlPages": 69,
+  "canonicalRoutes": 43,
+  "publicPaths": 346,
+  "localLinks": 3248,
+  "articles": 25,
+  "preservedArticleJsonAndMedia": 285,
+  "protectedWorkflowQuotaAndAiFilesUnchanged": 7,
+  "obsoleteUnreferencedRootJsRemoved": 24,
+  "sourceSecretScan": "passed recognized-pattern scan",
+  "publicNativeCheck": "passed",
+  "liveProviderRequestsInBrowserTests": 0,
+  "configuration": {
+    "articleGoogleManualPlacements": 4,
+    "articleAdsterraPlacements": 1,
+    "homeGoogleManualPlacementsInDefaultView": 2,
+    "homeAdsterraPlacements": 1,
+    "updatesGoogleManualPlacements": 4,
+    "updatesAdsterraPlacements": 1,
+    "inArticleBodyInsertions": 2,
+    "errorContactRedirectAdRequests": false,
+    "autoAdsStillEnabled": true,
+    "siteDrivenRefresh": false
+  },
+  "limits": [
+    "No live provider scripts or real impressions tested",
+    "No authenticated repository deployment performed",
+    "Actual ad fill, approval and earnings depend on providers and consent",
+    "Responsive creatives can change height; zero layout shift is not guaranteed",
+    "The earlier empty Adsterra-tag observation was not retested"
+  ]
+}

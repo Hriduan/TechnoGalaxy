@@ -1,0 +1,38 @@
+{
+  "release": "2215c3512d3b",
+  "unitTests": 113,
+  "browserChecks": 1540,
+  "browserBreakdown": {
+    "consentAndAdDelivery": 390,
+    "responsiveAdAndTheme": 518,
+    "canonicalRouteAndFeatures": 632
+  },
+  "htmlPages": 69,
+  "canonicalRoutes": 43,
+  "localLinks": 3248,
+  "publicPaths": 346,
+  "articles": 25,
+  "unchangedArticleJsonAndMedia": 285,
+  "secretScan": "passed recognized-pattern scan; not a guarantee",
+  "nativePublicChecker": "passed",
+  "realProviderAdCallsInBrowserTests": 0,
+  "liveObservations": {
+    "deployedReleaseBeforeFix": "11c6ef131a4e",
+    "adSenseEnabledBeforeFix": false,
+    "adsTxtBeforeFix": "correct HTTP 200",
+    "adsterraDisplayTagSingleRead": "HTTP 200 application/javascript, zero-byte body"
+  },
+  "externalUnverified": [
+    "Google site/account approval and live message delivery",
+    "Real CMP authorization and regional legal sufficiency",
+    "Adsterra creative serving",
+    "Live deployment of this ZIP",
+    "Real-key AI generation"
+  ],
+  "preserved": [
+    "private/public Actions workflow",
+    "AI policies and free-provider configuration",
+    "existing 25 article JSON and media"
+  ],
+  "limits": "Fixtures verify code behavior only. No certification, actual ad impressions, earnings, permanent uptime or error-free operation is guaranteed."
+}

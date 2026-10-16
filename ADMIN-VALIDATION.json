@@ -1,0 +1,31 @@
+{
+  "release": "restricted-editorial-desk-v1",
+  "status": "local-checks-passed-not-live-deployed",
+  "originalArticles": 25,
+  "originalArticleAndImageFilesVerified": 285,
+  "originalArticleAndImageFilesChanged": 0,
+  "adminTestsPassed": 23,
+  "legacyPythonTestsPassed": 121,
+  "publicHTMLPagesValidated": 69,
+  "publicLocalLinksValidated": 3248,
+  "publicParagraphsPreserved": 516,
+  "cloudflareDryRun": "passed",
+  "realCloudflareRuntimeLocalTest": "passed",
+  "browserChecks": [
+    "desktop and 390px mobile",
+    "sign in and invalid-password state",
+    "dark theme",
+    "private saved draft reload",
+    "cover and inline image upload/compression",
+    "source and section controls",
+    "publication submission with mock GitHub API",
+    "no horizontal page overflow",
+    "no JavaScript errors",
+    "Facebook and Instagram footer links"
+  ],
+  "liveAccountAccessUsed": false,
+  "realGitHubPublicationPerformed": false,
+  "cloudflareDeployed": false,
+  "deploymentGuide": "ADMIN-START-HERE.md",
+  "note": "Local functional tests are not a professional security audit. Complete owner setup and a real deployment test before production use."
+}

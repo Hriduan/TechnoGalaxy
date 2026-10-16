@@ -1,0 +1,8 @@
+{
+  "suite": "all",
+  "checks": 390,
+  "interceptedRequests": 16,
+  "liveProviderRequests": 0,
+  "errors": [],
+  "limits": "Interception fixtures verify code paths and geometry only, not provider serving, certified CMP behavior, approval, legal compliance, ad fill or earnings."
+}
