@@ -21,7 +21,7 @@ const server = http.createServer(async (req, res) => {
     if (req.url.startsWith('/muser_faw')) {
       const chunks = []; for await (const chunk of req) chunks.push(chunk);
       const response = await h.request(req.url.slice('/muser_faw'.length), {
-        method: req.method, body: chunks.length ? Buffer.concat(chunks).toString() : undefined,
+        entry: false, method: req.method, body: chunks.length ? Buffer.concat(chunks).toString() : undefined,
         cookie: req.headers.cookie, csrf: req.headers['x-csrf-token'],
         headers: { 'Content-Type': req.headers['content-type'] || 'application/json' }
       });

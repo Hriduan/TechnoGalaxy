@@ -1,6 +1,6 @@
 {
   "name": "technogalaxy-restricted-admin",
-  "version": "2.0.0",
+  "version": "2.1.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -9,7 +9,10 @@
     "accounts": "node scripts/accounts.mjs",
     "deploy": "wrangler deploy",
     "dev": "wrangler dev",
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test test/*.test.mjs",
+    "invite": "node scripts/invite.mjs",
+    "repair": "node scripts/repair.mjs",
+    "check-route": "node scripts/check-route.mjs"
   },
   "devDependencies": {
     "wrangler": "4.151.1"

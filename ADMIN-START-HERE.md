@@ -1,4 +1,10 @@
-# TechnoGalaxy — master, contributor and scheduled posts
+> **Uploading the complete release from a phone? Start with `MOBILE-START-HERE.md`.** It uses the included `MOBILE-FULL-UPDATE.py` helper and preserves your existing database settings and GitHub articles. The older backend-only update instructions below are not the full-site upload procedure.
+
+# TechnoGalaxy — private invitation, master and scheduled posts
+
+**Already completed setup but see a public 404? Start with [ROUTING-FIX-START-HERE.md](ROUTING-FIX-START-HERE.md).** It includes phone-only instructions and a repair that keeps your existing passwords/database. Do not repeat first-install setup.
+
+**Private-entry change:** the plain admin URL now deliberately returns 404 without an invitation cookie. `setup`, `repair` or `invite` generates a private invitation link. Save it privately; no key is included in this ZIP.
 
 ## What is inside this update?
 
@@ -7,7 +13,7 @@ Think of the website as a book. Visitors read the book. The **editorial desk** i
 - **Master — `omor_mainmin`:** add, edit, schedule and remove any blogpost: the 25 original articles, master posts and contributor posts.
 - **Contributor — `muser_fawmin`:** add, edit, schedule and remove only posts owned by that account and created through this desk. No access to original articles or other accounts’ posts.
 - **Both:** can upload a cover and related images, edit sources and FAQs, and save private drafts. Neither gets source-code, website settings, advertising or account-management controls.
-- The desk address is **https://technogalaxy.tech/muser_faw/**. There is no link to it in the public website.
+- The base desk path is `/muser_faw/`. Use the complete private invitation printed by setup/repair, not the plain address. There is no link to it in the public website.
 - Modern Facebook and Instagram buttons sit directly beneath **“Independent context. Visible evidence.”** in every public footer.
 - The previous automatic article generator is **paused, not removed**. Human-scheduled publishing is a separate feature and remains active after Worker setup.
 
@@ -51,28 +57,19 @@ npm run setup
 
 At the hidden password prompts, type the matching passwords you requested in chat, then repeat them to confirm. The terminal intentionally shows no password characters. They are **not pre-installed or included in this ZIP**. Use stronger, unique passwords before public production if possible. Do not put passwords, tokens or password hashes in source files.
 
-**5 — Try the door.** Open `https://technogalaxy.tech/muser_faw/`. Sign in with each account separately. The master sees “The whole journal.” and **Load website library**. The contributor sees only “Your stories.” and their own articles. Test a draft, a publication and a scheduled post; also check that GitHub Actions finishes and the final public article appears.
+**5 — Try the door.** Save and open the complete PRIVATE INVITATION LINK printed by setup. Sign in with each account separately. The master sees “The whole journal.” and **Load website library**. The contributor sees only “Your stories.” and their own articles. Test a draft, a publication and a scheduled post; also check that GitHub Actions finishes and the final public article appears.
 
 ### B. I ALREADY activated the previous desk
 
-Do **not** create a second database or rerun first-install setup blindly.
-
-1. Before merging the ZIP, save your existing `cloudflare-admin/wrangler.jsonc`. Keep its **real D1 `database_id`** and any correct repository/account settings. Merge the new version’s cron and other settings while preserving those values. The ZIP deliberately contains a placeholder, not your real database ID.
-2. Back up the D1 database in Cloudflare. Keep the existing Worker name, D1 binding and `GITHUB_TOKEN` secret. Keep any additional contributor IDs and account details you previously configured.
-3. From the updated project folder, run:
+Follow [the routing repair guide](ROUTING-FIX-START-HERE.md). Back up D1 and the current configuration. Apply this backend update, then run:
 
 ```bash
 cd cloudflare-admin
 npm ci
-npm run login
-npx wrangler d1 migrations apply DB --remote
-npm run accounts
-npm run deploy
+npm run repair
 ```
 
-4. `migrations apply` adds `0002_master_and_scheduling.sql` to the existing database without deleting drafts. Apply it **before** deploying the updated Worker. Do not edit or reapply `0001` manually.
-5. `accounts` replaces the complete account list: it asks for the master and contributor, then any additional contributors. Keep the original contributor’s permanent ID **`editor_primary`** if you used the previous defaults. Otherwise enter the exact ID used previously. IDs control ownership, not display names. Re-enter all accounts you want to keep; omitted accounts lose access and their pending schedules cannot run. Password changes or role changes expire old sessions.
-6. Type the requested master/contributor passwords privately at the hidden prompts. The existing `GITHUB_TOKEN` remains in Cloudflare; you do not have to supply it again unless rotating it. Deploy, then sign in again and verify your old drafts are still present.
+This keeps the existing account list, GitHub token, database and posts. It applies missing migrations, deploys the invitation gate, then prints a new private invitation. It never creates/deletes a database or resets passwords. If authentication expired, use `npx wrangler login --device` and rerun repair. Keep the permanent IDs unchanged; do not run `accounts` unless deliberately replacing the complete account list.
 
 ## How to write, publish, schedule and remove
 

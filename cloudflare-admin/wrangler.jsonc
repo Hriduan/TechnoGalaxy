@@ -9,6 +9,18 @@
     {
       "pattern": "technogalaxy.tech/muser_faw*",
       "zone_name": "technogalaxy.tech"
+    },
+    {
+      "pattern": "www.technogalaxy.tech/muser_faw*",
+      "zone_name": "technogalaxy.tech"
+    },
+    {
+      "pattern": "technogalaxy.tech/cloudflare-admin*",
+      "zone_name": "technogalaxy.tech"
+    },
+    {
+      "pattern": "www.technogalaxy.tech/cloudflare-admin*",
+      "zone_name": "technogalaxy.tech"
     }
   ],
   "vars": {
@@ -21,7 +33,7 @@
     {
       "binding": "DB",
       "database_name": "technogalaxy-admin",
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "database_id": "c41310ca-e08f-4301-8b77-ce7f178fbd54",
       "migrations_dir": "migrations"
     }
   ],

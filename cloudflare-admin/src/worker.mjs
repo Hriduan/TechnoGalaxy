@@ -2,6 +2,7 @@ import page from './admin.html';
 import { PREFIX, CATEGORIES, HttpError, fail, equal, random, sha256, passwordHash, validatePost, imageOptions, editableArticle, assertPublishable } from './security.mjs';
 import { publishToGitHub, readArticle, catalog, deleteFromGitHub } from './github.mjs';
 const COOKIE = '__Secure-tg_editor';
+const ENTRY_COOKIE = '__Secure-tg_entry';
 const TTL = 8 * 60 * 60;
 const MAX_BODY = 1500000;
 const json = (value, status = 200, headers = {}) => new Response(JSON.stringify(value), { status, headers: { 'Content-Type': 'application/json; charset=utf-8', ...headers } });
@@ -61,9 +62,31 @@ async function publishRow(env, row, actor, users, githubFetch) {
 }
 async function route(request, env, githubFetch) {
   const url = new URL(request.url), pathname = url.pathname;
-  if (url.origin !== env.SITE_ORIGIN) fail(404, 'Not found.');
+  const root = pathname === PREFIX || pathname === PREFIX + '/';
+  if (!root && !pathname.startsWith(PREFIX + '/')) fail(404, 'Not found.');
+  // The account-level workers.dev subdomain may exist, but never serves this desk.
+  if (url.origin !== env.SITE_ORIGIN) {
+    const canonical = new URL(env.SITE_ORIGIN);
+    if (request.method === 'GET' && url.protocol === 'https:' && url.hostname === 'www.' + canonical.hostname && !url.port)
+      return new Response(null, { status: 308, headers: { Location: canonical.origin + pathname + url.search } });
+    fail(404, 'Not found.');
+  }
+  // Fail closed until the owner privately provisions an unpredictable invitation key.
+  const entryHash = env.ENTRY_KEY_HASH;
+  if (!/^[a-f0-9]{64}$/.test(entryHash || '')) fail(404, 'Not found.');
+  if (root && request.method === 'GET' && url.searchParams.has('invite')) {
+    const invite = url.searchParams.get('invite');
+    if (!/^[a-f0-9]{64}$/.test(invite || '') || !equal(await sha256(invite), entryHash)) fail(404, 'Not found.');
+    return new Response(null, { status: 303, headers: {
+      Location: PREFIX + '/',
+      // Lax permits the clean-path GET after following an owner-shared link from another site.
+      // This is not the login session; authenticated writes still require Strict session + Origin + CSRF.
+      'Set-Cookie': `${ENTRY_COOKIE}=${invite}; Path=${PREFIX}/; HttpOnly; Secure; SameSite=Lax; Max-Age=${TTL}`
+    } });
+  }
+  const entry = request.headers.get('cookie')?.split(';').map(x => x.trim()).find(x => x.startsWith(ENTRY_COOKIE + '='))?.slice(ENTRY_COOKIE.length + 1);
+  if (!/^[a-f0-9]{64}$/.test(entry || '') || !equal(await sha256(entry), entryHash)) fail(404, 'Not found.');
   if (pathname === PREFIX && request.method === 'GET') return new Response(null, { status: 308, headers: { Location: PREFIX + '/' } });
-  if (!pathname.startsWith(PREFIX + '/')) fail(404, 'Not found.');
   if (!env.DB) fail(503, 'The owner must configure the private database.');
   if (request.method !== 'GET') {
     if (request.method !== 'POST') fail(405, 'Method not allowed.');
@@ -212,7 +235,7 @@ export async function handleRequest(request, env, githubFetch = fetch) {
   for (const [key, value] of Object.entries({
     'Cache-Control': 'private, no-store, max-age=0', 'CDN-Cache-Control': 'no-store',
     'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'no-referrer',
-    'X-Robots-Tag': 'noindex, nofollow, noarchive', 'Permissions-Policy': 'camera=(), microphone=(), geolocation=()'
+    'X-Robots-Tag': 'noindex, nofollow, noarchive', 'X-TG-Desk': 'private', 'Permissions-Policy': 'camera=(), microphone=(), geolocation=()'
   })) headers.set(key, value);
   return new Response(response.body, { status: response.status, headers });
 }

@@ -1,10 +1,10 @@
 {
-  "release": "master-contributor-scheduling-v2",
+  "release": "private-admin-routing-fix-v2.1.0",
   "status": "local-checks-passed-not-live-deployed",
   "originalArticles": 25,
   "originalArticleAndImageFilesVerified": 285,
   "originalArticleAndImageFilesChanged": 0,
-  "adminTestsPassed": 37,
+  "adminTestsPassed": 45,
   "legacyPythonTestsPassed": 121,
   "legacyTestMode": "test-only in-memory enabled fixture; production configuration remains disabled",
   "publicHTMLPagesValidated": 69,
@@ -23,6 +23,13 @@
   "realCloudflareRuntimeLocalTest": "passed",
   "browserChecks": {
     "result": "PASS",
+    "invitationGate": true,
+    "viewports": [
+      390,
+      820,
+      1024,
+      1440
+    ],
     "originalLibrary": 25,
     "originalEditorImagesFaq": true,
     "bothRolesScheduleCancel": true,
@@ -40,12 +47,46 @@
     "empty journal builds and validates",
     "frozen historical JSON fixtures isolate CI from live master changes",
     "desktop and 390px modern social buttons directly below slogan",
-    "local visual inspection of master editor and scheduling states"
+    "local visual inspection of master editor and scheduling states",
+    "all pages/APIs require private invitation before account authentication",
+    "uninvited and invalid-cookie requests fail closed",
+    "invitation rotation invalidates earlier links/cookies",
+    "shared-link redirects work from another website",
+    "backend source paths rejected even with valid invitation/login",
+    "safe phone updater preserves live articles and real database configuration"
   ],
   "legacyGeneratorEnabled": false,
   "liveAccountAccessUsed": false,
   "realGitHubPublicationPerformed": false,
   "cloudflareDeployed": false,
-  "deploymentGuide": "ADMIN-START-HERE.md",
-  "note": "Local tests use simulated accounts and mocked GitHub calls. They are not a security audit or live deployment verification. Complete owner setup and test real publication/scheduling before production."
+  "deploymentGuide": "ROUTING-FIX-START-HERE.md",
+  "note": "Local tests use simulated accounts, isolated HTTPS previews and mocked GitHub calls. This is not a security audit or live deployment. Live DNS/Pages settings and backend deployment still require owner action. No real passwords, invitation key, password hashes or GitHub tokens are included.",
+  "safeUpdater": "Passed: preserves existing D1 ID, repository, local private env and newer website articles; rejects unsafe paths",
+  "privateInvitation": "256-bit owner-generated bearer link, SHA-256 secret, HttpOnly Secure SameSite=Lax entry cookie; authenticated session remains SameSite=Strict with Origin/CSRF checks",
+  "sharedInvitationExternalSite": "Passed in isolated HTTPS Chromium: external website link -> redirect -> login page",
+  "publicBackendSourceProtection": "Both hosts /cloudflare-admin* routes return 404; GitHub Pages must deploy dist/ only",
+  "responsiveWidthsTested": [
+    390,
+    820,
+    1024,
+    1440
+  ],
+  "localVisualInspection": "Passed: login light/dark/error; both role editors; tablet/landscape; schedule actions; public footer",
+  "formControlContrast": {
+    "lightOnWhite": 3.27,
+    "lightOnCanvas": 3.04,
+    "darkOnPanel": 4.14
+  },
+  "publicObservation": {
+    "date": "2026-10-16",
+    "nameservers": "Orderbox registrar DNS, not Cloudflare",
+    "adminPath": "GitHub.com public 404",
+    "backendSourceHTML": "HTTP 200 on current live host; owner must switch Pages Source to GitHub Actions and activate Cloudflare routing"
+  },
+  "mobile_full_update": {
+    "helper": "MOBILE-FULL-UPDATE.py",
+    "tests": "Passed isolated end-to-end local Git remote test: fresh main worktree, normal commit/push, original checkout unchanged, real local database UUID retained, newer article retained, removed article not restored, repeated run safely refused. Invalid settings and unsafe archive entries rejected.",
+    "live_deployment": "Not performed; owner must upload, push, finish DNS activation and run repair.",
+    "ui_backend": "Unchanged from the supplied private-routing release; prior UI/backend validation remains applicable."
+  }
 }

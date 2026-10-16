@@ -8,6 +8,7 @@ registerHooks({ load(url, context, next) {
 } });
 const { handleRequest, runScheduled } = await import('../src/worker.mjs');
 export const ORIGIN = 'https://technogalaxy.tech';
+export const ENTRY_TOKEN = '1'.repeat(64);
 export const PASSWORD = 'test-editor-passphrase-only';
 export function fixture() {
   return { title: 'A useful test story about technology', description: 'An accurate and useful summary for this technology article.', category: 'web',
@@ -33,7 +34,7 @@ export async function createHarness() {
     { role: 'editor', id: 'editor_two', username: 'editor_two', displayName: 'Second contributor', salt, passwordHash: password },
     { role: 'master', id: 'master_owner', username: 'master_owner', displayName: 'Master editorial', salt, passwordHash: password }
   ];
-  const env = { DB, SITE_ORIGIN: ORIGIN, ADMIN_USERS_JSON: JSON.stringify(users), GITHUB_TOKEN: 'test-token-not-a-real-credential', GITHUB_OWNER: 'test-owner', GITHUB_REPO: 'test-repository', GITHUB_BRANCH: 'main' };
+  const env = { DB, ENTRY_KEY_HASH: await (await import('../src/security.mjs')).sha256(ENTRY_TOKEN), SITE_ORIGIN: ORIGIN, ADMIN_USERS_JSON: JSON.stringify(users), GITHUB_TOKEN: 'test-token-not-a-real-credential', GITHUB_OWNER: 'test-owner', GITHUB_REPO: 'test-repository', GITHUB_BRANCH: 'main' };
   const calls = [], remote = new Map(), blobs = new Map(), trees = new Map(), commits = new Map();
   let serial = 0, race = false;
   async function github(requestUrl, options) {
@@ -62,9 +63,9 @@ export async function createHarness() {
     } else throw Error('Unexpected GitHub API call: ' + route);
     return Response.json(response);
   }
-  async function request(path, { method = 'GET', body, cookie, csrf, origin = ORIGIN, ip = '192.0.2.10', headers = {} } = {}) {
+  async function request(path, { method = 'GET', body, cookie, csrf, origin = ORIGIN, ip = '192.0.2.10', headers = {}, entry = true } = {}) {
     const response = await handleRequest(new Request(ORIGIN + '/muser_faw' + path, {
-      method, headers: { Origin: origin, 'CF-Connecting-IP': ip, 'Content-Type': 'application/json', ...(cookie ? { Cookie: cookie } : {}), ...(csrf ? { 'X-CSRF-Token': csrf } : {}), ...headers },
+      method, headers: { Origin: origin, 'CF-Connecting-IP': ip, 'Content-Type': 'application/json', ...((cookie || entry) ? { Cookie: [entry ? '__Secure-tg_entry=' + ENTRY_TOKEN : '', cookie || ''].filter(Boolean).join('; ') } : {}), ...(csrf ? { 'X-CSRF-Token': csrf } : {}), ...headers },
       body: body === undefined ? undefined : typeof body === 'string' ? body : JSON.stringify(body)
     }), env, github);
     return response;

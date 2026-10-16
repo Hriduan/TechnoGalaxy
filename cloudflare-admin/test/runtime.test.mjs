@@ -2,17 +2,18 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { Miniflare } from 'miniflare';
-import { passwordHash } from '../src/security.mjs';
+import { passwordHash, sha256 } from '../src/security.mjs';
 import { fixture } from './harness.mjs';
 
 test('Production Worker executes login and draft writes inside the Cloudflare runtime', async t => {
+  const entry = '2'.repeat(64);
   const salt = 'a'.repeat(48), password = 'isolated-runtime-test-password';
   const users = [{ id: 'runtime_editor', username: 'runtime_editor', displayName: 'Runtime test contributor', salt, passwordHash: await passwordHash(password, salt) }];
   const modules = {};
   for (const name of ['worker.mjs', 'security.mjs', 'github.mjs', 'admin.html']) modules[name] = { type: name.endsWith('.html') ? 'text' : 'esm', contents: fs.readFileSync(new URL('../src/' + name, import.meta.url), 'utf8') };
   const mf = new Miniflare({ telemetry: { enabled: false }, workers: [{ config: {
     name: 'runtime', compatibilityDate: '2026-10-01', manifest: { mainModule: 'worker.mjs', modules },
-    env: { DB: { type: 'd1', id: 'runtime-db', name: 'runtime-db' }, SITE_ORIGIN: { type: 'json', value: 'https://technogalaxy.tech' }, ADMIN_USERS_JSON: { type: 'json', value: JSON.stringify(users) } }
+    env: { DB: { type: 'd1', id: 'runtime-db', name: 'runtime-db' }, ENTRY_KEY_HASH: { type: 'json', value: await sha256(entry) }, SITE_ORIGIN: { type: 'json', value: 'https://technogalaxy.tech' }, ADMIN_USERS_JSON: { type: 'json', value: JSON.stringify(users) } }
   } }] });
   t.after(() => mf.dispose());
   const db = await mf.getD1Database('DB', 'runtime');
@@ -21,9 +22,9 @@ test('Production Worker executes login and draft writes inside the Cloudflare ru
     for (const sql of schema.split(';').map(x => x.trim()).filter(Boolean)) await db.prepare(sql).run();
   }
   const origin = 'https://technogalaxy.tech', api = origin + '/muser_faw/api';
-  const login = await mf.dispatchFetch(api + '/login', { method: 'POST', headers: { Origin: origin, 'Content-Type': 'application/json' }, body: JSON.stringify({ username: 'runtime_editor', password }) });
+  const login = await mf.dispatchFetch(api + '/login', { method: 'POST', headers: { Cookie: '__Secure-tg_entry=' + entry, Origin: origin, 'Content-Type': 'application/json' }, body: JSON.stringify({ username: 'runtime_editor', password }) });
   assert.equal(login.status, 200, await login.clone().text());
-  const cookie = login.headers.get('Set-Cookie').split(';')[0];
+  const cookie = '__Secure-tg_entry=' + entry + '; ' + login.headers.get('Set-Cookie').split(';')[0];
   const me = await mf.dispatchFetch(api + '/me', { headers: { Cookie: cookie } }); assert.equal(me.status, 200);
   const csrf = (await me.json()).csrf;
   const save = await mf.dispatchFetch(api + '/posts', { method: 'POST', headers: { Origin: origin, Cookie: cookie, 'Content-Type': 'application/json', 'X-CSRF-Token': csrf }, body: JSON.stringify({ post: fixture() }) });

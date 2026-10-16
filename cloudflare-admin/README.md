@@ -2,6 +2,14 @@
 
 **Start with [the simple installation guide](../ADMIN-START-HERE.md).** This backend is a Cloudflare Worker with D1, separate from the static GitHub Pages website. It is packaged, not live-deployed. No real credential is included.
 
+## Private invitation and routing repair (2.1.0)
+
+See [the phone-only routing guide](../ROUTING-FIX-START-HERE.md). Cloudflare must be the active DNS/proxy in front of GitHub Pages. A ZIP cannot change registrar nameservers. Both apex and www admin routes are configured; workers.dev and previews remain disabled.
+
+The owner provisions a 256-bit invitation with `npm run invite`; only its SHA-256 digest is stored in the encrypted `ENTRY_KEY_HASH` secret. A valid root `?invite=` request receives a scoped Secure/HttpOnly/SameSite=Lax eight-hour entry cookie and redirects to the clean path. Lax is required for the redirect when a permitted admin follows the link from email/messaging; the separate authenticated session remains SameSite=Strict and writes also require Origin and CSRF checks. Every page/API request must pass that gate before account authentication. Missing/mismatched hash fails closed with 404. An invitation alone cannot authorize account operations. Rotation invalidates earlier links/cookies, not accounts/posts. The link is a forwardable bearer capability, not proof of a named person; never include it in GitHub files or screenshots. Private responses use no-store, noindex and no-referrer. `X-TG-Desk: private` distinguishes the Worker's intentional 404 from GitHub's routing-error 404.
+
+Existing working v2 installations should run `npm ci` then `npm run repair`, NOT first-install setup. Repair checks the current account, recovers only an existing matching D1 ID, verifies existing secrets, applies migrations, deploys, generates a private link and checks public routing. It never creates/deletes a database or resets passwords. For expired Codespaces authentication use `npx wrangler login --device`. Save the full invitation privately.
+
 ## Roles and enforcement
 
 | Role | Blogpost permissions | Everything else |
@@ -41,17 +49,14 @@ npm run login
 npm run setup
 ```
 
-Existing installation: preserve the real `database_id`, existing Worker identity, token and stable contributor IDs; back up D1. Merge the new cron into `wrangler.jsonc`, then:
+Existing installation: preserve the real database and Worker identity; back up D1. Run:
 
 ```bash
 npm ci
-npm run login
-npx wrangler d1 migrations apply DB --remote
-npm run accounts
-npm run deploy
+npm run repair
 ```
 
-`0001_admin.sql` is retained; `0002_master_and_scheduling.sql` adds role-independent post-management/scheduling fields. Apply migrations before updated deploy. Do not recreate the database. Secrets persist across ordinary deploys. Configuration defaults to `Hriduan/TechnoGalaxy`, branch `main`; confirm owner/repo/origin before setup. The route is `technogalaxy.tech/muser_faw*`, workers.dev and preview URLs disabled. Exclude it from owner-defined cache overrides.
+`0001_admin.sql` is retained; `0002_master_and_scheduling.sql` adds role-independent post-management/scheduling fields. Apply migrations before updated deploy. Do not recreate the database. Secrets persist across ordinary deploys. Configuration defaults to `Hriduan/TechnoGalaxy`, branch `main`; confirm owner/repo/origin before setup. The routes are `technogalaxy.tech/muser_faw*` and `www.technogalaxy.tech/muser_faw*`, workers.dev and preview URLs disabled. Exclude it from owner-defined cache overrides.
 
 Setup prompts for private values and pipes secrets to Wrangler, not to checked-in files. If non-interactive authentication/private input cannot work in your environment, use a normal local interactive terminal; never write credentials into repository source as a workaround.
 
@@ -77,3 +82,5 @@ npm run deploy -- --dry-run --outdir /tmp/technogalaxy-worker-preview
 ```
 
 Tests use Miniflare/D1, simulated accounts and a mocked GitHub API. The 25 original JSON compatibility fixtures are frozen under `test/fixtures/`, separate from the editable live catalog, so future edits/removals cannot invalidate the security suite. Historical Python generator tests use an in-memory enabled configuration fixture and are optional in CI while legacy generation is paused; current public builds use the JavaScript validator instead. They cover ownership, master imports, deletion boundaries, schedules, revocation, retries, citations/image round trips for all 25 originals, the deployed Worker runtime and six-slot template coverage. A local-only browser preview server lives under `test/`; it is not the Wrangler entry point and must never be deployed as a service. The test passphrase is deliberately synthetic and unrelated to production accounts. See `../ADMIN-VALIDATION.json` for the delivered checks and limitations.
+
+Public deployment must use GitHub Actions and upload only dist/. Both hosts also route /cloudflare-admin* to this Worker, which returns 404 for backend source paths.

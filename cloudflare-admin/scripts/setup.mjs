@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { ask, hidden, wrangler } from './cli.mjs';
+import { provisionInvitation } from './invite.mjs';
 import { collectAccounts } from './accounts.mjs';
 process.chdir(fileURLToPath(new URL('../', import.meta.url)));
 try {
@@ -25,5 +26,6 @@ try {
   await wrangler(['deploy']);
   await wrangler(['secret', 'put', 'GITHUB_TOKEN'], { secret: token });
   await wrangler(['secret', 'put', 'ADMIN_USERS_JSON'], { secret: users });
-  console.log(`\nSetup completed. Open ${config.vars.SITE_ORIGIN}/muser_faw/ and sign in.\nNo password, password hash or GitHub token was saved in the project files.`);
+  await provisionInvitation();
+  console.log(`\nSetup completed. Use the PRIVATE INVITATION LINK printed above, then sign in. The plain URL returns 404 without its access cookie.\nNo password, password hash or GitHub token was saved in the project files.`);
 } catch (error) { console.error(error.message); process.exit(1); }

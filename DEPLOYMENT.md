@@ -1,3 +1,5 @@
+> **Admin 404 / existing Cloudflare setup:** use [ROUTING-FIX-START-HERE.md](ROUTING-FIX-START-HERE.md). The 2.1.0 private gate requires the owner-generated invitation; the bare URL is intentionally hidden.
+
 > **Current master + scheduling update:** Start with [ADMIN-START-HERE.md](ADMIN-START-HERE.md). Includes all-post master access, own-post contributor editing/removal, both-role scheduling and redesigned social buttons beneath the footer slogan. Cloudflare setup/upgrade is required; static upload alone cannot activate the desk. The legacy automatic generator is retained but paused. This guide supersedes older automation and admin-permission descriptions below.
 
 > **Current ad coverage release:** See [docs/AD-COVERAGE-UPDATE.md](docs/AD-COVERAGE-UPDATE.md). It supersedes older native-disabled, fixed-count and no-fallback descriptions below.
