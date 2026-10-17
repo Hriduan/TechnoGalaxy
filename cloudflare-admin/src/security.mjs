@@ -1,4 +1,6 @@
 export const PREFIX = '/muser_faw';
+// Per-post safety ceilings; actual counts are selected by the author, not a template quota.
+export const CONTENT_LIMITS = Object.freeze({ sources: 100, sections: 100, inlineImages: 20, postBytes: 1450000 });
 export const CATEGORIES = {
   ai: 'Artificial intelligence', computing: 'Computing', security: 'Security',
   connected: 'Connected world', web: 'The web', eee: 'Electrical & electronic engineering'
@@ -63,22 +65,22 @@ function image(value, name, inline = false, sectionCount = 1, allowedImages = ne
   }
   return normalized;
 }
-export function validatePost(value, { allowedImages = new Set(), imageLimit = 3 } = {}) {
+export function validatePost(value, { allowedImages = new Set(), imageLimit = CONTENT_LIMITS.inlineImages } = {}) {
   if (!value || typeof value !== 'object') fail(400, 'A post is required.');
   const title = text(value.title, 'Title', 5, 180);
   const description = text(value.description, 'Summary', 20, 400);
   if (!Object.hasOwn(CATEGORIES, value.category)) fail(400, 'Choose a supported category.');
-  const sources = list(value.sources, 'Sources', 1, 20).map((s, i) => ({ id: i + 1,
+  const sources = list(value.sources, 'Sources', 1, CONTENT_LIMITS.sources).map((s, i) => ({ id: i + 1,
     title: text(s.title, 'Source title', 3, 300), url: sourceUrl(s.url), publisher: text(s.publisher, 'Publisher', 2, 120) }));
-  const sections = list(value.sections, 'Sections', 1, 30).map(s => {
-    const ids = [...new Set(list(s.sourceIds, 'Section source numbers', 1, 20))];
+  const sections = list(value.sections, 'Sections', 1, CONTENT_LIMITS.sections).map(s => {
+    const ids = [...new Set(list(s.sourceIds, 'Section source numbers', 1, CONTENT_LIMITS.sources))];
     if (ids.some(id => !Number.isInteger(id) || id < 1 || id > sources.length)) fail(400, 'A section refers to a source number that does not exist.');
     const paragraphs = list(s.paragraphs, 'Paragraphs', 1, 30).map(p => text(p, 'Paragraph', 10, 6000));
     const result = { heading: text(s.heading, 'Section heading', 3, 180), sourceIds: ids, paragraphs };
     if (s.paragraphSourceIds?.length) {
       if (s.paragraphSourceIds.length !== paragraphs.length) fail(400, 'Per-paragraph source lines must match the number of paragraphs, or clear that optional field.');
       result.paragraphSourceIds = s.paragraphSourceIds.map(refs => {
-        const values = [...new Set(list(refs, 'Paragraph source numbers', 1, 20))];
+        const values = [...new Set(list(refs, 'Paragraph source numbers', 1, CONTENT_LIMITS.sources))];
         if (values.some(id => !Number.isInteger(id) || id < 1 || id > sources.length)) fail(400, 'A paragraph refers to a missing source number.');
         return values;
       });
@@ -88,19 +90,19 @@ export function validatePost(value, { allowedImages = new Set(), imageLimit = 3 
   const keywords = list(value.keywords, 'Keywords', 1, 12).map(k => text(k, 'Keyword', 2, 60));
   const takeaways = list(value.takeaways, 'Key takeaways', 1, 6).map(t => text(t, 'Takeaway', 5, 400));
   const faq = list(value.faq || [], 'FAQ entries', 0, 20).map(f => {
-    const ids = [...new Set(list(f.sourceIds, 'FAQ source numbers', 1, 20))];
+    const ids = [...new Set(list(f.sourceIds, 'FAQ source numbers', 1, CONTENT_LIMITS.sources))];
     if (ids.some(id => !Number.isInteger(id) || id < 1 || id > sources.length)) fail(400, 'An FAQ refers to a missing source number.');
     return { question: text(f.question, 'FAQ question', 3, 300), answer: text(f.answer, 'FAQ answer', 10, 3000), sourceIds: ids };
   });
   const cover = image(value.cover, 'Cover image', false, sections.length, allowedImages);
   const images = list(value.images || [], 'Inline images', 0, imageLimit).map((im, i) => image(im, `Image ${i + 1}`, true, sections.length, allowedImages));
   const post = { title, description, category: value.category, keywords, takeaways, sources, sections, cover, images, faq };
-  if (JSON.stringify(post).length > 1450000) fail(413, 'This post is too large. Use fewer or smaller images.');
+  if (new TextEncoder().encode(JSON.stringify(post)).byteLength > CONTENT_LIMITS.postBytes) fail(413, 'This post is too large. Use fewer or smaller images.');
   return post;
 }
 export function imageOptions(row) {
   const source = row.source_json ? JSON.parse(row.source_json) : null;
-  return { allowedImages: new Set(source ? [source.image, source.thumbnail, ...(source.images || []).map(im => im.src)] : []), imageLimit: Math.max(3, source?.images?.length || 0) };
+  return { allowedImages: new Set(source ? [source.image, source.thumbnail, ...(source.images || []).map(im => im.src)] : []), imageLimit: Math.max(CONTENT_LIMITS.inlineImages, source?.images?.length || 0) };
 }
 export function editableArticle(article) {
   const sourceIds = new Map(article.sources.map((s, i) => [s.id, i + 1]));

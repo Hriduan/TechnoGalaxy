@@ -16,6 +16,9 @@ test('Admin-authored stories use the unchanged public template and stay out of a
     fs.mkdirSync(path.join(dir, 'automation'));
     for (const file of ['build.mjs', 'check.mjs']) fs.copyFileSync(path.join(source, 'automation', file), path.join(dir, 'automation', file));
     const input = fixture(); input.title = 'Example <script>alert("unsafe")</script> story';
+    input.sources = Array.from({ length: 100 }, (_, i) => ({ title: 'Reference ' + (i + 1), url: 'https://example.com/ref-' + i, publisher: 'Example documentation' }));
+    input.sections = Array.from({ length: 100 }, (_, i) => ({ heading: 'Section heading ' + (i + 1), paragraphs: ['A useful source-linked explanation for section number ' + (i + 1) + '.'], sourceIds: [i + 1] }));
+    input.images = Array.from({ length: 20 }, (_, i) => ({ ...input.cover, afterSection: i * 4 }));
     const row = { slug: 'admin-template-test-12345678', id: '12345678-1234-1234-1234-123456789abc', owner_id: 'editor_one' };
     for (const file of articleFiles(row, validatePost(input), 'First contributor', '2026-10-10T10:30:00.000Z')) {
       const destination = path.join(dir, file.path); fs.mkdirSync(path.dirname(destination), { recursive: true }); fs.writeFileSync(destination, file.content, file.encoding === 'base64' ? 'base64' : 'utf8');
@@ -24,6 +27,9 @@ test('Admin-authored stories use the unchanged public template and stay out of a
     execFileSync(process.execPath, ['automation/check.mjs'], { cwd: dir });
     const html = fs.readFileSync(path.join(dir, 'dist/blogposts', row.slug, 'index.html'), 'utf8');
     for (const marker of ['class="article-head"', 'class="article-layout"', 'class="article-body"', 'class="sources"', 'class="takeaways"', 'class="reading-aside"']) assert(html.includes(marker));
+    assert.equal((html.match(/data-content-heading/g) || []).length, 100);
+    assert.equal((html.match(/<li id="source-/g) || []).length, 100);
+    assert(html.includes('inline-20.png'));
     assert(html.includes('Contributor-authored · source-linked')); assert(html.includes('First contributor'));
     assert(!html.includes('<script>alert("unsafe")</script>')); assert(html.includes('&lt;script&gt;'));
     for (const file of ['index.html', 'articles/index.html', 'updates/index.html', 'feed.xml', 'sitemap.xml', 'assets/js/public-data.js']) {

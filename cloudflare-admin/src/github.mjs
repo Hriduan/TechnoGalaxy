@@ -30,7 +30,7 @@ export async function readArticle(env, slug, send = fetch) {
 }
 function decode(file) {
   try {
-    if (!file.content || file.size > 300000) throw Error();
+    if (!file.content || file.size > 1500000) throw Error();
     return JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(file.content.replace(/\s/g, '')), c => c.charCodeAt(0))));
   } catch { fail(400, 'This article cannot be loaded in the editor. It may be too large or invalid.'); }
 }
@@ -74,7 +74,7 @@ export async function publishToGitHub(env, row, post, displayName, send = fetch,
   const files = articleFiles({ ...row, published_at: current?.datePublished || null }, post, current?.author || displayName, now);
   const prefix = `blogposts/${row.slug}/`, tree = [];
   for (const file of files) {
-    if (!file.path.startsWith(prefix) || !/^(?:article\.json|images\/(?:cover|inline-[1-9]|inline-10)\.(?:jpg|png|webp))$/.test(file.path.slice(prefix.length))) fail(403, 'Disallowed file path.');
+    if (!file.path.startsWith(prefix) || !/^(?:article\.json|images\/(?:cover|inline-[1-9]|inline-1[0-9]|inline-20)\.(?:jpg|png|webp))$/.test(file.path.slice(prefix.length))) fail(403, 'Disallowed file path.');
     const blob = await api('/git/blobs', 'POST', { content: file.content, encoding: file.encoding });
     tree.push({ path: file.path, mode: '100644', type: 'blob', sha: blob.sha });
   }
