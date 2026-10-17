@@ -27,7 +27,7 @@
   },
   "deskRevision": {
     "postId": "d161f33b-582e-4bb5-9938-c06febde2d63",
-    "version": 5
+    "version": 6
   },
   "editorial": {
     "status": "editor-authored",
@@ -35,7 +35,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-17T04:50:41.043Z",
-  "dateModified": "2026-10-17T04:50:41.043Z",
+  "dateModified": "2026-10-17T04:51:00.217Z",
   "image": "blogposts/admin-nvidia-s-cupotential-and-the-road-to-the-ai-defined-fab-d161f33b/images/cover.jpg",
   "thumbnail": "blogposts/admin-nvidia-s-cupotential-and-the-road-to-the-ai-defined-fab-d161f33b/images/cover.jpg",
   "imageAlt": "Conceptual illustration of a silicon wafer with glowing circuit traces and floating atom spheres representing atomic-scale simulation.",
