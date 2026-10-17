@@ -35,7 +35,7 @@ test('Restricted editorial backend: real D1 and mocked GitHub boundary', async t
   });
   await t.test('Post creation ignores forged owner IDs and slugs', async () => {
     const r = await h.request('/api/posts', { ...one, method: 'POST', body: { post: { ...fixture(), owner_id: 'editor_two', slug: '../../src/client/app' } } });
-    assert.equal(r.status, 201); saved = await r.json(); assert.match(saved.slug, /^admin-/);
+    assert.equal(r.status, 201); saved = await r.json(); assert.equal(saved.slug, 'a-useful-test-story-about-technology');
     const row = await h.DB.prepare('SELECT * FROM posts WHERE id = ?').bind(saved.id).first(); assert.equal(row.owner_id, 'editor_one'); assert(!row.body.includes('../../'));
   });
   await t.test('Another admin cannot list, read, edit or publish this post', async () => {

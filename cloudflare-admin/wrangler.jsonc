@@ -21,6 +21,14 @@
     {
       "pattern": "www.technogalaxy.tech/cloudflare-admin*",
       "zone_name": "technogalaxy.tech"
+    },
+    {
+      "pattern": "technogalaxy.tech/api/student-offers*",
+      "zone_name": "technogalaxy.tech"
+    },
+    {
+      "pattern": "www.technogalaxy.tech/api/student-offers*",
+      "zone_name": "technogalaxy.tech"
     }
   ],
   "vars": {

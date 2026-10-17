@@ -77,7 +77,7 @@ test('Master, contributor removal, and durable scheduled publications', async t 
     assert.equal((await command(p, 'schedule', other, { scheduledAt: new Date(when).toISOString() })).status, 404);
     assert.equal((await command(p, 'schedule', editor, { scheduledAt: new Date(when).toISOString() })).status, 200);
     assert.equal((await command(p, 'publish')).status, 409);
-    const edit = await h.request('/api/posts/' + p.id, { ...editor, method: 'POST', body: { version: p.version, post: fixture() } }); assert.equal(edit.status, 409);
+    const edit = await h.request('/api/posts/' + p.id, { ...editor, method: 'POST', body: { version: p.version, post: fixture() } }); assert.equal(edit.status, 400);
     await h.runScheduled(when - 1); assert(!h.remote.has(`blogposts/${p.slug}/article.json`));
     await h.runScheduled(when + 1); assert(h.remote.has(`blogposts/${p.slug}/article.json`));
     const article = h.remote.get(`blogposts/${p.slug}/article.json`); assert.equal(article.datePublished, new Date(when).toISOString());

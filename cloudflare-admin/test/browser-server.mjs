@@ -5,6 +5,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHarness, fixture } from './harness.mjs';
 const h = await createHarness();
+const {handleRequest} = await import('../src/worker.mjs');
+h.remote.set('src/config.json',JSON.parse(fs.readFileSync(new URL('../../src/config.json',import.meta.url))));
 const sources = fileURLToPath(new URL('../../blogposts/', import.meta.url));
 const originals = fs.readdirSync(sources).filter(slug => fs.existsSync(path.join(sources, slug, 'article.json'))).map(slug => JSON.parse(fs.readFileSync(path.join(sources, slug, 'article.json'), 'utf8')));
 for (const article of originals) {
@@ -18,6 +20,7 @@ const root = fileURLToPath(new URL('../../dist/', import.meta.url));
 const types = { '.html': 'text/html', '.css': 'text/css', '.js': 'application/javascript', '.json': 'application/json', '.webp': 'image/webp', '.png': 'image/png', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg' };
 const server = http.createServer(async (req, res) => {
   try {
+    if(req.url.startsWith('/api/student-offers')){const r=await handleRequest(new Request('https://technogalaxy.tech'+req.url),h.env);res.writeHead(r.status,Object.fromEntries(r.headers));res.end(await r.text());return;}
     if (req.url.startsWith('/muser_faw')) {
       const chunks = []; for await (const chunk of req) chunks.push(chunk);
       const response = await h.request(req.url.slice('/muser_faw'.length), {
@@ -35,6 +38,6 @@ const server = http.createServer(async (req, res) => {
     res.writeHead(200, { 'Content-Type': types[path.extname(file)] || 'application/octet-stream' }); res.end(fs.readFileSync(file));
   } catch (e) { res.writeHead(500); res.end(e.message); }
 });
-server.listen(8765, '127.0.0.1', () => console.log('Local-only QA server ready on 8765; all outbound GitHub calls mocked.'));
+server.listen(8766, '127.0.0.1', () => console.log('Local-only QA server ready on 8766; all outbound GitHub calls mocked.'));
 async function stop() { server.close(); await h.dispose(); process.exit(0); }
 process.on('SIGTERM', stop); process.on('SIGINT', stop);

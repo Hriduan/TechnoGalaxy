@@ -49,11 +49,11 @@ export async function catalog(env, send = fetch) {
   }
   return items;
 }
-async function headOf(api, branch) {
+export async function headOf(api, branch) {
   const ref = await api('/git/ref/heads/' + branchPath(branch)), parent = ref.object.sha;
   const head = await api('/git/commits/' + parent); return { parent, baseTree: head.tree.sha };
 }
-async function commitTree(api, branch, parent, baseTree, tree, message) {
+export async function commitTree(api, branch, parent, baseTree, tree, message) {
   const nextTree = await api('/git/trees', 'POST', { base_tree: baseTree, tree });
   const commit = await api('/git/commits', 'POST', { message, tree: nextTree.sha, parents: [parent] });
   await api('/git/refs/heads/' + branchPath(branch), 'PATCH', { sha: commit.sha, force: false });
@@ -62,14 +62,14 @@ async function commitTree(api, branch, parent, baseTree, tree, message) {
 export async function publishToGitHub(env, row, post, displayName, send = fetch, actor = { id: row.owner_id, role: 'editor' }) {
   const master = actor.role === 'master';
   if (!safeSlug(row.slug) || !/^[a-f0-9-]{36}$/.test(row.id)) fail(403, 'Invalid publishing namespace.');
-  if (!master && (actor.id !== row.owner_id || !/^admin-[a-z0-9-]+-[a-f0-9]{8}$/.test(row.slug) || row.source_json)) fail(403, 'You cannot modify this article.');
+  if (!master && (actor.id !== row.owner_id || row.source_json)) fail(403, 'You cannot modify this article.');
   const { api, branch } = githubClient(env, send), { parent, baseTree } = await headOf(api, branch);
   const file = await api(`/contents/blogposts/${row.slug}/article.json?ref=${parent}`, 'GET', undefined, true);
   const current = file ? decode(file) : null;
   if (current && !master && (current.publicationChannel !== 'restricted-admin' || current.adminOrigin?.postId !== row.id || current.adminOrigin?.ownerId !== row.owner_id)) fail(403, 'You cannot modify this article.');
   if (!current && row.published_at) fail(409, 'The published article was moved or removed. Contact the master admin.');
-  const resultUrl = `${env.SITE_ORIGIN}/blogposts/${row.slug}/`;
-  if (current?.deskRevision?.postId === row.id && current.deskRevision.version === row.version) return { commit: parent, publishedAt: current.datePublished, url: resultUrl, alreadyPublished: true };
+  const resultUrl = `${env.SITE_ORIGIN}/blogposts/${row.public_slug || row.slug}/`;
+  if (current?.deskRevision?.postId === row.id && current.deskRevision.version === row.version && (current.publicSlug || current.slug) === (row.public_slug || row.slug)) return { commit: parent, publishedAt: current.datePublished, url: resultUrl, alreadyPublished: true };
   const now = new Date().toISOString();
   const files = articleFiles({ ...row, published_at: current?.datePublished || null }, post, current?.author || displayName, now);
   const prefix = `blogposts/${row.slug}/`, tree = [];
@@ -84,7 +84,7 @@ export async function publishToGitHub(env, row, post, displayName, send = fetch,
 export async function deleteFromGitHub(env, row, actor, send = fetch) {
   const master = actor.role === 'master';
   if (!safeSlug(row.slug) || !/^[a-f0-9-]{36}$/.test(row.id)) fail(403, 'Invalid removal target.');
-  if (!master && (actor.id !== row.owner_id || row.source_json || !/^admin-[a-z0-9-]+-[a-f0-9]{8}$/.test(row.slug))) fail(403, 'You can remove only your own desk-created posts.');
+  if (!master && (actor.id !== row.owner_id || row.source_json)) fail(403, 'You can remove only your own desk-created posts.');
   const { api, branch } = githubClient(env, send), { parent, baseTree } = await headOf(api, branch);
   const existing = await api(`/contents/blogposts/${row.slug}/article.json?ref=${parent}`, 'GET', undefined, true);
   if (existing && !master) {

@@ -65,11 +65,11 @@ function image(value, name, inline = false, sectionCount = 1, allowedImages = ne
   }
   return normalized;
 }
-export function validatePost(value, { allowedImages = new Set(), imageLimit = CONTENT_LIMITS.inlineImages } = {}) {
+export function validatePost(value, { allowedImages = new Set(), imageLimit = CONTENT_LIMITS.inlineImages, categories = CATEGORIES } = {}) {
   if (!value || typeof value !== 'object') fail(400, 'A post is required.');
   const title = text(value.title, 'Title', 5, 180);
   const description = text(value.description, 'Summary', 20, 400);
-  if (!Object.hasOwn(CATEGORIES, value.category)) fail(400, 'Choose a supported category.');
+  if (!Object.hasOwn(categories, value.category)) fail(400, 'Choose a supported category.');
   const sources = list(value.sources, 'Sources', 1, CONTENT_LIMITS.sources).map((s, i) => ({ id: i + 1,
     title: text(s.title, 'Source title', 3, 300), url: sourceUrl(s.url), publisher: text(s.publisher, 'Publisher', 2, 120) }));
   const sections = list(value.sections, 'Sections', 1, CONTENT_LIMITS.sections).map(s => {
@@ -131,7 +131,7 @@ export function articleFiles(row, post, displayName, now) {
   const unchangedSources = original && JSON.stringify(original.sources.map(s => ({ title: s.title, url: s.url, publisher: s.publisher || 'Source' }))) === JSON.stringify(post.sources.map(({ title, url, publisher }) => ({ title, url, publisher })));
   const article = {
     ...original,
-    slug: row.slug, title: post.title, description: post.description, category: post.category,
+    slug: row.slug, publicSlug: row.public_slug || row.slug, title: post.title, description: post.description, category: post.category,
     keywords: post.keywords, takeaways: post.takeaways, kind: original?.kind || 'explainer', author: original?.author || displayName,
     publicationChannel: original?.publicationChannel || (original ? 'master-managed' : 'restricted-admin'),
     adminOrigin: original?.adminOrigin || { postId: row.id, ownerId: row.owner_id },
