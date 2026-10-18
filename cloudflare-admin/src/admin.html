@@ -13,11 +13,16 @@
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
 :root{--control-line:#7a9487}input,select,textarea{border-color:var(--control-line)}@media(prefers-color-scheme:dark){:root{--control-line:#708b7a}}
 dialog.agent-confirm{width:min(92vw,520px);max-height:85vh;overflow:auto;padding:24px;border:1px solid var(--line);border-radius:12px;background:var(--panel);color:var(--ink)}dialog.agent-confirm::backdrop{background:#0008}.agent-confirm .actions{margin-top:22px}.agent-confirm h2{margin-bottom:16px}
+
+.admin-navigation{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:28px}.capability-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}.capability-card li{margin-block:10px;font-size:14px}.control-layout{max-width:100%}.control-layout>p{max-width:80ch}.review-layout{display:grid;grid-template-columns:minmax(220px,300px) minmax(0,1fr);gap:28px}.review-preview{overflow-wrap:anywhere}.review-preview section{border-top:1px solid var(--line);padding-top:22px;margin-top:22px}.review-preview img{display:block;max-width:100%;height:auto;border-radius:12px}.review-preview figure{margin:24px 0}.review-preview figcaption{font-size:13px;color:var(--muted)}.review-preview a{overflow-wrap:anywhere}.control-layout .card{margin-block:22px}#approval-toggle[aria-pressed=true]{background:var(--accent);color:var(--panel)}#review-preview p{white-space:pre-wrap}.review-decision{border-top:1px solid var(--line);padding-top:24px}.review-list{display:grid;gap:12px;align-content:start}#approval-events{max-height:360px;overflow:auto}.btn,.card,.section-card{border-radius:12px}.card{box-shadow:0 8px 24px #142b1b08}@media(max-width:900px){.review-layout{grid-template-columns:1fr}.review-list{max-height:260px;overflow:auto}}@media(prefers-reduced-motion:no-preference){.btn{transition:background-color .16s,border-color .16s}.btn:hover{border-color:var(--accent)}}
 </style></head><body>
 <header class="top"><div class="bar"><div class="brand">TechnoGalaxy<small>EDITORIAL DESK</small></div><span id="private-badge" class="badge">INVITATION ONLY</span><div id="top-actions" class="top-actions" hidden><span class="account" id="account"></span><button class="btn" id="logout" type="button">Sign out</button></div></div></header>
 <main class="wrap"><div id="status" class="status" role="status" aria-live="polite"></div>
-<section id="login-panel" class="login"><span class="eyebrow">A SPACE FOR YOUR STORIES</span><h1>Welcome to<br>the editorial desk.</h1><p class="muted">Sign in with the credentials provided by the site owner.</p><form id="login-form"><label for="username">Username</label><input id="username" autocomplete="username" required maxlength="60" autocapitalize="none" spellcheck="false"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required maxlength="256"><button class="btn primary full" type="submit">Sign in →</button></form><p class="safety">Restricted blogpost management only. Your account role determines which blogposts you may manage. Neither role provides website settings or source-code access.</p></section>
-<section id="desk" hidden><div class="row"><div><span class="eyebrow">YOUR VOICE. THE SAME JOURNAL.</span><h1 id="desk-heading">Your stories.</h1><p class="muted">Draft here. Publish to the TechnoGalaxy journal.</p></div><a class="btn" href="https://technogalaxy.tech/" target="_blank" rel="noopener noreferrer">Visit the website ↗</a></div><div class="scope" id="scope-text"></div>
+<nav id="admin-navigation" class="admin-navigation" aria-label="Private admin pages" hidden><a class="btn" href="/muser_faw/">Editorial desk</a><a class="btn" id="reviews-link" href="/muser_faw/reviews" hidden>Approval inbox</a><a class="btn" id="admin-control-link" href="/muser_faw/admin-control" hidden>Admin control</a></nav>
+<section id="admin-control-page" class="control-layout" hidden><span class="eyebrow">OWNER WORKSPACE</span><h1>Admin control.</h1><p class="muted">See each account’s actual abilities and control Muse’s article approval workflow. Passwords and secret hashes are never displayed here.</p><section class="card"><div class="row"><h2>Muse approval</h2><button class="btn" id="refresh-control" type="button">Refresh controls</button></div><p id="control-summary"></p><button class="btn" id="approval-toggle" type="button" aria-pressed="false">Approval OFF — turn on</button><p class="hint">Applies to blogpost publication and scheduling by muser_fawmin, including updates to published articles. Student offers and category permissions are unchanged. Turning it off does not silently publish held submissions.</p></section><h2>Accounts &amp; abilities</h2><div id="admin-account-list" class="capability-grid"></div><section class="card"><h2>Recent approval activity</h2><div id="approval-events"></div></section></section>
+<section id="reviews-page" hidden><span class="eyebrow">EDITORIAL REVIEW</span><h1>Approval inbox.</h1><p id="review-mode" class="scope"></p><button class="btn" id="refresh-reviews" type="button">Refresh submissions</button><div class="review-layout"><div id="review-list" class="review-list"></div><section id="review-detail" class="card" hidden><div id="review-preview" class="review-preview"></div><div class="review-decision"><label class="check"><input id="review-rights" type="checkbox"><span>I reviewed this exact revision, images, sources, accuracy and publication permission.</span></label><button id="approve-review" class="btn primary" type="button">Approve</button><label for="review-note">Required changes · 5–1000 characters</label><textarea id="review-note" maxlength="1000" rows="3"></textarea><button id="reject-review" class="btn" type="button">Request changes</button></div></section></div></section>
+<section id="login-panel" class="login"><span class="eyebrow">A SPACE FOR YOUR STORIES</span><h1>Welcome to<br>the editorial desk.</h1><p class="muted">Sign in with the credentials provided by the site owner.</p><form id="login-form"><label for="username">Username</label><input id="username" autocomplete="username" required maxlength="60" autocapitalize="none" spellcheck="false"><label for="password">Password</label><input id="password" type="password" autocomplete="current-password" required maxlength="256"><button class="btn primary full" type="submit">Sign in →</button></form><p class="safety">Restricted blogpost management only. Your account role determines which blogposts you may manage. No contributor or reviewer role provides website settings or source-code access.</p></section>
+<section id="desk" hidden><div class="row"><div><span class="eyebrow">YOUR VOICE. THE SAME JOURNAL.</span><h1 id="desk-heading">Your stories.</h1><p class="muted">Draft here. Publish to the TechnoGalaxy journal.</p></div><a class="btn" href="https://technogalaxy.tech/" target="_blank" rel="noopener noreferrer">Visit the website ↗</a></div><div class="scope" id="scope-text"></div><p class="scope" id="approval-notice" hidden>Approval is ON. Your saved articles will be sent to the approval inbox instead of publishing immediately. An owner or approval admin must approve the exact revision and requested time.</p>
 <section id="traffic-panel" class="card" hidden><div class="row"><h2>Website traffic</h2><button class="btn" id="refresh-traffic" type="button">Refresh traffic</button></div><div id="traffic-result" role="status"></div></section><div class="workspace"><aside class="sidebar" aria-label="Your posts"><div class="row"><h2 id="list-title">My posts</h2><button class="btn" id="new-post" type="button">+ New</button></div><p class="hint" id="list-hint">Only your own posts appear here.</p><div id="post-list" class="post-list"></div><button class="btn" id="more-posts" type="button" hidden>Load more</button><section id="master-library" hidden><h3 class="library-heading">Existing website posts</h3><p class="hint">Open any original article in this same locked-format editor. Imported posts keep their existing address, artwork, captions and FAQ.</p><button class="btn" id="load-library" type="button">Load website library</button><label for="library-search">Find an existing article</label><input id="library-search" type="search" placeholder="Search article titles" maxlength="180"><div id="library-list" class="post-list"></div></section></aside>
 <div><div id="empty-editor" class="empty"><span class="eyebrow">START WITH AN IDEA</span><h2>A new perspective starts here.</h2><p class="muted">Choose a story to edit, or select “+ New”.</p></div>
 <form id="editor" hidden><div class="editor-nav"><button class="btn" id="back-to-posts" type="button">↑ Back to post list</button></div><div class="format-contract"><strong>One journal. One format.</strong><p>Every article uses the existing public template: cover, takeaways, sections, source links, FAQ and related stories. Ad positions are locked: after the cover, after sections 4 and 8, in the sidebar, after the article and at page close. Publishing needs at least 8 complete sections; shorter drafts may be saved.</p></div><p class="hint" id="content-counts" role="status"></p><div id="schedule-banner" class="scope" hidden></div><div class="editor-heading"><span class="eyebrow" id="editor-state">NEW DRAFT</span><h2 id="editor-title">Write a new story</h2><p class="hint" id="post-address">A permanent article address is assigned when you first save.</p><div id="address-tools" hidden><label for="clean-address">Improved URL name · lowercase words and hyphens</label><input id="clean-address" maxlength="90"><button class="btn" type="button" id="improve-address">Reserve clean article URL</button><p class="hint">For older admin-prefixed addresses only. Activate by republishing or letting the existing schedule run. Old links will redirect after the build. The new address then stays permanent.</p></div></div>
@@ -36,7 +41,7 @@ const API = '/muser_faw/api';
 let csrf = '', selected = null, dirty = false, working = false, role = 'editor', imageLimit = 20, nextOffset = null, library = [];
 const imageValues = new WeakMap();
 function status(message, error = false) { $('status').textContent = message; $('status').classList.toggle('error', error); if (error) $('status').scrollIntoView({ behavior: 'instant', block: 'start' }); }
-function clearDesk() { selected = null; dirty = false; if(typeof offerDirty!=='undefined'){offerDirty=false;selectedOffer=null;$('offer-editor').hidden=true;$('offer-list').replaceChildren();$('traffic-result').replaceChildren();} $('editor').reset(); for (const id of ['sources', 'sections', 'cover', 'images', 'faqs', 'post-list', 'library-list']) $(id).replaceChildren(); $('editor').hidden = true; $('empty-editor').hidden = false; }
+function clearDesk() { hideControlPages(); selected = null; dirty = false; if(typeof offerDirty!=='undefined'){offerDirty=false;selectedOffer=null;$('offer-editor').hidden=true;$('offer-list').replaceChildren();$('traffic-result').replaceChildren();} $('editor').reset(); for (const id of ['sources', 'sections', 'cover', 'images', 'faqs', 'post-list', 'library-list']) $(id).replaceChildren(); $('editor').hidden = true; $('empty-editor').hidden = false; }
 function markDirty() { dirty = true; $('save-state').textContent = 'Unsaved changes. Select Save draft to keep them.'; }
 async function api(path, options = {}) {
   const response = await fetch(API + path, { credentials: 'same-origin', ...options,
@@ -108,9 +113,9 @@ function scheduled() { return selected && ['scheduled', 'processing'].includes(s
 function applyScheduleState() {
   const queued = scheduled(), locked = selected?.scheduleState === 'processing';
   for (const card of document.querySelectorAll('#editor .card')) card.inert = !!locked;
-  $('save').disabled = working || !!locked; $('save').textContent = selected?.scheduleState === 'scheduled' ? 'Save scheduled changes' : 'Save draft';
+  $('save').disabled = working || !!locked; $('save').textContent = ['scheduled','awaiting_approval'].includes(selected?.scheduleState) ? 'Save scheduled changes' : 'Save draft';
   for (const id of ['publish','schedule']) $(id).disabled = working || !!queued;
-  $('cancel-schedule').hidden = !queued; $('schedule-time').disabled = working || !!queued;
+  $('cancel-schedule').hidden = !queued && selected?.scheduleState!=='awaiting_approval'; $('schedule-time').disabled = working || !!queued;
   $('schedule-banner').hidden = !selected?.scheduledAt;
   if (selected?.scheduledAt) $('schedule-banner').textContent = 'Schedule: ' + formatDate(selected.scheduledAt) + ' · ' + selected.scheduleState + (selected.scheduleError ? ' · ' + selected.scheduleError : '') + (locked ? '. Publication is running; wait and reload before editing.' : selected?.scheduleState === 'scheduled' ? '. Edits can be saved without cancelling this time. Confirm the changes before saving.' : '');
   $('delete-zone').hidden = !selected;
@@ -196,7 +201,7 @@ function collect() {
   };
 }
 function openEditor(data = null) {
-  selected = data ? { id: data.id, slug: data.slug, publicSlug: data.publicSlug || data.slug, version: data.version, scheduledAt: data.scheduledAt, scheduleState: data.scheduleState, scheduleError: data.scheduleError } : null; imageLimit = data?.imageLimit || 20;
+  selected = data ? { id: data.id, slug: data.slug, publicSlug: data.publicSlug || data.slug, version: data.version, scheduledAt: data.scheduledAt, scheduleState: data.scheduleState, scheduleError: data.scheduleError, reviewState:data.reviewState, reviewNote:data.reviewNote, reviewAction:data.reviewAction } : null; imageLimit = data?.imageLimit || 20;
   const post = data?.post;
   $('empty-editor').hidden = true; $('editor').hidden = false; $('editor').reset();
   for (const id of ['title', 'description']) $(id).value = post?.[id] || '';
@@ -208,7 +213,7 @@ function openEditor(data = null) {
   $('editor-state').textContent = data?.publishedAt ? 'EDITING A PUBLISHED STORY' : 'PRIVATE DRAFT';
   $('editor-title').textContent = post?.title || 'Write a new story';
   $('post-address').textContent = selected ? `Article address: https://technogalaxy.tech/blogposts/${selected.publicSlug || selected.slug}/` : 'A permanent article address is assigned when you first save.';
-  $('save-state').textContent = 'Unsaved changes are lost if you leave. Saved drafts are private until published.';
+  $('save-state').textContent = data?.reviewState==='pending'?'Waiting for approval. Edits invalidate the prior review; submit again if this is not a held schedule.':data?.reviewState==='changes_requested'?'Changes requested: '+(data.reviewNote||'Review this draft and resubmit.'):'Unsaved changes are lost if you leave. Saved drafts are private until published.';
   if (data?.scheduledAt) $('schedule-time').value = new Date(data.scheduledAt + 6 * 3600000).toISOString().slice(0, 16);
   $('address-tools').hidden = !selected || !/^admin-[a-z0-9-]+-[a-f0-9]{8}$/.test(selected.slug) || selected.publicSlug !== selected.slug;
   $('clean-address').value = post?.title ? post.title.normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,90).replace(/-$/,'') : '';
@@ -221,7 +226,7 @@ async function refreshList(append = false) {
   for (const post of data.posts) {
     const button = el('button', '', 'post-item'); button.type = 'button';
     button.setAttribute('aria-current', String(selected?.id === post.id));
-    button.append(el('strong', post.title), el('small', (['scheduled', 'processing'].includes(post.schedule_state) ? 'Scheduled · ' + formatDate(post.scheduled_at) : post.schedule_state === 'failed' ? 'Schedule failed — open to review' : post.published_at ? (post.published_version < post.version ? 'Published · unpublished edits' : 'Published') : 'Private draft') + ' · ' + new Date(post.updated_at).toLocaleDateString()));
+    button.append(el('strong', post.title), el('small', (post.review_state==='pending'?'Waiting for approval':post.review_state==='changes_requested'?'Changes requested':['scheduled', 'processing'].includes(post.schedule_state) ? 'Scheduled · ' + formatDate(post.scheduled_at) : post.schedule_state === 'failed' ? 'Schedule failed — open to review' : post.published_at ? (post.published_version < post.version ? 'Published · unpublished edits' : 'Published') : 'Private draft') + ' · ' + new Date(post.updated_at).toLocaleDateString()));
     button.addEventListener('click', () => action(async () => {
       if (dirty && !await ask('Discard your unsaved changes and open this story?')) return;
       const data = await api('/posts/' + post.id); openEditor(data); await refreshList();
@@ -229,20 +234,22 @@ async function refreshList(append = false) {
   }
 }
 async function start() {
-  const me = await api('/me'); csrf = me.csrf; role = me.role; $('account').textContent = me.displayName + ' · ' + (role === 'master' ? 'Master' : 'Contributor'); $('desk-heading').textContent = role === 'master' ? 'The whole journal.' : 'Your stories.'; $('list-title').textContent = role === 'master' ? 'All managed posts' : 'My posts'; $('list-hint').textContent = role === 'master' ? 'All desk posts. Load the website library below for original articles.' : 'Only your own posts appear here.'; $('scope-text').textContent = role === 'master' ? 'Master: create, edit, schedule and remove any blogpost, including the original 25 and contributor posts. Website code, ads, settings and accounts cannot be changed here.' : 'Contributor: create, edit, schedule and remove only your own desk-created blogposts. Other authors’ posts, website code, ads, settings and accounts are protected.'; $('master-library').hidden = role !== 'master';
+  const me = await api('/me'); csrf = me.csrf; role = me.role; $('account').textContent = me.displayName + ' · ' + (role === 'master' ? 'Owner' : role === 'reviewer' ? 'Approval admin' : 'Admin'); $('desk-heading').textContent = role === 'master' ? 'The whole journal.' : 'Your stories.'; $('list-title').textContent = role === 'master' ? 'All managed posts' : 'My posts'; $('list-hint').textContent = role === 'master' ? 'All desk posts. Load the website library below for original articles.' : 'Only your own posts appear here.'; $('scope-text').textContent = role === 'master' ? 'Master: create, edit, schedule and remove any blogpost, including the original 25 and contributor posts. Website code, ads and credentials cannot be changed here. Use Admin control for account abilities and the approval switch.' : 'Contributor: create, edit, schedule and remove only your own desk-created blogposts. Other authors’ posts, website code, ads, settings and accounts are protected.'; $('master-library').hidden = role !== 'master';
   $('category').replaceChildren(); for (const [value, label] of Object.entries(me.categories)) { const option = el('option', label); option.value = value; $('category').append(option); }
   $('password').value = ''; $('login-panel').hidden = true; $('desk').hidden = false; $('top-actions').hidden = false; $('private-badge').hidden = true;
   await refreshList(); await refreshOffers();
   $('offer-scope').textContent = role === 'master' ? 'Master: manage every admin’s student offers.' : 'Contributor: manage only offers created by your own account.';
   $('traffic-panel').hidden = role !== 'master'; if (role === 'master') await loadTraffic();
+  if(role==='reviewer')$('scope-text').textContent='Approval admin: all contributor abilities for your own articles and offers, plus review of Muse submissions when approval is on. No owner controls, traffic or original-article imports.';
+  await configureApproval(me);
 }
 async function save() {
   if (!$('editor').reportValidity()) throw Error('Please complete the highlighted fields.');
   const post = await fitDraftImages(collect());
-  const result = await api(selected ? '/posts/' + selected.id : '/posts', { method: 'POST', body: JSON.stringify({ post, version: selected?.version, confirmed: selected?.scheduleState === 'scheduled' && $('rights').checked }) });
+  const result = await api(selected ? '/posts/' + selected.id : '/posts', { method: 'POST', body: JSON.stringify({ post, version: selected?.version, confirmed: ['scheduled','awaiting_approval'].includes(selected?.scheduleState) && $('rights').checked }) });
   selected = { ...selected, ...result }; dirty = JSON.stringify(collect()) !== JSON.stringify(post); $('editor-title').textContent = post.title;
   $('post-address').textContent = `Article address: https://technogalaxy.tech/blogposts/${selected.publicSlug || selected.slug}/`;
-  $('save-state').textContent = dirty ? 'The saved draft does not include your latest typing. Save again before publishing.' : (scheduled() ? 'Scheduled changes saved. The existing publication time is unchanged.' : 'Draft saved privately. Select Publish now or Schedule post to make these changes public.');
+  $('save-state').textContent = dirty ? 'The saved draft does not include your latest typing. Save again before publishing.' : (selected?.scheduleState==='awaiting_approval'?'Schedule changes saved for review. The requested time is unchanged; this revision still needs approval.':scheduled() ? 'Scheduled changes saved. The existing publication time is unchanged.' : 'Draft saved privately. Select Publish now or Schedule post to make these changes public.');
   applyScheduleState(); await refreshList(); return result;
 }
 $('login-form').addEventListener('submit', event => { event.preventDefault(); action(async () => {
@@ -262,20 +269,21 @@ $('add-image').addEventListener('click', () => { if ($('images').children.length
 $('add-faq').addEventListener('click', () => { if ($('faqs').children.length >= 20) return status('Use at most 20 FAQ entries.', true); addFaq(); markDirty(); });
 $('editor').addEventListener('input', event => { if (!['schedule-time', 'rights'].includes(event.target.id)) markDirty(); });
 $('editor').addEventListener('submit', event => { event.preventDefault(); action(async () => {
-  if (selected?.scheduleState === 'scheduled') {
+  if (['scheduled','awaiting_approval'].includes(selected?.scheduleState)) {
     if (!$('rights').checked) throw Error('Review accuracy and publication rights before saving scheduled changes.');
-    if (!await ask('Save these changes while preserving the scheduled publication time? The updated article will be published at that time.', {acceptLabel:'Save scheduled changes'})) return;
+    if (!await ask('Save these changes while preserving the scheduled publication time? The time stays unchanged. When approval is on, the edited revision must be approved before it can publish.', {acceptLabel:'Save scheduled changes'})) return;
   }
-  const queued = selected?.scheduleState === 'scheduled'; await save(); status(queued ? 'Scheduled changes saved. The existing publication time is unchanged.' : 'Draft saved. Your live article has not changed.');
+  const queued = ['scheduled','awaiting_approval'].includes(selected?.scheduleState); await save(); status(queued ? 'Scheduled changes saved. The existing publication time is unchanged.' : 'Draft saved. Your live article has not changed.');
 }); });
 $('publish').addEventListener('click', () => action(async () => {
   if (!$('rights').checked) throw Error('Confirm that you have checked the article and have permission to publish the content.');
   if (!$('editor').reportValidity()) return;
   if (collect().sections.length < 8) throw Error('Add at least 8 complete sections to preserve the fixed ad positions.');
-  if (!await ask('Publish this article to the public website? It will be committed to GitHub and deployed using the existing website template.', { acceptLabel: 'Confirm publish' })) return;
+  if (!await ask(approvalPolicy.required?'Send this saved revision to the owner or approval admin? It will not publish until approved.':'Publish this article to the public website? It will be committed to GitHub and deployed using the existing website template.', { acceptLabel:approvalPolicy.required?'Confirm submission':'Confirm publish' })) return;
   await save(); if (dirty) throw Error('You changed the story while it was saving. Review it, then publish again.'); const result = await api('/posts/' + selected.id + '/publish', { method: 'POST', body: JSON.stringify({ version: selected.version, confirmed: true }) });
+  if(result.pendingApproval){openEditor(await api('/posts/'+selected.id));await refreshList();status(result.message);return;}
   $('editor-state').textContent = 'PUBLICATION SUBMITTED'; $('save-state').textContent = dirty ? 'Publication submitted, but you have additional unsaved changes.' : 'Publication submitted. The site updates after its GitHub Pages build succeeds.';
-  await refreshList(); status(result.message + ' Article: ' + result.url);
+  await refreshList(); status(result.message + (result.url?' Article: '+result.url:''));
 }));
 $('more-posts').addEventListener('click', () => action(() => refreshList(true)));
 function renderLibrary() {
@@ -299,10 +307,10 @@ $('schedule').addEventListener('click', () => action(async () => {
   if (!$('schedule-time').value) throw Error('Choose a Bangladesh publication date and time.');
   const when = new Date($('schedule-time').value + ($('schedule-time').value.length === 16 ? ':00' : '') + '+06:00');
   if (!Number.isFinite(when.getTime()) || when.getTime() < Date.now() + 60000) throw Error('Choose a publication time at least one minute in the future.');
-  if (!await ask('Schedule this saved article for ' + formatDate(when) + '?', { acceptLabel: 'Confirm schedule' })) return;
+  if (!await ask((approvalPolicy.required?'Request approval to schedule this article for ':'Schedule this saved article for ') + formatDate(when) + '?', { acceptLabel:approvalPolicy.required?'Submit schedule request':'Confirm schedule' })) return;
   await save(); if (dirty) throw Error('You changed the article while saving. Review it and schedule again.');
   const result = await api('/posts/' + selected.id + '/schedule', { method: 'POST', body: JSON.stringify({ version: selected.version, confirmed: true, scheduledAt: when.toISOString() }) });
-  openEditor(await api('/posts/' + selected.id)); await refreshList(); status(result.message + ' ' + formatDate(result.scheduledAt));
+  openEditor(await api('/posts/' + selected.id)); await refreshList(); status(result.message + (result.scheduledAt?' '+formatDate(result.scheduledAt):''));
 }));
 $('cancel-schedule').addEventListener('click', () => action(async () => {
   if (!selected || !await ask('Cancel this scheduled publication? The article itself will not be removed.', { acceptLabel: 'Confirm cancel schedule' })) return;
@@ -363,5 +371,60 @@ $('offer-editor').addEventListener('submit',event=>{event.preventDefault();actio
 $('publish-offer').addEventListener('click',()=>action(()=>saveOffer(true)));
 $('delete-offer').addEventListener('click',()=>action(async()=>{if(!selectedOffer||!await ask('Remove this offer from the public listing?',{acceptLabel:'Confirm offer removal'}))return;const result=await api('/offers/'+selectedOffer.id+'/delete',{method:'POST',body:JSON.stringify({version:selectedOffer.version,confirmed:true})});selectedOffer=null;offerDirty=false;$('offer-editor').hidden=true;await refreshOffers();status(result.message)}));
 window.addEventListener('beforeunload', event => { if (dirty || offerDirty) { event.preventDefault(); event.returnValue = ''; } });
+// Owner controls and reviewer workspace are private authenticated pages, not public navigation.
+let approvalPolicy={enabled:false,required:false,canReview:false}, controlRevision=null, reviewSelected=null;
+function hideControlPages(){for(const id of ['admin-navigation','admin-control-page','reviews-page'])$(id).hidden=true;$('admin-account-list').replaceChildren();$('approval-events').replaceChildren();$('review-list').replaceChildren();$('review-preview').replaceChildren();reviewSelected=null;}
+async function configureApproval(me){
+ approvalPolicy=me.approval||approvalPolicy;
+ $('admin-navigation').hidden=false;$('admin-control-link').hidden=role!=='master';$('reviews-link').hidden=!approvalPolicy.canReview;
+ $('approval-notice').hidden=!approvalPolicy.required;
+ $('publish').textContent=approvalPolicy.required?'Submit for approval ↗':'Publish now ↗';
+ $('schedule').textContent=approvalPolicy.required?'Request approved schedule':'Schedule post';
+ if(location.pathname.endsWith('/admin-control')){if(role!=='master')throw Error('Only the owner can open Admin control.');$('desk').hidden=true;$('admin-control-page').hidden=false;await loadControl();}
+ if(location.pathname.endsWith('/reviews')){if(!approvalPolicy.canReview)throw Error('Review access required.');$('desk').hidden=true;$('reviews-page').hidden=false;await loadReviews();}
+}
+async function loadControl(){
+ const x=await api('/admin-control');controlRevision=x.approval.revision;
+ $('approval-toggle').setAttribute('aria-pressed',String(x.approval.enabled));$('approval-toggle').textContent=x.approval.enabled?'Approval ON — turn off':'Approval OFF — turn on';
+ $('control-summary').textContent=x.approval.enabled?'Muse article publication and schedules require approval. Existing Muse schedules are held until reviewed.':'Approval is off. Authors publish and schedule normally. Previously held requests are not silently released; the author can explicitly resubmit.';
+ $('admin-account-list').replaceChildren();
+ for(const u of x.accounts){const card=el('section','','card capability-card');card.append(el('h3',u.username),el('p',u.displayName+' · '+(u.role==='master'?'Owner':u.role==='reviewer'?'Approval admin':'Admin')));const ul=el('ul');for(const ability of u.abilities)ul.append(el('li',ability));card.append(ul);$('admin-account-list').append(card)}
+ $('approval-events').replaceChildren();for(const e of x.events){const who=x.accounts.find(u=>u.id===e.actor_id)?.username||e.actor_id;$('approval-events').append(el('p',formatDate(e.created_at)+' · '+who+' · '+e.action.replaceAll('_',' ')+(e.post_version?' · draft revision '+e.post_version:''),'hint'))}
+ if(!x.events.length)$('approval-events').append(el('p','No approval activity yet.','hint'));
+}
+$('refresh-control').addEventListener('click',()=>action(loadControl));
+$('approval-toggle').addEventListener('click',()=>action(async()=>{
+ const enabled=$('approval-toggle').getAttribute('aria-pressed')!=='true';
+ if(!await ask(enabled?'Require owner or approval-admin review for Muse’s article publications and schedules? Existing Muse schedules will be held at their original requested times. An already-running publication must finish before this switch can change.':'Turn approval off? Muse can explicitly publish and schedule normally. Previously held requests will remain held until explicitly resubmitted; this does not publish them automatically.',{acceptLabel:enabled?'Enable approval':'Disable approval'}))return;
+ await api('/admin-control',{method:'POST',body:JSON.stringify({enabled,revision:controlRevision,confirmed:true})});await loadControl();status('Approval setting saved.');
+}));
+async function loadReviews(){
+ const x=await api('/reviews');$('review-mode').textContent=x.approvalEnabled?'Review the exact saved article and requested action before approving. Editing afterward requires a new approval.':'Approval is OFF. Review actions are inactive. Previously held submissions are not published automatically.';
+ $('review-list').replaceChildren();$('review-detail').hidden=true;reviewSelected=null;
+ for(const row of x.posts){const b=el('button','','post-item');b.type='button';b.append(el('strong',row.title),el('small','Revision '+row.version+' · '+(row.review_action==='schedule'?'Requested: '+formatDate(row.scheduled_at):'Publish after approval')));b.addEventListener('click',()=>action(()=>openReview(row.id)));$('review-list').append(b)}
+ if(!x.posts.length)$('review-list').append(el('p','No articles are waiting for review.','hint'));
+}
+async function openReview(id){
+ const r=await api('/reviews/'+id);reviewSelected=r;$('review-preview').replaceChildren();$('review-detail').hidden=false;$('review-rights').checked=false;$('review-note').value='';
+ const box=$('review-preview'),post=r.post;box.append(el('h2',post.title),el('p',post.description,'muted'),el('p','Revision '+r.version+' · '+(r.reviewAction==='schedule'?'Requested time: '+formatDate(r.scheduledAt):'Requested action: publish'),'scope'));
+ function picture(image){if(!image)return;let src=image.data?'data:image/'+(image.extension==='jpg'?'jpeg':image.extension)+';base64,'+image.data:image.src;if(src&&(/^(data:image\/(png|jpeg|webp);base64,|https:\/\/technogalaxy\.tech\/|\/)/.test(src))){const figure=el('figure');const img=el('img');img.src=src;img.alt=image.alt||'';img.loading='lazy';figure.append(img,el('figcaption',image.caption||''));box.append(figure)}}
+ picture(post.cover);const take=el('section');take.append(el('h3','Key takeaways'));const ul=el('ul');for(const text of post.takeaways)ul.append(el('li',text));take.append(ul);box.append(take);
+ post.sections.forEach((s,index)=>{const section=el('section');section.append(el('h3',(index+1)+'. '+s.heading));for(const text of s.paragraphs)section.append(el('p',text));section.append(el('p','Sources: '+s.sourceIds.join(', '),'hint'));box.append(section);for(const im of post.images.filter(x=>x.afterSection===index))picture(im)});
+ const sources=el('section');sources.append(el('h3','Sources'));post.sources.forEach((s,i)=>{const a=el('a',(i+1)+'. '+s.title+' — '+s.publisher);a.href=s.url;a.target='_blank';a.rel='noopener noreferrer';sources.append(el('p'));sources.lastChild.append(a)});box.append(sources);
+ if(post.faq?.length){const f=el('section');f.append(el('h3','FAQ'));for(const q of post.faq)f.append(el('h3',q.question),el('p',q.answer));box.append(f)}
+ $('approve-review').textContent=r.reviewAction==='schedule'?'Approve this schedule':'Approve and publish';$('review-detail').scrollIntoView({block:'start',behavior:'instant'});
+}
+$('refresh-reviews').addEventListener('click',()=>action(loadReviews));
+$('approve-review').addEventListener('click',()=>action(async()=>{
+ if(!reviewSelected)return;if(!$('review-rights').checked)throw Error('Review the full article, sources, images and publication permission first.');
+ const r=reviewSelected;if(!await ask(r.reviewAction==='schedule'?'Approve revision '+r.version+' for '+formatDate(r.scheduledAt)+'? A later edit will require fresh approval.':'Approve revision '+r.version+' and publish it to GitHub now?',{acceptLabel:r.reviewAction==='schedule'?'Confirm approval and schedule':'Confirm approval and publish'}))return;
+ const result=await api('/reviews/'+r.id+'/approve',{method:'POST',body:JSON.stringify({version:r.version,reviewToken:r.reviewToken,confirmed:true})});await loadReviews();status(result.message);
+}));
+$('reject-review').addEventListener('click',()=>action(async()=>{
+ if(!reviewSelected)return;const note=$('review-note').value.trim();if(note.length<5||note.length>1000)throw Error('Explain the required changes in 5–1000 characters.');
+ if(!await ask('Return this submission to the author without publishing?',{acceptLabel:'Request changes'}))return;
+ const result=await api('/reviews/'+reviewSelected.id+'/reject',{method:'POST',body:JSON.stringify({version:reviewSelected.version,reviewToken:reviewSelected.reviewToken,confirmed:true,note})});await loadReviews();status(result.message);
+}));
+
 (async () => { try { await start(); } catch (e) { if (!e.message.includes('sign in') && !e.message.includes('session expired')) status(e.message, true); } })();
 </script></body></html>

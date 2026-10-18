@@ -10,7 +10,7 @@ test('Production Worker executes login and draft writes inside the Cloudflare ru
   const salt = 'a'.repeat(48), password = 'isolated-runtime-test-password';
   const users = [{ id: 'runtime_editor', username: 'runtime_editor', displayName: 'Runtime test contributor', salt, passwordHash: await passwordHash(password, salt) }];
   const modules = {};
-  for (const name of ['worker.mjs', 'security.mjs', 'github.mjs', 'features.mjs', 'admin.html']) modules[name] = { type: name.endsWith('.html') ? 'text' : 'esm', contents: fs.readFileSync(new URL('../src/' + name, import.meta.url), 'utf8') };
+  for (const name of ['worker.mjs', 'security.mjs', 'github.mjs', 'features.mjs', 'approvals.mjs', 'admin.html']) modules[name] = { type: name.endsWith('.html') ? 'text' : 'esm', contents: fs.readFileSync(new URL('../src/' + name, import.meta.url), 'utf8') };
   const mf = new Miniflare({ telemetry: { enabled: false }, workers: [{ config: {
     name: 'runtime', compatibilityDate: '2026-10-01', manifest: { mainModule: 'worker.mjs', modules },
     env: { DB: { type: 'd1', id: 'runtime-db', name: 'runtime-db' }, ENTRY_KEY_HASH: { type: 'json', value: await sha256(entry) }, SITE_ORIGIN: { type: 'json', value: 'https://technogalaxy.tech' }, ADMIN_USERS_JSON: { type: 'json', value: JSON.stringify(users) } }

@@ -1,4 +1,5 @@
 import page from './admin.html';
+import { policy, isTarget, reviewer as canReview, validApproval, needsApproval, requestApproval, controlView, setPolicy, reviewRows, audit } from './approvals.mjs';
 import { cleanSlug, safeAddress, categories, addCategory, offersApi, publicOffers, traffic } from './features.mjs';
 import { PREFIX, CATEGORIES, HttpError, fail, equal, random, sha256, passwordHash, validatePost, imageOptions, editableArticle, assertPublishable } from './security.mjs';
 import { publishToGitHub, readArticle, catalog, deleteFromGitHub } from './github.mjs';
@@ -18,8 +19,15 @@ async function body(request, max = MAX_BODY) {
 }
 function accounts(env) {
   let values; try { values = JSON.parse(env.ADMIN_USERS_JSON || '[]'); } catch { fail(503, 'Admin accounts are not configured.'); }
+  if (env.APPROVAL_ADMIN_JSON) {
+    let extra; try { extra = JSON.parse(env.APPROVAL_ADMIN_JSON); } catch { fail(503, 'Invalid approval account configuration.'); }
+    if (!extra || extra.role !== 'reviewer' || extra.username !== 'mizan_fawmin') fail(503, 'Invalid approval account role.');
+    if (!Array.isArray(values)) fail(503, 'Invalid existing accounts.');
+    values = [...values, extra];
+  }
   if (!Array.isArray(values) || !values.length || values.length > 50 || values.some(u => !/^[a-zA-Z0-9_-]{3,50}$/.test(u.id || '') || !/^[a-zA-Z0-9_.-]{3,60}$/.test(u.username || '') || !/^[a-f0-9]{64}$/.test(u.passwordHash || '') || !/^[a-f0-9]{32,64}$/.test(u.salt || '') || typeof u.displayName !== 'string' || u.displayName.length < 2 || u.displayName.length > 100) || new Set(values.map(u => u.id)).size !== values.length || new Set(values.map(u => u.username)).size !== values.length) fail(503, 'The owner must configure valid editor accounts.');
-  if (values.some(u => u.role && !['editor', 'master'].includes(u.role))) fail(503, 'Invalid account roles.');
+  if (values.some(u => u.role && !['editor', 'master', 'reviewer'].includes(u.role))) fail(503, 'Invalid account roles.');
+  if (values.some(u => u.role === 'reviewer' && u.username !== 'mizan_fawmin')) fail(503, 'Invalid approval account identity.');
   return values.map(u => ({ ...u, role: u.role || 'editor' }));
 }
 const cookie = (token, age) => `${COOKIE}=${token}; Path=${PREFIX}/; HttpOnly; Secure; SameSite=Strict; Max-Age=${age}`;
@@ -48,11 +56,12 @@ function unlocked(row) {
 const postView = row => ({ id: row.id, slug: row.slug, publicSlug: row.public_slug || row.slug, ownerId: row.owner_id, version: row.version,
   publishedAt: row.published_at, imageLimit: imageOptions(row).imageLimit,
   scheduledAt: row.scheduled_at, scheduleState: row.schedule_state, scheduleError: row.schedule_error,
+  reviewToken: row.review_token, reviewState: row.review_state, reviewVersion: row.review_version, reviewAction: row.review_action, reviewNote: row.review_note,
   post: JSON.parse(row.body) });
-async function lockPost(env, row) {
+async function lockPost(env, row, reviewToken=null) {
   const lock = Date.now() + 120000;
-  const changed = await env.DB.prepare('UPDATE posts SET lock_until = ? WHERE id = ? AND version = ? AND lock_until < ? AND deleted_at IS NULL')
-    .bind(lock, row.id, row.version, Date.now()).run();
+  const changed = await env.DB.prepare('UPDATE posts SET lock_until = ? WHERE id = ? AND version = ? AND lock_until < ? AND deleted_at IS NULL AND (? IS NULL OR review_token = ?)')
+    .bind(lock, row.id, row.version, Date.now(),reviewToken,reviewToken).run();
   if (!changed.meta.changes) fail(409, 'The post is busy or has changed. Reload and try again.');
   return lock;
 }
@@ -68,6 +77,14 @@ async function allocateSlug(env, title, githubFetch, ownId = null) {
   fail(409, 'Choose a more distinctive article title or address.');
 }
 async function publishRow(env, row, actor, users, githubFetch) {
+  if (await needsApproval(env, row, users)) fail(409, 'This exact article revision requires approval before publication.');
+  // Only an authenticated, version-bound reviewer decision can delegate publication of Muse content.
+  let publishingActor = actor;
+  if (actor.role === 'reviewer' && actor.id !== row.owner_id) {
+    const p = await policy(env);
+    if (!isTarget(row,users) || !validApproval(row,p,users)) fail(403,'Review permission is missing.');
+    publishingActor = users.find(u=>u.id===row.owner_id);
+  }
   if (/^admin-[a-z0-9-]+-[a-f0-9]{8}$/.test(row.slug) && (!row.public_slug || row.public_slug === row.slug)) {
     const target = await allocateSlug(env, JSON.parse(row.body).title, githubFetch, row.id);
     const changed = await env.DB.prepare('UPDATE posts SET public_slug = ? WHERE id = ? AND version = ? AND (public_slug IS NULL OR public_slug = slug) AND deleted_at IS NULL').bind(target,row.id,row.version).run();
@@ -75,8 +92,16 @@ async function publishRow(env, row, actor, users, githubFetch) {
     row = {...row, public_slug:target};
   }
   const author = users.find(u => u.id === row.owner_id)?.displayName || actor.displayName;
-  return publishToGitHub(env, row, assertPublishable(await validated(env, JSON.parse(row.body), imageOptions(row))), author, githubFetch, actor);
+  return publishToGitHub(env, row, assertPublishable(await validated(env, JSON.parse(row.body), imageOptions(row))), author, githubFetch, publishingActor);
 }
+function deskPage() {
+    const nonce = random();
+    return new Response(page.replaceAll('__NONCE__', nonce), { headers: {
+      'Content-Type': 'text/html; charset=utf-8',
+      'Content-Security-Policy': `default-src 'none'; script-src 'nonce-${nonce}'; style-src 'nonce-${nonce}'; img-src data: blob: https://technogalaxy.tech; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'`
+    } });
+}
+function schedulerAllowed(row, actor, users) { return !!actor && (actor.role === 'master' || actor.id === row.owner_id || (canReview(actor) && isTarget(row,users))); }
 async function route(request, env, githubFetch) {
   const url = new URL(request.url), pathname = url.pathname;
   if (pathname === '/api/student-offers') {
@@ -115,11 +140,7 @@ async function route(request, env, githubFetch) {
     if (request.headers.get('origin') !== env.SITE_ORIGIN) fail(403, 'Requests must originate from this website.');
   }
   if (request.method === 'GET' && pathname === PREFIX + '/') {
-    const nonce = random();
-    return new Response(page.replaceAll('__NONCE__', nonce), { headers: {
-      'Content-Type': 'text/html; charset=utf-8',
-      'Content-Security-Policy': `default-src 'none'; script-src 'nonce-${nonce}'; style-src 'nonce-${nonce}'; img-src data: blob: https://technogalaxy.tech; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'`
-    } });
+    return deskPage();
   }
   const users = accounts(env);
   if (pathname === PREFIX + '/api/login' && request.method === 'POST') {
@@ -144,7 +165,59 @@ async function route(request, env, githubFetch) {
   }
   const { user, session, tokenHash } = await authenticate(request, env, users);
   if (request.method === 'POST' && !equal(request.headers.get('x-csrf-token'), session.csrf)) fail(403, 'Security token expired. Reload the editor.');
-  if (pathname === PREFIX + '/api/me' && request.method === 'GET') return json({ username: user.username, displayName: user.displayName, role: user.role, csrf: session.csrf, categories: await categories(env) });
+  if (request.method === 'GET' && pathname === PREFIX + '/admin-control') { requireMaster(user); return deskPage(); }
+  if (request.method === 'GET' && pathname === PREFIX + '/reviews') { if (!canReview(user)) fail(403,'Review access required.'); return deskPage(); }
+  if (pathname === PREFIX + '/api/me' && request.method === 'GET') {
+    const p=await policy(env);
+    return json({ username:user.username, displayName:user.displayName, role:user.role, csrf:session.csrf, categories:await categories(env), approval:{enabled:p.enabled, required:p.enabled&&user.username==='muser_fawmin', canReview:canReview(user)} });
+  }
+  if (pathname === PREFIX + '/api/admin-control') {
+    requireMaster(user);
+    if(request.method==='GET')return json(await controlView(env,users));
+    if(request.method==='POST')return json(await setPolicy(env,await body(request,2048),user,users));
+  }
+  if (pathname === PREFIX + '/api/reviews' && request.method==='GET') return json(await reviewRows(env,user,users));
+  const reviewMatch=pathname.match(/^\/muser_faw\/api\/reviews\/([a-f0-9-]{36})(?:\/(approve|reject))?$/);
+  if(reviewMatch){
+    const row=await reviewRows(env,user,users,reviewMatch[1]);
+    if(request.method==='GET'&&!reviewMatch[2])return json(postView(row));
+    if(request.method==='POST'&&reviewMatch[2]){
+      const input=await body(request,4096), p=await policy(env);
+      if(!p.enabled)fail(409,'Approval is switched off. No review action is needed; the author can explicitly publish or schedule again.');
+      if(row.owner_id===user.id)fail(403,'You cannot approve your own submission.');
+      if(input.confirmed!==true||input.reviewToken!==row.review_token||input.version!==row.version||row.review_version!==row.version||row.review_state!=='pending')fail(409,'This submission changed or was already reviewed. Reload it.');
+      if(row.review_epoch!==p.revision)fail(409,'Approval settings changed. Ask the author to resubmit.');
+      const lock=await lockPost(env,row,row.review_token);
+      try {
+        const currentPolicy=await policy(env);if(!currentPolicy.enabled||currentPolicy.revision!==row.review_epoch)fail(409,'Approval settings changed. Reload.');
+        if(reviewMatch[2]==='reject'){
+          if(typeof input.note!=='string'||input.note.trim().length<5||input.note.trim().length>1000)fail(400,'Explain the requested changes in 5–1000 characters.');
+          await env.DB.prepare(`UPDATE posts SET review_state='changes_requested',review_note=?,reviewed_by=?,reviewed_at=?,next_attempt_at=NULL
+           WHERE id=? AND version=? AND lock_until=?`).bind(input.note.trim(),user.id,new Date().toISOString(),row.id,row.version,lock).run();
+          await audit(env,'changes_requested',user,row);
+          return json({message:'Changes requested. No article was published. The requested schedule is retained but held.'});
+        }
+        assertPublishable(await validated(env,JSON.parse(row.body),imageOptions(row)));
+        if(row.review_action==='schedule'&&(!Number.isFinite(row.scheduled_at)||row.scheduled_at<Date.now()+60000))fail(409,'The requested time has passed or is too close. Ask the author to submit a new future time or explicitly request publication now.');
+        const reviewedAt=new Date().toISOString();
+        await env.DB.prepare(`UPDATE posts SET review_state='approved',reviewed_by=?,reviewed_at=?,review_note=NULL WHERE id=? AND version=? AND lock_until=?`).bind(user.id,reviewedAt,row.id,row.version,lock).run();
+        const approved={...row,review_state:'approved',reviewed_by:user.id,reviewed_at:reviewedAt};
+        try {
+          if(row.review_action==='schedule'){
+            await env.DB.prepare(`UPDATE posts SET schedule_state='scheduled',next_attempt_at=scheduled_at,schedule_version=version,schedule_actor_id=?,schedule_error=NULL,schedule_attempts=0 WHERE id=? AND lock_until=?`).bind(user.id,row.id,lock).run();
+            await audit(env,'schedule_approved',user,row);
+            return json({scheduledAt:row.scheduled_at,message:'Approved. The unchanged requested time is now scheduled.'});
+          }
+          const result=await publishRow(env,approved,user,users,githubFetch);
+          await env.DB.prepare(`UPDATE posts SET published_at=?,commit_sha=?,published_version=version,schedule_state='none',scheduled_at=NULL,next_attempt_at=NULL,schedule_error=NULL WHERE id=? AND lock_until=?`).bind(result.publishedAt,result.commit,row.id,lock).run();
+          await audit(env,'publication_approved',user,row);
+          return json({...result,message:'Approved and committed to GitHub. The article goes live after deployment succeeds.'});
+        } catch(error){
+          await env.DB.prepare(`UPDATE posts SET review_state='pending',reviewed_by=NULL,reviewed_at=NULL WHERE id=? AND version=? AND lock_until=?`).bind(row.id,row.version,lock).run();throw error;
+        }
+      } finally { await release(env,row,lock); }
+    }
+  }
   if (pathname === PREFIX + '/api/categories' && request.method === 'POST') return json(await addCategory(env, await body(request, 4096), user, githubFetch), 201);
   if (pathname === PREFIX + '/api/traffic' && request.method === 'GET') { requireMaster(user); return json(await traffic(env)); }
   const offerMatch = pathname.match(/^\/muser_faw\/api\/offers(?:\/([a-f0-9-]{36})(?:\/(delete))?)?$/);
@@ -189,7 +262,7 @@ async function route(request, env, githubFetch) {
   if (pathname === PREFIX + '/api/posts' && request.method === 'GET') {
     const offset = Number(url.searchParams.get('offset') || 0);
     if (!Number.isInteger(offset) || offset < 0 || offset > 100000) fail(400, 'Invalid list offset.');
-    const fields = 'id, owner_id, slug, title, version, created_at, updated_at, published_at, published_version, commit_sha, scheduled_at, schedule_state, schedule_error';
+    const fields = 'id, owner_id, slug, title, version, created_at, updated_at, published_at, published_version, commit_sha, scheduled_at, schedule_state, schedule_error, review_state, review_note';
     const result = user.role === 'master'
       ? await env.DB.prepare(`SELECT ${fields} FROM posts WHERE deleted_at IS NULL ORDER BY updated_at DESC, id LIMIT 101 OFFSET ?`).bind(offset).all()
       : await env.DB.prepare(`SELECT ${fields} FROM posts WHERE owner_id = ? AND deleted_at IS NULL ORDER BY updated_at DESC, id LIMIT 101 OFFSET ?`).bind(user.id, offset).all();
@@ -217,7 +290,7 @@ async function route(request, env, githubFetch) {
         const requested = input.slug || JSON.parse(row.body).title;
         if (input.slug && (!safeAddress(input.slug) || cleanSlug(input.slug) !== input.slug)) fail(400, 'Use lowercase words separated by hyphens, at most 90 characters.');
         const target = await allocateSlug(env, requested, githubFetch, row.id);
-        const changed = await env.DB.prepare(`UPDATE posts SET public_slug = ?, version = version + 1,
+        const changed = await env.DB.prepare(`UPDATE posts SET public_slug = ?, version = version + 1, review_state='none',review_version=NULL,reviewed_by=NULL,
           schedule_version = CASE WHEN schedule_state = 'scheduled' THEN version + 1 ELSE schedule_version END
           WHERE id = ? AND version = ? AND lock_until < ? AND schedule_state != 'processing' AND deleted_at IS NULL`).bind(target,row.id,row.version,Date.now()).run();
         if (!changed.meta.changes) fail(409, 'The post changed or publication started. Reload.');
@@ -225,33 +298,39 @@ async function route(request, env, githubFetch) {
       }
       if (operation === 'cancel-schedule') {
         const result = await env.DB.prepare(`UPDATE posts SET schedule_state = 'cancelled', scheduled_at = NULL, next_attempt_at = NULL,
-          schedule_version = NULL, schedule_actor_id = NULL, schedule_error = NULL WHERE id = ? AND version = ? AND lock_until < ? AND deleted_at IS NULL`)
+          schedule_version = NULL, schedule_actor_id = NULL, schedule_error = NULL, review_state='none',review_version=NULL,review_action=NULL,reviewed_by=NULL WHERE id = ? AND version = ? AND lock_until < ? AND deleted_at IS NULL`)
           .bind(row.id, row.version, Date.now()).run();
         if (!result.meta.changes) fail(409, 'Publication is already running. Wait, then reload.');
         return json({ ok: true });
       }
       if (!operation) {
         if (row.schedule_state === 'processing') fail(409, 'Publication is already running. Wait and reload.');
-        if (row.schedule_state === 'scheduled' && input.confirmed !== true) fail(400, 'Confirm that these edits should replace the scheduled draft.');
-        if (row.schedule_state === 'scheduled') {
+        if (['scheduled','awaiting_approval'].includes(row.schedule_state) && input.confirmed !== true) fail(400, 'Confirm that these edits should replace the scheduled draft.');
+        if (['scheduled','awaiting_approval'].includes(row.schedule_state)) {
           const actor = users.find(u => u.id === row.schedule_actor_id);
-          if (!actor || (actor.role !== 'master' && actor.id !== row.owner_id)) fail(403, 'The scheduling account no longer has permission. The master admin must review this schedule.');
+          if (!schedulerAllowed(row,actor,users)) fail(403, 'The scheduling account no longer has permission. The master admin must review this schedule.');
         }
         const post = await validated(env, input.post, imageOptions(row));
-        if (row.schedule_state === 'scheduled') assertPublishable(post);
+        const heldSchedule=['scheduled','awaiting_approval'].includes(row.schedule_state);
+        if (heldSchedule) assertPublishable(post);
+        const p=await policy(env), hold=p.enabled&&isTarget(row,users)&&heldSchedule;
         const result = await env.DB.prepare(`UPDATE posts SET body = ?, title = ?, version = version + 1, updated_at = ?,
-          schedule_version = CASE WHEN schedule_state = 'scheduled' THEN version + 1 ELSE schedule_version END,
-          schedule_state = CASE WHEN schedule_state = 'scheduled' THEN 'scheduled' ELSE 'none' END, schedule_error = NULL
+          schedule_version = CASE WHEN schedule_state IN ('scheduled','awaiting_approval') THEN version + 1 ELSE schedule_version END,
+          schedule_state = CASE WHEN ? THEN 'awaiting_approval' WHEN schedule_state IN ('scheduled','awaiting_approval') THEN 'scheduled' ELSE 'none' END, schedule_error = NULL,
+          review_token=lower(hex(randomblob(16))),review_state=CASE WHEN ? THEN 'pending' ELSE 'none' END,review_version=CASE WHEN ? THEN version+1 ELSE NULL END,
+          review_action=CASE WHEN ? THEN 'schedule' ELSE NULL END,review_epoch=?,review_requested_at=?,review_requested_by=?,reviewed_by=NULL,reviewed_at=NULL,review_note=NULL,
+          next_attempt_at=CASE WHEN ? THEN NULL WHEN schedule_state IN ('scheduled','awaiting_approval') THEN scheduled_at ELSE next_attempt_at END
           WHERE id = ? AND version = ? AND lock_until < ? AND deleted_at IS NULL AND schedule_state != 'processing'`)
-          .bind(JSON.stringify(post), post.title, new Date().toISOString(), row.id, row.version, Date.now()).run();
+          .bind(JSON.stringify(post), post.title, new Date().toISOString(),hold?1:0,hold?1:0,hold?1:0,hold?1:0,p.revision,new Date().toISOString(),user.id,hold?1:0,row.id,row.version,Date.now()).run();
         if (!result.meta.changes) fail(409, 'The post is being published or has changed. Please reload.');
-        return json({ id: row.id, slug: row.slug, publicSlug: row.public_slug || row.slug, version: row.version + 1, scheduledAt: row.scheduled_at, scheduleState: row.schedule_state });
+        return json({ id: row.id, slug: row.slug, publicSlug: row.public_slug || row.slug, version: row.version + 1, scheduledAt: row.scheduled_at, scheduleState: hold?'awaiting_approval':heldSchedule?'scheduled':row.schedule_state, reviewState:hold?'pending':'none' });
       }
       if (input.confirmed !== true) fail(400, 'Confirm your permission for this publication or removal.');
       if (operation === 'schedule') {
         unlocked(row); assertPublishable(await validated(env, JSON.parse(row.body), imageOptions(row)));
         const when = typeof input.scheduledAt === 'string' ? Date.parse(input.scheduledAt) : NaN;
         if (!Number.isFinite(when) || when < Date.now() + 60000 || when > Date.now() + 366 * 86400000) fail(400, 'Choose a publication time at least one minute and at most one year ahead.');
+        if((await policy(env)).enabled&&isTarget(row,users)){const lock=await lockPost(env,row);try{return json(await requestApproval(env,row,user,users,'schedule',when),202)}finally{await release(env,row,lock)}}
         const result = await env.DB.prepare(`UPDATE posts SET scheduled_at = ?, next_attempt_at = ?, schedule_version = version, schedule_actor_id = ?,
           schedule_state = 'scheduled', schedule_error = NULL, schedule_attempts = 0 WHERE id = ? AND version = ? AND lock_until < ? AND deleted_at IS NULL AND schedule_state NOT IN ('scheduled', 'processing')`)
           .bind(when, when, user.id, row.id, row.version, Date.now()).run();
@@ -259,6 +338,10 @@ async function route(request, env, githubFetch) {
         return json({ scheduledAt: when, message: 'Scheduled. Publication starts after the chosen time; the GitHub deployment adds a further delay.' });
       }
       if (operation !== 'delete') unlocked(row);
+      if(operation==='publish'&&(await policy(env)).enabled&&isTarget(row,users)){
+        assertPublishable(await validated(env,JSON.parse(row.body),imageOptions(row)));
+        const lock=await lockPost(env,row);try{return json(await requestApproval(env,row,user,users,'publish'),202)}finally{await release(env,row,lock)}
+      }
       if (operation === 'delete' && input.confirmSlug !== row.slug) fail(400, 'Confirm the exact post being removed.');
       const lock = await lockPost(env, row);
       try {
@@ -270,7 +353,7 @@ async function route(request, env, githubFetch) {
         }
         const result = await publishRow(env, row, user, users, githubFetch);
         await env.DB.prepare(`UPDATE posts SET published_at = ?, commit_sha = ?, published_version = version, lock_until = 0,
-          schedule_state = 'none', schedule_error = NULL WHERE id = ? AND lock_until = ?`).bind(result.publishedAt, result.commit, row.id, lock).run();
+          schedule_state = 'none', scheduled_at=NULL,next_attempt_at=NULL,schedule_error = NULL,review_state='none' WHERE id = ? AND lock_until = ?`).bind(result.publishedAt, result.commit, row.id, lock).run();
         return json({ ...result, message: 'Committed to GitHub. The article becomes live after the GitHub Pages build succeeds.' });
       } finally { await release(env, row, lock); }
     }
@@ -303,8 +386,9 @@ export async function runScheduled(env, githubFetch = fetch, now = Date.now()) {
     if (!claim.meta.changes) continue;
     try {
       const actor = users.find(u => u.id === row.schedule_actor_id);
-      if (!actor || (actor.role !== 'master' && actor.id !== row.owner_id)) fail(403, 'The account that scheduled this post no longer has permission.');
+      if (!schedulerAllowed(row,actor,users)) fail(403, 'The account that scheduled this post no longer has permission.');
       if (row.schedule_version !== row.version) fail(409, 'The scheduled draft changed. Review and schedule it again.');
+      if(await needsApproval(env,row,users)){await requestApproval(env,row,actor,users,'schedule',row.scheduled_at);await release(env,row,lease);continue;}
       const result = await publishRow(env, { ...row, planned_date: new Date(row.scheduled_at).toISOString() }, actor, users, githubFetch);
       await env.DB.prepare(`UPDATE posts SET published_at = ?, commit_sha = ?, published_version = version, schedule_state = 'published',
         schedule_error = NULL, next_attempt_at = NULL, lock_until = 0 WHERE id = ? AND lock_until = ?`).bind(result.publishedAt, result.commit, row.id, lease).run();

@@ -173,3 +173,8 @@ html[data-motion=paused] body[data-page=home] .feature-cta svg{transform:none!im
  @media(max-width:760px){.feature{border-radius:18px}.card{padding:8px 8px 22px}.card-copy{padding:18px 10px 0}.card>.save{top:16px;right:16px}.follow,.rss-panel{border-radius:18px}.topic-grid{gap:10px}.topic{border-radius:14px}.article-outline{padding:18px}.privacy-dialog{border-radius:22px}}
  @media(forced-colors:active){.header,.footer{background:Canvas}.card,.topic,.button,.icon{box-shadow:none;border-color:ButtonText}.page-intro .eyebrow{color:CanvasText}}
 }
+
+/* Scroll-linked decorative reading cue: reversible, transform-only, no scroll hijacking. */
+@media screen{.scroll-cue{position:fixed;inset:0 0 auto;height:3px;z-index:70;pointer-events:none;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,var(--accent),#64bca6,#c7a777);contain:strict}.motion-footer{color:var(--muted)}html[data-motion=paused] .scroll-cue{display:none}html.motion-background .scroll-cue{visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.scroll-cue{display:none!important}}
+@media print{.scroll-cue,.motion-footer{display:none!important}}
