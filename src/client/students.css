@@ -18,3 +18,10 @@
 
 /* Explicit, editor-verified free offers only; no text-based classification. */
 .student-free-badge{display:inline-flex;align-items:center;justify-content:center;width:max-content;max-width:100%;padding:6px 12px;border:1px solid var(--accent);border-radius:999px;background:var(--soft);color:var(--accent);font-size:12px;font-weight:750;letter-spacing:.025em;line-height:1.3;margin-bottom:14px}.student-card-free{border-color:var(--accent);box-shadow:inset 0 3px var(--accent),var(--ui-shadow)}.student-detail #student-detail-body>.student-free-badge{grid-column:1/-1;margin-bottom:0}
+
+/* Signal frames: the original free-offer border now belongs to every offer. */
+.student-grid .student-card{border-color:var(--accent);box-shadow:inset 0 3px var(--accent),var(--ui-shadow)}
+/* Verified free offers retain their explicit badge and gain a static two-tone frame. */
+.student-grid .student-card.student-card-free{border:2px solid transparent;background:linear-gradient(155deg,var(--surface),color-mix(in srgb,var(--surface) 80%,var(--surface-2))) padding-box,linear-gradient(135deg,var(--accent) 0%,#d6f5e8 28%,#bc9652 51%,var(--accent) 76%,#bc9652 100%) border-box;box-shadow:inset 0 3px color-mix(in srgb,#bc9652 76%,var(--surface)),0 0 0 3px color-mix(in srgb,var(--accent) 14%,transparent),var(--ui-shadow)}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){html:not([data-motion=paused]) .student-grid .student-card:hover{box-shadow:inset 0 3px var(--accent),var(--ui-depth)}html:not([data-motion=paused]) .student-grid .student-card.student-card-free:hover{box-shadow:inset 0 3px color-mix(in srgb,#bc9652 76%,var(--surface)),0 0 0 3px color-mix(in srgb,var(--accent) 22%,transparent),var(--ui-depth)}}
+@media(forced-colors:active){.student-grid .student-card{border:1px solid CanvasText;box-shadow:none}.student-grid .student-card.student-card-free{border:2px double Highlight;background:Canvas;box-shadow:none}}
