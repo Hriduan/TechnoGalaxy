@@ -23,6 +23,11 @@ test('Admin-authored stories use the unchanged public template and stay out of a
     for (const file of articleFiles(row, validatePost(input), 'First contributor', '2026-10-10T10:30:00.000Z')) {
       const destination = path.join(dir, file.path); fs.mkdirSync(path.dirname(destination), { recursive: true }); fs.writeFileSync(destination, file.content, file.encoding === 'base64' ? 'base64' : 'utf8');
     }
+    // Include another existing legacy bundle: all redirects, not only this test's first fixture, must be checked correctly.
+    const priorRow = { slug: 'admin-existing-legacy-story-87654321', id: '87654321-1234-1234-1234-123456789abc', owner_id: 'editor_one', public_slug: 'existing-legacy-story-clean-address' };
+    for (const file of articleFiles(priorRow, validatePost(fixture()), 'First contributor', '2026-10-10T09:30:00.000Z')) {
+      const destination = path.join(dir, file.path); fs.mkdirSync(path.dirname(destination), { recursive: true }); fs.writeFileSync(destination, file.content, file.encoding === 'base64' ? 'base64' : 'utf8');
+    }
     execFileSync(process.execPath, ['automation/build.mjs'], { cwd: dir });
     execFileSync(process.execPath, ['automation/check.mjs'], { cwd: dir });
     execFileSync(process.execPath, ['automation/stage-public.mjs', '--check-only'], { cwd: dir });
@@ -44,7 +49,18 @@ test('Admin-authored stories use the unchanged public template and stay out of a
     const redirect = fs.readFileSync(path.join(dir, 'dist/blogposts', row.slug, 'index.html'), 'utf8'); assert(redirect.includes('http-equiv="refresh"')); assert(redirect.includes('/blogposts/'+row.public_slug+'/')); assert(redirect.includes('noindex')); assert(fs.existsSync(path.join(dir,'dist/students/index.html'))); assert(fs.readFileSync(path.join(dir,'dist/assets/js/students.js'),'utf8').includes('/api/student-offers'));
     const adSlots = ['article-after-cover', 'article-section-4', 'article-section-8', 'article-sidebar', 'article-after-reading', 'page-close'];
     for (const slug of fs.readdirSync(path.join(dir, 'dist/blogposts'))) {
-      const text = fs.readFileSync(path.join(dir, 'dist/blogposts', slug, 'index.html'), 'utf8'); if (slug === row.slug) continue;
+      const text = fs.readFileSync(path.join(dir, 'dist/blogposts', slug, 'index.html'), 'utf8');
+      if (text.includes('http-equiv="refresh"')) {
+        assert(text.includes('noindex'), slug + ': redirect must not be indexed');
+        const target = text.match(/http-equiv="refresh" content="0;url=\.\.\/\.\.\/blogposts\/([a-z0-9-]+)\//)?.[1];
+        assert(target && target !== slug, slug + ': expected a different valid article target');
+        const destination = path.join(dir, 'dist/blogposts', target, 'index.html');
+        assert(fs.existsSync(destination), slug + ': redirect target must exist');
+        const canonical = fs.readFileSync(destination, 'utf8');
+        assert(!canonical.includes('http-equiv="refresh"'), slug + ': redirect must lead directly to an article');
+        for (const slot of adSlots) assert.equal(canonical.split('data-ad-slot="' + slot + '"').length - 1, 1, target + ': fixed ad ' + slot);
+        continue;
+      }
       for (const slot of adSlots) assert.equal(text.split('data-ad-slot="' + slot + '"').length - 1, 1, slug + ': fixed ad ' + slot);
       const footer = text.slice(text.indexOf('<footer'));
       assert(footer.indexOf('Independent context. Visible evidence.') < footer.indexOf('class="social-actions"'));
