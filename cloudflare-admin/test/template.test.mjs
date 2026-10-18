@@ -14,7 +14,7 @@ test('Admin-authored stories use the unchanged public template and stay out of a
   try {
     for (const item of ['src', 'blogposts']) if (fs.existsSync(path.join(source, item))) fs.cpSync(path.join(source, item), path.join(dir, item), { recursive: true });
     fs.mkdirSync(path.join(dir, 'automation'));
-    for (const file of ['build.mjs', 'check.mjs']) fs.copyFileSync(path.join(source, 'automation', file), path.join(dir, 'automation', file));
+    for (const file of ['build.mjs', 'check.mjs', 'stage-public.mjs']) fs.copyFileSync(path.join(source, 'automation', file), path.join(dir, 'automation', file));
     const input = fixture(); input.title = 'Example <script>alert("unsafe")</script> story';
     input.sources = Array.from({ length: 100 }, (_, i) => ({ title: 'Reference ' + (i + 1), url: 'https://example.com/ref-' + i, publisher: 'Example documentation' }));
     input.sections = Array.from({ length: 100 }, (_, i) => ({ heading: 'Section heading ' + (i + 1), paragraphs: ['A useful source-linked explanation for section number ' + (i + 1) + '.'], sourceIds: [i + 1] }));
@@ -25,6 +25,7 @@ test('Admin-authored stories use the unchanged public template and stay out of a
     }
     execFileSync(process.execPath, ['automation/build.mjs'], { cwd: dir });
     execFileSync(process.execPath, ['automation/check.mjs'], { cwd: dir });
+    execFileSync(process.execPath, ['automation/stage-public.mjs', '--check-only'], { cwd: dir });
     const html = fs.readFileSync(path.join(dir, 'dist/blogposts', row.public_slug, 'index.html'), 'utf8');
     for (const marker of ['class="article-head"', 'class="article-layout"', 'class="article-body"', 'class="sources"', 'class="takeaways"', 'class="reading-aside"']) assert(html.includes(marker));
     assert.equal((html.match(/data-content-heading/g) || []).length, 100);
@@ -54,6 +55,7 @@ test('Admin-authored stories use the unchanged public template and stay out of a
     fs.rmSync(path.join(dir, 'blogposts'), { recursive: true, force: true });
     execFileSync(process.execPath, ['automation/build.mjs'], { cwd: dir });
     execFileSync(process.execPath, ['automation/check.mjs'], { cwd: dir });
+    execFileSync(process.execPath, ['automation/stage-public.mjs', '--check-only'], { cwd: dir });
     assert.equal(JSON.parse(fs.readFileSync(path.join(dir, 'dist/build.json'))).postCount, 0);
     assert(fs.readFileSync(path.join(dir, 'dist/index.html'), 'utf8').includes('A new chapter is on its way.'));
 

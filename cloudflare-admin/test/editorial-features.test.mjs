@@ -64,3 +64,14 @@ test('Traffic is master-only, missing data stays missing, and daily totals are h
  const send=async(url,opts)=>{calls++;assert.equal(url,'https://api.cloudflare.com/client/v4/graphql');assert(!opts.body.includes(h.env.ANALYTICS_TOKEN));return Response.json({data:{viewer:{zones:[{httpRequests1dGroups:[{dimensions:{date:new Date().toISOString().slice(0,10)},uniq:{uniques:10},sum:{pageViews:30,requests:50}}]}]}}})};
  const report=await traffic(h.env,send);assert.equal(report.today.uniques,10);assert.equal(report.visitorDays,10);assert(report.note.includes('not a lifetime'));await traffic(h.env,send);assert.equal(calls,1);
 });
+
+test('Queued legacy articles get professional URLs at publication without cancelling their schedule',async t=>{
+ const h=await createHarness();t.after(()=>h.dispose());const u=await h.login();const input=fixture();input.title='Professional scheduled technology analysis';
+ const created=await h.request('/api/posts',{...u,method:'POST',body:{post:input}});const p=await created.json();
+ const legacy='admin-professional-scheduled-analysis-abcdef12';await h.DB.prepare('UPDATE posts SET slug=?,public_slug=NULL WHERE id=?').bind(legacy,p.id).run();
+ const when=Date.now()+180000;const schedule=await h.request('/api/posts/'+p.id+'/schedule',{...u,method:'POST',body:{version:1,confirmed:true,scheduledAt:new Date(when).toISOString()}});assert.equal(schedule.status,200,await schedule.clone().text());
+ const before=await h.DB.prepare('SELECT * FROM posts WHERE id=?').bind(p.id).first();assert.equal(before.schedule_state,'scheduled');assert.equal(before.scheduled_at,when);assert.equal(before.schedule_version,1);
+ await h.runScheduled(when+1);
+ const after=await h.DB.prepare('SELECT * FROM posts WHERE id=?').bind(p.id).first();assert.equal(after.public_slug,'professional-scheduled-technology-analysis');assert.equal(after.slug,legacy);assert.equal(after.owner_id,before.owner_id);
+ const article=h.remote.get('blogposts/'+legacy+'/article.json');assert(article);assert.equal(article.publicSlug,after.public_slug);assert.equal(article.datePublished,new Date(when).toISOString());assert.equal(article.title,input.title);
+});

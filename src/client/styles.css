@@ -93,3 +93,31 @@ main{padding-bottom:80px}.eyebrow{display:flex;align-items:center;gap:10px;font-
 .social-button svg{width:19px;height:19px;flex:none}.social-facebook svg{color:#1877f2}.social-instagram svg{color:#bc397c}.social-arrow{color:var(--muted);margin-left:2px}
 .social-button:hover{background:var(--soft);border-color:var(--accent);transform:translateY(-2px)}.social-button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.empty-journal{padding:40px 24px;border:1px solid var(--line);border-radius:12px;background:var(--soft);margin:20px 0}.empty-journal h2{font-size:32px;line-height:1.2;margin:16px 0}
 @media(prefers-reduced-motion:reduce){.social-button{transition:none}.social-button:hover{transform:none}}
+
+/* Prism editorial motion: scoped, lightweight and fully optional. */
+@view-transition{navigation:auto}
+::view-transition-old(root){animation:tg-leave .18s ease-out both}
+::view-transition-new(root){animation:tg-arrive .26s ease-out both}
+@keyframes tg-leave{to{opacity:0}}
+@keyframes tg-arrive{from{opacity:0}to{opacity:1}}
+body[data-page=home] .intro{position:relative;isolation:isolate}
+body[data-page=home] .intro::before{content:"";position:absolute;z-index:-1;inset:-30px 15% -70px -12%;pointer-events:none;background:radial-gradient(ellipse at 24% 30%,color-mix(in srgb,var(--accent) 12%,transparent),transparent 62%)}
+body[data-page=home] .intro h1 span{background:linear-gradient(115deg,var(--accent),var(--text),var(--accent));background-size:180% 100%;background-clip:text;-webkit-background-clip:text;color:transparent}
+body[data-page=home] .hero{position:relative;isolation:isolate}
+.prism-ambient{position:absolute;inset:-30px -8px;overflow:hidden;z-index:-1;pointer-events:none;border-radius:34px}
+.prism-ambient span{position:absolute;width:50%;aspect-ratio:1;border-radius:42%;filter:blur(45px);opacity:.14;background:var(--accent);left:0;top:0}
+.prism-ambient span:nth-child(2){left:52%;top:26%;background:#c7a777;width:38%;opacity:.1}
+.prism-ambient span:nth-child(3){left:30%;top:50%;width:30%;background:#5db6ae;opacity:.12}
+.motion-control{margin-top:18px;border:1px solid var(--line);border-radius:100px;padding:9px 14px;color:var(--muted);background:var(--surface);font:inherit;font-size:12px;min-height:40px;cursor:pointer}.motion-control:disabled{cursor:default}
+body[data-page=home] .feature{box-shadow:0 20px 55px #061e2010}
+@media(prefers-reduced-motion:no-preference){html:not([data-motion=paused]) body[data-page=home] .prism-ambient span{animation:tg-orbit 14s ease-in-out infinite alternate}html:not([data-motion=paused]) body[data-page=home] .prism-ambient span:nth-child(2){animation-delay:-5s}html:not([data-motion=paused]) body[data-page=home] .prism-ambient span:nth-child(3){animation-delay:-9s}body[data-page=home] :is(.topic,.card,.index-item){transition:box-shadow .24s,border-color .24s,transform .24s}body[data-page=home] :is(.topic,.card):hover{border-color:var(--accent);box-shadow:0 14px 36px #061e2014;transform:translateY(-3px)}body[data-page=home] .feature-cta:hover svg{transform:translateX(5px)}body[data-page=home] .feature-cta svg{transition:transform .24s}}
+@keyframes tg-orbit{to{transform:translate(14%,12%) rotate(16deg) scale(1.08)}}
+html[data-motion=paused] .prism-ambient span,html.motion-background .prism-ambient span{animation-play-state:paused!important}
+html[data-motion=paused]::view-transition-old(root),html[data-motion=paused]::view-transition-new(root){animation:none!important}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}::view-transition-old(root),::view-transition-new(root){animation:none!important}body[data-page=home] :is(.topic,.card,.index-item){transition:none!important;transform:none!important}.prism-ambient span{animation:none!important}}
+/* Compact first layer; expanded disclosures remain inside the focus-trapped dialog. */
+.privacy-dialog{width:min(540px,calc(100% - 28px));padding:26px;border-radius:22px;max-height:calc(100dvh - 28px)}.privacy-symbol{width:42px;height:42px;border-radius:13px}.privacy-symbol svg{width:32px;height:32px}.privacy-heading .eyebrow{font-size:10px!important}.privacy-dialog h2{font-size:32px;line-height:1.08;margin:18px 0 12px}.privacy-dialog p{font-size:14px;line-height:1.6}.privacy-actions{gap:10px;margin-top:18px;grid-template-columns:1fr 1fr}.privacy-actions .button{background:var(--soft);border:1px solid var(--line);color:var(--text);min-height:46px;box-shadow:none;font-size:13px}.privacy-actions [data-consent-manage]{background:transparent;grid-column:1/-1;min-height:40px;text-decoration:underline}.privacy-dialog:has([data-consent-details]:not([hidden])){width:min(760px,calc(100% - 28px))}.privacy-details{margin-top:18px;padding-top:18px}.privacy-details .dialog-head{align-items:start;gap:14px}.privacy-details h3{font-size:20px;margin:0}.privacy-details details{border-top:1px solid var(--line);padding:16px 0}.privacy-details summary{cursor:pointer;font-weight:650;line-height:1.5}.privacy-details summary:focus-visible,.privacy-dialog button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.privacy-provider small{font-size:14px}.privacy-essential span{line-height:1.6}.privacy-save-actions{position:sticky;bottom:-26px;background:var(--surface);padding:14px 0;margin-bottom:0}.privacy-links{margin-top:12px;padding:0;border:0;gap:12px}.privacy-links a{min-height:34px;font-size:12px}.privacy-footnote{font-size:12px!important;margin-bottom:8px}.privacy-status{font-size:13px!important}
+@media(max-width:600px){.privacy-dialog{padding:22px 18px}.privacy-dialog h2{font-size:30px}.privacy-actions .button{padding-inline:8px}.privacy-save-actions{bottom:-22px}.privacy-details .dialog-head{flex-wrap:wrap}}
+.policy-table-wrap{overflow-x:auto;max-width:100%;margin:24px 0}.policy-table-wrap table{border-collapse:collapse;width:100%;font-size:14px}.policy-table-wrap th,.policy-table-wrap td{padding:14px;text-align:left;border:1px solid var(--line);vertical-align:top}.policy-table-wrap code{overflow-wrap:anywhere}.policy-table-wrap th{background:var(--soft)}
+html[data-motion=paused] body[data-page=home] :is(.topic,.card,.index-item){transition:none!important;transform:none!important}
+html[data-motion=paused] body[data-page=home] .feature-cta svg{transform:none!important;transition:none!important}

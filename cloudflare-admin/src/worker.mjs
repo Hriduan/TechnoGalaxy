@@ -68,6 +68,12 @@ async function allocateSlug(env, title, githubFetch, ownId = null) {
   fail(409, 'Choose a more distinctive article title or address.');
 }
 async function publishRow(env, row, actor, users, githubFetch) {
+  if (/^admin-[a-z0-9-]+-[a-f0-9]{8}$/.test(row.slug) && (!row.public_slug || row.public_slug === row.slug)) {
+    const target = await allocateSlug(env, JSON.parse(row.body).title, githubFetch, row.id);
+    const changed = await env.DB.prepare('UPDATE posts SET public_slug = ? WHERE id = ? AND version = ? AND (public_slug IS NULL OR public_slug = slug) AND deleted_at IS NULL').bind(target,row.id,row.version).run();
+    if (!changed.meta.changes) fail(409,'The article address changed during publication. Reload and retry.');
+    row = {...row, public_slug:target};
+  }
   const author = users.find(u => u.id === row.owner_id)?.displayName || actor.displayName;
   return publishToGitHub(env, row, assertPublishable(await validated(env, JSON.parse(row.body), imageOptions(row))), author, githubFetch, actor);
 }

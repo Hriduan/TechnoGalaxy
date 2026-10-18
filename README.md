@@ -1,157 +1,174 @@
-> **Uploading the complete release from a phone? Start with `MOBILE-START-HERE.md`.** It uses the included `MOBILE-FULL-UPDATE.py` helper and preserves your existing database settings and GitHub articles. The older backend-only update instructions below are not the full-site upload procedure.
-
-> **Admin 404 / existing Cloudflare setup:** use [ROUTING-FIX-START-HERE.md](ROUTING-FIX-START-HERE.md). The 2.1.0 private gate requires the owner-generated invitation; the bare URL is intentionally hidden.
-
-> **Current master + scheduling update:** Start with [ADMIN-START-HERE.md](ADMIN-START-HERE.md). Includes all-post master access, own-post contributor editing/removal, both-role scheduling and redesigned social buttons beneath the footer slogan. Cloudflare setup/upgrade is required; static upload alone cannot activate the desk. The legacy automatic generator is retained but paused. This guide supersedes older automation and admin-permission descriptions below.
-
-> **Current ad coverage release:** See [docs/AD-COVERAGE-UPDATE.md](docs/AD-COVERAGE-UPDATE.md). It supersedes older native-disabled, fixed-count and no-fallback descriptions below.
-
-<p align="center">
-  <img src="src/client/mark.svg" alt="TechnoGalaxy Prism mark" width="76" height="76">
-</p>
+<p align="center"><img src="src/client/mark.svg" alt="TechnoGalaxy Prism identity" width="76" height="76"></p>
 <h1 align="center">TechnoGalaxy</h1>
 <p align="center"><strong>A clearer view of what’s next.</strong><br>Independent context. Visible evidence. Made for curious minds.</p>
-<p align="center">
-  <a href="https://technogalaxy.tech">Visit the journal ↗</a> ·
-  <a href="START-HERE.md">Setup guide</a> ·
-  <a href="docs/PRIVATE-REPOSITORY-SETUP.md">Private &amp; public publishing</a>
-</p>
+<p align="center"><a href="https://technogalaxy.tech">Read the journal ↗</a> · <a href="https://technogalaxy.tech/students/">For students ↗</a> · <a href="docs/EXPERIENCE-UPDATE.md">Current update notes</a></p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/visuals/current-home-dark.png">
-  <img src="docs/visuals/current-home-light.png" alt="TechnoGalaxy homepage with the Prism identity, an editorial headline and a probability-calibration cover">
-</picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/visuals/experience-home-dark.png"><img src="docs/visuals/experience-home-light.png" alt="The TechnoGalaxy homepage: a mint editorial identity, a source-linked cover story and generous reading space"></picture>
 
-## The journal
+> **Existing installation? Do not rerun setup.** Apply the separately supplied **Experience Update** ZIP with its guarded mobile installer. It patches reviewed source files on the latest `origin/main`; it does not replace your live articles, category configuration, accounts, invitation, advertising IDs or database. Read [the scope and operator checklist](docs/EXPERIENCE-UPDATE.md) before deployment. Earlier setup guides remain historical references, not instructions to reset a working site.
 
-TechnoGalaxy is a source-linked technology publication covering **AI, electrical & electronic engineering, computing, security, the web and connected devices**. This project includes 25 distinct long-form explainers, their media, a static website, and a separately isolated publishing pipeline.
+## A journal, not a dashboard
 
-The site uses **Mint Prism** light mode and **Midnight Lagoon** dark mode: pale mint backgrounds, deep blue-green reading surfaces, emerald accents, warm copper details and a geometric Prism identity with a restrained click response. Theme-aware diagrams, complete cover artwork and responsive type keep the same editorial character across desktop and mobile.
+TechnoGalaxy explains the technology shaping everyday life: artificial intelligence, electrical and electronic engineering, computing, digital security, the web and connected devices. Articles keep their sources visible, distinguish illustration from evidence and use one consistent public reading format.
 
-| Design token | Mint Prism | Midnight Lagoon |
+The repository combines a **static publication** with a **separate restricted editorial service**. Readers do not need an account. Editors use owner-provided access and role-limited controls; the backend handles drafts, scheduled publication and GitHub commits. A successful publish is not the same as a completed GitHub Pages deployment.
+
+### An identity with two moods
+
+| Mint Prism · light | Midnight Lagoon · dark |
+| --- | --- |
+| Pale mint canvas and deep green text | Blue-green reading surfaces and soft mint accents |
+| Airy, editorial spacing | Clear hierarchy without harsh white panels |
+| Emerald actions and restrained borders | The same content, navigation and controls |
+
+| Background | Light surface | Dark surface | Reading accent |
+| --- | --- | --- | --- |
+| `#edf8f2` / `#0b171b` | `#f8fdf9` | `#112329` | Emerald / mint |
+
+### Motion that supports the story
+
+- A softly illuminated homepage introduction, decorative prism ambience and gentle one-time section reveals.
+- Restrained card and link feedback rather than distracting background video or an animation framework.
+- A visible **Pause motion** control; device reduced-motion preferences take precedence.
+- Native cross-document fades where the browser supports view transitions. Ordinary links remain ordinary links; unsupported browsers navigate normally.
+- No link interception, replacement router or changes to private editorial navigation.
+
+<table><tr><td width="50%"><img src="docs/visuals/experience-home-mobile.png" alt="TechnoGalaxy homepage on a narrow phone"></td><td width="50%"><img src="docs/visuals/experience-consent-mobile.png" alt="Compact optional-advertising notice with equal acceptance and rejection choices"></td></tr></table>
+
+## The reading experience
+
+**Visible evidence.** Covers, takeaways, sections, inline illustrations, captions, sources, FAQs and related stories share the existing public article template. Text is escaped rather than accepting arbitrary editorial scripts.
+
+**Useful navigation.** Readers can explore topics, search, use local bookmarks, switch reading theme, browse latest stories and subscribe through RSS. There is no public editorial-login link in the journal navigation or footer.
+
+**Consistent media.** Existing image assets and article addresses remain intact. New admin stories use title-based, readable addresses with collision suffixes only when necessary. Legacy internal bundle names are not automatically treated as the preferred public address.
+
+**Predictable ad positions.** Existing placements and publisher configuration are preserved. Permission and provider availability govern whether ads can load; no revenue, fill or ranking is guaranteed.
+
+## For students: useful details before the click
+
+<img src="docs/visuals/experience-offer-details.png" alt="Local student-offer interface preview showing eligibility, dates, claiming guidance and official source links">
+
+*The screenshot is an explicitly labelled local UI preview, not a real advertised benefit.*
+
+The public directory at [`/students/`](https://technogalaxy.tech/students/) loads current published offers from the narrowly scoped public offers API. Search filters the visible directory. Each offer opens a responsive **Details & how to claim** dialog, with:
+
+1. The complete editor-supplied benefit, not just a shortened card excerpt.
+2. Eligibility and supported countries/regions.
+3. Availability dates, deadlines and the editor’s checked date.
+4. A verification checklist covering current terms, possible charges, renewal and cancellation.
+5. Separate official claim and terms/evidence links.
+6. Close, Escape and back-to-offers controls with keyboard focus returned to the originating card.
+
+The directory does not enroll students, accept their credentials, verify identity or redeem benefits itself. Provider terms and verification control availability. Expired/unpublished offers are filtered by the backend; editors should keep the underlying information current.
+
+## The editorial desk
+
+<img src="docs/visuals/experience-system.svg" alt="TechnoGalaxy publishing architecture from private editorial access to the public journal">
+
+| Capability | Master | Contributor / authorized AI editor |
 | --- | --- | --- |
-| Background | `#edf8f2` | `#0b171b` |
-| Surface | `#f8fdf9` | `#112329` |
-| Text | `#1b2420` | `#eaf5f3` |
-| Accent | `#17634b` | `#91e1c2` |
+| Manage articles | All managed posts, including supported original-article imports | Own posts |
+| Draft, publish and schedule | Yes | Own posts |
+| Edit a scheduled draft while retaining its schedule | Yes, within role | Own posts, with revision/concurrency checks |
+| Manage student offers | All | Own offers |
+| Add a persistent category | Yes | Yes, through the restricted category operation |
+| View traffic report | Master only, when configured | No |
+| Change site code, ad settings or secrets through the desk | No | No |
 
-### Built for reading
+### Publication and scheduling
 
-- Source references, takeaways, FAQs, related stories and visible corrections guidance.
-- At least **1,500 main-body words** per article; source lists, menus and captions do not inflate the minimum.
-- Search, device-local reading lists, RSS, sharing, reading progress and mobile navigation.
-- Attractive article-specific covers and informative diagrams with light/dark variants where supplied; concept illustrations are not documentary evidence.
-- Keyboard access, visible focus, reduced-motion support and usable layouts without optional advertising.
-- A first-visit privacy panel with **Accept**, **Reject Optional** and **Preferences**, plus withdrawal controls in the footer.
+- Editorial confirmations use page-rendered controls that browser automation can inspect, rather than requiring native browser dialogs.
+- The publisher still requires valid content, explicit confirmation, ownership, CSRF protection and a current revision.
+- Source, section and image rows can be added per article within the backend’s reviewed safety limits. The public format does not change with the row count.
+- Scheduled times are interpreted in **Asia/Dhaka (UTC+06:00)**. The Worker checks approximately once per minute; GitHub deployment adds time.
+- Scheduled edits advance the scheduled revision atomically while retaining the selected publication time.
+- The Experience Update converts old `admin-…-xxxxxxxx` public addresses to readable title-based addresses when those queued articles are actually published. Internal IDs, source bundles and ownership remain stable; existing legacy-address redirects use the existing build mechanism. A deliberately selected custom public address is respected.
+- An AI agent’s own safety or approval rules remain independent. Website changes cannot override another service’s policies.
 
-## Private or public: the same editorial pipeline
+### Traffic, honestly labelled
 
-Both repository types use the same evidence, originality, word-count, image-review and daily-cap checks. Private/internal repositories require an explicit runner-cost confirmation; visibility no longer creates an unconditional publishing ban.
+If an owner connects the optional read-only Cloudflare Analytics integration, only master can view available daily aggregates. **Visitor-days are not lifetime unique people**: adding daily unique estimates counts repeat visitors across days. Missing data stays missing. This update adds no public-reader tracking script.
 
-**Generation and Pages deployment are separate jobs.** The generator can validate and commit a new article even if the subsequent hosting deployment fails. That does not make a new article live: successful hosting deployment is still required.
+## Privacy choices are a feature, not a promise of immunity
 
-> **Private does not mean unlimited free Actions.** Private runs may consume the repository owner's shared included minutes/storage. Check actual usage and account-side overage blocking before setting `TG_ACTIONS_FREE_ONLY_CONFIRMED=true`. This variable is an owner attestation—not a spending cap or billing check. The existing `TG_FREE_VERIFIED_AT` verification date also applies and expires after 30 days. See [private-repository setup](docs/PRIVATE-REPOSITORY-SETUP.md).
+The first notice is compact. **Accept optional ads**, **Reject Optional** and **Details & choices** have clear, accessible controls. Details explain storage, independent provider choices, withdrawal, website terms and external-service boundaries.
 
-GitHub Pages for a private source repository requires a supported GitHub plan (for example Pro or Team). A custom domain does not change that eligibility. The website may remain public even when its source is private. Keep the current Pages custom-domain setting `technogalaxy.tech` and deploy only `dist/`.
-
-## Quick start
-
-### 1. Merge safely
-
-Copy the contents of this project's `TechnoGalaxy/` folder into your repository root, including `.github/`. Preserve `.git/`, private environment files, newer article/draft bundles and your **existing populated `automation/state/free-usage.json`**. Do not reset quota counters. Review the diff and use your normal Git authentication; do not force-push or use the historical `update` helper.
-
-### 2. Configure GitHub Actions
-
-**Settings → Secrets and variables → Actions → Secrets**
-
-| Secret | Purpose |
+| Item | Behavior |
 | --- | --- |
-| `GEMINI_API_KEY` | Required text/vision route; mandatory image review needs Gemini |
-| `GROQ_API_KEY` | Optional text fallback |
-| `CLOUDFLARE_API_TOKEN` | Optional Workers AI image route |
-| `CLOUDFLARE_ACCOUNT_ID` | The 32-character Cloudflare account identifier |
+| Optional provider switches | Off unless a valid prior choice allows them |
+| Opening/closing details or reading | Does not grant advertising permission |
+| Google | Local permission allows paused initialization; a real, usable CMP result is required before eligible ad requests resume |
+| Adsterra | Separate local permission; never inherited from a Google choice |
+| GPC / Do Not Track | Optional advertising remains blocked by this implementation |
+| Withdrawal | Available through **Cookie & ad choices** in the footer; initialized third-party code may require a reload |
+| Local choice | Versioned, browser-specific and valid for up to 180 days; not a server-side consent audit log |
+| Terms | Linked and explained separately, not bundled advertising consent |
 
-Never put key values in this README, public variables, article files or client-side JavaScript.
+The custom panel is **not a certified CMP** and does not synthesize TCF strings. Provider approval, regional requirements, ad behavior, age restrictions and operator responsibilities still apply. The privacy notice explicitly identifies missing verified operator/contact information rather than inventing it. Complete the [operator checklist](docs/EXPERIENCE-UPDATE.md#operator-checklist) and obtain appropriate legal review.
 
-**Repository variables**
-
-| Variable | Value / meaning |
-| --- | --- |
-| `TG_FREE_ONLY_CONFIRMED` | `true` only after verifying genuinely nonbillable AI accounts |
-| `TG_FREE_VERIFIED_AT` | Actual UTC verification date, `YYYY-MM-DD`; renew only after rechecking, at most 30 days old |
-| `GEMINI_FREE_PLAN` | `true` for your verified free Gemini project |
-| `GROQ_FREE_PLAN` | `true` only if configured and verified |
-| `CLOUDFLARE_FREE_PLAN` | `true` only if configured and verified |
-| `AUTO_PUBLISH_ENABLED` | `true` enables generation; `false` disables it entirely |
-| `TG_ACTIONS_FREE_ONLY_CONFIRMED` | **Private/internal only:** `true` after checking Actions capacity and overage controls |
-| `TG_PAGES_DEPLOY_ENABLED` | Optional; `false` skips Pages deployment/artifact upload but keeps generation and commits. Default: enabled |
-
-Provider flags do not turn paid accounts into free accounts. No paid fallback, automatic top-up, paid search or key-rotation workaround is included.
-
-### 3. Diagnose, then generate
-
-1. Push to `main`. For GitHub Pages, select **Settings → Pages → Source → GitHub Actions** and retain your custom domain.
-2. Open **Actions → Build and publish TechnoGalaxy → Run workflow**. Select **diagnose**, leave **generate** unchecked. The test consumes bounded free quota and publishes no article.
-3. Inspect the Summary and the one-day **free-provider-diagnostic** artifact. Required Gemini text/vision checks must pass; inspect optional Groq/Cloudflare results too.
-4. Run again with **generate checked, diagnose unchecked**. Verify the status, content commit, deployment and new live article. A green build or `skipped:` result is not proof of publication.
-
-To stage content for human review, set `automation.mode` to `review` in `src/config.json` while keeping `AUTO_PUBLISH_ENABLED=true`. Switch the mode to `auto` only when ready for automatic promotion. If both manual inputs are selected, diagnosis wins and generation is not attempted.
-
-## How future articles are produced
-
-`Allowlisted sources → evidence ledger → new story angle → draft → line edit → originality & factual review → four relevant reviewed visuals → add-only promotion → commit → separate deployment`
-
-- Eligible free Gemini/Groq routes share persistent per-provider quota reservations. A provider's exhausted limit is not bypassed by model/key rotation.
-- Cloudflare's approved free image routes can fall back to original local claim-linked graphics; every visual still needs mandatory vision review.
-- Existing articles can inspire unanswered questions, never reposts, recycled sections or a renamed duplicate.
-- Natural professional prose is required; invented experiences, unsupported claims, fake sources and filler are rejected.
-- Images must be precisely relevant, informative and nonliving; no invented measurements or misleading technical schematics.
-- Three scheduled attempts: **08:17, 16:17 and 23:17 Asia/Dhaka**. Maximum **three articles per local day**. One daily article is a goal, not a guarantee: source, quota or quality failure causes a safe skip.
-- The isolated generator gets read-only source and writable output, **not** the Git write token. Trusted promotion checks output before any commit.
-
-## Advertising: multiple responsive placements, permission first
-
-Your supplied **TechnoGalaxy01** responsive display unit **`7642305346`** is now wired alongside Google Auto ads for publisher `ca-pub-1892650351429755`. Articles have **four manual Google positions plus one separately consented Adsterra banner**; the home page and archives have spaced story-list placements. Short utility pages are kept conservative, and error/contact-status/redirect pages make no ad requests.
-
-The Google script is shared once per page, while each near-view manual element receives one initialization. Responsive units use `display:block`, `data-ad-format="auto"` and `data-full-width-responsive="true"`, with measurable width and unrestricted natural height. They are not forced into a fixed banner size. Real creative dimensions can still affect layout.
-
-The bootstrap starts paused after local Google permission. Genuine CMP permission is required before requests resume; no consent callback means no Google ad requests. Adsterra retains separate explicit local permission and at most one original display-tag initialization per key per page. Native, Social Bar and Smartlink stay inactive. No site-driven refresh or provider waterfall is added.
-
-**More placements are not a guarantee of more filled ads or earnings.** Review Auto ads density/overlays in the AdSense dashboard and keep publisher content dominant. See [multiple-ad placement/setup guide](docs/MULTIPLE-ADS-SETUP.md), [underlying delivery fix](docs/AD-DELIVERY-FIX.md), and `TG_PRIVACY.status()` diagnostics. AI keys do not activate ads. The custom local panel is not a certified CMP or a worldwide compliance guarantee.
-
-## Develop locally
-
-Node **20+** builds the public site with no npm runtime dependencies:
-
-```bash
-npm run build
-npm run check
-npm run serve
-```
-
-Preview at `http://127.0.0.1:8080/`. Python **3.12+** and `automation/requirements.txt` support generation and unit tests. C++17 is used for the workflow's additional public-artifact check.
-
-```bash
-python -m pip install -r automation/requirements.txt
-python -m unittest discover -s automation -p 'test_*.py'
-# Legacy renderer tests write their own output; restore the current renderer afterward.
-npm run build
-npm run check
-```
-
-## Project map
+## Repository map
 
 ```text
-blogposts/<slug>/        Article JSON, original media and derivatives
-src/                    Owner-maintained design, config, policies and client code
-automation/             Build, diagnostics, quota routing, validation and publishing
-automation/state/       Persistent quota counters — preserve when updating
-.github/workflows/      Generation/commit job + separate Pages deployment job
-drafts/                 Complete review bundles, excluded from the public artifact
-dist/                   Generated public website only
-docs/                   Current setup, tests, visual previews and historical notes
+src/
+  config.json           Site, category and existing ad configuration
+  pages.json            Informational pages; privacy object updated here
+  students.html         Public offers directory shell
+  client/               Theme, reading UI, consent, motion, offers
+blogposts/<bundle>/     Article JSON + source media (preserved)
+automation/
+  build.mjs             Static journal + legacy-address redirects
+  check.mjs             Public article/template/link validation
+  stage-public.mjs      Allow-listed, root/dist-matched public staging
+cloudflare-admin/
+  src/                  Private Worker, auth, publication and admin UI
+  migrations/           Existing D1 schema migrations
+  test/                 Ownership, security, scheduling and template tests
+docs/                   Operations, caveats and visual documentation
+dist/                   Generated public deployment output
 ```
 
-**Current guides:** [Start here](START-HERE.md) · [Private/public setup](docs/PRIVATE-REPOSITORY-SETUP.md) · [Diagnostics](docs/ACTIVATION-AND-DIAGNOSTICS.md) · [Free AI safeguards](docs/FREE-ONLY-SETUP.md) · [Deployment](DEPLOYMENT.md)
+The legacy automated content generator remains present but paused. This update does not re-enable its schedule, configure new AI providers or change its generation policy. Its source and historical guides are retained.
 
-Local tests reduce risk; they do not prove live key validity, provider accuracy, available quota, hosting entitlement, earnings or permanent error-free operation. No live repository deployment or real-key generation was performed while preparing this release. Older release reports are historical where they conflict with this README.
+## Validate before deployment
+
+Use Node 22.15+ for the editorial tests. From a working checkout:
+
+```bash
+cd cloudflare-admin
+npm ci
+npm test
+```
+
+The template test builds an isolated temporary public website, checks it and runs **public staging validation**, including the student page. It does not stage generated files in your checkout.
+
+For a deliberate local public build from the repository root:
+
+```bash
+node automation/build.mjs
+node automation/check.mjs
+node automation/stage-public.mjs --check-only
+```
+
+The last command validates without staging. A normal build writes generated public output into the checkout; never use `git add .` to bundle it into an unrelated patch.
+
+### The student-page deployment regression
+
+The earlier build generated `students/index.html` correctly, but `automation/stage-public.mjs` did not include `students` in its public-directory allow-list. This release adds that directory only. Tests also verify that backend/source paths, traversal paths, article JSON and mismatched root/dist copies remain rejected. Public staging is not replaced with an unrestricted `git add`.
+
+### Current update boundaries
+
+The delivered patch changes reviewed presentation, privacy, student-details, URL-publication and test/documentation sources. It does **not** replace live `blogposts`, `src/config.json`, database rows, credentials, secrets, workflows, ad IDs, media or account roles. The installer merges only the privacy object of `src/pages.json` into the latest main branch, preserving other informational-page edits.
+
+Deployment still has two parts: **GitHub public-site build/deployment** and **Cloudflare Worker deployment**. Neither happens merely by downloading a ZIP. See the supplied phone-first guide for exact commands, checkpoint URLs and safe stopping conditions.
+
+## Earlier guides
+
+- [Admin operation](ADMIN-START-HERE.md)
+- [Existing routing/invitation setup](ROUTING-FIX-START-HERE.md)
+- [Mobile full-release procedure](MOBILE-START-HERE.md) — historical full install, not the narrow current patch
+- [Advertising delivery notes](docs/AD-DELIVERY-FIX.md)
+- [Advertising coverage notes](docs/AD-COVERAGE-UPDATE.md)
+- [Private repository setup](docs/PRIVATE-REPOSITORY-SETUP.md)
+
+Historical statements about fixed image/source counts, automatic-generator schedules or older permission screens may describe older releases. Current source, restricted security tests and the latest narrow-update guide take precedence. No guide should be used to reset a working production database or rotate credentials unnecessarily.
