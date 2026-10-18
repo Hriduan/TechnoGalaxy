@@ -1,9 +1,10 @@
+import {can, permissions, PERMISSIONS} from './accounts.mjs';
 import { fail } from './security.mjs';
 export const TARGET_USERNAME = 'muser_fawmin';
 export const REVIEWER_USERNAME = 'mizan_fawmin';
-export const targetAccount = users => users.find(u => u.username === TARGET_USERNAME);
+export const targetAccount = users => users.find(u => u.approvalTarget===true || u.username === TARGET_USERNAME);
 export const isTarget = (row, users) => row.owner_id === targetAccount(users)?.id;
-export const reviewer = user => user.role === 'master' || (user.role === 'reviewer' && user.username === REVIEWER_USERNAME);
+export const reviewer = user => user.role === 'master' || (user.role === 'reviewer' && can(user,'reviewSubmissions'));
 export async function policy(env) {
  const row = await env.DB.prepare('SELECT * FROM editorial_control WHERE id = 1').first();
  if (!row || ![0,1].includes(row.enabled)) fail(503,'The owner must apply the approval migration before deploying this version.');
@@ -36,11 +37,10 @@ export async function requestApproval(env, row, actor, users, action, when=null)
 }
 export async function controlView(env, users) {
  const p=await policy(env);
- const accounts=users.map(u=>({id:u.id,username:u.username,displayName:u.displayName,role:u.role,
-  abilities:u.role==='master'?['Manage all articles and student offers','Import original website articles; add permanent categories','Review Muse submissions','See traffic and the account capability directory','Turn Muse approval on or off','Manage public correction contact emails','No website-code, ad configuration or credential editing in this desk']:
-  u.role==='reviewer'?['Create, edit, publish, schedule and remove own articles','Manage own student offers; add categories','Review Muse submissions when approval is enabled','No access to other private drafts, original imports, traffic, account credentials or owner controls']:
-  ['Create, edit and remove own articles','Manage own student offers; add categories',u.username===TARGET_USERNAME&&p.enabled?'Submit article publication and schedules for approval':'Publish and schedule own articles','No other authors’ private drafts, traffic or owner controls'],
-  reviewActive:p.enabled&&reviewer(u),requiresApproval:p.enabled&&u.username===TARGET_USERNAME}));
+ const accounts=users.map(u=>({id:u.id,username:u.username,displayName:u.displayName,role:u.role,permissions:permissions(u),
+  abilities:u.role==='master'?['Manage all articles and student offers','Import original website articles; add permanent categories','Review Muse submissions','See traffic and the account capability directory','Turn Muse approval on or off','Manage public correction contact emails','Owner-only account creation, profile/password changes, permissions, disabling and removal','No website-code or ad configuration editing in this desk']:
+  [...Object.entries(PERMISSIONS).filter(([key])=>can(u,key)).map(([,label])=>label),isTarget({owner_id:u.id},users)&&p.enabled?'Muse publication and schedules require approval':'Existing ownership restrictions apply','No other authors’ private drafts, traffic, account management or owner controls'],
+  reviewActive:p.enabled&&reviewer(u),requiresApproval:p.enabled&&isTarget({owner_id:u.id},users)}));
  const events=await env.DB.prepare('SELECT action,actor_id,post_id,post_version,created_at,details FROM approval_audit ORDER BY created_at DESC LIMIT 50').all();
  return {approval:{enabled:p.enabled,revision:p.revision,targetUsername:TARGET_USERNAME,reviewerUsername:REVIEWER_USERNAME},accounts,events:events.results};
 }

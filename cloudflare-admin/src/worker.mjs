@@ -1,3 +1,4 @@
+import {registry, accountView, saveAccount, permissions, can, requirePermission, credentialVersion} from './accounts.mjs';
 import { contactView, saveContact } from './contact.mjs';
 import page from './admin.html';
 import { policy, isTarget, reviewer as canReview, validApproval, needsApproval, requestApproval, controlView, setPolicy, reviewRows, audit } from './approvals.mjs';
@@ -18,7 +19,7 @@ async function body(request, max = MAX_BODY) {
   const data = new Uint8Array(size); let offset = 0; for (const chunk of chunks) { data.set(chunk, offset); offset += chunk.byteLength; }
   try { return JSON.parse(new TextDecoder().decode(data)); } catch { fail(400, 'Invalid JSON.'); }
 }
-function accounts(env) {
+function configuredAccounts(env) {
   let values; try { values = JSON.parse(env.ADMIN_USERS_JSON || '[]'); } catch { fail(503, 'Admin accounts are not configured.'); }
   if (env.APPROVAL_ADMIN_JSON) {
     let extra; try { extra = JSON.parse(env.APPROVAL_ADMIN_JSON); } catch { fail(503, 'Invalid approval account configuration.'); }
@@ -28,9 +29,9 @@ function accounts(env) {
   }
   if (!Array.isArray(values) || !values.length || values.length > 50 || values.some(u => !/^[a-zA-Z0-9_-]{3,50}$/.test(u.id || '') || !/^[a-zA-Z0-9_.-]{3,60}$/.test(u.username || '') || !/^[a-f0-9]{64}$/.test(u.passwordHash || '') || !/^[a-f0-9]{32,64}$/.test(u.salt || '') || typeof u.displayName !== 'string' || u.displayName.length < 2 || u.displayName.length > 100) || new Set(values.map(u => u.id)).size !== values.length || new Set(values.map(u => u.username)).size !== values.length) fail(503, 'The owner must configure valid editor accounts.');
   if (values.some(u => u.role && !['editor', 'master', 'reviewer'].includes(u.role))) fail(503, 'Invalid account roles.');
-  if (values.some(u => u.role === 'reviewer' && u.username !== 'mizan_fawmin')) fail(503, 'Invalid approval account identity.');
   return values.map(u => ({ ...u, role: u.role || 'editor' }));
 }
+async function accounts(env){return (await registry(env,configuredAccounts(env))).users.filter(u=>!u.deleted&&u.enabled!==false);}
 const cookie = (token, age) => `${COOKIE}=${token}; Path=${PREFIX}/; HttpOnly; Secure; SameSite=Strict; Max-Age=${age}`;
 async function authenticate(request, env, users) {
   const token = request.headers.get('cookie')?.split(';').map(x => x.trim()).find(x => x.startsWith(COOKIE + '='))?.slice(COOKIE.length + 1);
@@ -38,7 +39,7 @@ async function authenticate(request, env, users) {
   const tokenHash = await sha256(token);
   const session = await env.DB.prepare('SELECT * FROM sessions WHERE token_hash = ? AND expires_at > ?').bind(tokenHash, Date.now()).first();
   const user = session && users.find(u => u.id === session.owner_id);
-  if (!user || !equal(session.credential_version, await sha256(user.passwordHash + ':' + user.role))) fail(401, 'Your session expired. Please sign in again.');
+  if (!user || !equal(session.credential_version, await credentialVersion(user))) fail(401, 'Your session expired. Please sign in again.');
   return { user, session, tokenHash };
 }
 function requireMaster(user) { if (user.role !== 'master') fail(403, 'Only the master admin can do this.'); }
@@ -78,6 +79,7 @@ async function allocateSlug(env, title, githubFetch, ownId = null) {
   fail(409, 'Choose a more distinctive article title or address.');
 }
 async function publishRow(env, row, actor, users, githubFetch) {
+  users=await accounts(env);actor=users.find(u=>u.id===actor.id);requirePermission(actor,'publishArticles');if(actor.role!=='master')requirePermission(users.find(u=>u.id===row.owner_id),'publishArticles');
   if (await needsApproval(env, row, users)) fail(409, 'This exact article revision requires approval before publication.');
   // Only an authenticated, version-bound reviewer decision can delegate publication of Muse content.
   let publishingActor = actor;
@@ -102,7 +104,7 @@ function deskPage() {
       'Content-Security-Policy': `default-src 'none'; script-src 'nonce-${nonce}'; style-src 'nonce-${nonce}'; img-src data: blob: https://technogalaxy.tech; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'`
     } });
 }
-function schedulerAllowed(row, actor, users) { return !!actor && (actor.role === 'master' || actor.id === row.owner_id || (canReview(actor) && isTarget(row,users))); }
+function schedulerAllowed(row, actor, users) { const owner=users.find(u=>u.id===row.owner_id);return actor?.role==='master'||can(actor,'scheduleArticles')&&can(actor,'publishArticles')&&can(owner,'scheduleArticles')&&can(owner,'publishArticles')&& (actor.role === 'master' || actor.id === row.owner_id || (canReview(actor) && isTarget(row,users))); }
 async function route(request, env, githubFetch) {
   const url = new URL(request.url), pathname = url.pathname;
   if (pathname === '/api/correction-contact') {
@@ -148,7 +150,7 @@ async function route(request, env, githubFetch) {
   if (request.method === 'GET' && pathname === PREFIX + '/') {
     return deskPage();
   }
-  const users = accounts(env);
+  const users = await accounts(env);
   if (pathname === PREFIX + '/api/login' && request.method === 'POST') {
     const input = await body(request, 2048);
     if (typeof input.username !== 'string' || typeof input.password !== 'string' || input.username.length > 80 || input.password.length > 256) fail(400, 'Enter a valid username and password.');
@@ -166,7 +168,7 @@ async function route(request, env, githubFetch) {
     if (!user || !valid) fail(401, 'Incorrect username or password.');
     const token = random(), csrf = random();
     await env.DB.prepare('INSERT INTO sessions (token_hash, owner_id, credential_version, csrf, expires_at) VALUES (?, ?, ?, ?, ?)')
-      .bind(await sha256(token), user.id, await sha256(user.passwordHash + ':' + user.role), csrf, now + TTL * 1000).run();
+      .bind(await sha256(token), user.id, await credentialVersion(user), csrf, now + TTL * 1000).run();
     return json({ ok: true }, 200, { 'Set-Cookie': cookie(token, TTL) });
   }
   const { user, session, tokenHash } = await authenticate(request, env, users);
@@ -175,7 +177,12 @@ async function route(request, env, githubFetch) {
   if (request.method === 'GET' && pathname === PREFIX + '/reviews') { if (!canReview(user)) fail(403,'Review access required.'); return deskPage(); }
   if (pathname === PREFIX + '/api/me' && request.method === 'GET') {
     const p=await policy(env);
-    return json({ username:user.username, displayName:user.displayName, role:user.role, csrf:session.csrf, categories:await categories(env), approval:{enabled:p.enabled, required:p.enabled&&user.username==='muser_fawmin', canReview:canReview(user)} });
+    return json({ username:user.username, displayName:user.displayName, role:user.role, permissions:permissions(user), csrf:session.csrf, categories:await categories(env), approval:{enabled:p.enabled, required:p.enabled&&user.approvalTarget===true, canReview:canReview(user)} });
+  }
+  if (pathname === PREFIX + '/api/accounts') {
+    requireMaster(user);
+    if(request.method==='GET')return json(await accountView(env,configuredAccounts(env)));
+    return json(await saveAccount(env,configuredAccounts(env),user,await body(request,16384)));
   }
   if (pathname === PREFIX + '/api/correction-contact') {
     requireMaster(user);
@@ -194,6 +201,7 @@ async function route(request, env, githubFetch) {
     if(request.method==='GET'&&!reviewMatch[2])return json(postView(row));
     if(request.method==='POST'&&reviewMatch[2]){
       const input=await body(request,4096), p=await policy(env);
+      if(reviewMatch[2]==='approve'){requirePermission(user,'publishArticles');if(row.review_action==='schedule')requirePermission(user,'scheduleArticles');}
       if(!p.enabled)fail(409,'Approval is switched off. No review action is needed; the author can explicitly publish or schedule again.');
       if(row.owner_id===user.id)fail(403,'You cannot approve your own submission.');
       if(input.confirmed!==true||input.reviewToken!==row.review_token||input.version!==row.version||row.review_version!==row.version||row.review_state!=='pending')fail(409,'This submission changed or was already reviewed. Reload it.');
@@ -229,10 +237,11 @@ async function route(request, env, githubFetch) {
       } finally { await release(env,row,lock); }
     }
   }
-  if (pathname === PREFIX + '/api/categories' && request.method === 'POST') return json(await addCategory(env, await body(request, 4096), user, githubFetch), 201);
+  if (pathname === PREFIX + '/api/categories' && request.method === 'POST') {requirePermission(user,'addCategories');return json(await addCategory(env, await body(request, 4096), user, githubFetch), 201);}
   if (pathname === PREFIX + '/api/traffic' && request.method === 'GET') { requireMaster(user); return json(await traffic(env)); }
   const offerMatch = pathname.match(/^\/muser_faw\/api\/offers(?:\/([a-f0-9-]{36})(?:\/(delete))?)?$/);
   if (offerMatch) {
+    requirePermission(user,'manageOffers');
     if (request.method === 'GET' && !offerMatch[1]) return json(await offersApi(env, user, null, 'list'));
     if (request.method === 'POST') return json(await offersApi(env, user, offerMatch[1], offerMatch[2] || 'save', await body(request, 12000)));
     fail(405, 'Method not allowed.');
@@ -280,6 +289,7 @@ async function route(request, env, githubFetch) {
     return json({ posts: result.results.slice(0, 100), nextOffset: result.results.length > 100 ? offset + 100 : null });
   }
   if (pathname === PREFIX + '/api/posts' && request.method === 'POST') {
+    requirePermission(user,'editArticles');
     const input = await body(request), post = await validated(env, input.post);
     const total = await env.DB.prepare('SELECT COUNT(*) AS total FROM posts WHERE owner_id = ? AND deleted_at IS NULL').bind(user.id).first();
     if (total.total >= (user.role === 'master' ? 2000 : 200)) fail(400, 'Your account has reached its stored-post limit. Contact the site owner.');
@@ -293,6 +303,8 @@ async function route(request, env, githubFetch) {
     if (request.method === 'GET' && !operation) return json(postView(row));
     if (request.method === 'POST') {
       const input = await body(request);
+      requirePermission(user,({publish:'publishArticles',schedule:'scheduleArticles','cancel-schedule':'scheduleArticles',delete:'removeArticles',address:'editArticles'})[operation]||'editArticles');
+      if(operation==='schedule')requirePermission(user,'publishArticles');
       if (!Number.isInteger(input.version) || input.version !== row.version) fail(409, 'This post changed in another tab. Reload it before saving.');
       if (operation === 'address') {
         if (input.confirmed !== true) fail(400, 'Confirm improving this article address.');
@@ -386,7 +398,7 @@ export async function handleRequest(request, env, githubFetch = fetch) {
   return new Response(response.body, { status: response.status, headers });
 }
 export async function runScheduled(env, githubFetch = fetch, now = Date.now()) {
-  const users = accounts(env);
+  const users = await accounts(env);
   if (env.ANALYTICS_TOKEN && env.ANALYTICS_ZONE_ID) { try { await traffic(env); } catch { /* Reporting failure must never stop scheduled publication. */ } }
   const due = await env.DB.prepare(`SELECT * FROM posts WHERE deleted_at IS NULL AND schedule_state IN ('scheduled', 'processing')
     AND scheduled_at <= ? AND next_attempt_at <= ? AND lock_until < ? ORDER BY scheduled_at ASC LIMIT 2`).bind(now, now, now).all();

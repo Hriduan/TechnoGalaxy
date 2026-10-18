@@ -105,7 +105,8 @@ test('Master, contributor removal, and durable scheduled publications', async t 
     await h.runScheduled(row.next_attempt_at + 1); row = await h.DB.prepare('SELECT * FROM posts WHERE id = ?').bind(p.id).first(); assert.equal(row.schedule_state, 'published');
   });
   await t.test('Changing a role revokes old sessions; neither role has code/configuration routes', async () => {
-    for (const actor of [editor, master]) for (const route of ['/api/files', '/api/code', '/api/config', '/api/ads', '/api/accounts']) assert.equal((await h.request(route, actor)).status, 404);
+    for (const actor of [editor, master]) for (const route of ['/api/files', '/api/code', '/api/config', '/api/ads']) assert.equal((await h.request(route, actor)).status, 404);
+    assert.equal((await h.request('/api/accounts',editor)).status,403);assert.equal((await h.request('/api/accounts',master)).status,200);
     h.env.ADMIN_USERS_JSON = JSON.stringify(h.users.map(u => u.id === 'master_owner' ? { ...u, role: 'editor' } : u)); assert.equal((await h.request('/api/me', master)).status, 401);
   });
 });
