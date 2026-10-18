@@ -36,7 +36,9 @@ class EditorialPolicyTests(unittest.TestCase):
   p=sample(1);posts=[p,p,p]
   with self.assertRaises(PolicyReject):daily_capacity(posts,[p],maximum=99)
  def test_capacity_uses_local_not_utc_day(self):
-  a=sample(1);b=sample(2);a['datePublished']='2026-10-13T20:00:00+00:00';b['datePublished']='2026-10-14T07:00:00+06:00';self.assertEqual(daily_capacity([a],[b]),{'2026-10-14':2})
+  a=sample(1);b=sample(2);a['datePublished']='2026-10-13T20:00:00+00:00';b['datePublished']='2026-10-14T07:00:00+06:00';self.assertEqual(daily_capacity([a],[b],timezone_name='Asia/Dhaka'),{'2026-10-14':2})
+ def test_capacity_defaults_to_utc_day(self):
+  a=sample(1);b=sample(2);a['datePublished']='2026-10-13T20:00:00+00:00';b['datePublished']='2026-10-14T07:00:00+06:00';self.assertEqual(daily_capacity([a],[b]),{'2026-10-13':1,'2026-10-14':1})
  def test_three_allowed_four_rejected(self):
   p=sample(1);self.assertEqual(daily_capacity([p,p],[p]),{'2026-10-14':3})
   with self.assertRaises(PolicyReject):daily_capacity([p,p],[p,p])

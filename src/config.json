@@ -4,7 +4,7 @@
   "siteUrl": "https://technogalaxy.tech",
   "repository": "https://github.com/Hriduan/TechnoGalaxy",
   "language": "en",
-  "timezone": "Asia/Dhaka",
+  "timezone": "UTC",
   "contactEmail": "",
   "articlesPerPage": 12,
   "ads": {

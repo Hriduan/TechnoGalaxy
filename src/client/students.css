@@ -15,3 +15,6 @@
  @media(hover:hover) and (prefers-reduced-motion:no-preference){html:not([data-motion=paused]) .student-card{transition:box-shadow .22s ease,border-color .22s ease}html:not([data-motion=paused]) .student-card:hover{border-color:var(--accent);box-shadow:var(--ui-depth)}}
  @media(max-width:600px){.student-card{border-radius:18px}.student-note{padding:22px}.student-detail{border-radius:20px}}
 }
+
+/* Explicit, editor-verified free offers only; no text-based classification. */
+.student-free-badge{display:inline-flex;align-items:center;justify-content:center;width:max-content;max-width:100%;padding:6px 12px;border:1px solid var(--accent);border-radius:999px;background:var(--soft);color:var(--accent);font-size:12px;font-weight:750;letter-spacing:.025em;line-height:1.3;margin-bottom:14px}.student-card-free{border-color:var(--accent);box-shadow:inset 0 3px var(--accent),var(--ui-shadow)}.student-detail #student-detail-body>.student-free-badge{grid-column:1/-1;margin-bottom:0}

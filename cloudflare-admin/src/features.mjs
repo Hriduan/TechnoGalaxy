@@ -40,7 +40,8 @@ export async function addCategory(env, input, user, send) {
 }
 export function offerInput(value) {
   if(!value || typeof value!=='object') fail(400,'Offer details are required.');
-  const result={title:text(value.title,'Offer title',5,140),provider:text(value.provider,'Provider',2,80),benefit:text(value.benefit,'Benefit',10,700),eligibility:text(value.eligibility,'Eligibility',10,700),regions:text(value.regions,'Availability/regions',2,200),url:externalUrl(value.url),sourceUrl:externalUrl(value.sourceUrl),checkedOn:text(value.checkedOn,'Last checked date',10,10)};
+  if(value.isFree!==undefined && typeof value.isFree!=='boolean') fail(400,'Free offer must be explicitly true or false.');
+  const result={isFree:value.isFree===true,title:text(value.title,'Offer title',5,140),provider:text(value.provider,'Provider',2,80),benefit:text(value.benefit,'Benefit',10,700),eligibility:text(value.eligibility,'Eligibility',10,700),regions:text(value.regions,'Availability/regions',2,200),url:externalUrl(value.url),sourceUrl:externalUrl(value.sourceUrl),checkedOn:text(value.checkedOn,'Last checked date',10,10)};
   if(!/^\d{4}-\d{2}-\d{2}$/.test(result.checkedOn) || !Number.isFinite(Date.parse(result.checkedOn)) || new Date(result.checkedOn).toISOString().slice(0,10)!==result.checkedOn || result.checkedOn>new Date().toISOString().slice(0,10)) fail(400,'Use a real last-checked date, not a future date.');
   return result;
 }

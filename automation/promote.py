@@ -47,7 +47,7 @@ def promote(output):
    pending.append((kind,post))
    assert not target.exists(),'Overwrite prohibited';assert not (ROOT/'blogposts'/bundle.name).exists(),'Already published'
    staged.append((bundle,target))
- daily_capacity(archive,[p for kind,p in pending if kind=='blogposts'],config.get('timezone','Asia/Dhaka'),config['automation'].get('maxPostsPerDay',3))
+ daily_capacity(archive,[p for kind,p in pending if kind=='blogposts'],config.get('timezone','UTC'),config['automation'].get('maxPostsPerDay',3))
  # Validate ALL output before copying any bundle. Shared source paths are never destinations.
  for bundle,target in staged:target.parent.mkdir(exist_ok=True);shutil.copytree(bundle,target)
  print(f'Promoted {len(staged)} add-only article bundles; no shared source files changed.')

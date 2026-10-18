@@ -71,7 +71,7 @@
     "diagramDirection": "Only source-grounded code-drawn explanatory diagrams for exact relationships. Retain qualifications, hypothetical labels and source notes; provide legible light/dark variants, editable SVGs and full-size links. Do not rely on an image model for technical schematics."
   },
   "schedule": {
-    "timezone": "Asia/Dhaka",
+    "timezone": "UTC",
     "targetMinimumPerDay": 1,
     "hardMaximumPerDay": 3,
     "allArticlesCount": true,
