@@ -37,7 +37,7 @@ export async function requestApproval(env, row, actor, users, action, when=null)
 export async function controlView(env, users) {
  const p=await policy(env);
  const accounts=users.map(u=>({id:u.id,username:u.username,displayName:u.displayName,role:u.role,
-  abilities:u.role==='master'?['Manage all articles and student offers','Import original website articles; add permanent categories','Review Muse submissions','See traffic and the account capability directory','Turn Muse approval on or off','No website-code, ad configuration or credential editing in this desk']:
+  abilities:u.role==='master'?['Manage all articles and student offers','Import original website articles; add permanent categories','Review Muse submissions','See traffic and the account capability directory','Turn Muse approval on or off','Manage public correction contact emails','No website-code, ad configuration or credential editing in this desk']:
   u.role==='reviewer'?['Create, edit, publish, schedule and remove own articles','Manage own student offers; add categories','Review Muse submissions when approval is enabled','No access to other private drafts, original imports, traffic, account credentials or owner controls']:
   ['Create, edit and remove own articles','Manage own student offers; add categories',u.username===TARGET_USERNAME&&p.enabled?'Submit article publication and schedules for approval':'Publish and schedule own articles','No other authors’ private drafts, traffic or owner controls'],
   reviewActive:p.enabled&&reviewer(u),requiresApproval:p.enabled&&u.username===TARGET_USERNAME}));

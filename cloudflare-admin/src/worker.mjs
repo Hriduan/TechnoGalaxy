@@ -1,3 +1,4 @@
+import { contactView, saveContact } from './contact.mjs';
 import page from './admin.html';
 import { policy, isTarget, reviewer as canReview, validApproval, needsApproval, requestApproval, controlView, setPolicy, reviewRows, audit } from './approvals.mjs';
 import { cleanSlug, safeAddress, categories, addCategory, offersApi, publicOffers, traffic } from './features.mjs';
@@ -104,6 +105,11 @@ function deskPage() {
 function schedulerAllowed(row, actor, users) { return !!actor && (actor.role === 'master' || actor.id === row.owner_id || (canReview(actor) && isTarget(row,users))); }
 async function route(request, env, githubFetch) {
   const url = new URL(request.url), pathname = url.pathname;
+  if (pathname === '/api/correction-contact') {
+    const host = new URL(env.SITE_ORIGIN).hostname;
+    if (request.method !== 'GET' || url.protocol !== 'https:' || ![host, 'www.' + host].includes(url.hostname) || url.port) fail(404, 'Not found.');
+    return json(await contactView(env,true));
+  }
   if (pathname === '/api/student-offers') {
     const host = new URL(env.SITE_ORIGIN).hostname;
     if (request.method !== 'GET' || url.protocol !== 'https:' || ![host, 'www.' + host].includes(url.hostname) || url.port) fail(404, 'Not found.');
@@ -170,6 +176,11 @@ async function route(request, env, githubFetch) {
   if (pathname === PREFIX + '/api/me' && request.method === 'GET') {
     const p=await policy(env);
     return json({ username:user.username, displayName:user.displayName, role:user.role, csrf:session.csrf, categories:await categories(env), approval:{enabled:p.enabled, required:p.enabled&&user.username==='muser_fawmin', canReview:canReview(user)} });
+  }
+  if (pathname === PREFIX + '/api/correction-contact') {
+    requireMaster(user);
+    if(request.method==='GET')return json(await contactView(env));
+    if(request.method==='POST')return json(await saveContact(env,await body(request,8192),user));
   }
   if (pathname === PREFIX + '/api/admin-control') {
     requireMaster(user);

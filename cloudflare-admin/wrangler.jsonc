@@ -29,6 +29,14 @@
     {
       "pattern": "www.technogalaxy.tech/api/student-offers*",
       "zone_name": "technogalaxy.tech"
+    },
+    {
+      "pattern": "technogalaxy.tech/api/correction-contact*",
+      "zone_name": "technogalaxy.tech"
+    },
+    {
+      "pattern": "www.technogalaxy.tech/api/correction-contact*",
+      "zone_name": "technogalaxy.tech"
     }
   ],
   "vars": {
