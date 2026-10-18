@@ -178,3 +178,17 @@ html[data-motion=paused] body[data-page=home] .feature-cta svg{transform:none!im
 @media screen{.scroll-cue{position:fixed;inset:0 0 auto;height:3px;z-index:70;pointer-events:none;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,var(--accent),#64bca6,#c7a777);contain:strict}.motion-footer{color:var(--muted)}html[data-motion=paused] .scroll-cue{display:none}html.motion-background .scroll-cue{visibility:hidden}}
 @media(prefers-reduced-motion:reduce){.scroll-cue{display:none!important}}
 @media print{.scroll-cue,.motion-footer{display:none!important}}
+
+/* Signal Orbit identity: technology monogram, connected orbit, clear focal point. */
+.brand-mark svg .tg-emblem-tile{fill:#103d37;stroke:none}
+.brand-mark svg .tg-emblem-orbit{transform-origin:32px 32px}
+.brand-mark svg .tg-emblem-g{fill:none;stroke:#f2fff9;stroke-width:4.6;stroke-linecap:round;stroke-linejoin:round}
+.brand-mark svg .tg-emblem-t{fill:none;stroke:#98e5ca;stroke-width:3.2;stroke-linecap:round}
+.brand-mark svg .tg-emblem-orbit ellipse{fill:none;stroke:#79cdb6;stroke-width:1.6}
+.brand-mark svg .tg-emblem-orbit circle{fill:#efce94;stroke:#103d37;stroke-width:1.6}
+.brand-name{font-weight:750;letter-spacing:-.045em}
+.header .brand{border-radius:12px;isolation:isolate}
+.header .brand:focus-visible{outline:2px solid var(--accent);outline-offset:5px}
+.header .brand-mark{position:relative}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){html:not([data-motion=paused]) .header .brand:hover .brand-mark{filter:drop-shadow(0 3px 7px #2b9d7b28)}}
+@media(max-width:359px){.brand-name{font-size:16.5px;letter-spacing:-.035em}}
