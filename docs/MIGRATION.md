@@ -13,7 +13,7 @@ python automation/migrate_v1.py --confirm-backed-up
 ```
 
 6. Install dependencies and run the release checks. Inspect `git status` and `git diff` carefully. The v3 Git-only updater does not stage deletions. Run `python automation/migrate_v1.py --stage-only`, inspect the staged removal diff and commit those intentional removals separately. The marker does not authorize removing unknown files or unrelated histories.
-7. Run `./update "Migrate TechnoGalaxy to article bundles"` (or the PowerShell wrapper). It makes a normal non-force push and stops if remote main has diverged.
+7. Run `git push origin HEAD:main`. Commit only reviewed files first; never force-push.
 8. Keep Pages source set to **GitHub Actions**. The workflow publishes **dist/**, not the repository root. Test the rendered site before re-enabling automatic generation.
 
 Incoming **posts/<slug>/** links are retained as generated, noindex redirects to **blogposts/<slug>/**. Canonicals, RSS, search and sitemap use the new routes. Redirect pages are not duplicate copies of the article text.

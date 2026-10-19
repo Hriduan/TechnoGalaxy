@@ -13,4 +13,4 @@ post=json.loads((source/'article.json').read_text());validate_post(post,bundle_d
 now=datetime.now(timezone.utc).isoformat();post['datePublished']=now;post['dateModified']=now
 post['editorial']=post.get('editorial',{})|{'humanReviewed':True,'reviewedBy':args.reviewed_by,'status':'owner-reviewed'}
 (source/'article.json').write_text(json.dumps(post,ensure_ascii=False,indent=2)+'\n');source.rename(target)
-print('Approved locally. Build, inspect and use ./update to publish.')
+print('Approved locally. Build, inspect and use the reviewed, allowlisted Git commit/push steps in docs/STUDENT-OFFERS-REPAIR.md to publish.')

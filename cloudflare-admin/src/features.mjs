@@ -1,4 +1,4 @@
-import { CATEGORIES, fail } from './security.mjs';
+import { CATEGORIES, fail, HttpError } from './security.mjs';
 import { githubClient, headOf, commitTree } from './github.mjs';
 export const cleanSlug = title => String(title).normalize('NFKD').replace(/[\u0300-\u036f]/g,'').replace(/['’]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,90).replace(/-$/,'') || 'technology-story';
 export const safeAddress = slug => typeof slug === 'string' && /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug) && slug.length <= 100;
@@ -41,18 +41,43 @@ export async function addCategory(env, input, user, send) {
 export function offerInput(value) {
   if(!value || typeof value!=='object') fail(400,'Offer details are required.');
   if(value.isFree!==undefined && typeof value.isFree!=='boolean') fail(400,'Free offer must be explicitly true or false.');
-  const result={isFree:value.isFree===true,title:text(value.title,'Offer title',5,140),provider:text(value.provider,'Provider',2,80),benefit:text(value.benefit,'Benefit',10,700),eligibility:text(value.eligibility,'Eligibility',10,700),regions:text(value.regions,'Availability/regions',2,200),url:externalUrl(value.url),sourceUrl:externalUrl(value.sourceUrl),checkedOn:text(value.checkedOn,'Last checked date',10,10)};
+  if(value.isDiscounted!==undefined && typeof value.isDiscounted!=='boolean') fail(400,'Student discount must be explicitly true or false.');
+  if(value.isFree===true && value.isDiscounted===true) fail(400,'Choose either a no-cost offer or a paid student discount, not both.');
+  const result={isDiscounted:value.isDiscounted===true,isFree:value.isFree===true,title:text(value.title,'Offer title',5,140),provider:text(value.provider,'Provider',2,80),benefit:text(value.benefit,'Benefit',10,700),eligibility:text(value.eligibility,'Eligibility',10,700),regions:text(value.regions,'Availability/regions',2,200),url:externalUrl(value.url),sourceUrl:externalUrl(value.sourceUrl),checkedOn:text(value.checkedOn,'Last checked date',10,10)};
   if(!/^\d{4}-\d{2}-\d{2}$/.test(result.checkedOn) || !Number.isFinite(Date.parse(result.checkedOn)) || new Date(result.checkedOn).toISOString().slice(0,10)!==result.checkedOn || result.checkedOn>new Date().toISOString().slice(0,10)) fail(400,'Use a real last-checked date, not a future date.');
   return result;
 }
+export const OFFERS_RELEASE = '2026-10-offers-repair-1';
+export async function offersStorage(env) {
+  try {
+    if(!env.DB) throw Error('Missing DB');
+    await env.DB.prepare('SELECT id,owner_id,version,body,published_body,starts_at,ends_at,created_at,updated_at,deleted_at FROM student_offers LIMIT 0').all();
+  } catch {
+    const error=new HttpError(503,'Student offers storage is not ready. The owner must verify the existing DB binding and apply pending D1 migrations; do not create a replacement database.');
+    error.code='OFFERS_STORAGE_UNAVAILABLE';throw error;
+  }
+  return {service:'technogalaxy-student-offers',release:OFFERS_RELEASE,schemaReady:true};
+}
+function publishedOffer(raw) {
+  try {
+    const value=JSON.parse(raw);
+    if(!value || typeof value!=='object' || ['title','provider','benefit','eligibility','regions','url','sourceUrl','checkedOn'].some(k=>typeof value[k]!=='string'||!value[k].trim())) return null;
+    externalUrl(value.url);externalUrl(value.sourceUrl);
+    return Object.fromEntries(['title','provider','benefit','eligibility','regions','url','sourceUrl','checkedOn'].map(k=>[k,value[k]]).concat([['isFree',value.isFree===true],['isDiscounted',value.isFree!==true&&value.isDiscounted===true]]));
+  } catch { return null; }
+}
 export async function publicOffers(env) {
+  await offersStorage(env);
   const now=Date.now(); const rows=await env.DB.prepare('SELECT id,published_body,starts_at,ends_at FROM student_offers WHERE deleted_at IS NULL AND published_body IS NOT NULL AND starts_at <= ? AND (ends_at IS NULL OR ends_at > ?) ORDER BY updated_at DESC LIMIT 1000').bind(now,now).all();
-  return {offers:rows.results.map(r=>({id:r.id,...JSON.parse(r.published_body),startsAt:r.starts_at||null,endsAt:r.ends_at})),updatedAt:new Date().toISOString()};
+  const offers=[];let unavailable=0;
+  for(const r of rows.results){const offer=publishedOffer(r.published_body);if(!offer){unavailable++;continue;}offers.push({...offer,id:r.id,startsAt:r.starts_at||null,endsAt:r.ends_at});}
+  return {service:'technogalaxy-student-offers',release:OFFERS_RELEASE,offers,partial:unavailable>0,updatedAt:new Date().toISOString()};
 }
 export async function offersApi(env,user,id,operation,input) {
+  await offersStorage(env);
   if(!id && operation==='list') {
     const rows= user.role==='master' ? await env.DB.prepare('SELECT * FROM student_offers WHERE deleted_at IS NULL ORDER BY updated_at DESC LIMIT 1000').all() : await env.DB.prepare('SELECT * FROM student_offers WHERE owner_id=? AND deleted_at IS NULL ORDER BY updated_at DESC LIMIT 200').bind(user.id).all();
-    return {offers:rows.results.map(r=>({id:r.id,ownerId:r.owner_id,version:r.version,offer:JSON.parse(r.body),published:!!r.published_body,startsAt:r.starts_at,endsAt:r.ends_at,updatedAt:r.updated_at}))};
+    return {offers:rows.results.map(r=>({id:r.id,ownerId:r.owner_id,version:r.version,offer:(()=>{try{return JSON.parse(r.body)}catch{return null}})(),published:!!r.published_body,startsAt:r.starts_at,endsAt:r.ends_at,updatedAt:r.updated_at}))};
   }
   let row;
   if(id) {
@@ -66,6 +91,12 @@ export async function offersApi(env,user,id,operation,input) {
     if(input.confirmed!==true) fail(400,'Confirm removing this offer.');
     const r=await env.DB.prepare('UPDATE student_offers SET deleted_at=?,published_body=NULL,version=version+1 WHERE id=? AND version=? AND deleted_at IS NULL').bind(now,id,row.version).run();
     if(!r.meta.changes) fail(409,'This offer changed. Reload.');return {ok:true,message:'Offer removed. The public listing updates immediately.'};
+  }
+  if(operation==='unpublish') {
+    if(!row || input.confirmed!==true) fail(400,'Confirm unpublishing this offer.');
+    const r=await env.DB.prepare('UPDATE student_offers SET published_body=NULL,updated_at=?,version=version+1 WHERE id=? AND version=? AND deleted_at IS NULL').bind(now,id,row.version).run();
+    if(!r.meta.changes) fail(409,'This offer changed. Reload.');
+    return {id,version:row.version+1,message:'Offer unpublished. Its private draft is retained.'};
   }
   const offer=offerInput(input.offer);
   const publish=input.publish===true;

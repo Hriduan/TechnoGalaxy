@@ -2,7 +2,7 @@ import {registry, accountView, saveAccount, permissions, can, requirePermission,
 import { contactView, saveContact } from './contact.mjs';
 import page from './admin.html';
 import { policy, isTarget, reviewer as canReview, validApproval, needsApproval, requestApproval, controlView, setPolicy, reviewRows, audit } from './approvals.mjs';
-import { cleanSlug, safeAddress, categories, addCategory, offersApi, publicOffers, traffic } from './features.mjs';
+import { cleanSlug, safeAddress, categories, addCategory, offersApi, publicOffers, offersStorage, OFFERS_RELEASE, traffic } from './features.mjs';
 import { PREFIX, CATEGORIES, HttpError, fail, equal, random, sha256, passwordHash, validatePost, imageOptions, editableArticle, assertPublishable } from './security.mjs';
 import { publishToGitHub, readArticle, catalog, deleteFromGitHub } from './github.mjs';
 const COOKIE = '__Secure-tg_editor';
@@ -112,7 +112,7 @@ async function route(request, env, githubFetch) {
     if (request.method !== 'GET' || url.protocol !== 'https:' || ![host, 'www.' + host].includes(url.hostname) || url.port) fail(404, 'Not found.');
     return json(await contactView(env,true));
   }
-  if (pathname === '/api/student-offers') {
+  if (pathname === '/api/student-offers' || pathname === '/api/student-offers/') {
     const host = new URL(env.SITE_ORIGIN).hostname;
     if (request.method !== 'GET' || url.protocol !== 'https:' || ![host, 'www.' + host].includes(url.hostname) || url.port) fail(404, 'Not found.');
     return json(await publicOffers(env));
@@ -239,7 +239,8 @@ async function route(request, env, githubFetch) {
   }
   if (pathname === PREFIX + '/api/categories' && request.method === 'POST') {requirePermission(user,'addCategories');return json(await addCategory(env, await body(request, 4096), user, githubFetch), 201);}
   if (pathname === PREFIX + '/api/traffic' && request.method === 'GET') { requireMaster(user); return json(await traffic(env)); }
-  const offerMatch = pathname.match(/^\/muser_faw\/api\/offers(?:\/([a-f0-9-]{36})(?:\/(delete))?)?$/);
+  if(pathname === PREFIX + '/api/offers/health' && request.method === 'GET'){requirePermission(user,'manageOffers');return json(await offersStorage(env));}
+  const offerMatch = pathname.match(/^\/muser_faw\/api\/offers(?:\/([a-f0-9-]{36})(?:\/(delete|unpublish))?)?$/);
   if (offerMatch) {
     requirePermission(user,'manageOffers');
     if (request.method === 'GET' && !offerMatch[1]) return json(await offersApi(env, user, null, 'list'));
@@ -387,9 +388,10 @@ export async function handleRequest(request, env, githubFetch = fetch) {
   let response;
   try { response = await route(request, env, githubFetch); }
   catch (error) {
-    response = json({ error: error instanceof HttpError ? error.message : 'The editorial service is unavailable. Contact the site owner.' }, error instanceof HttpError ? error.status : 503);
+    response = json({ error: error instanceof HttpError ? error.message : 'The editorial service is unavailable. Contact the site owner.', ...(error instanceof HttpError && error.code==='OFFERS_STORAGE_UNAVAILABLE'?{code:error.code}:{}) }, error instanceof HttpError ? error.status : 503);
   }
   const headers = new Headers(response.headers);
+  if(new URL(request.url).pathname.startsWith('/api/student-offers'))headers.set('X-TG-Offers',OFFERS_RELEASE);
   for (const [key, value] of Object.entries({
     'Cache-Control': 'private, no-store, max-age=0', 'CDN-Cache-Control': 'no-store',
     'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'no-referrer',

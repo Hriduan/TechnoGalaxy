@@ -7,12 +7,13 @@
     "login": "wrangler login",
     "setup": "node scripts/setup.mjs",
     "accounts": "node scripts/accounts.mjs",
-    "deploy": "wrangler deploy",
+    "deploy": "node scripts/deploy-checked.mjs",
     "dev": "wrangler dev",
     "test": "node --test test/*.test.mjs",
     "invite": "node scripts/invite.mjs",
     "repair": "node scripts/repair.mjs",
-    "check-route": "node scripts/check-route.mjs"
+    "check-route": "node scripts/check-route.mjs",
+    "offers:check": "node scripts/offers-check.mjs"
   },
   "devDependencies": {
     "wrangler": "4.151.1"

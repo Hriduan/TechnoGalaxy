@@ -21,4 +21,4 @@ else:
   elif path.is_dir():shutil.rmtree(path)
   else:path.unlink(missing_ok=True)
  (ROOT/'.tg-migrate-v1').touch()
- print('Removed the documented legacy paths. Inspect git status/diff before running ./update.')
+ print('Removed the documented legacy paths. Inspect git status/diff before running the reviewed, allowlisted Git commit/push steps in docs/STUDENT-OFFERS-REPAIR.md.')

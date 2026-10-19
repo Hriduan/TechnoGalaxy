@@ -58,7 +58,7 @@ Set `automation.mode="review"`. Complete bundles are saved to **drafts/<slug>/**
 python automation/approve.py <slug> --reviewed-by "Your name" --confirm-reviewed
 python automation/build.py
 python automation/check_build.py
-./update "Approve reviewed article"
+git push origin HEAD:main
 ```
 
 Review approval is an owner action and can move a draft; it is not part of the add-only scheduled generation path. Never flag a post human-reviewed merely because a model reviewed it.
