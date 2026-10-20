@@ -4,6 +4,11 @@
   "title": "Free developer tools every student should claim before graduating",
   "description": "Verified students can claim thousands in free developer tools, cloud credits and software — most never do. What is on offer, how to qualify, and the catches.",
   "category": "computing",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
   "keywords": [
     "student discounts",
     "free developer tools",
@@ -28,7 +33,7 @@
   },
   "deskRevision": {
     "postId": "4b0b7187-6f29-431a-b8d8-d810bde94402",
-    "version": 2
+    "version": 3
   },
   "editorial": {
     "status": "editor-authored",
@@ -36,7 +41,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-19T04:00:00.000Z",
-  "dateModified": "2026-10-19T04:00:28.263Z",
+  "dateModified": "2026-10-20T22:35:47.456Z",
   "image": "blogposts/admin-free-developer-tools-every-student-should-claim-before-4b0b7187/images/cover.jpg",
   "thumbnail": "blogposts/admin-free-developer-tools-every-student-should-claim-before-4b0b7187/images/cover.jpg",
   "imageAlt": "Figure 1 — A laptop with floating icons for free student tools: gift box, key, cloud, chip",
@@ -78,42 +83,42 @@
       "title": "GitHub Student Developer Pack: What's Included, Who's Eligible and How to Apply",
       "url": "https://devhunt.org/blog/github-student-pack-essentials",
       "publisher": "DevHunt",
-      "accessedAt": "2026-10-19"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 2,
       "title": "Students — JetBrains Digital Leaflets",
       "url": "https://www.jetbrains.com/lp/general-leaflets/students/",
       "publisher": "JetBrains",
-      "accessedAt": "2026-10-19"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 3,
       "title": "Do you offer free educational licenses for students and teachers?",
       "url": "https://sales.jetbrains.com/hc/en-gb/articles/207241195-Do-you-offer-free-educational-licenses-for-students-and-teachers",
       "publisher": "JetBrains Support",
-      "accessedAt": "2026-10-19"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 4,
       "title": "Cloud Computing for Academics: AWS Educate vs Azure for Students vs GitHub Student Pack",
       "url": "https://truescho.com/en/blog/aws-educate-vs-azure-for-students-vs-github-student-pack-2026",
       "publisher": "TrueScho",
-      "accessedAt": "2026-10-19"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 5,
       "title": "AWS is giving college students $579 worth of free cloud tools and certification vouchers",
       "url": "https://astig.ph/aws-student-rewards-free-cloud-ai-training-philippines-2026/",
       "publisher": "ASTIG",
-      "accessedAt": "2026-10-19"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 6,
       "title": "AWS Program Gives College Students Access to AI and Cloud Resources",
       "url": "https://edtechmagazine.com/higher/article/2026/08/aws-program-gives-college-students-access-ai-and-cloud-resources",
       "publisher": "EdTech Magazine",
-      "accessedAt": "2026-10-19"
+      "accessedAt": "2026-10-20"
     }
   ],
   "sections": [
