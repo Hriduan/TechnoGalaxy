@@ -1,7 +1,7 @@
 {
   "slug": "nvme-m2-ssd-buying-without-confusion",
   "title": "NVMe, M.2 and SSD: three labels, three different questions",
-  "description": "Separate the storage protocol from the drive’s physical shape, then check compatibility before choosing an SSD upgrade.",
+  "description": "Separate the storage protocol from the drive’s physical shape, then check compatibility before choosing an SSD upgrade where M.2 can mean NVMe or SATA.",
   "category": "computing",
   "keywords": [
     "NVMe",
@@ -13,7 +13,7 @@
   ],
   "kind": "explainer",
   "datePublished": "2026-10-08T06:30:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T13:46:27.116Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/nvme-m2-ssd-buying-without-confusion/images/cover.webp",
   "thumbnail": "blogposts/nvme-m2-ssd-buying-without-confusion/images/cover-thumb.webp",
@@ -302,5 +302,19 @@
   },
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "nvme-m2-ssd-buying-without-confusion",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy"
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "e8b7c961-b761-4eea-acf2-39b5cb460d3f",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "e8b7c961-b761-4eea-acf2-39b5cb460d3f",
+    "version": 2
+  }
 }
