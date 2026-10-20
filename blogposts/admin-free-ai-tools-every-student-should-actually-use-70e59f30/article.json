@@ -4,6 +4,11 @@
   "title": "Free AI tools every student should actually use",
   "description": "ChatGPT, Gemini, Claude, Perplexity and NotebookLM all run free for students — plus the student-only deals worth claiming and the expired promos to ignore.",
   "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
   "keywords": [
     "free AI tools",
     "students",
@@ -28,7 +33,7 @@
   },
   "deskRevision": {
     "postId": "70e59f30-330d-4bcd-9c94-a8ac3bc1c924",
-    "version": 1
+    "version": 2
   },
   "editorial": {
     "status": "editor-authored",
@@ -36,7 +41,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-20T04:00:00.000Z",
-  "dateModified": "2026-10-20T04:00:31.407Z",
+  "dateModified": "2026-10-20T22:12:21.164Z",
   "image": "blogposts/admin-free-ai-tools-every-student-should-actually-use-70e59f30/images/cover.jpg",
   "thumbnail": "blogposts/admin-free-ai-tools-every-student-should-actually-use-70e59f30/images/cover.jpg",
   "imageAlt": "Figure 1 — A laptop with a graduation cap surrounded by glowing AI assistant orbs",
