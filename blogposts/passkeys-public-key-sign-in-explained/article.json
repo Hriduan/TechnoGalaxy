@@ -1,11 +1,11 @@
 {
   "slug": "passkeys-public-key-sign-in-explained",
-  "title": "Passkeys, without the mystery",
+  "title": "Passkeys explained, without the mystery",
   "description": "A practical look at the key pair behind passkey sign-ins, where the private key stays, and why account recovery still deserves your attention.",
   "category": "security",
   "kind": "explainer",
   "datePublished": "2026-10-02T07:00:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T13:47:09.322Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/passkeys-public-key-sign-in-explained/images/cover.webp",
   "thumbnail": "blogposts/passkeys-public-key-sign-in-explained/images/cover-thumb.webp",
@@ -27,8 +27,8 @@
       "id": 1,
       "title": "How passkeys work · Passkey Central",
       "url": "https://www.passkeycentral.org/introduction-to-passkeys/how-passkeys-work",
-      "accessedAt": "2026-10-13",
-      "publisher": "FIDO Alliance"
+      "publisher": "FIDO Alliance",
+      "accessedAt": "2026-10-13"
     },
     {
       "id": 2,
@@ -346,5 +346,19 @@
   ],
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "passkeys-public-key-sign-in-explained",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy"
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "de10f882-c47f-4ba0-b3f3-8e8afabbf159",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "de10f882-c47f-4ba0-b3f3-8e8afabbf159",
+    "version": 2
+  }
 }
