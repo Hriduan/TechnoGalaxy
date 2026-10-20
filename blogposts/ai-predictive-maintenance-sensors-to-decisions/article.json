@@ -1,7 +1,7 @@
 {
   "slug": "ai-predictive-maintenance-sensors-to-decisions",
   "title": "AI predictive maintenance: turn sensor data into a defensible decision",
-  "description": "Connect vibration measurements, condition indicators and machine-learning outputs without mistaking anomaly detection for an exact prediction of equipment failure.",
+  "description": "Connect vibration measurements, condition indicators and machine-learning outputs without mistaking anomaly detection for a prediction of equipment failure.",
   "category": "ai",
   "keywords": [
     "AI",
@@ -210,7 +210,7 @@
     }
   },
   "datePublished": "2026-10-11T07:00:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T13:41:32.542Z",
   "images": [
     {
       "src": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/editorial-1.webp",
@@ -246,5 +246,19 @@
   "imageCaption": "Industrial electric motor, sensor and data acquisition board on a laboratory bench. AI-generated editorial illustration; not a documentary photograph, exact circuit diagram or measured result. Mint Prism graphic treatment applied to the original illustrative artwork.",
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "ai-predictive-maintenance-sensors-to-decisions",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy"
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "12f5c036-837d-4b57-9b8c-614f615d25e7",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "12f5c036-837d-4b57-9b8c-614f615d25e7",
+    "version": 2
+  }
 }
