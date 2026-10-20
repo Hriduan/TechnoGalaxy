@@ -1,5 +1,5 @@
 import {githubClient,headOf,commitTree} from './github.mjs';
-import {fail,sha256} from './security.mjs';
+import {fail,sha256,image} from './security.mjs';
 import {validateAuthor} from './discovery.mjs';
 const filePath='src/author.json';
 async function load(api,ref) {
@@ -18,9 +18,18 @@ export async function saveAuthor(env,input,send=fetch) {
   const {api,branch}=githubClient(env,send),{parent,baseTree}=await headOf(api,branch);
   const current=await load(api,parent);
   if(input.revision!==current.revision)fail(409,'The author profile changed. Reload it before saving.');
+  const tree=[];
+  if(input.imageUpload!=null){
+    if(input.imageUpload.existingPath)fail(400,'Upload image bytes, not a file path.');
+    const im=image({...input.imageUpload,alt:input.imageUpload.alt||profile.name,caption:'Author profile image'},'Author profile image');
+    const digest=await sha256(im.data),src=`assets/images/author-profile-${digest}.${im.extension}`;
+    profile.image={src,alt:im.alt};
+    const blob=await api('/git/blobs','POST',{content:im.data,encoding:'base64'});
+    tree.push({path:'src/'+src,mode:'100644',type:'blob',sha:blob.sha});
+  }else if(profile.image&&profile.image.src!==current.profile.image?.src)fail(400,'Use the image upload control to select a new profile image.');
   if(JSON.stringify(profile)===JSON.stringify(current.profile))return {...current,message:'No author details changed.'};
   const content=JSON.stringify(profile,null,2)+'\n';
   const blob=await api('/git/blobs','POST',{content,encoding:'utf-8'});
-  const commit=await commitTree(api,branch,parent,baseTree,[{path:filePath,mode:'100644',type:'blob',sha:blob.sha}],'Editorial desk: update public author profile');
-  return {profile,revision:await sha256(JSON.stringify(profile)),commit,message:'Author details saved to GitHub. The public profile and every article byline update after the existing site build succeeds.'};
+  const commit=await commitTree(api,branch,parent,baseTree,[...tree,{path:filePath,mode:'100644',type:'blob',sha:blob.sha}],'Editorial desk: update public author profile');
+  return {profile,revision:await sha256(JSON.stringify(profile)),commit,message:'Author details saved to GitHub. The public profile and inherited article bylines update after the existing site build succeeds.'};
 }

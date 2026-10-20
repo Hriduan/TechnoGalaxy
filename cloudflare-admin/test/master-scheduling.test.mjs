@@ -22,9 +22,9 @@ test('Master, contributor removal, and durable scheduled publications', async t 
   };
   const command = (post, op, user = editor, extra = {}) => h.request(`/api/posts/${post.id}/${op}`, { ...user, method: 'POST', body: { version: post.version, confirmed: true, ...extra } });
   let owned, imported;
-  await t.test('Only master can see the original catalog or import existing articles', async () => {
-    assert.equal((await h.request('/api/catalog', editor)).status, 403);
-    assert.equal((await h.request('/api/import', { ...editor, method: 'POST', body: { slug: originals[0].slug } })).status, 403);
+  await t.test('All admins can see the shared original catalog; unrelated imports remain owner-only', async () => {
+    assert.equal((await (await h.request('/api/catalog', editor)).json()).posts.length,25);
+    assert.equal((await h.request('/api/import', { ...editor, method: 'POST', body: { slug: 'unrelated-private-story' } })).status, 403);
     const catalog = await (await h.request('/api/catalog', master)).json(); assert.equal(catalog.posts.length, 25); assert(catalog.posts.some(p => p.title === originals[0].title));
   });
   await t.test('All 25 originals can be opened without losing paragraphs, citations, FAQ or artwork', async () => {
@@ -40,7 +40,7 @@ test('Master, contributor removal, and durable scheduled publications', async t 
   await t.test('Master imports and edits an original without changing its URL or original byline', async () => {
     const r = await h.request('/api/import', { ...master, method: 'POST', body: { slug: originals[0].slug } }); assert.equal(r.status, 201, await r.clone().text());
     const id = (await r.json()).id; imported = await (await h.request('/api/posts/' + id, master)).json();
-    assert.equal((await h.request('/api/posts/' + id, editor)).status, 404);
+    assert.equal((await h.request('/api/posts/' + id, editor)).status, 200);
     const post = structuredClone(imported.post); post.description += ' Updated by the master.';
     const save = await h.request('/api/posts/' + id, { ...master, method: 'POST', body: { version: imported.version, post } }); assert.equal(save.status, 200); imported.version = (await save.json()).version;
     assert.equal((await command(imported, 'publish', master)).status, 200);

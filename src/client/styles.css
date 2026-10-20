@@ -256,3 +256,5 @@ html[data-motion=paused] .footer .social-button:hover{transform:none}
 .journal-topics .topic-grid{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x proximity;padding:0 0 8px;gap:8px}
 .journal-topics .topic{flex:1 0 130px;min-width:0;padding:10px 12px;scroll-snap-align:start}.journal-topics .topic h3{white-space:nowrap;font-size:14px}
 @media(max-width:760px){.journal-topics .topic{flex:0 0 132px}.journal-topics .eyebrow{font-size:14px}.journal-topics h2{font-size:16px}.author-expertise li{margin:0}}
+
+.author-monogram.author-profile-image{object-fit:cover;padding:0;border-radius:20px}
