@@ -44,15 +44,17 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r automation/requirements.txt
+      - name: Install profile video-frame decoder
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg
       - name: Validate restricted editor security and public template integration
         run: |
           npm ci --prefix cloudflare-admin --ignore-scripts --no-audit --no-fund
           npm test --prefix cloudflare-admin
           npm run deploy --prefix cloudflare-admin -- --dry-run
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: pip install -r automation/requirements.txt
       - name: Validate checked-in source and article bundles
         run: |
           python automation/scan_secrets.py

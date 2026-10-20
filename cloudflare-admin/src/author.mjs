@@ -1,4 +1,5 @@
 import {githubClient,headOf,commitTree} from './github.mjs';
+import {originalProfileUpload} from './profile-upload.mjs';
 import {fail,sha256,image} from './security.mjs';
 import {validateAuthor} from './discovery.mjs';
 const filePath='src/author.json';
@@ -21,12 +22,14 @@ export async function saveAuthor(env,input,send=fetch) {
   const tree=[];
   if(input.imageUpload!=null){
     if(input.imageUpload.existingPath)fail(400,'Upload image bytes, not a file path.');
-    const im=image({...input.imageUpload,alt:input.imageUpload.alt||profile.name,caption:'Author profile image'},'Author profile image');
-    const digest=await sha256(im.data),src=`assets/images/author-profile-${digest}.${im.extension}`;
-    profile.image={src,alt:im.alt};
+    const original=input.imageUpload.kind==='original';
+    const im=original?originalProfileUpload({...input.imageUpload,alt:input.imageUpload.alt||profile.name}):image({...input.imageUpload,alt:input.imageUpload.alt||profile.name,caption:'Author profile image'},'Author profile image');
+    const digest=await sha256(im.data),src=`assets/images/author-profile-${digest}.${original?'jpg':im.extension}`;
+    const source=original?`assets/author-originals/author-source-${digest}.${im.extension}`:src;
+    profile.image={src,alt:im.alt,...(original?{source}:{})};
     const blob=await api('/git/blobs','POST',{content:im.data,encoding:'base64'});
-    tree.push({path:'src/'+src,mode:'100644',type:'blob',sha:blob.sha});
-  }else if(profile.image&&profile.image.src!==current.profile.image?.src)fail(400,'Use the image upload control to select a new profile image.');
+    tree.push({path:'src/'+source,mode:'100644',type:'blob',sha:blob.sha});
+  }else if(profile.image&&(profile.image.src!==current.profile.image?.src||profile.image.source!==current.profile.image?.source))fail(400,'Use the image upload control to select a new profile image.');
   if(JSON.stringify(profile)===JSON.stringify(current.profile))return {...current,message:'No author details changed.'};
   const content=JSON.stringify(profile,null,2)+'\n';
   const blob=await api('/git/blobs','POST',{content,encoding:'utf-8'});

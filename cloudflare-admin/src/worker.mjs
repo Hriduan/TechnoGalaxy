@@ -57,7 +57,7 @@ function unlocked(row) {
   if (['scheduled', 'processing'].includes(row.schedule_state)) fail(409, 'Cancel this post’s schedule before editing or publishing it now.');
 }
 const postView = row => ({ id: row.id, slug: row.slug, publicSlug: row.public_slug || row.slug, ownerId: row.owner_id, version: row.version,
-  publishedAt: row.published_at, modifiedAt: row.published_modified_at || null, imageLimit: imageOptions(row).imageLimit,
+  publishedAt: row.published_at, modifiedAt: row.published_modified_at || (row.source_json ? JSON.parse(row.source_json).dateModified : null) || null, imageLimit: imageOptions(row).imageLimit,
   scheduledAt: row.scheduled_at, scheduleState: row.schedule_state, scheduleError: row.schedule_error,
   reviewToken: row.review_token, reviewState: row.review_state, reviewVersion: row.review_version, reviewAction: row.review_action, reviewNote: row.review_note,
   post: JSON.parse(row.body) });
@@ -182,7 +182,7 @@ async function route(request, env, githubFetch) {
     const p=await policy(env);
     return json({ username:user.username, displayName:user.displayName, role:user.role, permissions:permissions(user), csrf:session.csrf, categories:await categories(env), approval:{enabled:p.enabled, required:p.enabled&&user.approvalTarget===true, canReview:canReview(user)} });
   }
-  if(pathname===PREFIX+'/api/author'){requireMaster(user);if(request.method==='GET')return json(await authorView(env,githubFetch));if(request.method==='POST')return json(await saveAuthor(env,await body(request,360000),githubFetch));fail(405,'Method not allowed.');}
+  if(pathname===PREFIX+'/api/author'){requireMaster(user);if(request.method==='GET')return json(await authorView(env,githubFetch));if(request.method==='POST')return json(await saveAuthor(env,await body(request,17*1024*1024),githubFetch));fail(405,'Method not allowed.');}
   if (pathname === PREFIX + '/api/accounts') {
     requireMaster(user);
     if(request.method==='GET')return json(await accountView(env,configuredAccounts(env)));
@@ -415,7 +415,7 @@ export async function handleRequest(request, env, githubFetch = fetch) {
   for (const [key, value] of Object.entries({
     'Cache-Control': 'private, no-store, max-age=0', 'CDN-Cache-Control': 'no-store',
     'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'no-referrer',
-    'X-Robots-Tag': 'noindex, nofollow, noarchive', 'X-TG-Desk': 'private', 'Permissions-Policy': 'camera=(), microphone=(), geolocation=()'
+    'X-Robots-Tag': 'noindex, nofollow, noarchive', 'X-TG-Desk': 'private', 'X-TG-Desk-Release':'v2.5', 'Permissions-Policy': 'camera=(), microphone=(), geolocation=()'
   })) headers.set(key, value);
   return new Response(response.body, { status: response.status, headers });
 }
