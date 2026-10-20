@@ -5,7 +5,7 @@
   "category": "web",
   "kind": "explainer",
   "datePublished": "2026-10-04T06:30:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T22:38:42.816Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/http3-quic-explained/images/cover.webp",
   "thumbnail": "blogposts/http3-quic-explained/images/cover-thumb.webp",
@@ -27,8 +27,8 @@
       "id": 1,
       "title": "RFC 9114 · HTTP/3",
       "url": "https://www.rfc-editor.org/info/rfc9114/",
-      "accessedAt": "2026-10-13",
-      "publisher": "RFC Editor"
+      "publisher": "RFC Editor",
+      "accessedAt": "2026-10-13"
     },
     {
       "id": 2,
@@ -346,5 +346,20 @@
   ],
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "http3-quic-explained",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "25843e38-6d18-444b-befe-fbc467748aa0",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "25843e38-6d18-444b-befe-fbc467748aa0",
+    "version": 2
+  }
 }
