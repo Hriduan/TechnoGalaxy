@@ -17,7 +17,7 @@
   ],
   "kind": "explainer",
   "datePublished": "2026-10-05T06:30:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T22:09:07.127Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/dns-how-domain-names-find-websites/images/cover.webp",
   "thumbnail": "blogposts/dns-how-domain-names-find-websites/images/cover-thumb.webp",
@@ -271,5 +271,20 @@
   ],
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "dns-how-domain-names-find-websites",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "203c0fab-89d4-4d2e-9315-459fbaa8e85f",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "203c0fab-89d4-4d2e-9315-459fbaa8e85f",
+    "version": 2
+  }
 }
