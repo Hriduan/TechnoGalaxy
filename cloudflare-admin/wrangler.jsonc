@@ -37,6 +37,14 @@
     {
       "pattern": "www.technogalaxy.tech/api/correction-contact*",
       "zone_name": "technogalaxy.tech"
+    },
+    {
+      "pattern": "technogalaxy.tech/news-sitemap.xml",
+      "zone_name": "technogalaxy.tech"
+    },
+    {
+      "pattern": "www.technogalaxy.tech/news-sitemap.xml",
+      "zone_name": "technogalaxy.tech"
     }
   ],
   "vars": {

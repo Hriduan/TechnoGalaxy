@@ -58,6 +58,7 @@ jobs:
           python automation/scan_secrets.py
           node automation/build.mjs
           node automation/check.mjs
+          npm run test:discover
       # Historical Python tests assume the original AI-generated catalog. They
       # must not gate human updates or master removals while the generator is paused.
       - name: Optional retained legacy generator regression suite

@@ -1,0 +1,206 @@
+{
+  "htmlRoutes": {
+    "404.html": "https://technogalaxy.tech/404/",
+    "404/index.html": "https://technogalaxy.tech/404/",
+    "about/index.html": "https://technogalaxy.tech/about/",
+    "articles/index.html": "https://technogalaxy.tech/articles/",
+    "articles/page/2/index.html": "https://technogalaxy.tech/articles/page/2/",
+    "articles/page/3/index.html": "https://technogalaxy.tech/articles/page/3/",
+    "blogposts/adc-sampling-aliasing-and-antialias-filters/index.html": "https://technogalaxy.tech/blogposts/adc-sampling-aliasing-and-antialias-filters/",
+    "blogposts/admin-free-ai-tools-every-student-should-actually-use-70e59f30/index.html": "https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/",
+    "blogposts/admin-free-developer-tools-every-student-should-claim-before-4b0b7187/index.html": "https://technogalaxy.tech/blogposts/free-developer-tools-every-student-should-claim-before-graduating/",
+    "blogposts/admin-meta-s-muse-spark-open-a-frontier-model-you-can-downloa-b31ed161/index.html": "https://technogalaxy.tech/blogposts/metas-muse-spark-open-a-frontier-model-you-can-download-and-the-catch/",
+    "blogposts/admin-nvidia-s-cupotential-and-the-road-to-the-ai-defined-fab-d161f33b/index.html": "https://technogalaxy.tech/blogposts/admin-nvidia-s-cupotential-and-the-road-to-the-ai-defined-fab-d161f33b/",
+    "blogposts/ai-predictive-maintenance-sensors-to-decisions/index.html": "https://technogalaxy.tech/blogposts/ai-predictive-maintenance-sensors-to-decisions/",
+    "blogposts/ai-probability-calibration-confidence-reliability/index.html": "https://technogalaxy.tech/blogposts/ai-probability-calibration-confidence-reliability/",
+    "blogposts/ai-quantization-memory-precision-tradeoffs/index.html": "https://technogalaxy.tech/blogposts/ai-quantization-memory-precision-tradeoffs/",
+    "blogposts/avif-smaller-images-without-blind-tradeoffs/index.html": "https://technogalaxy.tech/blogposts/avif-smaller-images-without-blind-tradeoffs/",
+    "blogposts/buck-converter-duty-cycle-current-ripple/index.html": "https://technogalaxy.tech/blogposts/buck-converter-duty-cycle-current-ripple/",
+    "blogposts/containers-and-kubernetes-different-jobs/index.html": "https://technogalaxy.tech/blogposts/containers-and-kubernetes-different-jobs/",
+    "blogposts/content-security-policy-nonces-hashes-report-only/index.html": "https://technogalaxy.tech/blogposts/content-security-policy-nonces-hashes-report-only/",
+    "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/index.html": "https://technogalaxy.tech/blogposts/ddr5-on-die-ecc-memory-protection-boundaries/",
+    "blogposts/dns-how-domain-names-find-websites/index.html": "https://technogalaxy.tech/blogposts/dns-how-domain-names-find-websites/",
+    "blogposts/free-ai-tools-every-student-should-actually-use/index.html": "https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/",
+    "blogposts/free-developer-tools-every-student-should-claim-before-graduating/index.html": "https://technogalaxy.tech/blogposts/free-developer-tools-every-student-should-claim-before-graduating/",
+    "blogposts/http3-quic-explained/index.html": "https://technogalaxy.tech/blogposts/http3-quic-explained/",
+    "blogposts/matter-smart-home-standard-explained/index.html": "https://technogalaxy.tech/blogposts/matter-smart-home-standard-explained/",
+    "blogposts/metas-muse-spark-open-a-frontier-model-you-can-download-and-the-catch/index.html": "https://technogalaxy.tech/blogposts/metas-muse-spark-open-a-frontier-model-you-can-download-and-the-catch/",
+    "blogposts/nvme-m2-ssd-buying-without-confusion/index.html": "https://technogalaxy.tech/blogposts/nvme-m2-ssd-buying-without-confusion/",
+    "blogposts/oauth-pkce-why-authorization-codes-need-proof/index.html": "https://technogalaxy.tech/blogposts/oauth-pkce-why-authorization-codes-need-proof/",
+    "blogposts/op-amp-negative-feedback-virtual-short-limits/index.html": "https://technogalaxy.tech/blogposts/op-amp-negative-feedback-virtual-short-limits/",
+    "blogposts/passkeys-public-key-sign-in-explained/index.html": "https://technogalaxy.tech/blogposts/passkeys-public-key-sign-in-explained/",
+    "blogposts/progressive-web-apps-offline-with-limits/index.html": "https://technogalaxy.tech/blogposts/progressive-web-apps-offline-with-limits/",
+    "blogposts/rag-evaluation-retrieval-groundedness-completeness/index.html": "https://technogalaxy.tech/blogposts/rag-evaluation-retrieval-groundedness-completeness/",
+    "blogposts/solar-mppt-operating-point-explained/index.html": "https://technogalaxy.tech/blogposts/solar-mppt-operating-point-explained/",
+    "blogposts/tls13-what-https-protects/index.html": "https://technogalaxy.tech/blogposts/tls13-what-https-protects/",
+    "blogposts/transformer-efficiency-core-and-copper-losses/index.html": "https://technogalaxy.tech/blogposts/transformer-efficiency-core-and-copper-losses/",
+    "blogposts/webgpu-browser-compute-explained/index.html": "https://technogalaxy.tech/blogposts/webgpu-browser-compute-explained/",
+    "blogposts/why-retrieval-makes-ai-more-useful/index.html": "https://technogalaxy.tech/blogposts/why-retrieval-makes-ai-more-useful/",
+    "blogposts/wifi7-multi-link-real-world-benefits/index.html": "https://technogalaxy.tech/blogposts/wifi7-multi-link-real-world-benefits/",
+    "blogposts/zero-trust-resource-access-explained/index.html": "https://technogalaxy.tech/blogposts/zero-trust-resource-access-explained/",
+    "contact/index.html": "https://technogalaxy.tech/contact/",
+    "editorial/index.html": "https://technogalaxy.tech/editorial/",
+    "index.html": "https://technogalaxy.tech/",
+    "posts/adc-sampling-aliasing-and-antialias-filters/index.html": "https://technogalaxy.tech/blogposts/adc-sampling-aliasing-and-antialias-filters/",
+    "posts/admin-free-ai-tools-every-student-should-actually-use-70e59f30/index.html": "https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/",
+    "posts/admin-free-developer-tools-every-student-should-claim-before-4b0b7187/index.html": "https://technogalaxy.tech/blogposts/free-developer-tools-every-student-should-claim-before-graduating/",
+    "posts/admin-meta-s-muse-spark-open-a-frontier-model-you-can-downloa-b31ed161/index.html": "https://technogalaxy.tech/blogposts/metas-muse-spark-open-a-frontier-model-you-can-download-and-the-catch/",
+    "posts/admin-nvidia-s-cupotential-and-the-road-to-the-ai-defined-fab-d161f33b/index.html": "https://technogalaxy.tech/blogposts/admin-nvidia-s-cupotential-and-the-road-to-the-ai-defined-fab-d161f33b/",
+    "posts/ai-predictive-maintenance-sensors-to-decisions/index.html": "https://technogalaxy.tech/blogposts/ai-predictive-maintenance-sensors-to-decisions/",
+    "posts/ai-probability-calibration-confidence-reliability/index.html": "https://technogalaxy.tech/blogposts/ai-probability-calibration-confidence-reliability/",
+    "posts/ai-quantization-memory-precision-tradeoffs/index.html": "https://technogalaxy.tech/blogposts/ai-quantization-memory-precision-tradeoffs/",
+    "posts/avif-smaller-images-without-blind-tradeoffs/index.html": "https://technogalaxy.tech/blogposts/avif-smaller-images-without-blind-tradeoffs/",
+    "posts/buck-converter-duty-cycle-current-ripple/index.html": "https://technogalaxy.tech/blogposts/buck-converter-duty-cycle-current-ripple/",
+    "posts/containers-and-kubernetes-different-jobs/index.html": "https://technogalaxy.tech/blogposts/containers-and-kubernetes-different-jobs/",
+    "posts/content-security-policy-nonces-hashes-report-only/index.html": "https://technogalaxy.tech/blogposts/content-security-policy-nonces-hashes-report-only/",
+    "posts/ddr5-on-die-ecc-memory-protection-boundaries/index.html": "https://technogalaxy.tech/blogposts/ddr5-on-die-ecc-memory-protection-boundaries/",
+    "posts/dns-how-domain-names-find-websites/index.html": "https://technogalaxy.tech/blogposts/dns-how-domain-names-find-websites/",
+    "posts/free-ai-tools-every-student-should-actually-use/index.html": "https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/",
+    "posts/free-developer-tools-every-student-should-claim-before-graduating/index.html": "https://technogalaxy.tech/blogposts/free-developer-tools-every-student-should-claim-before-graduating/",
+    "posts/http3-quic-explained/index.html": "https://technogalaxy.tech/blogposts/http3-quic-explained/",
+    "posts/matter-smart-home-standard-explained/index.html": "https://technogalaxy.tech/blogposts/matter-smart-home-standard-explained/",
+    "posts/metas-muse-spark-open-a-frontier-model-you-can-download-and-the-catch/index.html": "https://technogalaxy.tech/blogposts/metas-muse-spark-open-a-frontier-model-you-can-download-and-the-catch/",
+    "posts/nvme-m2-ssd-buying-without-confusion/index.html": "https://technogalaxy.tech/blogposts/nvme-m2-ssd-buying-without-confusion/",
+    "posts/oauth-pkce-why-authorization-codes-need-proof/index.html": "https://technogalaxy.tech/blogposts/oauth-pkce-why-authorization-codes-need-proof/",
+    "posts/op-amp-negative-feedback-virtual-short-limits/index.html": "https://technogalaxy.tech/blogposts/op-amp-negative-feedback-virtual-short-limits/",
+    "posts/passkeys-public-key-sign-in-explained/index.html": "https://technogalaxy.tech/blogposts/passkeys-public-key-sign-in-explained/",
+    "posts/progressive-web-apps-offline-with-limits/index.html": "https://technogalaxy.tech/blogposts/progressive-web-apps-offline-with-limits/",
+    "posts/rag-evaluation-retrieval-groundedness-completeness/index.html": "https://technogalaxy.tech/blogposts/rag-evaluation-retrieval-groundedness-completeness/",
+    "posts/solar-mppt-operating-point-explained/index.html": "https://technogalaxy.tech/blogposts/solar-mppt-operating-point-explained/",
+    "posts/tls13-what-https-protects/index.html": "https://technogalaxy.tech/blogposts/tls13-what-https-protects/",
+    "posts/transformer-efficiency-core-and-copper-losses/index.html": "https://technogalaxy.tech/blogposts/transformer-efficiency-core-and-copper-losses/",
+    "posts/webgpu-browser-compute-explained/index.html": "https://technogalaxy.tech/blogposts/webgpu-browser-compute-explained/",
+    "posts/why-retrieval-makes-ai-more-useful/index.html": "https://technogalaxy.tech/blogposts/why-retrieval-makes-ai-more-useful/",
+    "posts/wifi7-multi-link-real-world-benefits/index.html": "https://technogalaxy.tech/blogposts/wifi7-multi-link-real-world-benefits/",
+    "posts/zero-trust-resource-access-explained/index.html": "https://technogalaxy.tech/blogposts/zero-trust-resource-access-explained/",
+    "privacy/index.html": "https://technogalaxy.tech/privacy/",
+    "students/index.html": "https://technogalaxy.tech/students/",
+    "terms/index.html": "https://technogalaxy.tech/terms/",
+    "topics/ai/index.html": "https://technogalaxy.tech/topics/ai/",
+    "topics/computing/index.html": "https://technogalaxy.tech/topics/computing/",
+    "topics/connected/index.html": "https://technogalaxy.tech/topics/connected/",
+    "topics/eee/index.html": "https://technogalaxy.tech/topics/eee/",
+    "topics/index.html": "https://technogalaxy.tech/topics/",
+    "topics/security/index.html": "https://technogalaxy.tech/topics/security/",
+    "topics/web/index.html": "https://technogalaxy.tech/topics/web/",
+    "updates/index.html": "https://technogalaxy.tech/updates/"
+  },
+  "articles": {
+    "https://technogalaxy.tech/blogposts/adc-sampling-aliasing-and-antialias-filters/": {
+      "schemaHash": "fc5899dd784aee41a54d809b00599211b814115ce872d00e21ec6b4a95524d59",
+      "published": "2026-10-10T06:30:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/admin-nvidia-s-cupotential-and-the-road-to-the-ai-defined-fab-d161f33b/": {
+      "schemaHash": "51162625b1b1f3a366647bc98915eff1750d39de719a1a22ca56b7305e836585",
+      "published": "2026-10-17T04:50:41.043Z"
+    },
+    "https://technogalaxy.tech/blogposts/ai-predictive-maintenance-sensors-to-decisions/": {
+      "schemaHash": "2a53d21b9a44d4bf8fe2afb92a535dbea8a8f71cebe9787ee21537543170a82a",
+      "published": "2026-10-11T07:00:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/ai-probability-calibration-confidence-reliability/": {
+      "schemaHash": "9808d8c6a6a5c2f79d25805b57a78ce18346f26bac36c04f2590a38965ead07f",
+      "published": "2026-10-14T06:30:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/ai-quantization-memory-precision-tradeoffs/": {
+      "schemaHash": "2aef99583472e0d72f34c5d47f07bcf5c4416d9cfce6fe7347c39adbf1728698",
+      "published": "2026-10-07T06:30:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/avif-smaller-images-without-blind-tradeoffs/": {
+      "schemaHash": "46c9512a44e0d06b69bf0c7c57622c8645c9d940741bd47fac0614ca8b2d53fb",
+      "published": "2026-10-07T07:00:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/buck-converter-duty-cycle-current-ripple/": {
+      "schemaHash": "cfe83ccedc52cf860aa77a4c4174669f4ef8f673e8eb29a607b39c9d81adb87f",
+      "published": "2026-10-12T06:30:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/containers-and-kubernetes-different-jobs/": {
+      "schemaHash": "1fd4761d16a4a96ca67a0739dc48b6b21d5517c9aaf55f6f7f4b0df753419b38",
+      "published": "2026-10-04T07:00:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/content-security-policy-nonces-hashes-report-only/": {
+      "schemaHash": "1df5545baa1bcbc5050d2a7335f45ce7cf3d1853423be80fb898c114fc59bcdd",
+      "published": "2026-10-13T07:00:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/ddr5-on-die-ecc-memory-protection-boundaries/": {
+      "schemaHash": "c82867cb70fd9c5a09ec0bf02bc3b167b800ac8391d6fefd4427d61820167efd",
+      "published": "2026-10-13T06:30:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/dns-how-domain-names-find-websites/": {
+      "schemaHash": "455553c53abd4765a73327ba3fe1764ec5e9254fffeb41540d6bcc7360e11d83",
+      "published": "2026-10-05T06:30:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/": {
+      "schemaHash": "74852d9f91bd8dee91f51a03c1a6e42d24cee3d15c1814f78a250fb5e23a12b9",
+      "published": "2026-10-20T04:00:00.000Z"
+    },
+    "https://technogalaxy.tech/blogposts/free-developer-tools-every-student-should-claim-before-graduating/": {
+      "schemaHash": "0fb6b2a41adb8f7d118bce2f5dd10d676b8e6fbacbddee29c263642dfb6f79cd",
+      "published": "2026-10-19T04:00:00.000Z"
+    },
+    "https://technogalaxy.tech/blogposts/http3-quic-explained/": {
+      "schemaHash": "e6da6f21b2f175c809a90a7888d39909feee417050c293ff47ac73538bdc1f26",
+      "published": "2026-10-04T06:30:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/matter-smart-home-standard-explained/": {
+      "schemaHash": "88584e1f40b49e754219cf67686f93bc87da9322177684e11ba38cec43d758d0",
+      "published": "2026-10-03T07:00:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/metas-muse-spark-open-a-frontier-model-you-can-download-and-the-catch/": {
+      "schemaHash": "c095afdfe125d1ed2ae58ae72956a2650cb531c0f46b27deb015c3907e8b9af6",
+      "published": "2026-10-18T04:00:00.000Z"
+    },
+    "https://technogalaxy.tech/blogposts/nvme-m2-ssd-buying-without-confusion/": {
+      "schemaHash": "9fc412d7ee5a790c06392fc7f320239e6de79d1a0d166fde48466da16d127146",
+      "published": "2026-10-08T06:30:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/oauth-pkce-why-authorization-codes-need-proof/": {
+      "schemaHash": "e68bf0ecd2884fe202f376c2ada23818d3e5c5d6fa43bba114d2073537d9551c",
+      "published": "2026-10-08T07:00:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/op-amp-negative-feedback-virtual-short-limits/": {
+      "schemaHash": "e12955ce81d588a4937a72f91d3a55ceec938f1c3bca26a5bb8e7c65edce947d",
+      "published": "2026-10-12T07:00:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/passkeys-public-key-sign-in-explained/": {
+      "schemaHash": "c42d257a9bc46375edb22da20e5a38edf53aaece8c24bea1ae3dbd988a961a56",
+      "published": "2026-10-02T07:00:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/progressive-web-apps-offline-with-limits/": {
+      "schemaHash": "6d77365f0cf8f63a24c796e0e0fb42979cbf59c59243e2bb95e8e853fb3da3fe",
+      "published": "2026-10-05T07:00:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/rag-evaluation-retrieval-groundedness-completeness/": {
+      "schemaHash": "d2fdaf824c071158d9419907231b576bfca968e83e744bf613c81181ffc9677e",
+      "published": "2026-10-11T06:30:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/solar-mppt-operating-point-explained/": {
+      "schemaHash": "962dc23dd6d46156ed0d15d34650b1f5cd77c4241a1cc844e4ef19be08148f33",
+      "published": "2026-10-10T07:00:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/tls13-what-https-protects/": {
+      "schemaHash": "4418432908145b32b9b1eb7a7706a8a343752a5093455271edd194d089fd2bca",
+      "published": "2026-10-06T06:30:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/transformer-efficiency-core-and-copper-losses/": {
+      "schemaHash": "5223e8d8b66602502d59fe157cb68fe58867f268d1505c81e8511d5bd9a87fec",
+      "published": "2026-10-09T07:00:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/webgpu-browser-compute-explained/": {
+      "schemaHash": "227c5f9f0111782872075c4e52574addf692a07f842d9ea9425ad0b78179bbe3",
+      "published": "2026-10-03T06:30:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/why-retrieval-makes-ai-more-useful/": {
+      "schemaHash": "17910abf1a0652248b5cb7504b916f94c60568c46c2ba41d0f7b46e32fadd862",
+      "published": "2026-10-02T06:30:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/wifi7-multi-link-real-world-benefits/": {
+      "schemaHash": "a678fe072d184a15f26b8810393bc7c6e1fa56d69aa8f72190b7032e31b6cfa8",
+      "published": "2026-10-09T06:30:00+06:00"
+    },
+    "https://technogalaxy.tech/blogposts/zero-trust-resource-access-explained/": {
+      "schemaHash": "e409354df92b96ffd3ba96621568b3bef9a36f80414069e073e27ac14905561f",
+      "published": "2026-10-06T07:00:00+06:00"
+    }
+  }
+}
