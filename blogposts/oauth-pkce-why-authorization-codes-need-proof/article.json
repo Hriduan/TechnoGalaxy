@@ -13,7 +13,7 @@
   ],
   "kind": "explainer",
   "datePublished": "2026-10-08T07:00:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T22:45:56.657Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/cover.webp",
   "thumbnail": "blogposts/oauth-pkce-why-authorization-codes-need-proof/images/cover-thumb.webp",
@@ -307,5 +307,20 @@
   },
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "oauth-pkce-why-authorization-codes-need-proof",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "208cad2a-b631-4382-81cf-3fa2514d2940",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "208cad2a-b631-4382-81cf-3fa2514d2940",
+    "version": 2
+  }
 }
