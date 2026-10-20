@@ -1,7 +1,7 @@
 {
   "slug": "ai-probability-calibration-confidence-reliability",
   "title": "AI confidence: when an 80% prediction should mean something",
-  "description": "Distinguish probability calibration from classification accuracy, read reliability diagrams carefully, and evaluate calibrated models without leaking training information.",
+  "description": "Distinguish calibration from classification accuracy, read reliability diagrams carefully, and evaluate calibrated models without leaking training information.",
   "category": "ai",
   "keywords": [
     "probability calibration",
@@ -215,7 +215,7 @@
     }
   ],
   "datePublished": "2026-10-14T06:30:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T13:42:52.389Z",
   "images": [
     {
       "src": "blogposts/ai-probability-calibration-confidence-reliability/images/hero.webp",
@@ -280,5 +280,19 @@
   "imageCaption": "Original graphic cover illustrating the article’s central topic. Conceptual artwork, not a measured result or a product specification; detailed source-linked diagrams appear in the guide.",
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "ai-probability-calibration-confidence-reliability",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy"
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "73c9ade4-0e2a-4c11-a459-354a4c4947ef",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "73c9ade4-0e2a-4c11-a459-354a4c4947ef",
+    "version": 2
+  }
 }
