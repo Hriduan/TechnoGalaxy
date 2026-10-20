@@ -1,0 +1,388 @@
+{
+  "slug": "admin-free-ai-tools-every-student-should-actually-use-70e59f30",
+  "publicSlug": "free-ai-tools-every-student-should-actually-use",
+  "title": "Free AI tools every student should actually use",
+  "description": "ChatGPT, Gemini, Claude, Perplexity and NotebookLM all run free for students — plus the student-only deals worth claiming and the expired promos to ignore.",
+  "category": "ai",
+  "keywords": [
+    "free AI tools",
+    "students",
+    "ChatGPT",
+    "Gemini",
+    "Claude",
+    "Perplexity",
+    "NotebookLM",
+    "study tools"
+  ],
+  "takeaways": [
+    "The free tiers of ChatGPT, Claude, Gemini, Perplexity and NotebookLM cover nearly everything a student needs — most students never need to pay for AI.",
+    "Google is giving students a free year of Gemini AI Pro (US students, redeem by 31 December 2026), while Perplexity's famous free-Pro era has ended — now it is $10/month for verified students.",
+    "Free tiers throttle when everyone piles on at once, expired promos still circulate on social media, and the honest rule is simple: AI explains and organises, you read, solve and write."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "70e59f30-330d-4bcd-9c94-a8ac3bc1c924",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "70e59f30-330d-4bcd-9c94-a8ac3bc1c924",
+    "version": 1
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-10-20T04:00:00.000Z",
+  "dateModified": "2026-10-20T04:00:31.407Z",
+  "image": "blogposts/admin-free-ai-tools-every-student-should-actually-use-70e59f30/images/cover.jpg",
+  "thumbnail": "blogposts/admin-free-ai-tools-every-student-should-actually-use-70e59f30/images/cover.jpg",
+  "imageAlt": "Figure 1 — A laptop with a graduation cap surrounded by glowing AI assistant orbs",
+  "imageCaption": "Figure 1 — A laptop with a graduation cap surrounded by glowing AI assistant orbs: a complete AI study system for exactly zero dollars. Illustration: TechnoGalaxy (AI-generated)",
+  "imageWidth": 1800,
+  "imageHeight": 1125,
+  "images": [
+    {
+      "src": "blogposts/admin-free-ai-tools-every-student-should-actually-use-70e59f30/images/inline-1.jpg",
+      "alt": "Figure 2 — A student desk with laptop and phone glowing with AI sparkles, floating documents and clouds",
+      "caption": "Figure 2 — A student desk with laptop and phone glowing with AI sparkles: Google's free AI Pro year turns the free tier into a serious study system. Illustration: TechnoGalaxy (AI-generated)",
+      "width": 1800,
+      "height": 1125,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/admin-free-ai-tools-every-student-should-actually-use-70e59f30/images/inline-2.jpg",
+      "alt": "Figure 3 — A magnifying glass over documents with glowing citation links",
+      "caption": "Figure 3 — A magnifying glass over documents with glowing citation links: Perplexity answers with sources — but always open and read them. Illustration: TechnoGalaxy (AI-generated)",
+      "width": 1476,
+      "height": 922,
+      "afterSection": 4,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/admin-free-ai-tools-every-student-should-actually-use-70e59f30/images/inline-3.jpg",
+      "alt": "Figure 4 — A graduation cap on books with digital tool icons rising toward a horizon",
+      "caption": "Figure 4 — A graduation cap on books with digital tool icons rising: claim the free stack now, before the crunch weeks. Illustration: TechnoGalaxy (AI-generated)",
+      "width": 1800,
+      "height": 1125,
+      "afterSection": 9,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Best Free AI Tools for Students 2026: 12 Picks That Work",
+      "url": "https://www.theaitools.tech/2026/10/best-free-ai-tools-for-students-2026.html",
+      "publisher": "The AI Tools Tech",
+      "accessedAt": "2026-10-20"
+    },
+    {
+      "id": 2,
+      "title": "10 Best AI Tools for Students in 2026",
+      "url": "https://www.asksia.ai/blog/best-ai-tools-for-students",
+      "publisher": "AskSia",
+      "accessedAt": "2026-10-20"
+    },
+    {
+      "id": 3,
+      "title": "Best AI Tools for Students in 2026 (7 Picks, Mostly Free)",
+      "url": "https://dev.to/stimlau/best-ai-tools-for-students-in-2026-7-picks-mostly-free-58p",
+      "publisher": "DEV Community",
+      "accessedAt": "2026-10-20"
+    },
+    {
+      "id": 4,
+      "title": "AI Student Discounts 2026: Claude, ChatGPT, Gemini & More",
+      "url": "https://www.izzedo.chat/blog/ai-student-discounts",
+      "publisher": "izzedo.chat",
+      "accessedAt": "2026-10-20"
+    },
+    {
+      "id": 5,
+      "title": "Perplexity Student Discount 2026: Is Pro Still Free?",
+      "url": "https://www.glbgpt.com/hub/perplexity-student-discount-how-to-get-perplexity-pro-free-in-2025/",
+      "publisher": "GLBGPT",
+      "accessedAt": "2026-10-20"
+    },
+    {
+      "id": 6,
+      "title": "How to Get Perplexity Pro for Free or Cheap (2026)",
+      "url": "https://felloai.com/how-to-claim-perplexity-pro-for-free-or-cheap/",
+      "publisher": "Fello AI",
+      "accessedAt": "2026-10-20"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "SECTION S1 — The free tier is the real student discount",
+      "paragraphs": [
+        {
+          "text": "Every few months, a new \"free AI for students\" promotion goes viral — and every few months, students discover the fine print. Here is the calmer truth that rarely trends: the ordinary free tiers of the major AI tools already cover nearly everything a student needs, and they cost nothing, require no verification, and never expire [1][2]. Before chasing any promotion, learn what is free by default. You may find the hunt was unnecessary.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "The pattern across almost every tool is consistent: the free version handles everyday studying fine and only throttles during heavy use [1]. That means the smart move is not collecting subscriptions — it is learning each tool's free limits during a calm week, then stacking two or three tools so their strengths cover each other's gaps [1][2]. What follows is a practical, evidence-checked tour of the free AI stack for students in 2026: what each tool does best, what its free tier actually includes, and where the catches hide.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION S2 — ChatGPT: the free tier does most of the work",
+      "paragraphs": [
+        {
+          "text": "ChatGPT's free tier remains the most capable $0 starting point: unlimited text chats with usage caps on the heavier features, and — importantly for students — a dedicated Study mode designed around learning rather than answer-dumping [3]. Study mode walks through problems Socratically, which makes it genuinely useful for understanding a concept rather than just copying a solution [3].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "For everyday use — explaining a confusing lecture slide, brainstorming essay angles, debugging code, drafting emails to professors — the free tier is enough for most students, most weeks [1][3]. The honest limit is the one every free tier shares: capped usage on advanced features, and the occasional hallucinated fact dressed up as confidence [1]. Treat ChatGPT as a tireless tutor with no memory of the truth, and verify anything that matters. One more note: widely shared claims about a general free ChatGPT Plus student giveaway are outdated — there is no current general Plus giveaway, so do not plan around one [2].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION S3 — Google's student year: Gemini AI Pro free for 12 months",
+      "paragraphs": [
+        {
+          "text": "The single most generous student AI offer running right now comes from Google. In the United States, verified university students aged 18 and over can claim twelve months of Google AI Pro free — the $19.99/month tier — with redemption open until 31 December 2026 [2][4]. Outside the US, Google runs AI Plus student offers across 140+ markets at lower local pricing, and country-specific programs exist too: Pakistani university students, for example, can currently claim a free year of AI Pro through Google's student programme [2][4].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "What the student year actually unlocks matters more than the headline. AI Pro brings higher limits, premium NotebookLM features, and 2 TB of storage — the bundle turns Google's AI from a casual chatbot into a serious study system [2][4]. Verification runs through SheerID, so have your student credentials ready. The catch, as always with twelve-month offers: know what happens in month thirteen. In the US the plan reverts to $19.99/month, so set a calendar reminder and decide before the renewal whether the paid tier earns its keep [4].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION S4 — Claude: generous free tier, no student discount",
+      "paragraphs": [
+        {
+          "text": "Anthropic's Claude has a loyal student following for good reason: the free tier handles long readings and writing feedback beautifully, with session-based daily limits that reset and are generous enough for real coursework [4][2]. For essay structure, literature review, and working through dense papers, many students consider it the strongest free option available [2][4].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "Here is the part that surprises people: there is no Claude student discount at all. Anthropic sells Claude for Education to institutions, not to individual students — so unless your university has bought in, you are on the free tier or the $20/month Pro plan like everyone else [4][2]. That is not a tragedy; the free tier is genuinely useful. But it does mean the \"student deal\" conversation around Claude is really a \"check whether your campus has a licence\" conversation. Log in with your school email and see if your institution participates before assuming anything [2].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION S5 — Perplexity: cited answers free, the free-year era is over",
+      "paragraphs": [
+        {
+          "text": "Perplexity earned its student fanbase as a research assistant that answers with citations — you ask a question, it searches the live web and shows its sources, which makes it far more useful for coursework than a chatbot that simply asserts things [5][6]. The free tier includes a small daily allowance of Pro searches (roughly five per day), standard cited answers, and enough functionality to handle daily research questions [5][6].",
+          "sourceIds": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Now the honest update, because this is where students waste the most time: Perplexity's famous free-Pro-for-students era is over. The \"Race to Infinity\" back-to-school promotion that handed out free months — and the referral stacking that extended them — has ended, and the old promo codes circulating on social media no longer work [5][6]. What does work today is Education Pro: $10/month for verified students and educators via SheerID verification, a flat 50% off standard Pro, with unlimited Pro searches and the premium model picker [5][6]. If research is central to your degree, $10/month is defensible — but try the free tier for a month first. Most students never outgrow it.",
+          "sourceIds": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION S6 — NotebookLM: your notes, supercharged, free",
+      "paragraphs": [
+        {
+          "text": "Of all the free AI tools, NotebookLM may be the most underused by students — which is strange, because it solves the most student-specific problem: turning your own messy materials into something learnable. Upload lecture slides, readings, and notes (up to 50 sources per notebook on the free tier), and it generates study guides, summaries, and even audio overviews you can listen to like a podcast [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "The key difference from a chatbot: NotebookLM works from your uploads, not from its training data, so its answers stay grounded in what your course actually taught [1]. That makes it the safest AI study tool for exam prep — it cannot hallucinate a textbook chapter that does not exist if it is working from your actual chapters. The free tier includes 50 chats and a few audio overviews per day, which covers a normal study week comfortably [1][2]. The workflow that works: upload the week's readings on Monday, generate the study guide, listen to the audio overview on your commute, and arrive at lectures with questions instead of blank stares [1].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION S7 — Grammarly: free writing polish",
+      "paragraphs": [
+        {
+          "text": "Every student writes, and every student can use a second pair of eyes. Grammarly's free tier includes 100 AI prompts a month with no credit card required — enough to polish essays, lab reports, and applications through a semester [2][3]. It catches grammar, tightens sentences, and flags tone problems, which is genuinely useful for non-native English writers in particular [2][3].",
+          "sourceIds": [
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Know its boundary, though: Grammarly polishes prose, it does not fix weak arguments [1]. Running a thin essay through a grammar checker produces a grammatical thin essay. The winning combination students report is drafting the argument yourself, using Claude or ChatGPT for structural feedback, and letting Grammarly handle the final polish [1][3]. And the academic-honesty rule applies here as everywhere: polishing your own writing is fine; generating the writing and calling it yours is not. When in doubt, check your institution's AI policy before submitting anything AI-touched.",
+          "sourceIds": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION S8 — Otter.ai: never miss a lecture again",
+      "paragraphs": [
+        {
+          "text": "Lecture capture is the most quietly valuable category in the free AI stack. Otter.ai's free tier offers 300 transcription minutes a month with a 30-minute cap per recording session — enough to cover your most important lectures each week [1][2]. The transcript becomes searchable backup: instead of re-listening to a two-hour recording, you search for the keyword and jump straight to the explanation [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "The trap to avoid is treating the transcript as the plan rather than the backup. Students who stop taking notes because \"the AI is recording\" consistently do worse than students who take sparse notes and use the transcript to fill gaps [1]. The tool works best as insurance, not as attention outsourcing. One practical note: recording other people raises consent questions, so check your university's policy on lecture recording before running transcription in class — many institutions require informing the lecturer [1].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION S9 — A free study workflow that actually works",
+      "paragraphs": [
+        {
+          "text": "Twelve tools are too many to use at once, so here is the weekly routine that students who do well with AI actually follow — total cost, zero [1]. Monday: upload the week's readings to NotebookLM, generate a study guide and an audio overview, and listen on your commute. Before each lecture, skim the NotebookLM summary so you arrive with questions. Run Otter.ai on the important lectures, and keep taking your own sparse notes.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "For homework, solve problems yourself first, then use ChatGPT or Photomath to check your work and explain where you went wrong [1]. For essays, draft the argument yourself, get structural feedback from Claude, research claims with Perplexity — then open and read the cited sources rather than trusting the summary [1]. For presentations, build the outline with AI help, then verify every fact and cut ruthlessly. The pattern underneath it all: AI explains, checks, and organises — you read, solve, and write. Students who keep that order get better grades and keep their academic standing [1].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION S10 — The catches: limits, throttling, and dead promos",
+      "paragraphs": [
+        {
+          "text": "No free tier is unlimited, and the limits have a cruel sense of timing: free versions throttle during heavy use, usually right before exams, when everyone piles on at once [1]. The practical defence is boring but effective — sign up for the free tools you need before the crunch weeks, and learn each tool's limits during a calm week, not the night before a deadline [1].",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "The second catch is the zombie promo: offers that ended months ago but live forever on social media. Perplexity's free-year codes, the PayPal and Venmo free-Pro bundles (expired 31 December 2025), the referral stacking that ended in May 2026 — all dead, all still circulating as \"hacks\" on TikTok and Reddit [5][6]. Before chasing any promo, check the vendor's official student page and the date on whatever post you found it in. And the third catch is the oldest one in software: free tiers are customer acquisition. The tools are excellent and the price is real, but the business model is converting you later — enjoy it clear-eyed [1][4].",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION S11 — Use it honestly: the integrity line",
+      "paragraphs": [
+        {
+          "text": "This section matters more than any tool recommendation. Universities are still writing their AI policies, but the direction is consistent everywhere: undisclosed AI-generated work submitted as your own is academic misconduct, and the penalties are real — failed courses, suspensions, rescinded degrees [1]. The tools in this article are powerful enough to do your assignments for you, which is exactly why the line matters.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The line itself is simple and worth memorising: let AI speed up work you could do yourself, never submit work you could not explain [1]. Use ChatGPT to understand a concept, not to write the essay about it. Use Perplexity to find sources, then read them. Use Grammarly to polish sentences you wrote. Use Copilot to accelerate code you understand. If a professor asked \"walk me through how you did this\" and you could not, you have crossed it. When in doubt, disclose: most instructors would rather hear \"I used AI for brainstorming\" than discover it later [1].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SECTION S12 — The bottom line",
+      "paragraphs": [
+        {
+          "text": "Add it up and a student in 2026 can hold a Socratic tutor, a cited research assistant, a note-supercharger, a writing polisher, and a lecture transcriber — a complete AI study system — for exactly zero dollars, with no verification and no expiry dates [1][3]. The student-only deals on top (Google's AI Pro year, Perplexity's $10 Education Pro) are worth claiming where they fit, but they are the bonus, not the foundation.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Start with the free stack and run it for a month. Only reach for a paid tier when a free tier has concretely failed you — when you can name the exact limit you hit, on the exact week you hit it [1]. Most students never need to pay. The tools are free; the judgment about how to use them is the actual education.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Which free AI tool should a student start with?",
+      "answer": "Start with ChatGPT's free tier for everyday questions and NotebookLM for studying your own course materials — both free, no verification needed. Add Perplexity when you need cited research answers [1][3].",
+      "sourceIds": [
+        1,
+        3
+      ]
+    },
+    {
+      "question": "Is Google's free AI Pro student offer still available?",
+      "answer": "In the US, verified university students 18+ can claim 12 months of Google AI Pro free, redeemable until 31 December 2026 via SheerID. Other regions have AI Plus student offers; check Google's official student page for your country [2][4].",
+      "sourceIds": [
+        2,
+        4
+      ]
+    },
+    {
+      "question": "Is Perplexity Pro still free for students?",
+      "answer": "No. The free-Pro promotions and referral stacking have ended. The current student route is Education Pro at $10/month for verified students via SheerID; the ordinary free tier (about 5 Pro searches a day) remains free [5][6].",
+      "sourceIds": [
+        5,
+        6
+      ]
+    },
+    {
+      "question": "Can I use these tools for my assignments without getting in trouble?",
+      "answer": "Use AI to understand, check, and organise — never to generate work you submit as your own. Disclose AI use when in doubt and always check your institution's AI policy first [1].",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Do free tiers really stay free?",
+      "answer": "The standard free tiers have no expiry date, but they carry usage caps and can throttle during peak periods like exam season. Promotional offers (free years, trials) do expire — verify the terms and dates before relying on one [1][5].",
+      "sourceIds": [
+        1,
+        5
+      ]
+    }
+  ]
+}
