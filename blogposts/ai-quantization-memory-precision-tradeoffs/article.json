@@ -13,7 +13,7 @@
   ],
   "kind": "explainer",
   "datePublished": "2026-10-07T06:30:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T21:57:39.206Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/ai-quantization-memory-precision-tradeoffs/images/cover.webp",
   "thumbnail": "blogposts/ai-quantization-memory-precision-tradeoffs/images/cover-thumb.webp",
@@ -319,5 +319,20 @@
   },
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "ai-quantization-memory-precision-tradeoffs",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "69535741-f803-4ef2-80ad-8cc0dfdd5ff9",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "69535741-f803-4ef2-80ad-8cc0dfdd5ff9",
+    "version": 2
+  }
 }
