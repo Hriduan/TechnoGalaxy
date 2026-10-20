@@ -25,6 +25,7 @@ export function validateAuthor(input) {
   if(input.image!=null){const im=input.image;
     if(!im||typeof im!=='object'||!/^assets\/images\/author-profile-[a-f0-9]{64}\.(?:jpg|png|webp)$/.test(im.src)||typeof im.alt!=='string'||!im.alt.trim()||im.alt.length>300||/[\x00-\x1f]/.test(im.alt))throw Error('Invalid author profile image.');
     out.image={src:im.src,alt:im.alt.trim()};
+    if(im.source!==undefined){if(typeof im.source!=='string'||!/^assets\/author-originals\/author-source-[a-f0-9]{64}\.(?:jpg|png|webp|gif|avif|heic|heif|tiff|bmp|ico|mpeg)$/.test(im.source))throw Error('Invalid original profile image.');out.image.source=im.source;}
   }
   return out;
 }
@@ -54,7 +55,7 @@ export async function serveNewsSitemap(request,env,send=fetch,now=Date.now()) {
     const branch=encodeURIComponent(env.GITHUB_BRANCH||'main');
     const response=await send(`https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/assets/news-index.json?ref=${branch}`,{
       headers:{Authorization:`Bearer ${env.GITHUB_TOKEN}`,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','User-Agent':'TechnoGalaxy-News-Sitemap'},
-      signal:AbortSignal.timeout(8000)
+      cache:'no-store',cf:{cacheTtl:0,cacheEverything:false},signal:AbortSignal.timeout(8000)
     });
     if(!response.ok)throw Error('upstream HTTP '+response.status);
     const file=await response.json();
@@ -68,9 +69,9 @@ export async function serveNewsSitemap(request,env,send=fetch,now=Date.now()) {
   }
   let output;
   try{output=newsXml(items,now,origin);}catch{state='degraded-empty';output=newsXml([],now,origin);console.warn('TG_NEWS_CATALOG_INVALID');}
-  return new Response(request.method==='HEAD'?null:output,{status:200,headers:{'Content-Type':'application/xml; charset=utf-8','X-TG-News':'rolling-48h-v2','X-TG-News-Catalog':state,'Cache-Control':'no-store','CDN-Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
+  return new Response(request.method==='HEAD'?null:output,{status:200,headers:{'Content-Type':'application/xml; charset=utf-8','X-TG-News':'rolling-48h-v2','X-TG-News-Catalog':state,'X-TG-Residual-Release':'v2.5','Cache-Control':'no-store','CDN-Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
 }
 export function topicsRedirect(request,origin='https://technogalaxy.tech') {
   if(!['GET','HEAD'].includes(request.method))return new Response('Method not allowed',{status:405,headers:{Allow:'GET, HEAD'}});
-  return new Response(null,{status:301,headers:{Location:origin.replace(/\/$/,'')+'/articles/#topics','Cache-Control':'public, max-age=3600'}});
+  return new Response(null,{status:301,headers:{Location:origin.replace(/\/$/,'')+'/articles/#topics','Cache-Control':'no-store','CDN-Cache-Control':'no-store','X-TG-Residual-Release':'v2.5'}});
 }
