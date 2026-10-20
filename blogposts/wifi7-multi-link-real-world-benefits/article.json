@@ -12,7 +12,7 @@
   ],
   "kind": "explainer",
   "datePublished": "2026-10-09T06:30:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T23:01:31.308Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/wifi7-multi-link-real-world-benefits/images/cover.webp",
   "thumbnail": "blogposts/wifi7-multi-link-real-world-benefits/images/cover-thumb.webp",
@@ -305,5 +305,20 @@
   },
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "wifi7-multi-link-real-world-benefits",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "48f7e903-1daf-4666-bee6-39e35019bf10",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "48f7e903-1daf-4666-bee6-39e35019bf10",
+    "version": 2
+  }
 }
