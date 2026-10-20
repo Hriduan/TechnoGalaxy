@@ -1,5 +1,5 @@
 import {fail,passwordHash,random,sha256,equal} from './security.mjs';
-export const PERMISSIONS=Object.freeze({editArticles:'Create and edit own articles',publishArticles:'Publish own articles',scheduleArticles:'Schedule and cancel own article schedules',removeArticles:'Remove own articles',manageOffers:'Manage own student offers',addCategories:'Add permanent categories',reviewSubmissions:'Review Muse submissions (approval admin only)'});
+export const PERMISSIONS=Object.freeze({editArticles:'Create and edit own articles and shared originals',publishArticles:'Publish own articles and shared originals',scheduleArticles:'Schedule own articles and shared originals',removeArticles:'Remove own articles and shared originals',manageOffers:'Manage own student offers',addCategories:'Add permanent categories',reviewSubmissions:'Review Muse submissions (approval admin only)'});
 export function permissions(user){return Object.fromEntries(Object.keys(PERMISSIONS).map(k=>[k,user.role==='master'||(typeof user.permissions?.[k]==='boolean'?user.permissions[k]:k!=='reviewSubmissions'||user.role==='reviewer')]))}
 export function can(user,key){return !!user&&user.enabled!==false&&!user.deleted&&permissions(user)[key]===true}
 export function requirePermission(user,key){if(!can(user,key))fail(403,'The owner has not granted this account permission: '+PERMISSIONS[key]+'.');}

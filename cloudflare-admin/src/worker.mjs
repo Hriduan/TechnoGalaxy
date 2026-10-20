@@ -1,3 +1,4 @@
+import {ORIGINAL_SLUGS,isSharedOriginal} from './shared-originals.mjs';
 import {serveNewsSitemap} from './discovery.mjs';
 import {authorView,saveAuthor} from './author.mjs';
 import {registry, accountView, saveAccount, permissions, can, requirePermission, credentialVersion} from './accounts.mjs';
@@ -47,11 +48,9 @@ async function authenticate(request, env, users) {
 function requireMaster(user) { if (user.role !== 'master') fail(403, 'Only the master admin can do this.'); }
 async function ownPost(env, id, user) {
   if (!/^[a-f0-9-]{36}$/.test(id)) fail(404, 'Post not found.');
-  const statement = user.role === 'master'
-    ? env.DB.prepare('SELECT * FROM posts WHERE id = ? AND deleted_at IS NULL').bind(id)
-    : env.DB.prepare('SELECT * FROM posts WHERE id = ? AND owner_id = ? AND deleted_at IS NULL').bind(id, user.id);
+  const statement = env.DB.prepare('SELECT * FROM posts WHERE id = ? AND deleted_at IS NULL').bind(id);
   const row = await statement.first();
-  if (!row) fail(404, 'Post not found.');
+  if (!row || user.role!=='master' && row.owner_id!==user.id && !isSharedOriginal(row.slug)) fail(404, 'Post not found.');
   return row;
 }
 function unlocked(row) {
@@ -182,7 +181,7 @@ async function route(request, env, githubFetch) {
     const p=await policy(env);
     return json({ username:user.username, displayName:user.displayName, role:user.role, permissions:permissions(user), csrf:session.csrf, categories:await categories(env), approval:{enabled:p.enabled, required:p.enabled&&user.approvalTarget===true, canReview:canReview(user)} });
   }
-  if(pathname===PREFIX+'/api/author'){requireMaster(user);if(request.method==='GET')return json(await authorView(env,githubFetch));if(request.method==='POST')return json(await saveAuthor(env,await body(request,16384),githubFetch));fail(405,'Method not allowed.');}
+  if(pathname===PREFIX+'/api/author'){requireMaster(user);if(request.method==='GET')return json(await authorView(env,githubFetch));if(request.method==='POST')return json(await saveAuthor(env,await body(request,360000),githubFetch));fail(405,'Method not allowed.');}
   if (pathname === PREFIX + '/api/accounts') {
     requireMaster(user);
     if(request.method==='GET')return json(await accountView(env,configuredAccounts(env)));
@@ -256,14 +255,15 @@ async function route(request, env, githubFetch) {
     return json({ ok: true }, 200, { 'Set-Cookie': cookie('', 0) });
   }
   if (pathname === PREFIX + '/api/catalog' && request.method === 'GET') {
-    requireMaster(user);
-    const items = env.GITHUB_TOKEN ? await catalog(env, githubFetch) : [];
+    const allItems = env.GITHUB_TOKEN ? await catalog(env, githubFetch) : [];
+    const items=user.role==='master'?allItems:allItems.filter(x=>isSharedOriginal(x.slug));
     const managed = await env.DB.prepare('SELECT slug FROM posts WHERE deleted_at IS NULL').all();
     const known = new Set(managed.results.map(x => x.slug));
     return json({ posts: items.filter(x => !known.has(x.slug)) });
   }
   if (pathname === PREFIX + '/api/import' && request.method === 'POST') {
-    requireMaster(user); const input = await body(request, 2048);
+    requirePermission(user,'editArticles'); const input = await body(request, 2048);
+    if(user.role!=='master'&&!isSharedOriginal(input.slug))fail(403,'Only the shared original library and your own articles are available.');
     const article = await readArticle(env, input.slug, githubFetch);
     const existing = await env.DB.prepare('SELECT * FROM posts WHERE slug = ?').bind(article.slug).first();
     if (existing && !existing.deleted_at) return json({ id: existing.id });
@@ -290,7 +290,7 @@ async function route(request, env, githubFetch) {
     const fields = 'id, owner_id, slug, public_slug, title, version, created_at, updated_at, published_at, published_version, commit_sha, scheduled_at, schedule_state, schedule_error, review_state, review_note';
     const result = user.role === 'master'
       ? await env.DB.prepare(`SELECT ${fields} FROM posts WHERE deleted_at IS NULL ORDER BY updated_at DESC, id LIMIT 101 OFFSET ?`).bind(offset).all()
-      : await env.DB.prepare(`SELECT ${fields} FROM posts WHERE owner_id = ? AND deleted_at IS NULL ORDER BY updated_at DESC, id LIMIT 101 OFFSET ?`).bind(user.id, offset).all();
+      : await env.DB.prepare(`SELECT ${fields} FROM posts WHERE (owner_id = ? OR slug IN (${ORIGINAL_SLUGS.map(()=>'?').join(',')})) AND deleted_at IS NULL ORDER BY updated_at DESC, id LIMIT 101 OFFSET ?`).bind(user.id,...ORIGINAL_SLUGS, offset).all();
     return json({ posts: result.results.slice(0, 100), nextOffset: result.results.length > 100 ? offset + 100 : null });
   }
   if (pathname === PREFIX + '/api/posts' && request.method === 'POST') {
@@ -341,18 +341,21 @@ async function route(request, env, githubFetch) {
         const post = await validated(env, input.post, imageOptions(row));
         const heldSchedule=['scheduled','awaiting_approval'].includes(row.schedule_state);
         if (heldSchedule) assertPublishable(post);
-        const p=await policy(env), hold=p.enabled&&isTarget(row,users)&&heldSchedule;
-        const result = await env.DB.prepare(`UPDATE posts SET body = ?, title = ?, version = version + 1, updated_at = ?,
+        const shared=isSharedOriginal(row.slug), nextOwner=shared?user.id:row.owner_id;
+        if(shared&&row.owner_id!==user.id&&heldSchedule)fail(409,'Cancel the shared article schedule before taking over its edits.');
+        const p=await policy(env), hold=p.enabled&&isTarget({...row,owner_id:nextOwner},users)&&heldSchedule;
+        const result = await env.DB.prepare(`UPDATE posts SET body = ?, title = ?, version = version + 1, updated_at = ?, owner_id = ?,
           schedule_version = CASE WHEN schedule_state IN ('scheduled','awaiting_approval') THEN version + 1 ELSE schedule_version END,
           schedule_state = CASE WHEN ? THEN 'awaiting_approval' WHEN schedule_state IN ('scheduled','awaiting_approval') THEN 'scheduled' ELSE 'none' END, schedule_error = NULL,
           review_token=lower(hex(randomblob(16))),review_state=CASE WHEN ? THEN 'pending' ELSE 'none' END,review_version=CASE WHEN ? THEN version+1 ELSE NULL END,
           review_action=CASE WHEN ? THEN 'schedule' ELSE NULL END,review_epoch=?,review_requested_at=?,review_requested_by=?,reviewed_by=NULL,reviewed_at=NULL,review_note=NULL,
           next_attempt_at=CASE WHEN ? THEN NULL WHEN schedule_state IN ('scheduled','awaiting_approval') THEN scheduled_at ELSE next_attempt_at END
           WHERE id = ? AND version = ? AND lock_until < ? AND deleted_at IS NULL AND schedule_state != 'processing'`)
-          .bind(JSON.stringify(post), post.title, new Date().toISOString(),hold?1:0,hold?1:0,hold?1:0,hold?1:0,p.revision,new Date().toISOString(),user.id,hold?1:0,row.id,row.version,Date.now()).run();
+          .bind(JSON.stringify(post), post.title, new Date().toISOString(),nextOwner,hold?1:0,hold?1:0,hold?1:0,hold?1:0,p.revision,new Date().toISOString(),user.id,hold?1:0,row.id,row.version,Date.now()).run();
         if (!result.meta.changes) fail(409, 'The post is being published or has changed. Please reload.');
         return json({ id: row.id, slug: row.slug, publicSlug: row.public_slug || row.slug, version: row.version + 1, scheduledAt: row.scheduled_at, scheduleState: hold?'awaiting_approval':heldSchedule?'scheduled':row.schedule_state, reviewState:hold?'pending':'none' });
       }
+      if(isSharedOriginal(row.slug)&&row.owner_id!==user.id&&user.role!=='master'&&['publish','schedule'].includes(operation))fail(409,'Save this shared article under your account before publishing or scheduling it.');
       if (input.confirmed !== true) fail(400, 'Confirm your permission for this publication or removal.');
       if (operation === 'schedule') {
         unlocked(row); assertPublishable(await validated(env, JSON.parse(row.body), imageOptions(row)));

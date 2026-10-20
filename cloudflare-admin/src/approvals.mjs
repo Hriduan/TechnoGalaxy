@@ -39,7 +39,7 @@ export async function controlView(env, users) {
  const p=await policy(env);
  const accounts=users.map(u=>({id:u.id,username:u.username,displayName:u.displayName,role:u.role,permissions:permissions(u),
   abilities:u.role==='master'?['Manage all articles and student offers','Import original website articles; add permanent categories','Review Muse submissions','See traffic and the account capability directory','Turn Muse approval on or off','Manage public correction contact emails','Owner-only account creation, profile/password changes, permissions, disabling and removal','No website-code or ad configuration editing in this desk']:
-  [...Object.entries(PERMISSIONS).filter(([key])=>can(u,key)).map(([,label])=>label),isTarget({owner_id:u.id},users)&&p.enabled?'Muse publication and schedules require approval':'Existing ownership restrictions apply','No other authors’ private drafts, traffic, account management or owner controls'],
+  [...Object.entries(PERMISSIONS).filter(([key])=>can(u,key)).map(([,label])=>label),isTarget({owner_id:u.id},users)&&p.enabled?'Muse publication and schedules require approval':'Shared original 25 plus own articles; other private articles protected','No other authors’ private drafts, traffic, account management or owner controls'],
   reviewActive:p.enabled&&reviewer(u),requiresApproval:p.enabled&&isTarget({owner_id:u.id},users)}));
  const events=await env.DB.prepare('SELECT action,actor_id,post_id,post_version,created_at,details FROM approval_audit ORDER BY created_at DESC LIMIT 50').all();
  return {approval:{enabled:p.enabled,revision:p.revision,targetUsername:TARGET_USERNAME,reviewerUsername:REVIEWER_USERNAME},accounts,events:events.results};

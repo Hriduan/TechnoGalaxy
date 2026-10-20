@@ -29,9 +29,9 @@ test('Request-time News endpoint returns 200 XML including an empty window, HEAD
  assert.equal((await serveNewsSitemap(new Request(origin+'/news-sitemap.xml',{method:'POST'}),env,send,now)).status,405);
  assert.equal((await serveNewsSitemap(new Request('https://www.technogalaxy.tech/news-sitemap.xml'),env,send,now)).status,308);assert.equal(calls,3);
 });
-test('Author schema, fixed URL, portrait-free validated fields and unsafe URL rejection',()=>{
- const p=validateAuthor({...profile,image:'https://example.com/person.jpg'});assert(!('image' in p));
- assert.deepEqual(personSchema(p,origin),{'@context':'https://schema.org','@type':'Person',name:profile.name,jobTitle:profile.jobTitle,url:origin+'/author/hriduan-omor-siam/',worksFor:{'@type':'Organization',name:'TechnoGalaxy',url:origin+'/'},sameAs:profile.sameAs});
+test('Author schema, fixed URL, optional managed raster image and unsafe URL rejection',()=>{
+ const p=validateAuthor(profile);assert.deepEqual(p.image,profile.image||null);assert.throws(()=>validateAuthor({...profile,image:'https://example.com/person.jpg'}));
+ assert.deepEqual(personSchema(p,origin),{'@context':'https://schema.org','@type':'Person',name:profile.name,jobTitle:profile.jobTitle,url:origin+'/author/hriduan-omor-siam/',worksFor:{'@type':'Organization',name:profile.organizationName||'TechnoGalaxy',url:profile.organizationUrl||origin+'/'},sameAs:profile.sameAs,...(profile.image?{image:origin+'/'+profile.image.src}:{})});
  for(const url of ['javascript:alert(1)','http://example.com','https://user:pass@example.com'])assert.throws(()=>validateAuthor({...profile,sameAs:[url]}));
 });
 function repo(){let current=JSON.stringify(profile),serial=0,race=false;const paths=[],blobs=new Map(),trees=new Map(),commits=new Map();const env={GITHUB_TOKEN:'mock-only',GITHUB_OWNER:'test',GITHUB_REPO:'test',GITHUB_BRANCH:'main'};
@@ -42,7 +42,7 @@ function repo(){let current=JSON.stringify(profile),serial=0,race=false;const pa
   if(path==='/git/blobs'){const sha='blob'+serial++;blobs.set(sha,body.content);return Response.json({sha});}
   if(path==='/git/trees'){const sha='tree'+serial++;trees.set(sha,body.tree);return Response.json({sha});}
   if(path==='/git/commits'){const sha='commit'+serial++;commits.set(sha,body);return Response.json({sha});}
-  if(path==='/git/refs/heads/main'){if(race)return Response.json({error:'conflict'},{status:422});for(const f of trees.get(commits.get(body.sha).tree))current=blobs.get(f.sha);return Response.json({ok:true});}
+  if(path==='/git/refs/heads/main'){if(race)return Response.json({error:'conflict'},{status:422});for(const f of trees.get(commits.get(body.sha).tree))if(f.path==='src/author.json')current=blobs.get(f.sha);return Response.json({ok:true});}
   throw Error('Unexpected request '+path);
  };return {env,send,paths,setRace(){race=true;}};
 }
@@ -54,3 +54,14 @@ test('Author update commits only src/author.json; unchanged saves are no-ops; st
  await assert.rejects(saveAuthor(r.env,{profile,revision:x.revision},r.send),e=>e.status===409);
 });
 test('Author update never force-pushes if repository changes during commit',async()=>{const r=repo(),x=await authorView(r.env,r.send);r.setRace();await assert.rejects(saveAuthor(r.env,{profile:{...profile,name:'Updated author name'},revision:x.revision},r.send),e=>e.status===409);});
+test('Optional profile upload commits only a content-addressed raster and profile; removal restores default',async()=>{
+ const r=repo(),x=await authorView(r.env,r.send);
+ const imageUpload={data:'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+aZfQAAAAASUVORK5CYII=',width:1,height:1,alt:'Author-selected test artwork'};
+ const saved=await saveAuthor(r.env,{profile,revision:x.revision,imageUpload},r.send);
+ assert.match(saved.profile.image.src,/^assets\/images\/author-profile-[a-f0-9]{64}\.png$/);assert.equal(saved.profile.image.alt,imageUpload.alt);
+ const tree=r.paths.find(x=>x.path==='/git/trees').body.tree;assert.deepEqual(tree.map(x=>x.path),['src/'+saved.profile.image.src,'src/author.json']);
+ assert.equal(personSchema(saved.profile,origin).image,origin+'/'+saved.profile.image.src);
+ const removed=await saveAuthor(r.env,{profile:{...saved.profile,image:null},revision:saved.revision},r.send);assert.equal(removed.profile.image,null);assert(!('image' in personSchema(removed.profile,origin)));
+ await assert.rejects(saveAuthor(r.env,{profile,revision:removed.revision,imageUpload:{...imageUpload,data:Buffer.from('<svg>unsafe-script</svg>').toString('base64')}},r.send),e=>e.status===400);
+ await assert.rejects(saveAuthor(r.env,{profile:{...profile,image:{src:'assets/images/author-profile-'+'a'.repeat(64)+'.jpg',alt:'Not uploaded'}},revision:removed.revision},r.send),e=>e.status===400);
+});

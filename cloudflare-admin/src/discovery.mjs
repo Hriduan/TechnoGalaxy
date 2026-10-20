@@ -16,12 +16,21 @@ export function validateAuthor(input) {
   out.portfolioUrl=input.portfolioUrl;
   if(!Array.isArray(input.sameAs)||input.sameAs.length>12||input.sameAs.some(x=>typeof x!=='string'||x.length>2000||!https(x)))throw Error('Use up to 12 HTTPS public profile links.');
   out.sameAs=[...new Set(input.sameAs)];
-  // Image uploads and route edits intentionally not supported: no portraits, no URL changes.
+  for(const [key,fallback,max] of [['organizationName','TechnoGalaxy',160],['organizationUrl','https://technogalaxy.tech/',2000]]) {
+    const value=input[key]===undefined?fallback:input[key];
+    if(typeof value!=='string'||!value.trim()||value.length>max||/[\x00-\x1f]/.test(value)||key==='organizationUrl'&&!https(value))throw Error('Invalid author '+key+'.');
+    out[key]=value.trim();
+  }
+  out.image=null;
+  if(input.image!=null){const im=input.image;
+    if(!im||typeof im!=='object'||!/^assets\/images\/author-profile-[a-f0-9]{64}\.(?:jpg|png|webp)$/.test(im.src)||typeof im.alt!=='string'||!im.alt.trim()||im.alt.length>300||/[\x00-\x1f]/.test(im.alt))throw Error('Invalid author profile image.');
+    out.image={src:im.src,alt:im.alt.trim()};
+  }
   return out;
 }
 export function personSchema(author,origin) {
   return {'@context':'https://schema.org','@type':'Person',name:author.name,jobTitle:author.jobTitle,url:origin+AUTHOR_PATH,
-    worksFor:{'@type':'Organization',name:'TechnoGalaxy',url:origin+'/'},sameAs:author.sameAs};
+    worksFor:{'@type':'Organization',name:author.organizationName||'TechnoGalaxy',url:author.organizationUrl||origin+'/'},sameAs:author.sameAs,...(author.image?{image:origin+'/'+author.image.src}:{})};
 }
 export function newsXml(items, now=Date.now(), origin='https://technogalaxy.tech') {
   if(!Array.isArray(items))throw Error('Invalid public news index.');

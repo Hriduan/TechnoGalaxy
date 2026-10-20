@@ -36,7 +36,7 @@ function sourceUrl(value) {
   catch { fail(400, 'Source links must be valid HTTP or HTTPS addresses.'); }
   return url;
 }
-function image(value, name, inline = false, sectionCount = 1, allowedImages = new Set()) {
+export function image(value, name, inline = false, sectionCount = 1, allowedImages = new Set()) {
   if (!value || typeof value !== 'object') fail(400, `${name} is required.`);
   if (value.existingPath) {
     if (!allowedImages.has(value.existingPath)) fail(403, 'This image does not belong to the imported article.');
@@ -97,6 +97,11 @@ export function validatePost(value, { allowedImages = new Set(), imageLimit = CO
   const cover = image(value.cover, 'Cover image', false, sections.length, allowedImages);
   const images = list(value.images || [], 'Inline images', 0, imageLimit).map((im, i) => image(im, `Image ${i + 1}`, true, sections.length, allowedImages));
   const post = { title, description, category: value.category, keywords, takeaways, sources, sections, cover, images, faq };
+  if(value.byline!=null){
+    if(typeof value.byline!=='object'||Array.isArray(value.byline))fail(400,'Invalid article author details.');
+    const name=text(value.byline.name||'','Author name',0,120),organization=text(value.byline.organization||'','Author organisation',0,160);
+    if(name||organization)post.byline={name,organization};
+  }
   if (new TextEncoder().encode(JSON.stringify(post)).byteLength > CONTENT_LIMITS.postBytes) fail(413, 'This post is too large. Use fewer or smaller images.');
   return post;
 }
@@ -108,7 +113,7 @@ export function editableArticle(article) {
   const sourceIds = new Map(article.sources.map((s, i) => [s.id, i + 1]));
   return {
     title: article.title, description: article.description, category: article.category,
-    keywords: article.keywords, takeaways: article.takeaways,
+    ...(article.byline?{byline:article.byline}:{}), keywords: article.keywords, takeaways: article.takeaways,
     sources: article.sources.map(s => ({ title: s.title, url: s.url, publisher: s.publisher || 'Source' })),
     sections: article.sections.map(s => ({ heading: s.heading, paragraphs: s.paragraphs.map(p => p.text),
       sourceIds: [...new Set(s.paragraphs.flatMap(p => p.sourceIds.map(id => sourceIds.get(id))))],
@@ -132,7 +137,7 @@ export function articleFiles(row, post, displayName, now) {
   const article = {
     ...original,
     slug: row.slug, publicSlug: row.public_slug || row.slug, title: post.title, description: post.description, category: post.category,
-    keywords: post.keywords, takeaways: post.takeaways, kind: original?.kind || 'explainer', author: original?.author || displayName,
+    byline: post.byline || null, keywords: post.keywords, takeaways: post.takeaways, kind: original?.kind || 'explainer', author: original?.author || displayName,
     publicationChannel: original?.publicationChannel || (original ? 'master-managed' : 'restricted-admin'),
     adminOrigin: original?.adminOrigin || { postId: row.id, ownerId: row.owner_id },
     deskRevision: { postId: row.id, version: row.version },

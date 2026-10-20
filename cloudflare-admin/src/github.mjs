@@ -1,3 +1,4 @@
+import {isSharedOriginal} from './shared-originals.mjs';
 import { fail, articleFiles } from './security.mjs';
 export function githubClient(env, send = fetch) {
   if (!env.GITHUB_TOKEN) fail(503, 'The owner must configure the GitHub publishing secret.');
@@ -62,11 +63,12 @@ export async function commitTree(api, branch, parent, baseTree, tree, message) {
 export async function publishToGitHub(env, row, post, displayName, send = fetch, actor = { id: row.owner_id, role: 'editor' }) {
   const master = actor.role === 'master';
   if (!safeSlug(row.slug) || !/^[a-f0-9-]{36}$/.test(row.id)) fail(403, 'Invalid publishing namespace.');
-  if (!master && (actor.id !== row.owner_id || row.source_json)) fail(403, 'You cannot modify this article.');
+  if (!master && !isSharedOriginal(row.slug) && (actor.id !== row.owner_id || row.source_json)) fail(403, 'You cannot modify this article.');
   const { api, branch } = githubClient(env, send), { parent, baseTree } = await headOf(api, branch);
   const file = await api(`/contents/blogposts/${row.slug}/article.json?ref=${parent}`, 'GET', undefined, true);
   const current = file ? decode(file) : null;
-  if (current && !master && (current.publicationChannel !== 'restricted-admin' || current.adminOrigin?.postId !== row.id || current.adminOrigin?.ownerId !== row.owner_id)) fail(403, 'You cannot modify this article.');
+  if(current&&current.slug!==row.slug)fail(409,'Article namespace mismatch.');
+  if (current && !master && !isSharedOriginal(row.slug) && (current.publicationChannel !== 'restricted-admin' || current.adminOrigin?.postId !== row.id || current.adminOrigin?.ownerId !== row.owner_id)) fail(403, 'You cannot modify this article.');
   if (!current && row.published_at) fail(409, 'The published article was moved or removed. Contact the master admin.');
   const resultUrl = `${env.SITE_ORIGIN}/blogposts/${row.public_slug || row.slug}/`;
   if (current?.deskRevision?.postId === row.id && current.deskRevision.version === row.version && (current.publicSlug || current.slug) === (row.public_slug || row.slug)) return { commit: parent, publishedAt: current.datePublished, url: resultUrl, alreadyPublished: true };
@@ -84,10 +86,10 @@ export async function publishToGitHub(env, row, post, displayName, send = fetch,
 export async function deleteFromGitHub(env, row, actor, send = fetch) {
   const master = actor.role === 'master';
   if (!safeSlug(row.slug) || !/^[a-f0-9-]{36}$/.test(row.id)) fail(403, 'Invalid removal target.');
-  if (!master && (actor.id !== row.owner_id || row.source_json)) fail(403, 'You can remove only your own desk-created posts.');
+  if (!master && !isSharedOriginal(row.slug) && (actor.id !== row.owner_id || row.source_json)) fail(403, 'You can remove only your own desk-created posts.');
   const { api, branch } = githubClient(env, send), { parent, baseTree } = await headOf(api, branch);
   const existing = await api(`/contents/blogposts/${row.slug}/article.json?ref=${parent}`, 'GET', undefined, true);
-  if (existing && !master) {
+  if (existing && !master && !isSharedOriginal(row.slug)) {
     const current = decode(existing);
     if (current.publicationChannel !== 'restricted-admin' || current.adminOrigin?.postId !== row.id || current.adminOrigin?.ownerId !== row.owner_id) fail(403, 'You cannot remove this article.');
   }

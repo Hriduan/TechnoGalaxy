@@ -31,7 +31,7 @@ test('Invitation is not a substitute for account authentication or contributor o
   const h=await setup(t);
   assert.equal((await h.request('/api/posts')).status,401);
   const session=await h.login();
-  assert.equal((await h.request('/api/catalog',session)).status,403);
+  assert.equal((await h.request('/api/catalog',session)).status,200);
   assert.equal((await h.request('/api/me',{...session,entry:false})).status,404);
   assert.equal((await h.request('/api/me?invite='+ENTRY_TOKEN,{...session,entry:false})).status,404);
 });

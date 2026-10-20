@@ -1,0 +1,41 @@
+import test from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';
+import {createHarness,fixture} from './harness.mjs';import {ORIGINAL_SLUGS,isSharedOriginal} from '../src/shared-originals.mjs';
+const originals=JSON.parse(fs.readFileSync(new URL('./fixtures/original-articles.json',import.meta.url)));
+test('Exact original 25 are shared across admins; ownership, stale-write and publishing boundaries remain enforced',async t=>{
+ assert.deepEqual([...ORIGINAL_SLUGS].sort(),originals.map(p=>p.slug).sort());assert(!isSharedOriginal('unrelated-private-story'));
+ const h=await createHarness();t.after(()=>h.dispose());for(const p of originals)h.remote.set(`blogposts/${p.slug}/article.json`,p);
+ h.remote.set('src/client/app.js','protected');const a=await h.login(),b=await h.login('editor_two','192.0.2.22');
+ const call=async(path,user,body)=>{const r=await h.request('/api'+path,{...user,...(body?{method:'POST',body}:{})});return {status:r.status,value:await r.json()};};
+ const imported=[];
+ for(const p of originals){const r=await call('/import',a,{slug:p.slug});assert.equal(r.status,201,JSON.stringify(r));imported.push(r.value.id);assert.equal((await call('/posts/'+r.value.id,b)).status,200);}
+ assert.equal((await call('/posts',b)).value.posts.length,25);
+ assert.equal((await call('/import',b,{slug:'unrelated-private-story'})).status,403);
+ const id=imported[0],initial=(await call('/posts/'+id,b)).value;const post={...initial.post,byline:{name:'Guest test author',organization:'Independent engineering desk'}};
+ let r=await call('/posts/'+id,b,{version:initial.version,post});assert.equal(r.status,200,JSON.stringify(r));const version=r.value.version;
+ assert.equal((await call('/posts/'+id,b,{version:initial.version,post})).status,409);
+ assert.equal((await h.DB.prepare('SELECT owner_id FROM posts WHERE id=?').bind(id).first()).owner_id,'editor_two');
+ assert.equal((await call('/posts/'+id+'/publish',a,{version,confirmed:true})).status,409);
+ r=await call('/posts/'+id+'/publish',b,{version,confirmed:true});assert.equal(r.status,200,JSON.stringify(r));
+ const published=h.remote.get(`blogposts/${originals[0].slug}/article.json`);assert.deepEqual(published.byline,post.byline);assert.equal(published.datePublished,originals[0].datePublished);assert.equal(published.slug,originals[0].slug);assert.deepEqual(published.images,originals[0].images);
+ const when=Date.now()+120000;r=await call('/posts/'+id+'/schedule',b,{version,confirmed:true,scheduledAt:new Date(when).toISOString()});assert.equal(r.status,200,JSON.stringify(r));
+ assert.equal((await call('/posts/'+id,a,{version,confirmed:true,post})).status,409);
+ assert.equal((await call('/posts/'+id+'/cancel-schedule',a,{version})).status,200);
+ r=await call('/posts/'+id,a,{version,post});assert.equal(r.status,200);const next=r.value.version;
+ r=await call('/posts/'+id+'/schedule',a,{version:next,confirmed:true,scheduledAt:new Date(when).toISOString()});assert.equal(r.status,200,JSON.stringify(r));await h.runScheduled(when+1);
+ assert.equal((await h.DB.prepare('SELECT schedule_state FROM posts WHERE id=?').bind(id).first()).schedule_state,'published');
+ const privatePost=await call('/posts',a,{post:fixture()});assert.equal(privatePost.status,201);
+ assert.equal((await call('/posts/'+privatePost.value.id,b)).status,404);assert(!(await call('/posts',b)).value.posts.some(x=>x.id===privatePost.value.id));
+ h.env.ADMIN_USERS_JSON=JSON.stringify(h.users.map(u=>u.id==='editor_two'?{...u,permissions:{editArticles:false,removeArticles:false}}:u));
+ assert.equal((await call('/posts/'+id,b,{version:next,post})).status,403);
+ assert.equal((await call('/posts/'+id+'/delete',b,{version:next,confirmed:true,confirmSlug:originals[0].slug})).status,403);
+ h.env.ADMIN_USERS_JSON=JSON.stringify(h.users);
+ assert.equal((await call('/posts/'+id+'/delete',b,{version:next,confirmed:true,confirmSlug:originals[0].slug})).status,200);assert.equal(h.remote.get('src/client/app.js'),'protected');
+});
+test('Taking over a shared original as the approval-target admin cannot bypass review',async t=>{
+ const h=await createHarness();t.after(()=>h.dispose());h.env.ADMIN_USERS_JSON=JSON.stringify(h.users.map(u=>u.id==='editor_two'?{...u,username:'muser_fawmin'}:u));
+ const a=await h.login(),b=await h.login('muser_fawmin','192.0.2.23');const source=originals[0];h.remote.set(`blogposts/${source.slug}/article.json`,source);
+ const imported=await (await h.request('/api/import',{...a,method:'POST',body:{slug:source.slug}})).json();const current=await (await h.request('/api/posts/'+imported.id,b)).json();
+ await h.DB.prepare('UPDATE editorial_control SET enabled=1,revision=revision+1 WHERE id=1').run();
+ const save=await h.request('/api/posts/'+current.id,{...b,method:'POST',body:{version:current.version,post:current.post}});assert.equal(save.status,200,await save.clone().text());const version=(await save.json()).version;
+ const result=await h.request('/api/posts/'+current.id+'/publish',{...b,method:'POST',body:{version,confirmed:true}});assert.equal(result.status,202,await result.clone().text());assert((await result.json()).pendingApproval);assert.equal(h.calls.filter(x=>x.route==='/git/refs/heads/main').length,0);
+});

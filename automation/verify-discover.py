@@ -2,6 +2,7 @@
 """Read-only local/live verification. Does not publish articles or change configuration."""
 import argparse,datetime,hashlib,json,pathlib,re,sys,urllib.request,urllib.error,xml.etree.ElementTree as ET
 from html.parser import HTMLParser
+from html import unescape
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 ORIGIN='https://technogalaxy.tech'
 AUTHOR=ORIGIN+'/author/hriduan-omor-siam/'
@@ -38,10 +39,16 @@ def main():
  baseline=json.loads((ROOT/'automation/readiness-baseline.json').read_text());profile=json.loads((ROOT/'src/author.json').read_text());now=datetime.datetime.now(datetime.timezone.utc)
  def article(url,old=False):
   text,_=get(url);p=Page(text);assert len(p.robots)==1,f'{len(p.robots)} robots tags';assert p.robots[0]=='max-image-preview:large, max-snippet:-1, max-video-preview:-1',p.robots
-  schema=next(x for x in p.schemas if x.get('@type')=='NewsArticle');assert schema['author']=={'@type':'Person','name':profile['name'],'url':AUTHOR};assert p.canonical==url
+  schema=next(x for x in p.schemas if x.get('@type')=='NewsArticle')
+  sources=[json.loads(f.read_text()) for f in (ROOT/'blogposts').glob('*/article.json')];source=next((s for s in sources if ORIGIN+'/blogposts/'+s.get('publicSlug',s['slug'])+'/'==url),{})
+  byline=source.get('byline') or {};name=byline.get('name') or profile['name'];organization=byline.get('organization') or profile.get('organizationName','TechnoGalaxy')
+  expected={'@type':'Person','name':name}
+  if name==profile['name']:expected['url']=AUTHOR
+  if byline.get('organization') or organization!='TechnoGalaxy':expected['affiliation']={'@type':'Organization','name':organization}
+  assert schema['author']==expected;assert p.canonical==url
   images=schema['image'] if isinstance(schema['image'],list) else [schema['image']];assert images and all(x.startswith('https://') for x in images);assert images[0] in text
   for key in ['datePublished','dateModified']:assert instant(schema[key]).tzinfo is not None,f'{key}: timezone absent'
-  assert re.search(r'<a[^>]+rel="author"[^>]+href="[^"]*author/hriduan-omor-siam/"',text),'Linked byline absent'
+  if name==profile['name']:assert re.search(r'<a[^>]+rel="author"[^>]+href="[^"]*author/hriduan-omor-siam/"',text),'Linked byline absent'
   if url in baseline['articles']:assert digest(schema)==baseline['articles'][url]['schemaHash'],'An existing non-author schema field changed'
   return url
  old=args.old_url or sorted(baseline['articles'],key=lambda u:baseline['articles'][u]['published'])[0]
@@ -64,7 +71,7 @@ def main():
   return f'HTTP 200; valid namespaced XML; {len(urls)} articles within 48h (empty is valid)'
  check('News sitemap',news)
  def author():
-  html,_=get(AUTHOR);p=Page(html);assert profile['bio'] in html;assert 'class="section author-articles"' in html;schema=next(x for x in p.schemas if x.get('@type')=='Person');assert schema['url']==AUTHOR;assert schema['name']==profile['name'];assert schema['sameAs']==profile['sameAs'];assert 'author-monogram' in html
+  html,_=get(AUTHOR);p=Page(html);assert profile['bio'] in unescape(html);assert 'class="section author-articles"' in html;schema=next(x for x in p.schemas if x.get('@type')=='Person');assert schema['url']==AUTHOR;assert schema['name']==profile['name'];assert schema['sameAs']==profile['sameAs'];assert 'author-monogram' in html
   return 'HTTP 200; exact configured bio, article list, TG monogram and Person schema'
  check('Author page',author)
  def sitemap():

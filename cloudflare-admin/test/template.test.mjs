@@ -38,7 +38,7 @@ test('Admin-authored stories use the unchanged public template and stay out of a
     assert.equal((html.match(/data-content-heading/g) || []).length, 100);
     assert.equal((html.match(/<li id="source-/g) || []).length, 100);
     assert(html.includes('inline-20.png'));
-    assert(html.includes('Contributor-authored · source-linked')); assert(html.includes('Hriduan Omor Siam')); assert(html.includes('rel="author"'));
+    assert(html.includes('Contributor-authored · source-linked')); assert(html.includes(JSON.parse(fs.readFileSync(path.join(dir,'src/author.json'))).name.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])))); assert(html.includes('rel="author"'));
     assert(!html.includes('<script>alert("unsafe")</script>')); assert(html.includes('&lt;script&gt;'));
     for (const file of ['index.html', 'articles/index.html', 'updates/index.html', 'feed.xml', 'sitemap.xml', 'assets/js/public-data.js']) {
       const text = fs.readFileSync(path.join(dir, 'dist', file), 'utf8'); assert(text.includes(row.public_slug), `Missing public integration in ${file}`); assert(!text.includes('/muser_faw'));
