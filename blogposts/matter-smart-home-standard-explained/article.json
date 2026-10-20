@@ -5,7 +5,7 @@
   "category": "connected",
   "kind": "explainer",
   "datePublished": "2026-10-03T07:00:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T22:41:16.734Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/matter-smart-home-standard-explained/images/cover.webp",
   "thumbnail": "blogposts/matter-smart-home-standard-explained/images/cover-thumb.webp",
@@ -27,8 +27,8 @@
       "id": 1,
       "title": "Build with Matter · Connectivity Standards Alliance",
       "url": "https://csa-iot.org/all-solutions/matter/",
-      "accessedAt": "2026-10-13",
-      "publisher": "Connectivity Standards Alliance"
+      "publisher": "Connectivity Standards Alliance",
+      "accessedAt": "2026-10-13"
     }
   ],
   "sections": [
@@ -321,5 +321,20 @@
   ],
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "matter-smart-home-standard-explained",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "26e2e701-c0fd-4f17-bc50-3bb0551399c2",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "26e2e701-c0fd-4f17-bc50-3bb0551399c2",
+    "version": 2
+  }
 }
