@@ -1,8 +1,14 @@
 {
   "slug": "admin-nvidia-s-cupotential-and-the-road-to-the-ai-defined-fab-d161f33b",
+  "publicSlug": "admin-nvidia-s-cupotential-and-the-road-to-the-ai-defined-fab-d161f33b",
   "title": "NVIDIA's cuPotential and the Road to the AI-Defined Fab",
   "description": "NVIDIA unveiled cuPotential at SEMICON West 2026, betting on 'AI-defined fabs.' We unpack what the benchmarks really show — and what they don't.",
   "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
   "keywords": [
     "NVIDIA",
     "cuPotential",
@@ -27,7 +33,7 @@
   },
   "deskRevision": {
     "postId": "d161f33b-582e-4bb5-9938-c06febde2d63",
-    "version": 11
+    "version": 12
   },
   "editorial": {
     "status": "editor-authored",
@@ -35,7 +41,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-17T04:50:41.043Z",
-  "dateModified": "2026-10-17T05:31:26.224Z",
+  "dateModified": "2026-10-20T21:55:50.438Z",
   "image": "blogposts/admin-nvidia-s-cupotential-and-the-road-to-the-ai-defined-fab-d161f33b/images/cover.jpg",
   "thumbnail": "blogposts/admin-nvidia-s-cupotential-and-the-road-to-the-ai-defined-fab-d161f33b/images/cover.jpg",
   "imageAlt": "Figure 1 — Atomic-scale simulation over a silicon wafer",
@@ -77,42 +83,42 @@
       "title": "NVIDIA and Semiconductor Leaders Advance AI Across Chip Design and Manufacturing for AI-Defined Fabs",
       "url": "https://rss.globenewswire.com/news-release/2026/10/14/3380979/0/en/nvidia-and-semiconductor-leaders-advance-ai-across-chip-design-and-manufacturing-for-ai-defined-fabs.html",
       "publisher": "NVIDIA via GlobeNewswire",
-      "accessedAt": "2026-10-17"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 2,
       "title": "NVIDIA Aims Physical AI and cuPotential at AI-Defined Fabs",
       "url": "https://futurumgroup.com/insights/nvidias-cupotential-takes-the-cuda-moat-down-to-the-atom-in-the-ai-defined-fab/",
       "publisher": "The Futurum Group",
-      "accessedAt": "2026-10-17"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 3,
       "title": "NVIDIA debuts cuPotential to speed agentic chemistry",
       "url": "https://thegputrade.com/news/nvidia-debuts-cupotential-to-speed-agentic-chemistry-0vsmm8zs/",
       "publisher": "The GPU Trade",
-      "accessedAt": "2026-10-17"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 4,
       "title": "Nvidia introduces cuPotential for chipmaking simulations as firms adopt CUDA-X",
       "url": "https://www.aiaffairs.com/technology/nvidia-cupotential-chipmaking-simulations-cuda-x/",
       "publisher": "AI Affairs",
-      "accessedAt": "2026-10-17"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 5,
       "title": "NVIDIA expands semiconductor design and manufacturing libraries",
       "url": "https://www.inelectronics.co.uk/nvidia-expands-semiconductor-design-and-manufacturing-libraries/",
       "publisher": "IN Electronics & Design",
-      "accessedAt": "2026-10-17"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 6,
       "title": "NVIDIA and Semiconductor Leaders Advance AI Across Chip Design and Manufacturing for AI-Defined Fabs",
       "url": "https://www.linkedin.com/posts/nvidia-ai-infra_nvidia-and-semiconductor-leaders-advance-activity-7516175035204591617-wYV5",
       "publisher": "NVIDIA AI Infrastructure",
-      "accessedAt": "2026-10-17"
+      "accessedAt": "2026-10-20"
     }
   ],
   "sections": [
