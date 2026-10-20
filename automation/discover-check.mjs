@@ -12,6 +12,17 @@ function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(x=>x.
 let htmlCount=0;for(const file of walk(out).filter(x=>x.endsWith('.html'))){const html=fs.readFileSync(file,'utf8');assert(robots(html).length<=1,file);const popup=html.match(/<dialog class="privacy-dialog"[\s\S]*?<\/dialog>/)?.[0];if(popup){const text=popup.replace(/<[^>]*>/g,'');assert(!/adsense|adsterra/i.test(text),'Provider brand in permission popup '+file);}htmlCount++;}
 const author=fs.readFileSync(path.join(out,'author/hriduan-omor-siam/index.html'),'utf8');assert(author.includes(esc(profile.bio)));assert.deepEqual(schema(author).find(x=>x['@type']==='Person').sameAs,profile.sameAs);
 const sitemap=fs.readFileSync(path.join(out,'sitemap.xml'),'utf8');assert(sitemap.includes('/author/hriduan-omor-siam/'));assert(!sitemap.includes('<loc>https://technogalaxy.tech/topics/</loc>'));assert(fs.readFileSync(path.join(out,'topics/index.html'),'utf8').includes('0;url=../articles/#topics'));
+// The topic hub is retired: only the journal owns the compact topic section.
+const topicRedirect=fs.readFileSync(path.join(out,'topics/index.html'),'utf8');
+assert(topicRedirect.includes('<link rel="canonical" href="https://technogalaxy.tech/articles/">'));
+assert(topicRedirect.includes('<meta name="robots" content="noindex">'));
+assert(!topicRedirect.includes('data-post-card'));
+for(const file of walk(out).filter(x=>x.endsWith('.html'))){
+ const html=fs.readFileSync(file,'utf8');
+ for(const nav of [html.match(/<nav id="mobile-nav"[\s\S]*?<\/nav>/)?.[0],html.match(/<footer[\s\S]*?<\/footer>/)?.[0]])if(nav)assert(!nav.includes('>Browse topics</a>'),file);
+}
+const journal=fs.readFileSync(path.join(out,'articles/index.html'),'utf8');assert(journal.includes('id="topics"'));assert(journal.includes('class="journal-topics"'));
+console.log('PASS: no duplicate Browse topics navigation; old topic hub is noindex redirect with journal canonical; journal topic section retained.');
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'tg-discover-'));
 try{
  for(const dir of ['src','blogposts'])fs.cpSync(path.join(root,dir),path.join(temp,dir),{recursive:true});
