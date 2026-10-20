@@ -17,7 +17,7 @@
   ],
   "kind": "explainer",
   "datePublished": "2026-10-06T07:00:00+06:00",
-  "dateModified": "2026-10-20T18:20:57Z",
+  "dateModified": "2026-10-20T23:02:42.839Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/zero-trust-resource-access-explained/images/cover.webp",
   "thumbnail": "blogposts/zero-trust-resource-access-explained/images/cover-thumb.webp",
@@ -271,5 +271,20 @@
   ],
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "zero-trust-resource-access-explained",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "0732d5a1-9656-494e-aa28-96810066348f",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "0732d5a1-9656-494e-aa28-96810066348f",
+    "version": 2
+  }
 }
