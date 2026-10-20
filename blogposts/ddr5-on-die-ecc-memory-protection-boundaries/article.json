@@ -215,7 +215,7 @@
     }
   ],
   "datePublished": "2026-10-13T06:30:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T22:06:20.005Z",
   "images": [
     {
       "src": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/hero.webp",
@@ -280,5 +280,20 @@
   "imageCaption": "Original graphic cover illustrating the article’s central topic. Conceptual artwork, not a measured result or a product specification; detailed source-linked diagrams appear in the guide.",
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "ddr5-on-die-ecc-memory-protection-boundaries",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "c8e5e077-4893-45fd-b8fc-d7378bb0b32c",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "c8e5e077-4893-45fd-b8fc-d7378bb0b32c",
+    "version": 2
+  }
 }
