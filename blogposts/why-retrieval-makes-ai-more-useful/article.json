@@ -5,7 +5,7 @@
   "category": "ai",
   "kind": "explainer",
   "datePublished": "2026-10-02T06:30:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T22:59:19.683Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/why-retrieval-makes-ai-more-useful/images/cover.webp",
   "thumbnail": "blogposts/why-retrieval-makes-ai-more-useful/images/cover-thumb.webp",
@@ -27,8 +27,8 @@
       "id": 1,
       "title": "Retrieval · OpenAI API",
       "url": "https://developers.openai.com/api/docs/guides/retrieval",
-      "accessedAt": "2026-10-13",
-      "publisher": "OpenAI"
+      "publisher": "OpenAI",
+      "accessedAt": "2026-10-13"
     }
   ],
   "sections": [
@@ -321,5 +321,20 @@
   ],
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "why-retrieval-makes-ai-more-useful",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "30e65b35-4756-4369-b0d5-8bd15eab7555",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "30e65b35-4756-4369-b0d5-8bd15eab7555",
+    "version": 2
+  }
 }
