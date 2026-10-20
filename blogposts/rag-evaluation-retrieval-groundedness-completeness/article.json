@@ -210,7 +210,7 @@
     }
   },
   "datePublished": "2026-10-11T06:30:00+06:00",
-  "dateModified": "2026-10-20T18:20:57Z",
+  "dateModified": "2026-10-20T22:49:50.785Z",
   "images": [
     {
       "src": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/editorial-1.webp",
@@ -246,5 +246,20 @@
   "imageCaption": "Compute appliance beside two trays of evidence cards and a magnifying glass. AI-generated editorial illustration; not a documentary photograph, exact circuit diagram or measured result. Mint Prism graphic treatment applied to the original illustrative artwork.",
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "rag-evaluation-retrieval-groundedness-completeness",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "f27e1453-fc14-4404-84bb-f6bb055dfeb2",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "f27e1453-fc14-4404-84bb-f6bb055dfeb2",
+    "version": 2
+  }
 }
