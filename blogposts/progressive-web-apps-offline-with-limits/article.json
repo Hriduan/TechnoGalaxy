@@ -17,7 +17,7 @@
   ],
   "kind": "explainer",
   "datePublished": "2026-10-05T07:00:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T22:47:53.929Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/progressive-web-apps-offline-with-limits/images/cover.webp",
   "thumbnail": "blogposts/progressive-web-apps-offline-with-limits/images/cover-thumb.webp",
@@ -271,5 +271,20 @@
   ],
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "progressive-web-apps-offline-with-limits",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "f5caaf9a-c2c4-488c-b930-a2e7d8019de5",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "f5caaf9a-c2c4-488c-b930-a2e7d8019de5",
+    "version": 2
+  }
 }
