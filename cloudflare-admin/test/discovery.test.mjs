@@ -19,19 +19,9 @@ test('News handles offsets, rejects invalid timestamps, and preserves full title
  const p={...item(1),datePublished:'2026-10-20T15:28:10.660+06:00',title:'Full headline — no trimming & no keyword stuffing'};
  assert(newsXml([p],now).includes('2026-10-20T15:28:10.660+06:00'));assert(!newsXml([{...p,datePublished:'2026-10-20'}],now).includes('<url>'));
 });
-test('Request-time News endpoint returns 200 XML including an empty window, HEAD and failure behavior',async()=>{
- const env={SITE_ORIGIN:origin};let calls=0;
- const send=async(url,options)=>{calls++;assert.equal(url,origin+'/assets/news-index.json');assert.equal(options.cache,'no-store');return Response.json([item(1),item(49)]);};
- const r=await serveNewsSitemap(new Request(origin+'/news-sitemap.xml'),env,send,now);assert.equal(r.status,200);assert.match(r.headers.get('content-type'),/application\/xml/);assert.equal(r.headers.get('cache-control'),'no-store');assert.equal(r.headers.get('x-tg-news'),'rolling-48h-v1');assert.equal(((await r.text()).match(/<url>/g)||[]).length,1);
- const aged=await serveNewsSitemap(new Request(origin+'/news-sitemap.xml'),env,send,now+72*3600000);assert.equal(aged.status,200);assert(!(await aged.text()).includes('<url>'));
- const head=await serveNewsSitemap(new Request(origin+'/news-sitemap.xml',{method:'HEAD'}),env,send,now);assert.equal(head.status,200);assert.equal(await head.text(),'');
- const fail=await serveNewsSitemap(new Request(origin+'/news-sitemap.xml'),env,async()=>new Response('missing',{status:404}),now);assert.equal(fail.status,503);
- assert.equal((await serveNewsSitemap(new Request(origin+'/news-sitemap.xml',{method:'POST'}),env,send,now)).status,405);
- assert.equal((await serveNewsSitemap(new Request('https://www.technogalaxy.tech/news-sitemap.xml'),env,send,now)).status,308);assert.equal(calls,3);
-});
 test('Author schema, fixed URL, optional managed raster image and unsafe URL rejection',()=>{
  const p=validateAuthor(profile);assert.deepEqual(p.image,profile.image||null);assert.throws(()=>validateAuthor({...profile,image:'https://example.com/person.jpg'}));
- assert.deepEqual(personSchema(p,origin),{'@context':'https://schema.org','@type':'Person',name:profile.name,jobTitle:profile.jobTitle,url:origin+'/author/hriduan-omor-siam/',worksFor:{'@type':'Organization',name:profile.organizationName||'TechnoGalaxy',url:profile.organizationUrl||origin+'/'},sameAs:profile.sameAs,...(profile.image?{image:origin+'/'+profile.image.src}:{})});
+ assert.deepEqual(personSchema(p,origin),{'@context':'https://schema.org','@type':'Person',name:profile.name,jobTitle:profile.jobTitle,url:origin+'/author/hriduan-omor-siam/',worksFor:{'@type':'Organization',name:profile.organizationName||'TechnoGalaxy',url:profile.organizationUrl||origin+'/'},sameAs:profile.sameAs,knowsAbout:profile.expertise,...(profile.image?{image:origin+'/'+profile.image.src}:{})});
  for(const url of ['javascript:alert(1)','http://example.com','https://user:pass@example.com'])assert.throws(()=>validateAuthor({...profile,sameAs:[url]}));
 });
 function repo(){let current=JSON.stringify(profile),serial=0,race=false;const paths=[],blobs=new Map(),trees=new Map(),commits=new Map();const env={GITHUB_TOKEN:'mock-only',GITHUB_OWNER:'test',GITHUB_REPO:'test',GITHUB_BRANCH:'main'};

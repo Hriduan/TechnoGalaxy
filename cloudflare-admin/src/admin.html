@@ -204,7 +204,7 @@ function collectImage(card, inline = false) {
 }
 function collect() {
   return {
-    byline:{name:$('article-author-name').value.trim(),organization:$('article-author-organization').value.trim()}, title: $('title').value, description: $('description').value, category: $('category').value,
+    byline:{name:$('article-author-name').value.trim(),organization:$('article-author-organization').value.trim(),explicit:true}, title: $('title').value, description: $('description').value, category: $('category').value,
     keywords: $('keywords').value.split(',').map(x => x.trim()).filter(Boolean),
     takeaways: $('takeaways').value.split('\n').map(x => x.trim()).filter(Boolean),
     sources: [...$('sources').children].map(card => ({ title: card.querySelector('.source-title').value, url: card.querySelector('.source-url').value, publisher: card.querySelector('.source-publisher').value })),
@@ -217,11 +217,12 @@ function collect() {
   };
 }
 function openEditor(data = null) {
-  selected = data ? { id: data.id, slug: data.slug, publicSlug: data.publicSlug || data.slug, version: data.version, scheduledAt: data.scheduledAt, scheduleState: data.scheduleState, scheduleError: data.scheduleError, reviewState:data.reviewState, reviewNote:data.reviewNote, reviewAction:data.reviewAction } : null; imageLimit = data?.imageLimit || 20;
+  selected = data ? { id: data.id, slug: data.slug, publicSlug: data.publicSlug || data.slug, publishedAt: data.publishedAt, version: data.version, scheduledAt: data.scheduledAt, scheduleState: data.scheduleState, scheduleError: data.scheduleError, reviewState:data.reviewState, reviewNote:data.reviewNote, reviewAction:data.reviewAction } : null; imageLimit = data?.imageLimit || 20;
   const post = data?.post;
   $('empty-editor').hidden = true; $('editor').hidden = false; $('editor').reset();
   for (const id of ['title', 'description']) $(id).value = post?.[id] || '';
-  $('article-author-name').value=post?.byline?.name||'';$('article-author-organization').value=post?.byline?.organization||'';
+  $('article-author-name').value=post?.byline?.explicit?post.byline.name:(post?.byline?.name||'Hriduan Omor Siam');$('article-author-organization').value=post?.byline?.explicit?post.byline.organization:(post?.byline?.organization||'TechnoGalaxy');
+  publicationLabel();
   $('category').value = post?.category || 'ai'; $('keywords').value = post?.keywords.join(', ') || '';
   $('takeaways').value = post?.takeaways.join('\n') || '';
   for (const id of ['sources', 'sections', 'cover', 'images', 'faqs']) $(id).replaceChildren();
@@ -243,7 +244,7 @@ async function refreshList(append = false) {
   for (const post of data.posts) {
     const button = el('button', '', 'post-item'); button.type = 'button';
     button.setAttribute('aria-current', String(selected?.id === post.id));
-    button.append(el('strong', post.title), el('small', (post.review_state==='pending'?'Waiting for approval':post.review_state==='changes_requested'?'Changes requested':['scheduled', 'processing'].includes(post.schedule_state) ? 'Scheduled · ' + formatDate(post.scheduled_at) : post.schedule_state === 'failed' ? 'Schedule failed — open to review' : post.published_at ? (post.published_version < post.version ? 'Published · unpublished edits' : 'Published') : 'Private draft') + ' · ' + new Date(post.updated_at).toLocaleDateString('en-GB',{timeZone:'UTC'})));
+    button.append(el('strong', post.title), el('small', (post.review_state==='pending'?'Waiting for approval':post.review_state==='changes_requested'?'Changes requested':['scheduled', 'processing'].includes(post.schedule_state) ? 'Scheduled · ' + formatDate(post.scheduled_at) : post.schedule_state === 'failed' ? 'Schedule failed — open to review' : post.published_at ? (post.published_version < post.version ? 'Published · unpublished edits' : 'Published') : 'Private draft') + ' · ' + (post.published_at?'Published '+formatDate(post.published_at)+(Date.parse(post.published_modified_at)>Date.parse(post.published_at)?' · Last modified '+formatDate(post.published_modified_at):''):'Draft saved '+formatDate(post.updated_at))));
     button.addEventListener('click', () => action(async () => {
       if (dirty && !await ask('Discard your unsaved changes and open this story?')) return;
       const data = await api('/posts/' + post.id); openEditor(data); await refreshList();
@@ -300,10 +301,11 @@ $('publish').addEventListener('click', () => action(async () => {
   if (!$('rights').checked) throw Error('Confirm that you have checked the article and have permission to publish the content.');
   if (!$('editor').reportValidity()) return;
   if (collect().sections.length < 8) throw Error('Add at least 8 complete sections to preserve the fixed ad positions.');
-  if (!await ask(approvalPolicy.required?'Send this saved revision to the owner or approval admin? It will not publish until approved.':'Publish this article to the public website? It will be committed to GitHub and deployed using the existing website template.', { acceptLabel:approvalPolicy.required?'Confirm submission':'Confirm publish' })) return;
+  if (!await ask(approvalPolicy.required?(selected?.publishedAt?'Update request: send this saved revision for approval? It will not publish until approved.':'Send this saved revision to the owner or approval admin? It will not publish until approved.'):(selected?.publishedAt?'Update this published article? Its original publication date and URL will remain unchanged.':'Publish this article to the public website? It will be committed to GitHub and deployed using the existing website template.'), { acceptLabel:selected?.publishedAt?'Update':approvalPolicy.required?'Confirm submission':'Confirm publish' })) return;
   await save(); if (dirty) throw Error('You changed the story while it was saving. Review it, then publish again.'); const result = await api('/posts/' + selected.id + '/publish', { method: 'POST', body: JSON.stringify({ version: selected.version, confirmed: true }) });
   if(result.pendingApproval){openEditor(await api('/posts/'+selected.id));await refreshList();status(result.message);return;}
   $('editor-state').textContent = 'PUBLICATION SUBMITTED'; $('save-state').textContent = dirty ? 'Publication submitted, but you have additional unsaved changes.' : 'Publication submitted. The site updates after its GitHub Pages build succeeds.';
+  selected.publishedAt=result.publishedAt||selected.publishedAt;publicationLabel();
   await refreshList(); status(result.message + (result.url?' Article: '+result.url:''));
 }));
 $('more-posts').addEventListener('click', () => action(() => refreshList(true)));
@@ -409,11 +411,12 @@ window.addEventListener('beforeunload', event => { if (dirty || offerDirty) { ev
 // Owner controls and reviewer workspace are private authenticated pages, not public navigation.
 let approvalPolicy={enabled:false,required:false,canReview:false}, controlRevision=null, reviewSelected=null, contactRevision=null;
 function hideControlPages(){if($('author-settings')){$('author-settings').hidden=true;$('author-settings-form').reset();authorRevision=null;authorDirty=false;}if($('account-editor')){$('account-editor').reset();$('account-editor').hidden=true;managedSelection=null;}for(const id of ['admin-navigation','admin-control-page','reviews-page'])$(id).hidden=true;$('admin-account-list').replaceChildren();$('approval-events').replaceChildren();$('review-list').replaceChildren();$('review-preview').replaceChildren();reviewSelected=null;contactRevision=null;$('correction-email-list').replaceChildren();$('correction-email-count').textContent='';}
+function publicationLabel(){ $('publish').textContent=selected?.publishedAt?'Update':approvalPolicy.required?'Submit for approval ↗':'Publish now ↗'; }
 async function configureApproval(me){
  approvalPolicy=me.approval||approvalPolicy;
  $('admin-navigation').hidden=false;$('author-settings-link').hidden=role!=='master';$('admin-control-link').hidden=role!=='master';$('reviews-link').hidden=!approvalPolicy.canReview;
  $('approval-notice').hidden=!approvalPolicy.required;
- $('publish').textContent=approvalPolicy.required?'Submit for approval ↗':'Publish now ↗';
+ publicationLabel();
  $('schedule').textContent=approvalPolicy.required?'Request approved schedule':'Schedule post';
  if(location.pathname.endsWith('/admin-control')){if(role!=='master')throw Error('Only the owner can open Admin control.');$('desk').hidden=true;$('admin-control-page').hidden=false;await loadControl();}
  if(location.pathname.endsWith('/reviews')){if(!approvalPolicy.canReview)throw Error('Review access required.');$('desk').hidden=true;$('reviews-page').hidden=false;await loadReviews();}

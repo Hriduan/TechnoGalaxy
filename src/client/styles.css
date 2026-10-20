@@ -262,3 +262,6 @@ html[data-motion=paused] .footer .social-button:hover{transform:none}
 /* Permanent, motion-free author frame, shared by the photo and logo fallback. */
 .author-avatar-frame{display:grid;place-items:center;width:96px;height:96px;padding:5px;border:3px solid transparent;border-radius:24px;margin-bottom:24px;background:linear-gradient(var(--surface),var(--surface)) padding-box,conic-gradient(from 35deg,#57b69b,#9d8cdc,#e6b974,#64c6cf,#57b69b) border-box}
 .author-avatar-frame .author-monogram{margin:0;border:0;border-radius:16px}
+
+/* v2.2 correctness: retain frame/design; reserve intrinsic media and fixed banner slots. */
+.author-intro h2{font-size:clamp(20px,3vw,26px);margin:28px 0 10px}.author-ventures p,.author-mission p{max-width:760px}.article-figure img{height:auto;display:block}.inline-figure img{height:auto}.ad-slot[data-ad-format=rectangle] .ad-reservation{min-height:250px}.ad-slot[data-ad-format=banner] .ad-reservation{min-height:100px}

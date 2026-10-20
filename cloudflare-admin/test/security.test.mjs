@@ -59,7 +59,7 @@ test('Restricted editorial backend: real D1 and mocked GitHub boundary', async t
     const r = await h.request('/api/posts/' + saved.id + '/publish', { ...one, method: 'POST', body: { version: saved.version, confirmed: true } }); assert.equal(r.status, 200, await r.clone().text());
     const result = await r.json(); assert.equal(result.url, `${ORIGIN}/blogposts/${saved.slug}/`);
     const tree = h.calls.find(c => c.route === '/git/trees').body.tree;
-    assert.equal(tree.length, 2); for (const item of tree) { assert(item.path.startsWith('blogposts/' + saved.slug + '/')); assert(item.sha); }
+    assert.equal(tree.length, 3); assert.equal(tree.filter(x=>x.path==='assets/news-index.json').length,1); for (const item of tree) { assert(item.path==='assets/news-index.json'||item.path.startsWith('blogposts/' + saved.slug + '/')); assert(item.sha); }
     const updateRef = h.calls.find(c => c.route === '/git/refs/heads/main'); assert.equal(updateRef.body.force, false);
     const article = h.remote.get(`blogposts/${saved.slug}/article.json`); assert.equal(article.adminOrigin.ownerId, 'editor_one'); assert.equal(article.author, 'First contributor');
     assert.equal(article.publicationChannel, 'restricted-admin'); assert.equal(article.sections[0].paragraphs[0].sourceIds[0], 1);

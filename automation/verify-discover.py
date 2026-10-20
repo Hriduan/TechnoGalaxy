@@ -61,7 +61,7 @@ def main():
  else:results.append({'check':'NEW live article after deployment','status':'PENDING','detail':'Supply --new-url after publishing a real article through the normal admin workflow.'});print('PENDING: no real post-deployment article URL supplied; no test article was published.')
  def news():
   text,headers=get(ORIGIN+'/news-sitemap.xml');
-  if args.base.startswith('https://'):assert {k.lower():v for k,v in headers.items()}.get('x-tg-news')=='rolling-48h-v1','Dynamic Worker not serving this sitemap; deploy Worker and check routes/cache rules'
+  if args.base.startswith('https://'):assert {k.lower():v for k,v in headers.items()}.get('x-tg-news')=='rolling-48h-v2','Dynamic Worker not serving this sitemap; deploy Worker and check routes/cache rules'
   tree=ET.fromstring(text);assert tree.tag=='{'+NS['s']+'}urlset'
   urls=tree.findall('s:url',NS);assert len(urls)<=1000
   for row in urls:
