@@ -20,8 +20,5 @@
   ],
   "organizationName": "TechnoGalaxy",
   "organizationUrl": "https://technogalaxy.tech/",
-  "image": {
-    "src": "assets/images/author-profile-2a1ef9c71df65bc1cee213164f11f039918ad45f9f54f72214070056f7eaedb8.jpg",
-    "alt": "Hriduan Omor Siam"
-  }
+  "image": null
 }
