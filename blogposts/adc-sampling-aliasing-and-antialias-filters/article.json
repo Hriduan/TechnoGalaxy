@@ -233,7 +233,7 @@
     }
   },
   "datePublished": "2026-10-10T06:30:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T21:52:41.328Z",
   "images": [
     {
       "src": "blogposts/adc-sampling-aliasing-and-antialias-filters/images/editorial-1.webp",
@@ -269,5 +269,20 @@
   "imageCaption": "Oscilloscope, ADC board and probe cables. AI-generated editorial illustration; not a documentary photograph, exact circuit diagram or measured result. Mint Prism graphic treatment applied to the original illustrative artwork.",
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "adc-sampling-aliasing-and-antialias-filters",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "b79a188a-499d-44a8-bc6c-7d8e94d8f530",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "b79a188a-499d-44a8-bc6c-7d8e94d8f530",
+    "version": 2
+  }
 }
