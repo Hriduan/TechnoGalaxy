@@ -232,7 +232,7 @@
     }
   },
   "datePublished": "2026-10-09T07:00:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T22:56:11.371Z",
   "images": [
     {
       "src": "blogposts/transformer-efficiency-core-and-copper-losses/images/editorial-1.webp",
@@ -268,5 +268,20 @@
   "imageCaption": "Electrical transformer with copper coils and laminated core. AI-generated editorial illustration; not a documentary photograph, exact circuit diagram or measured result. Mint Prism graphic treatment applied to the original illustrative artwork.",
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "transformer-efficiency-core-and-copper-losses",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "25d1c494-d0d9-49d2-bf08-ac4f1aac3f75",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "25d1c494-d0d9-49d2-bf08-ac4f1aac3f75",
+    "version": 2
+  }
 }
