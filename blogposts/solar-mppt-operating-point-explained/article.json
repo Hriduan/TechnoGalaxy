@@ -210,7 +210,7 @@
     }
   },
   "datePublished": "2026-10-10T07:00:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T22:51:46.626Z",
   "images": [
     {
       "src": "blogposts/solar-mppt-operating-point-explained/images/editorial-1.webp",
@@ -246,5 +246,20 @@
   "imageCaption": "Photovoltaic panel beside a power converter board with copper inductor. AI-generated editorial illustration; not a documentary photograph, exact circuit diagram or measured result. Mint Prism graphic treatment applied to the original illustrative artwork.",
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "solar-mppt-operating-point-explained",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "da677c03-5820-41b6-beb4-b1d2d79600f3",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "da677c03-5820-41b6-beb4-b1d2d79600f3",
+    "version": 2
+  }
 }
