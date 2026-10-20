@@ -4,6 +4,11 @@
   "title": "Meta's Muse Spark Open: a frontier model you can download — and the catch",
   "description": "Meta's 816B-parameter Muse Spark Open is downloadable and runs on two Mac Studios. The specs are real — so are the catches. What the week's open-AI wave means.",
   "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
   "keywords": [
     "open-weight models",
     "Meta",
@@ -28,7 +33,7 @@
   },
   "deskRevision": {
     "postId": "b31ed161-3acc-4e52-8ebd-1e8966a06cf8",
-    "version": 7
+    "version": 8
   },
   "editorial": {
     "status": "editor-authored",
@@ -36,7 +41,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-18T04:00:00.000Z",
-  "dateModified": "2026-10-18T04:00:27.549Z",
+  "dateModified": "2026-10-20T22:43:21.133Z",
   "image": "blogposts/admin-meta-s-muse-spark-open-a-frontier-model-you-can-downloa-b31ed161/images/cover.jpg",
   "thumbnail": "blogposts/admin-meta-s-muse-spark-open-a-frontier-model-you-can-downloa-b31ed161/images/cover.jpg",
   "imageAlt": "Figure 1 — A frontier-scale model rendered as a glowing parameter lattice with an active core",
@@ -78,42 +83,42 @@
       "title": "Meta makes its open models comeback",
       "url": "https://www.thedeepview.com/articles/meta-makes-its-open-models-comeback",
       "publisher": "The Deep View",
-      "accessedAt": "2026-10-18"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 2,
       "title": "Meta Just Released an 816-Billion-Parameter Model You Can Download. Here Is the Catch",
       "url": "https://techfeatured.com/20387/meta-muse-spark-open-816b-open-weights-mac-studio",
       "publisher": "Tech Featured",
-      "accessedAt": "2026-10-18"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 3,
       "title": "Open source and on device: the strategy behind Nvidia's new AI models",
       "url": "https://www.techtarget.com/ai/news/366652514/Open-source-and-on-device-the-strategy-behind-Nvidias-new-AI-models",
       "publisher": "TechTarget",
-      "accessedAt": "2026-10-18"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 4,
       "title": "This Week in AI: New models, security lapses and a market reckoning",
       "url": "https://www.forbesindia.com/article/business/artificial-intelligence/this-week-in-ai-new-models-security-lapses-and-a-market-reckoning/2999578/1",
       "publisher": "Forbes India",
-      "accessedAt": "2026-10-18"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 5,
       "title": "Three Big AI Releases This Week Run on Your Own Hardware. Why Should You Care?",
       "url": "https://medium.com/@akshay_72343/three-big-ai-releases-this-week-run-on-your-own-hardware-why-should-you-care-fec28be04033",
       "publisher": "6 Sense Tech (Medium)",
-      "accessedAt": "2026-10-18"
+      "accessedAt": "2026-10-20"
     },
     {
       "id": 6,
       "title": "Black Forest Labs' open-weights image model FLUX 3 Image Klein runs on consumer GPUs with just 8 GB of VRAM",
       "url": "https://the-decoder.com/black-forest-labs-open-weights-image-model-flux-3-image-klein-runs-on-consumer-gpus-with-just-8-gb-of-vram/",
       "publisher": "The Decoder",
-      "accessedAt": "2026-10-18"
+      "accessedAt": "2026-10-20"
     }
   ],
   "sections": [
