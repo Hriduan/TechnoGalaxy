@@ -1,7 +1,7 @@
 {
   "slug": "buck-converter-duty-cycle-current-ripple",
   "title": "Buck converters: the current ripple behind a lower voltage",
-  "description": "Follow the switching cycle of a buck converter, then connect duty cycle, inductor ripple and component limits without mistaking an ideal equation for a finished design.",
+  "description": "Follow the switching cycle of a buck converter, then connect duty cycle, inductor ripple and component limits without mistaking an ideal equation for a design.",
   "category": "eee",
   "keywords": [
     "buck converter",
@@ -215,7 +215,7 @@
     }
   ],
   "datePublished": "2026-10-12T06:30:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T13:43:47.827Z",
   "images": [
     {
       "src": "blogposts/buck-converter-duty-cycle-current-ripple/images/hero.webp",
@@ -280,5 +280,19 @@
   "imageCaption": "Original graphic cover illustrating the article’s central topic. Conceptual artwork, not a measured result or a product specification; detailed source-linked diagrams appear in the guide.",
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "buck-converter-duty-cycle-current-ripple",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy"
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "eaeb724c-6e16-4786-8b3e-cf12316b0c47",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "eaeb724c-6e16-4786-8b3e-cf12316b0c47",
+    "version": 2
+  }
 }
