@@ -38,7 +38,7 @@
           ]
         },
         {
-          "text": "Here the question is how to evaluate that workflow, rather than repeat the journal's introductory architecture overview. Its focus is how to diagnose outcomes, not how to introduce retrieval itself. The suggested practices are an evaluation framework, not measured results or a claim that one product is best. Start by defining the application task and the mistakes that would make its answers unhelpful. Then preserve enough information to inspect the search and response independently. If an evaluation reports only a single average score, ask which behaviors contributed to it and whether important failures can disappear inside that summary.",
+          "text": "Here the question is how to evaluate that workflow, rather than repeat the website's introductory architecture overview. Its focus is how to diagnose outcomes, not how to introduce retrieval itself. The suggested practices are an evaluation framework, not measured results or a claim that one product is best. Start by defining the application task and the mistakes that would make its answers unhelpful. Then preserve enough information to inspect the search and response independently. If an evaluation reports only a single average score, ask which behaviors contributed to it and whether important failures can disappear inside that summary.",
           "sourceIds": [
             1
           ]
@@ -210,7 +210,7 @@
     }
   },
   "datePublished": "2026-10-11T06:30:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T18:20:57Z",
   "images": [
     {
       "src": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/editorial-1.webp",
