@@ -60,6 +60,16 @@ export async function commitTree(api, branch, parent, baseTree, tree, message) {
   await api('/git/refs/heads/' + branchPath(branch), 'PATCH', { sha: commit.sha, force: false });
   return commit.sha;
 }
+async function newsIndexTree(api,parent,origin,removedUrls,article=null) {
+  const file=await api(`/contents/assets/news-index.json?ref=${encodeURIComponent(parent)}`,'GET',undefined,true);
+  if(!file)fail(503,'The public news index is missing. Restore assets/news-index.json before publication.');
+  const index=decode(file);if(!Array.isArray(index))fail(503,'The public news index is invalid.');
+  const items=index.filter(p=>!removedUrls.includes(p.url));
+  if(article)items.push({url:origin+'/blogposts/'+(article.publicSlug||article.slug)+'/',title:article.title,datePublished:article.datePublished});
+  items.sort((a,b)=>Date.parse(b.datePublished)-Date.parse(a.datePublished)||a.url.localeCompare(b.url));
+  const blob=await api('/git/blobs','POST',{content:JSON.stringify(items),encoding:'utf-8'});
+  return {path:'assets/news-index.json',mode:'100644',type:'blob',sha:blob.sha};
+}
 export async function publishToGitHub(env, row, post, displayName, send = fetch, actor = { id: row.owner_id, role: 'editor' }) {
   const master = actor.role === 'master';
   if (!safeSlug(row.slug) || !/^[a-f0-9-]{36}$/.test(row.id)) fail(403, 'Invalid publishing namespace.');
@@ -71,17 +81,19 @@ export async function publishToGitHub(env, row, post, displayName, send = fetch,
   if (current && !master && !isSharedOriginal(row.slug) && (current.publicationChannel !== 'restricted-admin' || current.adminOrigin?.postId !== row.id || current.adminOrigin?.ownerId !== row.owner_id)) fail(403, 'You cannot modify this article.');
   if (!current && row.published_at) fail(409, 'The published article was moved or removed. Contact the master admin.');
   const resultUrl = `${env.SITE_ORIGIN}/blogposts/${row.public_slug || row.slug}/`;
-  if (current?.deskRevision?.postId === row.id && current.deskRevision.version === row.version && (current.publicSlug || current.slug) === (row.public_slug || row.slug)) return { commit: parent, publishedAt: current.datePublished, url: resultUrl, alreadyPublished: true };
+  if (current?.deskRevision?.postId === row.id && current.deskRevision.version === row.version && (current.publicSlug || current.slug) === (row.public_slug || row.slug)) return { commit: parent, publishedAt: current.datePublished, modifiedAt: current.dateModified, url: resultUrl, alreadyPublished: true };
   const now = new Date().toISOString();
   const files = articleFiles({ ...row, published_at: current?.datePublished || null }, post, current?.author || displayName, now);
+  const article=JSON.parse(files.find(f=>f.path.endsWith('/article.json')).content);
   const prefix = `blogposts/${row.slug}/`, tree = [];
   for (const file of files) {
     if (!file.path.startsWith(prefix) || !/^(?:article\.json|images\/(?:cover|inline-[1-9]|inline-1[0-9]|inline-20)\.(?:jpg|png|webp))$/.test(file.path.slice(prefix.length))) fail(403, 'Disallowed file path.');
     const blob = await api('/git/blobs', 'POST', { content: file.content, encoding: file.encoding });
     tree.push({ path: file.path, mode: '100644', type: 'blob', sha: blob.sha });
   }
+  tree.push(await newsIndexTree(api,parent,env.SITE_ORIGIN,[resultUrl,...(current?[env.SITE_ORIGIN+'/blogposts/'+(current.publicSlug||current.slug)+'/']:[])],article));
   const commit = await commitTree(api, branch, parent, baseTree, tree, `Editorial desk: ${current ? 'update' : 'publish'} ${row.slug}`);
-  return { commit, publishedAt: current?.datePublished || row.planned_date || now, url: resultUrl };
+  return { commit, publishedAt: article.datePublished, modifiedAt: article.dateModified, url: resultUrl };
 }
 export async function deleteFromGitHub(env, row, actor, send = fetch) {
   const master = actor.role === 'master';
@@ -100,6 +112,8 @@ export async function deleteFromGitHub(env, row, actor, send = fetch) {
   if (!targets.length) return { commit: null, removedFromRepository: false };
   // Delete only this article bundle and its old generated redirect, never code or other posts.
   const tree = targets.map(x => ({ path: x.path, mode: x.mode || '100644', type: 'blob', sha: null }));
+  const current=existing?decode(existing):null;
+  tree.push(await newsIndexTree(api,parent,env.SITE_ORIGIN,[env.SITE_ORIGIN+'/blogposts/'+(current?.publicSlug||row.public_slug||row.slug)+'/']));
   const commit = await commitTree(api, branch, parent, baseTree, tree, `Editorial desk: remove ${row.slug}`);
   return { commit, removedFromRepository: true };
 }

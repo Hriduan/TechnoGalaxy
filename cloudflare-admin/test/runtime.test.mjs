@@ -22,6 +22,13 @@ test('Production Worker executes login and draft writes inside the Cloudflare ru
     for (const sql of schema.split(';').map(x => x.trim()).filter(Boolean)) await db.prepare(sql).run();
   }
   const origin = 'https://technogalaxy.tech', api = origin + '/muser_faw/api';
+  // Real workerd coverage: public discovery routes never require a private invitation.
+  // No GitHub token in this isolated runtime: explicitly degraded but valid HTTP 200 XML.
+  const news=await mf.dispatchFetch(origin+'/news-sitemap.xml');
+  assert.equal(news.status,200);assert.equal(news.headers.get('x-tg-news'),'rolling-48h-v2');
+  assert.equal(news.headers.get('x-tg-news-catalog'),'degraded-empty');assert.match(await news.text(),/<urlset[^>]*>[\s\S]*<\/urlset>/);
+  const topics=await mf.dispatchFetch(origin+'/topics/', { redirect: 'manual' });assert.equal(topics.status,301);assert.equal(topics.headers.get('location'),origin+'/articles/#topics');
+
   const login = await mf.dispatchFetch(api + '/login', { method: 'POST', headers: { Cookie: '__Secure-tg_entry=' + entry, Origin: origin, 'Content-Type': 'application/json' }, body: JSON.stringify({ username: 'runtime_editor', password }) });
   assert.equal(login.status, 200, await login.clone().text());
   const cookie = '__Secure-tg_entry=' + entry + '; ' + login.headers.get('Set-Cookie').split(';')[0];

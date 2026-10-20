@@ -2,19 +2,21 @@
   "name": "Hriduan Omor Siam",
   "jobTitle": "CEO and Founder",
   "roleLine": "CEO and Founder of TechnoGalaxy",
-  "bio": "Hriduan Omor Siam is the CEO and Founder of TechnoGalaxy, the independent technology journal covering artificial intelligence, computing, and electrical and electronic engineering from Dhaka, Bangladesh. He writes for students, builders, and curious minds — original reporting, visible evidence, zero clickbait.",
+  "bio": "Hriduan Omor Siam is the CEO and Founder of TechnoGalaxy and Founder of GameVerse, the browser-gaming arcade at game-verse.live. Based in Dhaka, Bangladesh, he covers artificial intelligence, computing, electrical and electronic engineering, and student-focused technology guidance. His digital portfolio describes his interests in chip design, RTL verification and practical electronics projects.",
   "location": "Dhaka, Bangladesh",
   "expertise": [
+    "Artificial intelligence",
+    "Computing",
     "Electrical and electronic engineering",
-    "Computing and artificial intelligence",
-    "Semiconductor design and RTL verification",
-    "Practical electronics"
+    "Student-focused technology guidance"
   ],
   "portfolioUrl": "https://hriduan.github.io/E-Portfolio_JS/index.html",
   "sameAs": [
     "https://www.facebook.com/profile.php?id=61595187130938",
     "https://www.instagram.com/thetechnogalaxy",
-    "https://technogalaxy.substack.com"
+    "https://technogalaxy.substack.com",
+    "https://technogalaxy.tech/",
+    "https://hriduan.github.io/E-Portfolio_JS/index.html"
   ],
   "organizationName": "TechnoGalaxy",
   "organizationUrl": "https://technogalaxy.tech/",

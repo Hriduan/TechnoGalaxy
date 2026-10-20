@@ -45,7 +45,7 @@ export async function createHarness() {
     if (route === '/git/ref/heads/main') response = { object: { sha: 'head' } };
     else if (route === '/git/commits/head') response = { tree: { sha: 'base-tree' } };
     else if (route.startsWith('/contents/')) {
-      const content = remote.get(route.slice('/contents/'.length));
+      const content = remote.get(route.slice('/contents/'.length)) ?? (route==='/contents/assets/news-index.json'?'[]':null);
       if (!content) return Response.json({ message: 'Not found' }, { status: 404 });
       response = { content: Buffer.from(typeof content === 'string' ? content : JSON.stringify(content)).toString('base64') };
     } else if (route.startsWith('/git/trees/') && options.method === 'GET') response = { truncated: false, tree: [...remote.keys()].map(path => ({ path, type: 'blob', mode: '100644', sha: 'existing' })) };

@@ -100,7 +100,7 @@ export function validatePost(value, { allowedImages = new Set(), imageLimit = CO
   if(value.byline!=null){
     if(typeof value.byline!=='object'||Array.isArray(value.byline))fail(400,'Invalid article author details.');
     const name=text(value.byline.name||'','Author name',0,120),organization=text(value.byline.organization||'','Author organisation',0,160);
-    if(name||organization)post.byline={name,organization};
+    post.byline={name,organization,...(value.byline.explicit===true?{explicit:true}:{})};
   }
   if (new TextEncoder().encode(JSON.stringify(post)).byteLength > CONTENT_LIMITS.postBytes) fail(413, 'This post is too large. Use fewer or smaller images.');
   return post;
@@ -142,7 +142,7 @@ export function articleFiles(row, post, displayName, now) {
     adminOrigin: original?.adminOrigin || { postId: row.id, ownerId: row.owner_id },
     deskRevision: { postId: row.id, version: row.version },
     editorial: original?.editorial || { status: 'editor-authored', humanReviewed: true, assistance: 'Written through the restricted editorial desk.' },
-    datePublished: row.published_at || original?.datePublished || row.planned_date || now, dateModified: now,
+    datePublished: row.published_at || original?.datePublished || row.planned_date || now, dateModified: row.published_at || original?.datePublished ? now : (row.planned_date || now),
     image: hero, thumbnail: original && post.cover.existingPath === original.image ? (original.thumbnail || hero) : hero,
     imageAlt: post.cover.alt, imageCaption: post.cover.caption,
     imageWidth: post.cover.width, imageHeight: post.cover.height, images,

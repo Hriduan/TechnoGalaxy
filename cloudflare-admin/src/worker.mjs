@@ -1,5 +1,5 @@
 import {ORIGINAL_SLUGS,isSharedOriginal} from './shared-originals.mjs';
-import {serveNewsSitemap} from './discovery.mjs';
+import {serveNewsSitemap,topicsRedirect} from './discovery.mjs';
 import {authorView,saveAuthor} from './author.mjs';
 import {registry, accountView, saveAccount, permissions, can, requirePermission, credentialVersion} from './accounts.mjs';
 import { contactView, saveContact } from './contact.mjs';
@@ -57,7 +57,7 @@ function unlocked(row) {
   if (['scheduled', 'processing'].includes(row.schedule_state)) fail(409, 'Cancel this post’s schedule before editing or publishing it now.');
 }
 const postView = row => ({ id: row.id, slug: row.slug, publicSlug: row.public_slug || row.slug, ownerId: row.owner_id, version: row.version,
-  publishedAt: row.published_at, imageLimit: imageOptions(row).imageLimit,
+  publishedAt: row.published_at, modifiedAt: row.published_modified_at || null, imageLimit: imageOptions(row).imageLimit,
   scheduledAt: row.scheduled_at, scheduleState: row.schedule_state, scheduleError: row.schedule_error,
   reviewToken: row.review_token, reviewState: row.review_state, reviewVersion: row.review_version, reviewAction: row.review_action, reviewNote: row.review_note,
   post: JSON.parse(row.body) });
@@ -89,7 +89,7 @@ async function publishRow(env, row, actor, users, githubFetch) {
     if (!isTarget(row,users) || !validApproval(row,p,users)) fail(403,'Review permission is missing.');
     publishingActor = users.find(u=>u.id===row.owner_id);
   }
-  if (/^admin-[a-z0-9-]+-[a-f0-9]{8}$/.test(row.slug) && (!row.public_slug || row.public_slug === row.slug)) {
+  if (!row.published_at && /^admin-[a-z0-9-]+-[a-f0-9]{8}$/.test(row.slug) && (!row.public_slug || row.public_slug === row.slug)) {
     const target = await allocateSlug(env, JSON.parse(row.body).title, githubFetch, row.id);
     const changed = await env.DB.prepare('UPDATE posts SET public_slug = ? WHERE id = ? AND version = ? AND (public_slug IS NULL OR public_slug = slug) AND deleted_at IS NULL').bind(target,row.id,row.version).run();
     if (!changed.meta.changes) fail(409,'The article address changed during publication. Reload and retry.');
@@ -108,7 +108,8 @@ function deskPage() {
 function schedulerAllowed(row, actor, users) { const owner=users.find(u=>u.id===row.owner_id);return actor?.role==='master'||can(actor,'scheduleArticles')&&can(actor,'publishArticles')&&can(owner,'scheduleArticles')&&can(owner,'publishArticles')&& (actor.role === 'master' || actor.id === row.owner_id || (canReview(actor) && isTarget(row,users))); }
 async function route(request, env, githubFetch) {
   const url = new URL(request.url), pathname = url.pathname;
-  if(pathname==='/news-sitemap.xml')return serveNewsSitemap(request,env);
+  if(pathname==='/news-sitemap.xml')return serveNewsSitemap(request,env,githubFetch);
+  if(pathname==='/topics'||pathname==='/topics/')return topicsRedirect(request,env.SITE_ORIGIN);
   if (pathname === '/api/correction-contact') {
     const host = new URL(env.SITE_ORIGIN).hostname;
     if (request.method !== 'GET' || url.protocol !== 'https:' || ![host, 'www.' + host].includes(url.hostname) || url.port) fail(404, 'Not found.');
@@ -231,7 +232,7 @@ async function route(request, env, githubFetch) {
             return json({scheduledAt:row.scheduled_at,message:'Approved. The unchanged requested time is now scheduled.'});
           }
           const result=await publishRow(env,approved,user,users,githubFetch);
-          await env.DB.prepare(`UPDATE posts SET published_at=?,commit_sha=?,published_version=version,schedule_state='none',scheduled_at=NULL,next_attempt_at=NULL,schedule_error=NULL WHERE id=? AND lock_until=?`).bind(result.publishedAt,result.commit,row.id,lock).run();
+          await env.DB.prepare(`UPDATE posts SET published_at=?,published_modified_at=?,commit_sha=?,published_version=version,schedule_state='none',scheduled_at=NULL,next_attempt_at=NULL,schedule_error=NULL WHERE id=? AND lock_until=?`).bind(result.publishedAt,result.modifiedAt,result.commit,row.id,lock).run();
           await audit(env,'publication_approved',user,row);
           return json({...result,message:'Approved and committed to GitHub. The article goes live after deployment succeeds.'});
         } catch(error){
@@ -287,10 +288,20 @@ async function route(request, env, githubFetch) {
   if (pathname === PREFIX + '/api/posts' && request.method === 'GET') {
     const offset = Number(url.searchParams.get('offset') || 0);
     if (!Number.isInteger(offset) || offset < 0 || offset > 100000) fail(400, 'Invalid list offset.');
-    const fields = 'id, owner_id, slug, public_slug, title, version, created_at, updated_at, published_at, published_version, commit_sha, scheduled_at, schedule_state, schedule_error, review_state, review_note';
+    const fields = `id, owner_id, slug, public_slug, title, version, created_at, updated_at, published_at, COALESCE(published_modified_at, json_extract(source_json, '$.dateModified')) AS published_modified_at, published_version, commit_sha, scheduled_at, schedule_state, schedule_error, review_state, review_note`;
     const result = user.role === 'master'
-      ? await env.DB.prepare(`SELECT ${fields} FROM posts WHERE deleted_at IS NULL ORDER BY updated_at DESC, id LIMIT 101 OFFSET ?`).bind(offset).all()
-      : await env.DB.prepare(`SELECT ${fields} FROM posts WHERE (owner_id = ? OR slug IN (${ORIGINAL_SLUGS.map(()=>'?').join(',')})) AND deleted_at IS NULL ORDER BY updated_at DESC, id LIMIT 101 OFFSET ?`).bind(user.id,...ORIGINAL_SLUGS, offset).all();
+      ? await env.DB.prepare(`SELECT ${fields} FROM posts WHERE deleted_at IS NULL ORDER BY COALESCE(published_at, updated_at) DESC, id LIMIT 101 OFFSET ?`).bind(offset).all()
+      : await env.DB.prepare(`SELECT ${fields} FROM posts WHERE (owner_id = ? OR slug IN (${ORIGINAL_SLUGS.map(()=>'?').join(',')})) AND deleted_at IS NULL ORDER BY COALESCE(published_at, updated_at) DESC, id LIMIT 101 OFFSET ?`).bind(user.id,...ORIGINAL_SLUGS, offset).all();
+    // One-time lazy backfill for legacy desk rows with no imported source snapshot.
+    // Read the published repository JSON, NEVER a private draft's updated_at.
+    for(const item of result.results.slice(0,100))if(item.published_at&&!item.published_modified_at&&env.GITHUB_TOKEN){
+      try{const source=await readArticle(env,item.slug,githubFetch);
+        if(source.datePublished===item.published_at&&Number.isFinite(Date.parse(source.dateModified))){
+          const backfill=await env.DB.prepare('UPDATE posts SET published_modified_at=? WHERE id=? AND published_modified_at IS NULL AND commit_sha IS ?').bind(source.dateModified,item.id,item.commit_sha).run();
+          if(backfill.meta.changes)item.published_modified_at=source.dateModified;
+        }
+      }catch{/* Missing legacy metadata stays unknown; never invent a modification date. */}
+    }
     return json({ posts: result.results.slice(0, 100), nextOffset: result.results.length > 100 ? offset + 100 : null });
   }
   if (pathname === PREFIX + '/api/posts' && request.method === 'POST') {
@@ -383,8 +394,8 @@ async function route(request, env, githubFetch) {
           return json({ ...result, message: 'Post removed from the source repository. It disappears from the live site after the next successful GitHub Pages deployment.' });
         }
         const result = await publishRow(env, row, user, users, githubFetch);
-        await env.DB.prepare(`UPDATE posts SET published_at = ?, commit_sha = ?, published_version = version, lock_until = 0,
-          schedule_state = 'none', scheduled_at=NULL,next_attempt_at=NULL,schedule_error = NULL,review_state='none' WHERE id = ? AND lock_until = ?`).bind(result.publishedAt, result.commit, row.id, lock).run();
+        await env.DB.prepare(`UPDATE posts SET published_at = ?, published_modified_at = ?, commit_sha = ?, published_version = version, lock_until = 0,
+          schedule_state = 'none', scheduled_at=NULL,next_attempt_at=NULL,schedule_error = NULL,review_state='none' WHERE id = ? AND lock_until = ?`).bind(result.publishedAt, result.modifiedAt, result.commit, row.id, lock).run();
         return json({ ...result, message: 'Committed to GitHub. The article becomes live after the GitHub Pages build succeeds.' });
       } finally { await release(env, row, lock); }
     }
@@ -398,7 +409,7 @@ export async function handleRequest(request, env, githubFetch = fetch) {
     response = json({ error: error instanceof HttpError ? error.message : 'The editorial service is unavailable. Contact the site owner.', ...(error instanceof HttpError && error.code==='OFFERS_STORAGE_UNAVAILABLE'?{code:error.code}:{}) }, error instanceof HttpError ? error.status : 503);
   }
   // Public News XML must not inherit private-desk discovery/cache headers.
-  if(new URL(request.url).pathname==='/news-sitemap.xml')return response;
+  if(['/news-sitemap.xml','/topics','/topics/'].includes(new URL(request.url).pathname))return response;
   const headers = new Headers(response.headers);
   if(new URL(request.url).pathname.startsWith('/api/student-offers'))headers.set('X-TG-Offers',OFFERS_RELEASE);
   for (const [key, value] of Object.entries({
@@ -424,8 +435,8 @@ export async function runScheduled(env, githubFetch = fetch, now = Date.now()) {
       if (row.schedule_version !== row.version) fail(409, 'The scheduled draft changed. Review and schedule it again.');
       if(await needsApproval(env,row,users)){await requestApproval(env,row,actor,users,'schedule',row.scheduled_at);await release(env,row,lease);continue;}
       const result = await publishRow(env, { ...row, planned_date: new Date(row.scheduled_at).toISOString() }, actor, users, githubFetch);
-      await env.DB.prepare(`UPDATE posts SET published_at = ?, commit_sha = ?, published_version = version, schedule_state = 'published',
-        schedule_error = NULL, next_attempt_at = NULL, lock_until = 0 WHERE id = ? AND lock_until = ?`).bind(result.publishedAt, result.commit, row.id, lease).run();
+      await env.DB.prepare(`UPDATE posts SET published_at = ?, published_modified_at = ?, commit_sha = ?, published_version = version, schedule_state = 'published',
+        schedule_error = NULL, next_attempt_at = NULL, lock_until = 0 WHERE id = ? AND lock_until = ?`).bind(result.publishedAt, result.modifiedAt, result.commit, row.id, lease).run();
     } catch (error) {
       const attempts = row.schedule_attempts + 1, retry = attempts < 5 && (!(error instanceof HttpError) || [409, 502, 503].includes(error.status));
       const message = error instanceof HttpError ? error.message : 'Scheduled publication failed. The owner should check the database and GitHub connection.';
