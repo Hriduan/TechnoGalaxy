@@ -5,7 +5,7 @@
   "category": "computing",
   "kind": "explainer",
   "datePublished": "2026-10-03T06:30:00+06:00",
-  "dateModified": "2026-10-14T08:00:00+06:00",
+  "dateModified": "2026-10-20T22:57:56.062Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/webgpu-browser-compute-explained/images/cover.webp",
   "thumbnail": "blogposts/webgpu-browser-compute-explained/images/cover-thumb.webp",
@@ -27,8 +27,8 @@
       "id": 1,
       "title": "WebGPU API · MDN",
       "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API",
-      "accessedAt": "2026-10-13",
-      "publisher": "Mozilla"
+      "publisher": "Mozilla",
+      "accessedAt": "2026-10-13"
     },
     {
       "id": 2,
@@ -346,5 +346,20 @@
   ],
   "imageWidth": 1600,
   "imageHeight": 900,
-  "coverDesign": "mint-prism-v1"
+  "coverDesign": "mint-prism-v1",
+  "publicSlug": "webgpu-browser-compute-explained",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "publicationChannel": "master-managed",
+  "adminOrigin": {
+    "postId": "b705ff21-d764-427b-9182-67287d9761fc",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "b705ff21-d764-427b-9182-67287d9761fc",
+    "version": 2
+  }
 }
