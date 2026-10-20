@@ -222,3 +222,37 @@ html[data-motion=paused] body[data-page=home] .feature-cta svg{transform:none!im
 html[data-motion=paused] .footer .social-button:hover{transform:none}
 @media(max-width:760px){.footer .social-button{padding:12px 14px}.footer .social-actions .newsletter-button{flex-basis:100%;justify-content:flex-start}.footer .footer-links{gap:24px 12px}.footer .footer-links a,.footer .footer-links .text-button{padding:9px 8px}}
 @media(forced-colors:active){.footer .social-button,.footer .social-actions .newsletter-button{background:Canvas;color:LinkText;border:1px solid LinkText;box-shadow:none}.footer .social-actions .newsletter-button svg,.footer .social-actions .newsletter-button .social-arrow{color:LinkText}.footer .footer-links a,.footer .footer-links .text-button{border-color:ButtonBorder}.footer :is(.social-button,.footer-links a,.footer-links .text-button):focus-visible{outline-color:Highlight}}
+
+/* Discover readiness: restrained Mint Prism polish; existing ad geometry stays intact. */
+:root{--reading-width:72ch}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.article-body{line-height:1.85}.article-body>section>p{max-width:var(--reading-width)}
+.article-head .meta a[rel=author]{font-weight:650;text-decoration-thickness:1px;text-underline-offset:4px}
+.card{border-radius:12px;overflow:hidden}.card-copy h3 a{text-wrap:pretty}
+.journal-topics{border-block:1px solid var(--line);padding:24px 0;margin-bottom:32px;scroll-margin-top:116px}
+.journal-topics h2{font-size:clamp(1.15rem,2vw,1.6rem);margin:8px 0 20px}
+.journal-topics .topic-grid{display:flex;flex-wrap:wrap;gap:8px}
+.journal-topics .topic{min-height:0;flex:1 1 180px;padding:12px 16px;border-radius:8px;background:var(--surface);box-shadow:none}
+.journal-topics .topic-number{display:none}.journal-topics .topic h3{font-size:15px;margin:0 0 4px}.journal-topics .topic p{font-size:14px;margin:0}
+.author-intro{max-width:900px}.author-monogram{width:80px!important;height:80px!important;object-fit:contain;display:block;margin-bottom:24px;padding:14px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px}
+.author-role{font-weight:650;color:var(--text)!important}.author-location{font-size:15px!important}.author-expertise{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:24px 0}
+.author-expertise li{padding:8px 12px;background:var(--surface-2);border:1px solid var(--line);border-radius:8px;font-size:14px}
+.author-links{display:flex;gap:12px;flex-wrap:wrap}.author-links .button{margin-top:0}.author-articles{margin-top:24px}
+.social-actions{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px!important;width:100%;max-width:420px;align-items:stretch}
+.social-actions .social-button{width:auto!important;min-width:0;min-height:48px;border-radius:8px;padding:12px!important;justify-content:flex-start;font-size:14px}
+.social-actions .social-facebook{color:#1654a2;background:#edf4ff;border-color:#a5bde1}
+.social-actions .social-instagram{color:#87306f;background:linear-gradient(115deg,#fff4e4,#faecfa);border-color:#d5abc9}
+.social-actions .newsletter-button{grid-column:1 / -1;width:100%!important;min-height:48px;margin:0!important}
+:root[data-theme=dark] .social-facebook{color:#b8d7ff;background:#142d49;border-color:#47719d}
+:root[data-theme=dark] .social-instagram{color:#f6c7ea;background:linear-gradient(115deg,#3a2925,#342139);border-color:#956582}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .social-facebook{color:#b8d7ff;background:#142d49;border-color:#47719d}:root:not([data-theme=light]) .social-instagram{color:#f6c7ea;background:linear-gradient(115deg,#3a2925,#342139);border-color:#956582}}
+@media(min-width:761px) and (max-width:1240px){.nav{display:none}.menu-button{display:inline-flex}}
+@media(max-width:760px){.journal-topics{padding:20px 0}.journal-topics .topic{flex:1 1 135px}.author-links .button{max-width:100%;overflow-wrap:anywhere}.author-articles .section-head{align-items:flex-start;flex-direction:column}.social-actions{max-width:100%}}
+@media(prefers-reduced-motion:no-preference){.card{transition:border-color .18s ease,box-shadow .18s ease}.card:hover{box-shadow:0 4px 16px #1428200d}.button,.social-button{transition:background-color .18s,color .18s,border-color .18s}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+/* Compact, keyboard-scrollable topic rail keeps stories in view on phones. */
+.journal-topics{padding:16px 0;margin-bottom:24px}.journal-topics h2{margin:6px 0 12px;font-size:18px}
+.journal-topics .topic-grid{flex-wrap:nowrap;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x proximity;padding:0 0 8px;gap:8px}
+.journal-topics .topic{flex:1 0 130px;min-width:0;padding:10px 12px;scroll-snap-align:start}.journal-topics .topic h3{white-space:nowrap;font-size:14px}
+@media(max-width:760px){.journal-topics .topic{flex:0 0 132px}.journal-topics .eyebrow{font-size:14px}.journal-topics h2{font-size:16px}.author-expertise li{margin:0}}

@@ -1,3 +1,5 @@
+import {serveNewsSitemap} from './discovery.mjs';
+import {authorView,saveAuthor} from './author.mjs';
 import {registry, accountView, saveAccount, permissions, can, requirePermission, credentialVersion} from './accounts.mjs';
 import { contactView, saveContact } from './contact.mjs';
 import page from './admin.html';
@@ -101,12 +103,13 @@ function deskPage() {
     const nonce = random();
     return new Response(page.replaceAll('__NONCE__', nonce), { headers: {
       'Content-Type': 'text/html; charset=utf-8',
-      'Content-Security-Policy': `default-src 'none'; script-src 'nonce-${nonce}'; style-src 'nonce-${nonce}'; img-src data: blob: https://technogalaxy.tech; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'`
+      'Content-Security-Policy': `default-src 'none'; script-src 'nonce-${nonce}'; style-src 'nonce-${nonce}'; img-src data: blob: https://technogalaxy.tech; connect-src 'self'; form-action 'self'; base-uri 'none'; frame-src 'self'; frame-ancestors 'none'; object-src 'none'`
     } });
 }
 function schedulerAllowed(row, actor, users) { const owner=users.find(u=>u.id===row.owner_id);return actor?.role==='master'||can(actor,'scheduleArticles')&&can(actor,'publishArticles')&&can(owner,'scheduleArticles')&&can(owner,'publishArticles')&& (actor.role === 'master' || actor.id === row.owner_id || (canReview(actor) && isTarget(row,users))); }
 async function route(request, env, githubFetch) {
   const url = new URL(request.url), pathname = url.pathname;
+  if(pathname==='/news-sitemap.xml')return serveNewsSitemap(request,env);
   if (pathname === '/api/correction-contact') {
     const host = new URL(env.SITE_ORIGIN).hostname;
     if (request.method !== 'GET' || url.protocol !== 'https:' || ![host, 'www.' + host].includes(url.hostname) || url.port) fail(404, 'Not found.');
@@ -179,6 +182,7 @@ async function route(request, env, githubFetch) {
     const p=await policy(env);
     return json({ username:user.username, displayName:user.displayName, role:user.role, permissions:permissions(user), csrf:session.csrf, categories:await categories(env), approval:{enabled:p.enabled, required:p.enabled&&user.approvalTarget===true, canReview:canReview(user)} });
   }
+  if(pathname===PREFIX+'/api/author'){requireMaster(user);if(request.method==='GET')return json(await authorView(env,githubFetch));if(request.method==='POST')return json(await saveAuthor(env,await body(request,16384),githubFetch));fail(405,'Method not allowed.');}
   if (pathname === PREFIX + '/api/accounts') {
     requireMaster(user);
     if(request.method==='GET')return json(await accountView(env,configuredAccounts(env)));
@@ -283,7 +287,7 @@ async function route(request, env, githubFetch) {
   if (pathname === PREFIX + '/api/posts' && request.method === 'GET') {
     const offset = Number(url.searchParams.get('offset') || 0);
     if (!Number.isInteger(offset) || offset < 0 || offset > 100000) fail(400, 'Invalid list offset.');
-    const fields = 'id, owner_id, slug, title, version, created_at, updated_at, published_at, published_version, commit_sha, scheduled_at, schedule_state, schedule_error, review_state, review_note';
+    const fields = 'id, owner_id, slug, public_slug, title, version, created_at, updated_at, published_at, published_version, commit_sha, scheduled_at, schedule_state, schedule_error, review_state, review_note';
     const result = user.role === 'master'
       ? await env.DB.prepare(`SELECT ${fields} FROM posts WHERE deleted_at IS NULL ORDER BY updated_at DESC, id LIMIT 101 OFFSET ?`).bind(offset).all()
       : await env.DB.prepare(`SELECT ${fields} FROM posts WHERE owner_id = ? AND deleted_at IS NULL ORDER BY updated_at DESC, id LIMIT 101 OFFSET ?`).bind(user.id, offset).all();
@@ -390,6 +394,8 @@ export async function handleRequest(request, env, githubFetch = fetch) {
   catch (error) {
     response = json({ error: error instanceof HttpError ? error.message : 'The editorial service is unavailable. Contact the site owner.', ...(error instanceof HttpError && error.code==='OFFERS_STORAGE_UNAVAILABLE'?{code:error.code}:{}) }, error instanceof HttpError ? error.status : 503);
   }
+  // Public News XML must not inherit private-desk discovery/cache headers.
+  if(new URL(request.url).pathname==='/news-sitemap.xml')return response;
   const headers = new Headers(response.headers);
   if(new URL(request.url).pathname.startsWith('/api/student-offers'))headers.set('X-TG-Offers',OFFERS_RELEASE);
   for (const [key, value] of Object.entries({

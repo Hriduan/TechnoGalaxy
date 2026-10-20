@@ -21,25 +21,33 @@ const adObserver='IntersectionObserver' in window?new IntersectionObserver(entri
 all('.ad-slot[data-ad-slot]').forEach(slot=>{if(adObserver)adObserver.observe(slot)});adSync();
 doc.addEventListener('click',event=>{const target=event.target instanceof Element?event.target.closest('[data-ad-preference]'):null;if(target){storage.set('tg-ads-hidden',storage.get('tg-ads-hidden')==='yes'?'no':'yes');adSync()}});
 // A single delegated listener works on desktop and mobile, including SVG children.
-// Brief header identity response before normal home navigation. Never intercept modified clicks.
-let brandBusy=false;
-function brandClick(event){
- const target=event.target instanceof Element?event.target:null;
- const link=target?.closest('.header .brand');
- if(!link||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey)return;
- const destination=link.href;const reduced=matchMedia('(prefers-reduced-motion:reduce)').matches;
- if(reduced||!link.animate)return;
- event.preventDefault();if(brandBusy)return;brandBusy=true;
- const mark=link.querySelector('.brand-mark'),name=link.querySelector('.brand-name'),orbit=link.querySelector('.identity-prism'),trace=link.querySelector('.identity-trace');
- const motions=[];
- if(orbit)motions.push(orbit.animate([{transform:'rotate(0deg)'},{transform:'rotate(22deg) scale(.9)',offset:.45},{transform:'rotate(0deg) scale(1)'}],{duration:420,easing:'cubic-bezier(.22,.68,.3,1)'}));
- if(trace)motions.push(trace.animate([{opacity:1},{opacity:.35,offset:.35},{opacity:1}],{duration:420,easing:'ease-out'}));
- const spark=link.querySelector('.identity-spark');if(spark)motions.push(spark.animate([{opacity:1,transform:'scale(1)'},{opacity:.4,transform:'scale(1.4)',offset:.4},{opacity:1,transform:'scale(1)'}],{duration:420,easing:'ease-out'}));
- if(mark)motions.push(mark.animate([{transform:'scale(1)'},{transform:'scale(1.06)',offset:.45},{transform:'scale(1)'}],{duration:420,easing:'ease-out'}));
- if(name)motions.push(name.animate([{transform:'translateX(0)',opacity:1},{transform:'translateX(3px)',opacity:.68,offset:.4},{transform:'translateY(0)',opacity:1}],{duration:420,easing:'ease-out'}));
- Promise.all(motions.map(a=>a.finished.catch(()=>{}))).finally(()=>{brandBusy=false;const url=new URL(destination);if(url.origin===location.origin&&url.pathname===location.pathname&&!location.search){window.scrollTo({top:0,behavior:'smooth'})}else location.assign(destination)});
+// Signal Orbit: immediate feedback without delaying navigation or hijacking modified clicks.
+const brandMotions=new Set();
+function brandMotionAllowed(){return !matchMedia('(prefers-reduced-motion:reduce)').matches&&doc.documentElement.dataset.motion!=='paused'&&storage.get('tg-motion')!=='paused'}
+function stopBrandMotion(){for(const animation of brandMotions)animation.cancel();brandMotions.clear()}
+function animateBrand(link){
+ if(!brandMotionAllowed()||typeof link.animate!=='function')return;
+ stopBrandMotion();
+ const play=(element,frames,duration=300)=>{if(!element||typeof element.animate!=='function')return;try{const animation=element.animate(frames,{duration,easing:'cubic-bezier(.2,.7,.25,1)'});brandMotions.add(animation);animation.finished.catch(()=>{}).finally(()=>brandMotions.delete(animation))}catch{}};
+ play(link.querySelector('.brand-mark'),[{transform:'scale(1)'},{transform:'scale(.94)',offset:.2},{transform:'scale(1.045)',offset:.6},{transform:'scale(1)'}]);
+ play(link.querySelector('.tg-emblem-orbit'),[{transform:'rotate(0deg)'},{transform:'rotate(22deg)',offset:.55},{transform:'rotate(0deg)'}],360);
+ play(link.querySelector('.tg-emblem-t'),[{opacity:1},{opacity:.55,offset:.3},{opacity:1}],300);
+ play(link.querySelector('.brand-name'),[{transform:'translateX(0)'},{transform:'translateX(2px)',offset:.4},{transform:'translateX(0)'}],300);
 }
-doc.addEventListener('click',brandClick);
+function headerBrand(event){return event.target instanceof Element?event.target.closest('.header .brand'):null}
+doc.addEventListener('pointerdown',event=>{const link=headerBrand(event);if(link&&event.isPrimary&&event.button===0&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey)animateBrand(link)},{passive:true});
+doc.addEventListener('click',event=>{
+ const link=headerBrand(event);if(!link||event.defaultPrevented||event.button!==0||event.ctrlKey||event.metaKey||event.shiftKey||event.altKey||link.hasAttribute('download')||link.target&&link.target!=='_self')return;
+ if(event.detail===0)animateBrand(link);
+ const destination=new URL(link.href);if(destination.origin!==location.origin)return;
+ if(destination.pathname===location.pathname&&!location.search&&!location.hash){event.preventDefault();window.scrollTo({top:0,behavior:brandMotionAllowed()?'smooth':'auto'});return}
+ if(brandMotionAllowed())try{sessionStorage.setItem('tg-brand-arrival',JSON.stringify({path:destination.pathname,at:Date.now()}))}catch{}
+ // Keep native link navigation immediate, including when JavaScript animation fails.
+});
+try{const raw=sessionStorage.getItem('tg-brand-arrival');sessionStorage.removeItem('tg-brand-arrival');const arrival=raw?JSON.parse(raw):null;if(arrival?.path===location.pathname&&Date.now()-arrival.at>=0&&Date.now()-arrival.at<3000)animateBrand(doc.querySelector('.header .brand'))}catch{}
+matchMedia('(prefers-reduced-motion:reduce)').addEventListener?.('change',()=>{if(!brandMotionAllowed())stopBrandMotion()});
+new MutationObserver(()=>{if(!brandMotionAllowed())stopBrandMotion()}).observe(doc.documentElement,{attributes:true,attributeFilter:['data-motion']});
+doc.addEventListener('visibilitychange',()=>{if(doc.hidden)stopBrandMotion()});
 doc.addEventListener('click',event=>{const target=event.target instanceof Element?event.target:null;if(!target)return;const button=target.closest('button');if(button){if(button.matches('[data-theme-toggle]')){doc.documentElement.dataset.theme=(doc.documentElement.dataset.theme||theme())==='dark'?'light':'dark';storage.set('tg-theme',doc.documentElement.dataset.theme);themeSync()}
 else if(button.matches('[data-save]')){const selected=new Set(saved()),slug=button.dataset.save;if(selected.has(slug))selected.delete(slug);else selected.add(slug);storage.set('tg-saved',JSON.stringify([...selected]));savedSync();filterSync();tell(selected.has(slug)?'Bookmarked on this device.':'Bookmark unsaved on this device. The story is still in the journal.')}
 else if(button.matches('[data-filter]')){filter=button.dataset.filter;all('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));filterSync()}

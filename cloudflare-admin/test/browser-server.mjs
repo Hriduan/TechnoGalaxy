@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { createHarness, fixture } from './harness.mjs';
 const h = await createHarness();
 const {handleRequest} = await import('../src/worker.mjs');
+h.remote.set('src/author.json',JSON.parse(fs.readFileSync(new URL('../../src/author.json',import.meta.url))));
 h.remote.set('src/config.json',JSON.parse(fs.readFileSync(new URL('../../src/config.json',import.meta.url))));
 const sources = fileURLToPath(new URL('../../blogposts/', import.meta.url));
 const originals = fs.readdirSync(sources).filter(slug => fs.existsSync(path.join(sources, slug, 'article.json'))).map(slug => JSON.parse(fs.readFileSync(path.join(sources, slug, 'article.json'), 'utf8')));

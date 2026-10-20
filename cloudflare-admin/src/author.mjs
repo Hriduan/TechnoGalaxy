@@ -1,0 +1,26 @@
+import {githubClient,headOf,commitTree} from './github.mjs';
+import {fail,sha256} from './security.mjs';
+import {validateAuthor} from './discovery.mjs';
+const filePath='src/author.json';
+async function load(api,ref) {
+  const file=await api(`/contents/${filePath}?ref=${encodeURIComponent(ref)}`,'GET',undefined,true);
+  if(!file?.content)fail(503,'Deploy the author profile source to GitHub before using these settings.');
+  try {
+    const raw=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(file.content.replace(/\s/g,'')),c=>c.charCodeAt(0))));
+    return {profile:validateAuthor(raw),revision:await sha256(JSON.stringify(raw))};
+  }catch{fail(503,'The repository author profile is invalid. Repair src/author.json before editing.');}
+}
+export async function authorView(env,send=fetch) {
+  const {api,branch}=githubClient(env,send);return load(api,branch);
+}
+export async function saveAuthor(env,input,send=fetch) {
+  let profile;try{profile=validateAuthor(input.profile);}catch(e){fail(400,e.message);}
+  const {api,branch}=githubClient(env,send),{parent,baseTree}=await headOf(api,branch);
+  const current=await load(api,parent);
+  if(input.revision!==current.revision)fail(409,'The author profile changed. Reload it before saving.');
+  if(JSON.stringify(profile)===JSON.stringify(current.profile))return {...current,message:'No author details changed.'};
+  const content=JSON.stringify(profile,null,2)+'\n';
+  const blob=await api('/git/blobs','POST',{content,encoding:'utf-8'});
+  const commit=await commitTree(api,branch,parent,baseTree,[{path:filePath,mode:'100644',type:'blob',sha:blob.sha}],'Editorial desk: update public author profile');
+  return {profile,revision:await sha256(JSON.stringify(profile)),commit,message:'Author details saved to GitHub. The public profile and every article byline update after the existing site build succeeds.'};
+}

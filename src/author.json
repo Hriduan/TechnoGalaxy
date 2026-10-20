@@ -1,0 +1,19 @@
+{
+  "name": "Hriduan Omor Siam",
+  "jobTitle": "CEO and Founder",
+  "roleLine": "CEO and Founder of TechnoGalaxy",
+  "bio": "Hriduan Omor Siam is the CEO and Founder of TechnoGalaxy, the independent technology journal covering artificial intelligence, computing, and electrical and electronic engineering from Dhaka, Bangladesh. He writes for students, builders, and curious minds — original reporting, visible evidence, zero clickbait.",
+  "location": "Dhaka, Bangladesh",
+  "expertise": [
+    "Electrical and electronic engineering",
+    "Computing and artificial intelligence",
+    "Semiconductor design and RTL verification",
+    "Practical electronics"
+  ],
+  "portfolioUrl": "https://hriduan.github.io/E-Portfolio_JS/index.html",
+  "sameAs": [
+    "https://www.facebook.com/profile.php?id=61595187130938",
+    "https://www.instagram.com/thetechnogalaxy",
+    "https://technogalaxy.substack.com"
+  ]
+}

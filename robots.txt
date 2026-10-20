@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://technogalaxy.tech/sitemap.xml
+Sitemap: https://technogalaxy.tech/news-sitemap.xml
