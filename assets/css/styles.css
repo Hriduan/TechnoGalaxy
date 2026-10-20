@@ -235,8 +235,8 @@ html[data-motion=paused] .footer .social-button:hover{transform:none}
 .journal-topics .topic{min-height:0;flex:1 1 180px;padding:12px 16px;border-radius:8px;background:var(--surface);box-shadow:none}
 .journal-topics .topic-number{display:none}.journal-topics .topic h3{font-size:15px;margin:0 0 4px}.journal-topics .topic p{font-size:14px;margin:0}
 .author-intro{max-width:900px}.author-monogram{width:80px!important;height:80px!important;object-fit:contain;display:block;margin-bottom:24px;padding:14px;background:var(--surface-2);border:1px solid var(--line);border-radius:12px}
-.author-role{font-weight:650;color:var(--text)!important}.author-location{font-size:15px!important}.author-expertise{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:24px 0}
-.author-expertise li{padding:8px 12px;background:var(--surface-2);border:1px solid var(--line);border-radius:8px;font-size:14px}
+.author-role{font-weight:650;color:var(--text)!important}.author-location{font-size:15px!important}.author-expertise{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px;list-style:none;padding:0;margin:24px 0}
+.author-expertise li{margin:0;display:inline-flex;align-items:center;min-height:40px;max-width:100%;line-height:20px;padding:9px 12px;background:var(--surface-2);border:1px solid var(--line);border-radius:8px;font-size:14px}
 .author-links{display:flex;gap:12px;flex-wrap:wrap}.author-links .button{margin-top:0}.author-articles{margin-top:24px}
 .social-actions{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px!important;width:100%;max-width:420px;align-items:stretch}
 .social-actions .social-button{width:auto!important;min-width:0;min-height:48px;border-radius:8px;padding:12px!important;justify-content:flex-start;font-size:14px}
@@ -258,3 +258,7 @@ html[data-motion=paused] .footer .social-button:hover{transform:none}
 @media(max-width:760px){.journal-topics .topic{flex:0 0 132px}.journal-topics .eyebrow{font-size:14px}.journal-topics h2{font-size:16px}.author-expertise li{margin:0}}
 
 .author-monogram.author-profile-image{object-fit:cover;padding:0;border-radius:20px}
+
+/* Permanent, motion-free author frame, shared by the photo and logo fallback. */
+.author-avatar-frame{display:grid;place-items:center;width:96px;height:96px;padding:5px;border:3px solid transparent;border-radius:24px;margin-bottom:24px;background:linear-gradient(var(--surface),var(--surface)) padding-box,conic-gradient(from 35deg,#57b69b,#9d8cdc,#e6b974,#64c6cf,#57b69b) border-box}
+.author-avatar-frame .author-monogram{margin:0;border:0;border-radius:16px}
