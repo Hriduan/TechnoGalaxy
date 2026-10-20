@@ -158,6 +158,6 @@ export function articleFiles(row, post, displayName, now) {
 
 export function assertPublishable(post) {
   // The same named ad breaks as the original 25 posts remain after sections 4 and 8.
-  if (post.sections.length < 8) fail(400, 'Add at least 8 complete sections before publishing or scheduling. This preserves the journal’s fixed section-4 and section-8 advertisement slots. Shorter drafts can still be saved.');
+  if (post.sections.length < 8) fail(400, 'Add at least 8 complete sections before publishing or scheduling. This preserves the publication’s fixed section-4 and section-8 advertisement slots. Shorter drafts can still be saved.');
   return post;
 }

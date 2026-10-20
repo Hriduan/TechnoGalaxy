@@ -26,7 +26,7 @@ export async function readArticle(env, slug, send = fetch) {
   const file = await api(`/contents/blogposts/${slug}/article.json?ref=${encodeURIComponent(branch)}`, 'GET', undefined, true);
   if (!file) fail(404, 'This article is not in the repository.');
   const article = decode(file);
-  if (article.slug !== slug || !Array.isArray(article.sections) || !Array.isArray(article.sources)) fail(400, 'This article is not in the supported journal format.');
+  if (article.slug !== slug || !Array.isArray(article.sections) || !Array.isArray(article.sources)) fail(400, 'This article is not in the supported article format.');
   return article;
 }
 function decode(file) {
