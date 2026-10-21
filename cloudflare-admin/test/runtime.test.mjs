@@ -10,7 +10,7 @@ test('Production Worker executes login and draft writes inside the Cloudflare ru
   const salt = 'a'.repeat(48), password = 'isolated-runtime-test-password';
   const users = [{ id: 'runtime_editor', username: 'runtime_editor', displayName: 'Runtime test contributor', salt, passwordHash: await passwordHash(password, salt) }];
   const modules = {};
-  for (const name of ['worker.mjs', 'security.mjs', 'github.mjs', 'features.mjs', 'approvals.mjs', 'contact.mjs', 'accounts.mjs', 'author.mjs', 'profile-upload.mjs', 'discovery.mjs', 'shared-originals.mjs', 'admin.html']) modules[name] = { type: name.endsWith('.html') ? 'text' : 'esm', contents: fs.readFileSync(new URL('../src/' + name, import.meta.url), 'utf8') };
+  for (const name of ['worker.mjs', 'security.mjs', 'github.mjs', 'features.mjs', 'approvals.mjs', 'contact.mjs', 'accounts.mjs', 'author.mjs', 'profile-upload.mjs', 'discovery.mjs', 'runtime-control.mjs', 'shared-originals.mjs', 'admin.html']) modules[name] = { type: name.endsWith('.html') ? 'text' : 'esm', contents: fs.readFileSync(new URL('../src/' + name, import.meta.url), 'utf8') };
   const mf = new Miniflare({ telemetry: { enabled: false }, workers: [{ config: {
     name: 'runtime', compatibilityDate: '2026-10-01', manifest: { mainModule: 'worker.mjs', modules },
     env: { DB: { type: 'd1', id: 'runtime-db', name: 'runtime-db' }, ENTRY_KEY_HASH: { type: 'json', value: await sha256(entry) }, SITE_ORIGIN: { type: 'json', value: 'https://technogalaxy.tech' }, ADMIN_USERS_JSON: { type: 'json', value: JSON.stringify(users) } }
@@ -25,8 +25,8 @@ test('Production Worker executes login and draft writes inside the Cloudflare ru
   // Real workerd coverage: public discovery routes never require a private invitation.
   // No GitHub token in this isolated runtime: explicitly degraded but valid HTTP 200 XML.
   const news=await mf.dispatchFetch(origin+'/news-sitemap.xml');
-  assert.equal(news.status,200);assert.equal(news.headers.get('x-tg-news'),'rolling-48h-v2');
-  assert.equal(news.headers.get('x-tg-news-catalog'),'degraded-empty');assert.match(await news.text(),/<urlset[^>]*>[\s\S]*<\/urlset>/);
+  assert.equal(news.status,200);assert.equal(news.headers.get('x-tg-news'),'rolling-48h-v3');
+  assert.equal(news.headers.get('x-tg-news-catalog'),'persistent-fallback');assert.match(await news.text(),/<urlset[^>]*>[\s\S]*<\/urlset>/);
   const topics=await mf.dispatchFetch(origin+'/topics/', { redirect: 'manual' });assert.equal(topics.status,301);assert.equal(topics.headers.get('location'),origin+'/articles/#topics');
 
   const login = await mf.dispatchFetch(api + '/login', { method: 'POST', headers: { Cookie: '__Secure-tg_entry=' + entry, Origin: origin, 'Content-Type': 'application/json' }, body: JSON.stringify({ username: 'runtime_editor', password }) });

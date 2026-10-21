@@ -3,10 +3,12 @@
 const KEY='tg-consent-v1',VERSION=cfg.consentVersion||'ad-delivery-v2',MAX_AGE=Math.min(180,Number(cfg.consentMaxAgeDays)||180)*86400000;
 const dialog=$('#privacy-dialog'),status=$('[data-consent-status]');let choice=null,tc=null,openingFocus=null,tcAttached=false,googleQueued=false,googleStarted=false,googleResumed=false,googleMode=null;
 const pending=new Map(),loadedScripts=new Map(),scriptStates=new Map(),adsterraKeys=new Set();let adsterraQueue=Promise.resolve();
+let globalAds=false,policyReady=false,policyRevision=0,policyEpoch=0,policyRequest=0,policyAppliedRequest=0;
+const siteRoot=new URL(d.documentElement.dataset.siteRoot||'./',location.href),policyUrl=new URL('api/ad-policy',siteRoot);
 const privacySignal=()=>navigator.globalPrivacyControl===true||navigator.doNotTrack==='1';
 const say=text=>{if(status)status.textContent=text};
 function read(){try{const v=JSON.parse(localStorage.getItem(KEY));if(!v||v.version!==VERSION||v.scope!==cfg.consentScope||typeof v.adsense!=='boolean'||typeof v.adsterra!=='boolean'||!Number.isFinite(v.at)||Date.now()-v.at<0||Date.now()-v.at>MAX_AGE)return null;return v}catch{return null}}
-function localAllowed(network){return cfg.enabled===true&&!!choice&&Date.now()-choice.at>=0&&Date.now()-choice.at<=MAX_AGE&&!privacySignal()&&choice[network]===true&&cfg[network]?.enabled===true&&d.body.dataset.page!=='redirect'}
+function localAllowed(network){return policyReady&&globalAds&&cfg.enabled===true&&!!choice&&Date.now()-choice.at>=0&&Date.now()-choice.at<=MAX_AGE&&!privacySignal()&&choice[network]===true&&cfg[network]?.enabled===true&&d.body.dataset.page!=='redirect'}
 function googlePermission(){
  if(!localAllowed('adsense')||cfg.requireCertifiedCmp!==true||cfg.adsense?.consentIntegration!=='google-privacy-messaging')return false;
  if(!tc||tc.cmpStatus!=='loaded'||!Number.isInteger(tc.cmpId)||tc.cmpId<=0||!['tcloaded','useractioncomplete'].includes(tc.eventStatus))return false;
@@ -17,12 +19,33 @@ function allowed(network){if(network==='adsense')return googlePermission();retur
 function persist(){try{localStorage.setItem(KEY,JSON.stringify(choice))}catch{say('Storage is unavailable. This choice applies to this page only.')}}
 function pauseGoogle(){if(googleStarted)(window.adsbygoogle=window.adsbygoogle||[]).pauseAdRequests=1}
 function script(url,target=d.head,network='adsense'){
+ if(!globalAds)return Promise.reject(new Error('Advertising is disabled by the publisher.'));
  if(loadedScripts.has(url))return loadedScripts.get(url);
  scriptStates.set(network,'loading');const p=new Promise((resolve,reject)=>{
   const prepared=$('#tg-adsense-head-script')?.content?.querySelector('script');const s=prepared?.getAttribute('src')===url?prepared.cloneNode(false):d.createElement('script');
   s.async=network==='adsense';s.src=url;s.crossOrigin=network==='adsense'?'anonymous':null;if(network!=='adsense'){s.removeAttribute('crossorigin');s.dataset.cfasync='false'}s.referrerPolicy='strict-origin-when-cross-origin';s.dataset.tgAdNetwork=network;
   s.onload=()=>{scriptStates.set(network,'script-loaded');resolve()};s.onerror=()=>{scriptStates.set(network,'script-blocked');reject(new Error('Provider script blocked or unavailable'))};target.append(s)
  });loadedScripts.set(url,p);return p;
+}
+function stopProviderCode(){
+ policyEpoch++;pauseGoogle();googleResumed=false;
+ all('[data-tg-ad-network],script[src*=\"pagead2.googlesyndication.com\"],script[src*=\"bicea.org\"],script[src*=\"highperformanceformat.com\"],script[src*=\"profitabledisplaynetwork.com\"]').forEach(x=>x.remove());
+ all('.ad-slot[data-ad-slot]').forEach(slot=>{slot.hidden=true;slot.dataset.adState='policy-off';slot.removeAttribute('data-ad-network');slot.querySelector('[data-ad-mount]')?.replaceChildren()});
+ all('iframe[src*=\"google\"],iframe[id^=\"google_ads\"],ins.adsbygoogle').forEach(x=>x.remove());
+ loadedScripts.clear();scriptStates.clear();adsterraKeys.clear();pending.clear();googleStarted=false;googleQueued=false;tcAttached=false;
+}
+function applyPolicy(value,requestId){
+ if(requestId<policyAppliedRequest||!value||typeof value.enabled!=='boolean'||!Number.isInteger(value.revision)||value.revision<policyRevision)return;
+ policyAppliedRequest=requestId;const changed=!policyReady||globalAds!==value.enabled;policyReady=true;policyRevision=value.revision;globalAds=value.enabled;
+ d.documentElement.dataset.tgAds=globalAds?'on':'off';
+ if(!globalAds)stopProviderCode();
+ window.dispatchEvent(new CustomEvent('tg-ad-policy',{detail:{enabled:globalAds,revision:policyRevision}}));
+ if(globalAds&&changed)refreshState();
+}
+async function pollPolicy(){
+ const id=++policyRequest;
+ try{const response=await fetch(policyUrl,{cache:'no-store',credentials:'omit',headers:{Accept:'application/json'}});if(!response.ok)throw Error();applyPolicy(await response.json(),id)}
+ catch{if(!policyReady){policyReady=true;globalAds=false;d.documentElement.dataset.tgAds='off';stopProviderCode();window.dispatchEvent(new CustomEvent('tg-ad-policy',{detail:{enabled:false,revision:0}}))}}
 }
 function queueGoogleCallback(key,callback){window.googlefc=window.googlefc||{};window.googlefc.callbackQueue=window.googlefc.callbackQueue||[];window.googlefc.callbackQueue.push({[key]:callback})}
 function attachCmp(){if(tcAttached||typeof window.__tcfapi!=='function')return;tcAttached=true;try{window.__tcfapi('addEventListener',2,(data,success)=>{
@@ -75,9 +98,9 @@ function selectProvider(slot){
  }return null;
 }
 function tryFallback(slot){slot.dataset.adState='ready';queueMicrotask(()=>{if(!pending.has(slot))activate(slot)})}
-async function fill(slot,network,unit){if(!allowed(network)||slot.hidden)return;const mount=slot.querySelector('[data-ad-mount]'),size=network==='adsense'?null:[unit.width,unit.height];if(network==='adsense'&&mount.getBoundingClientRect().width<120)return;
+async function fill(slot,network,unit){if(!allowed(network)||slot.hidden)return;const epoch=policyEpoch,mount=slot.querySelector('[data-ad-mount]'),size=network==='adsense'?null:[unit.width,unit.height];if(network==='adsense'&&mount.getBoundingClientRect().width<120)return;
  if(network==='adsense'){
-  await script('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+encodeURIComponent(cfg.adsense.clientId));if(!allowed(network)||slot.hidden)return;
+  await script('https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client='+encodeURIComponent(cfg.adsense.clientId));if(epoch!==policyEpoch||!allowed(network)||slot.hidden)return;
   // One responsive element per placement; the same approved unit ID can identify separate elements.
   const ad=d.createElement('ins');ad.className='adsbygoogle';ad.style.cssText='display:block';ad.dataset.adClient=cfg.adsense.clientId;ad.dataset.adSlot=String(unit);ad.dataset.adFormat='auto';ad.dataset.fullWidthResponsive='true';
   slot.dataset.adState='requested';slot.dataset.adNetwork='adsense';mount.replaceChildren(ad);
@@ -93,7 +116,7 @@ async function fill(slot,network,unit){if(!allowed(network)||slot.hidden)return;
    const hasCreative=()=>!!mount.querySelector('iframe,img,object,embed,a[href],video');
    const detect=()=>{if(hasCreative()){slot.dataset.adState='creative-present';mount.querySelectorAll('[data-ad-placeholder]').forEach(x=>x.remove())}};
    const creativeObserver=new MutationObserver(detect);creativeObserver.observe(mount,{childList:true,subtree:true});
-   try{await script(unit.scriptUrl,mount,'adsterra');slot.dataset.adState=hasCreative()?'creative-present':'provider-script-loaded';detect()}
+	   try{await script(unit.scriptUrl,mount,'adsterra');if(epoch!==policyEpoch||!globalAds){mount.replaceChildren();return}slot.dataset.adState=hasCreative()?'creative-present':'provider-script-loaded';detect()}
    catch{creativeObserver.disconnect();tryFallback(slot)}
   });await adsterraQueue;
  }slot.dataset.adNetwork=network;
@@ -115,9 +138,9 @@ let resizeTimer;window.addEventListener('resize',()=>{clearTimeout(resizeTimer);
 const observer='IntersectionObserver' in window?new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){e.target.dataset.adReady='true';activate(e.target)}},{rootMargin:'200px 0px'}):null;all('.ad-slot[data-ad-slot]').forEach(s=>{if(observer)observer.observe(s);else s.dataset.adReady='true'});
 d.addEventListener('click',e=>{const target=e.target instanceof Element?e.target:null;if(!target)return;if(target.closest('[data-consent-open]'))show(true);else if(target.closest('[data-consent-accept]'))save({adsense:true,adsterra:true});else if(target.closest('[data-consent-reject]'))save({adsense:false,adsterra:false});else if(target.closest('[data-consent-manage]')){detailView(true);$('[data-consent-back]')?.focus()}else if(target.closest('[data-consent-back]')){detailView(false);$('[data-consent-manage]')?.focus()}else if(target.closest('[data-consent-save]'))save(Object.fromEntries(all('[data-consent-provider]').map(input=>[input.dataset.consentProvider,input.checked])));else if(target.closest('[data-open-certified-cmp]'))openGoogleSettings();else if(target.closest('[data-ad-preference]'))setTimeout(activateVisible,0)});
 dialog?.addEventListener('cancel',e=>{e.preventDefault();save({adsense:false,adsterra:false})});window.addEventListener('storage',e=>{if(e.key===KEY){pauseGoogle();location.reload()}});
-choice=read();refreshState();if(!choice&&d.body.dataset.page!=='redirect')show();
+choice=read();if(!choice&&d.body.dataset.page!=='redirect')show();void pollPolicy();setInterval(()=>void pollPolicy(),800);
 // Callback queue handles late CMP startup; bounded polling also supports an API that appears after the library load.
 let checks=0;const timer=setInterval(()=>{if(googleStarted)attachCmp();if(tcAttached||++checks>=90)clearInterval(timer)},1000);
 function diagnostic(){const googleReason=!localAllowed('adsense')?'local-choice-or-privacy-signal':scriptStates.get('adsense')==='script-blocked'?'script-blocked':!tc?'awaiting-google-cmp':!googlePermission()?'cmp-permission-not-granted':googleResumed?'auto-ads-ready':'waiting-for-script';return{version:'ad-delivery-v3',adsense:{reason:googleReason,script:scriptStates.get('adsense')||'not-requested',requestsPaused:googleStarted?(window.adsbygoogle?.pauseAdRequests!==0):true,autoAdsConfigured:cfg.adsense?.autoAds===true,displayUnits:[...new Set(Object.values(cfg.adsense?.slots||{}))],placements:all('[data-ad-network=adsense]').map(s=>({placement:s.dataset.adSlot,state:s.dataset.adState})),cmpStatus:tc?.cmpStatus||'unavailable',gdprApplies:typeof tc?.gdprApplies==='boolean'?tc.gdprApplies:'unknown'},adsterra:{permitted:allowed('adsterra'),script:scriptStates.get('adsterra')||'not-requested',placements:all('[data-ad-network=adsterra]').map(s=>({placement:s.dataset.adSlot,state:s.dataset.adState}))},scope:'Code-path readiness only, not provider approval, fill or earnings. No consent strings or personal identifiers included.'}}
-window.TG_PRIVACY=Object.freeze({open:()=>show(true),canLoadAds:network=>allowed(network),status:diagnostic});
+window.TG_PRIVACY=Object.freeze({open:()=>show(true),canLoadAds:network=>allowed(network),status:()=>({...diagnostic(),publisherPolicy:{enabled:globalAds,ready:policyReady,revision:policyRevision}})});
 })();

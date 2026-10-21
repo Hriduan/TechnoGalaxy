@@ -50,6 +50,19 @@ export async function catalog(env, send = fetch) {
   }
   return items;
 }
+export async function publicArticleDates(env,send=fetch){
+  const {api,branch}=githubClient(env,send);
+  const file=await api(`/contents/assets/news-index.json?ref=${encodeURIComponent(branch)}`,'GET',undefined,true);
+  if(!file?.content)return new Map();
+  try{
+    const rows=decode(file), map=new Map();
+    for(const row of rows){
+      const match=String(row.url||'').match(/\/blogposts\/([a-z0-9-]+)\/?$/);
+      if(match&&safeSlug(match[1])&&Number.isFinite(Date.parse(row.dateModified)))map.set(match[1],row.dateModified);
+    }
+    return map;
+  }catch{return new Map()}
+}
 export async function headOf(api, branch) {
   const ref = await api('/git/ref/heads/' + branchPath(branch)), parent = ref.object.sha;
   const head = await api('/git/commits/' + parent); return { parent, baseTree: head.tree.sha };
@@ -65,7 +78,7 @@ async function newsIndexTree(api,parent,origin,removedUrls,article=null) {
   if(!file)fail(503,'The public news index is missing. Restore assets/news-index.json before publication.');
   const index=decode(file);if(!Array.isArray(index))fail(503,'The public news index is invalid.');
   const items=index.filter(p=>!removedUrls.includes(p.url));
-  if(article)items.push({url:origin+'/blogposts/'+(article.publicSlug||article.slug)+'/',title:article.title,datePublished:article.datePublished});
+  if(article)items.push({url:origin+'/blogposts/'+(article.publicSlug||article.slug)+'/',title:article.title,datePublished:article.datePublished,dateModified:article.dateModified});
   items.sort((a,b)=>Date.parse(b.datePublished)-Date.parse(a.datePublished)||a.url.localeCompare(b.url));
   const blob=await api('/git/blobs','POST',{content:JSON.stringify(items),encoding:'utf-8'});
   return {path:'assets/news-index.json',mode:'100644',type:'blob',sha:blob.sha};

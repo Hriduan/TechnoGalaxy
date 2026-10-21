@@ -44,32 +44,44 @@ export function newsXml(items, now=Date.now(), origin='https://technogalaxy.tech
   if(eligible.length>1000)throw Error('More than 1,000 recent articles: split the News sitemap before publication.');
   return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">'+eligible.map(p=>`\n  <url><loc>${xml(p.url)}</loc><news:news><news:publication><news:name>TechnoGalaxy</news:name><news:language>en</news:language></news:publication><news:publication_date>${xml(p.datePublished)}</news:publication_date><news:title>${xml(p.title)}</news:title></news:news></url>`).join('')+'\n</urlset>\n';
 }
+async function repositoryNews(env,send=fetch) {
+  if(!env.GITHUB_TOKEN||! /^[A-Za-z0-9_.-]+$/.test(env.GITHUB_OWNER||'')||! /^[A-Za-z0-9_.-]+$/.test(env.GITHUB_REPO||''))throw Error('configuration');
+  const branch=encodeURIComponent(env.GITHUB_BRANCH||'main');
+  const response=await send(`https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/assets/news-index.json?ref=${branch}`,{
+    headers:{Authorization:`Bearer ${env.GITHUB_TOKEN}`,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','User-Agent':'TechnoGalaxy-News-Sitemap'},
+    cache:'no-store',cf:{cacheTtl:0,cacheEverything:false},signal:AbortSignal.timeout(8000)
+  });
+  if(!response.ok)throw Error('upstream HTTP '+response.status);
+  const file=await response.json();
+  if(typeof file.content!=='string'||file.size>1500000)throw Error('invalid catalog');
+  const items=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(file.content.replace(/\s/g,'')),c=>c.charCodeAt(0))));
+  if(!Array.isArray(items))throw Error('invalid catalog');
+  return items;
+}
+export async function reconcileNewsCatalog(env,send=fetch,{force=false}={}) {
+  const {newsState,replaceNews}=await import('./runtime-control.mjs'),current=await newsState(env);
+  if(!force&&Date.now()-current.updatedAt<60*60*1000)return current;
+  const items=await repositoryNews(env,send);
+  await replaceNews(env,items,current.revision);
+  return newsState(env);
+}
 export async function serveNewsSitemap(request,env,send=fetch,now=Date.now()) {
-  // A public GET always has a valid XML response, including degraded upstream service.
+  // The canonical route and every query-string variant use the same persistent source.
   const u=new URL(request.url),origin=(env.SITE_ORIGIN||'https://technogalaxy.tech').replace(/\/$/,'');
   if(!['GET','HEAD'].includes(request.method))return new Response('Method not allowed',{status:405,headers:{Allow:'GET, HEAD'}});
   if(u.hostname==='www.'+new URL(origin).hostname)return new Response(null,{status:301,headers:{Location:origin+'/news-sitemap.xml'}});
-  let items=[],state='repository';
+  let items=[],state='persistent';
   try {
-    if(!env.GITHUB_TOKEN||! /^[A-Za-z0-9_.-]+$/.test(env.GITHUB_OWNER||'')||! /^[A-Za-z0-9_.-]+$/.test(env.GITHUB_REPO||''))throw Error('configuration');
-    const branch=encodeURIComponent(env.GITHUB_BRANCH||'main');
-    const response=await send(`https://api.github.com/repos/${env.GITHUB_OWNER}/${env.GITHUB_REPO}/contents/assets/news-index.json?ref=${branch}`,{
-      headers:{Authorization:`Bearer ${env.GITHUB_TOKEN}`,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28','User-Agent':'TechnoGalaxy-News-Sitemap'},
-      cache:'no-store',cf:{cacheTtl:0,cacheEverything:false},signal:AbortSignal.timeout(8000)
-    });
-    if(!response.ok)throw Error('upstream HTTP '+response.status);
-    const file=await response.json();
-    if(typeof file.content!=='string'||file.size>1500000)throw Error('invalid catalog');
-    items=JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(file.content.replace(/\s/g,'')),c=>c.charCodeAt(0))));
-    if(!Array.isArray(items))throw Error('invalid catalog');
+    const current=await reconcileNewsCatalog(env,send);
+    items=current.items;state=Date.now()-current.updatedAt<60*60*1000?'persistent-fresh':'persistent-fallback';
   }catch(error){
-    // No stale deleted URLs, no old static XML, no fake dates. Empty is explicitly degraded,
-    // NOT a claim that a failed catalog lookup found no recent articles. Never log tokens/bodies.
-    items=[];state='degraded-empty';console.warn('TG_NEWS_CATALOG_UNAVAILABLE');
+    try{const {newsState}=await import('./runtime-control.mjs');items=(await newsState(env)).items;state='persistent-fallback'}
+    catch{items=[];state='degraded-empty'}
+    console.warn('TG_NEWS_CATALOG_UNAVAILABLE');
   }
   let output;
   try{output=newsXml(items,now,origin);}catch{state='degraded-empty';output=newsXml([],now,origin);console.warn('TG_NEWS_CATALOG_INVALID');}
-  return new Response(request.method==='HEAD'?null:output,{status:200,headers:{'Content-Type':'application/xml; charset=utf-8','X-TG-News':'rolling-48h-v2','X-TG-News-Catalog':state,'X-TG-Residual-Release':'v2.5','Cache-Control':'no-store','CDN-Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
+  return new Response(request.method==='HEAD'?null:output,{status:200,headers:{'Content-Type':'application/xml; charset=utf-8','X-TG-News':'rolling-48h-v3','X-TG-News-Catalog':state,'X-TG-Residual-Release':'v2.6','Cache-Control':'no-store, no-cache, must-revalidate, max-age=0','CDN-Cache-Control':'no-store','Cloudflare-CDN-Cache-Control':'no-store','Pragma':'no-cache','Expires':'0','X-Content-Type-Options':'nosniff'}});
 }
 export function topicsRedirect(request,origin='https://technogalaxy.tech') {
   if(!['GET','HEAD'].includes(request.method))return new Response('Method not allowed',{status:405,headers:{Allow:'GET, HEAD'}});

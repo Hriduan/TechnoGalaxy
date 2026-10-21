@@ -1,5 +1,6 @@
 import {ORIGINAL_SLUGS,isSharedOriginal} from './shared-originals.mjs';
-import {serveNewsSitemap,topicsRedirect} from './discovery.mjs';
+import {serveNewsSitemap,topicsRedirect,reconcileNewsCatalog} from './discovery.mjs';
+import {adPolicy,setAdPolicy,rememberNews} from './runtime-control.mjs';
 import {authorView,saveAuthor} from './author.mjs';
 import {registry, accountView, saveAccount, permissions, can, requirePermission, credentialVersion} from './accounts.mjs';
 import { contactView, saveContact } from './contact.mjs';
@@ -7,7 +8,7 @@ import page from './admin.html';
 import { policy, isTarget, reviewer as canReview, validApproval, needsApproval, requestApproval, controlView, setPolicy, reviewRows, audit } from './approvals.mjs';
 import { cleanSlug, safeAddress, categories, addCategory, offersApi, publicOffers, offersStorage, OFFERS_RELEASE, traffic } from './features.mjs';
 import { PREFIX, CATEGORIES, HttpError, fail, equal, random, sha256, passwordHash, validatePost, imageOptions, editableArticle, assertPublishable } from './security.mjs';
-import { publishToGitHub, readArticle, catalog, deleteFromGitHub } from './github.mjs';
+import { publishToGitHub, readArticle, catalog, deleteFromGitHub, publicArticleDates } from './github.mjs';
 const COOKIE = '__Secure-tg_editor';
 const ENTRY_COOKIE = '__Secure-tg_entry';
 const TTL = 8 * 60 * 60;
@@ -96,7 +97,9 @@ async function publishRow(env, row, actor, users, githubFetch) {
     row = {...row, public_slug:target};
   }
   const author = users.find(u => u.id === row.owner_id)?.displayName || actor.displayName;
-  return publishToGitHub(env, row, assertPublishable(await validated(env, JSON.parse(row.body), imageOptions(row))), author, githubFetch, publishingActor);
+  const result=await publishToGitHub(env, row, assertPublishable(await validated(env, JSON.parse(row.body), imageOptions(row))), author, githubFetch, publishingActor);
+  await rememberNews(env,{url:result.url,title:row.title,datePublished:result.publishedAt});
+  return result;
 }
 function deskPage() {
     const nonce = random();
@@ -109,6 +112,11 @@ function schedulerAllowed(row, actor, users) { const owner=users.find(u=>u.id===
 async function route(request, env, githubFetch) {
   const url = new URL(request.url), pathname = url.pathname;
   if(pathname==='/news-sitemap.xml')return serveNewsSitemap(request,env,githubFetch);
+  if(pathname==='/api/ad-policy'||pathname==='/api/ad-policy/'){
+    const host=new URL(env.SITE_ORIGIN).hostname;
+    if(request.method!=='GET'||url.protocol!=='https:'||![host,'www.'+host].includes(url.hostname)||url.port)fail(404,'Not found.');
+    return json(await adPolicy(env),200,{'Cache-Control':'no-store','CDN-Cache-Control':'no-store','Access-Control-Allow-Origin':env.SITE_ORIGIN});
+  }
   if(pathname==='/topics'||pathname==='/topics/')return topicsRedirect(request,env.SITE_ORIGIN);
   if (pathname === '/api/correction-contact') {
     const host = new URL(env.SITE_ORIGIN).hostname;
@@ -178,6 +186,7 @@ async function route(request, env, githubFetch) {
   if (request.method === 'POST' && !equal(request.headers.get('x-csrf-token'), session.csrf)) fail(403, 'Security token expired. Reload the editor.');
   if (request.method === 'GET' && pathname === PREFIX + '/admin-control') { requireMaster(user); return deskPage(); }
   if (request.method === 'GET' && pathname === PREFIX + '/reviews') { if (!canReview(user)) fail(403,'Review access required.'); return deskPage(); }
+  if (request.method === 'GET' && [PREFIX + '/published',PREFIX + '/scheduled'].includes(pathname)) return deskPage();
   if (pathname === PREFIX + '/api/me' && request.method === 'GET') {
     const p=await policy(env);
     return json({ username:user.username, displayName:user.displayName, role:user.role, permissions:permissions(user), csrf:session.csrf, categories:await categories(env), approval:{enabled:p.enabled, required:p.enabled&&user.approvalTarget===true, canReview:canReview(user)} });
@@ -197,6 +206,12 @@ async function route(request, env, githubFetch) {
     requireMaster(user);
     if(request.method==='GET')return json(await controlView(env,users));
     if(request.method==='POST')return json(await setPolicy(env,await body(request,2048),user,users));
+  }
+  if(pathname===PREFIX+'/api/ad-policy'){
+    requireMaster(user);
+    if(request.method==='GET')return json(await adPolicy(env));
+    if(request.method==='POST')return json(await setAdPolicy(env,await body(request,2048),user));
+    fail(405,'Method not allowed.');
   }
   if (pathname === PREFIX + '/api/reviews' && request.method==='GET') return json(await reviewRows(env,user,users));
   const reviewMatch=pathname.match(/^\/muser_faw\/api\/reviews\/([a-f0-9-]{36})(?:\/(approve|reject))?$/);
@@ -275,12 +290,12 @@ async function route(request, env, githubFetch) {
     const row = { source_json: source }, post = await validated(env, editableArticle(article), imageOptions(row));
     const now = new Date().toISOString();
     if (existing) {
-      await env.DB.prepare(`UPDATE posts SET body = ?, source_json = ?, title = ?, published_at = ?, deleted_at = NULL,
+      await env.DB.prepare(`UPDATE posts SET body = ?, source_json = ?, title = ?, published_at = ?, published_modified_at = ?, deleted_at = NULL,
         version = version + 1, published_version = version + 1, updated_at = ?, lock_until = 0, schedule_state = 'none' WHERE id = ?`)
-        .bind(JSON.stringify(post), source, post.title, article.datePublished, now, id).run();
+        .bind(JSON.stringify(post), source, post.title, article.datePublished, article.dateModified, now, id).run();
     } else {
-      await env.DB.prepare('INSERT INTO posts (id, owner_id, slug, body, source_json, title, created_at, updated_at, published_at, published_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 1)')
-        .bind(id, user.id, article.slug, JSON.stringify(post), source, post.title, now, now, article.datePublished).run();
+      await env.DB.prepare('INSERT INTO posts (id, owner_id, slug, body, source_json, title, created_at, updated_at, published_at, published_modified_at, published_version) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1)')
+        .bind(id, user.id, article.slug, JSON.stringify(post), source, post.title, now, now, article.datePublished, article.dateModified).run();
     }
     if (article.publicSlug && safeAddress(article.publicSlug)) await env.DB.prepare('UPDATE posts SET public_slug = ? WHERE id = ?').bind(article.publicSlug, id).run();
     return json({ id }, 201);
@@ -292,15 +307,18 @@ async function route(request, env, githubFetch) {
     const result = user.role === 'master'
       ? await env.DB.prepare(`SELECT ${fields} FROM posts WHERE deleted_at IS NULL ORDER BY COALESCE(published_at, updated_at) DESC, id LIMIT 101 OFFSET ?`).bind(offset).all()
       : await env.DB.prepare(`SELECT ${fields} FROM posts WHERE (owner_id = ? OR slug IN (${ORIGINAL_SLUGS.map(()=>'?').join(',')})) AND deleted_at IS NULL ORDER BY COALESCE(published_at, updated_at) DESC, id LIMIT 101 OFFSET ?`).bind(user.id,...ORIGINAL_SLUGS, offset).all();
-    // One-time lazy backfill for legacy desk rows with no imported source snapshot.
-    // Read the published repository JSON, NEVER a private draft's updated_at.
-    for(const item of result.results.slice(0,100))if(item.published_at&&!item.published_modified_at&&env.GITHUB_TOKEN){
-      try{const source=await readArticle(env,item.slug,githubFetch);
-        if(source.datePublished===item.published_at&&Number.isFinite(Date.parse(source.dateModified))){
-          const backfill=await env.DB.prepare('UPDATE posts SET published_modified_at=? WHERE id=? AND published_modified_at IS NULL AND commit_sha IS ?').bind(source.dateModified,item.id,item.commit_sha).run();
-          if(backfill.meta.changes)item.published_modified_at=source.dateModified;
+    // The public index and public pages are built from the same article JSON. Always prefer that
+    // dateModified over a draft timestamp or an older imported source_json snapshot.
+    if(env.GITHUB_TOKEN){
+      const dates=await publicArticleDates(env,githubFetch),writes=[];
+      for(const item of result.results.slice(0,100))if(item.published_at){
+        const truth=dates.get(item.public_slug||item.slug)||dates.get(item.slug);
+        if(truth&&truth!==item.published_modified_at){
+          item.published_modified_at=truth;
+          writes.push(env.DB.prepare('UPDATE posts SET published_modified_at=? WHERE id=?').bind(truth,item.id));
         }
-      }catch{/* Missing legacy metadata stays unknown; never invent a modification date. */}
+      }
+      if(writes.length)await env.DB.batch(writes);
     }
     return json({ posts: result.results.slice(0, 100), nextOffset: result.results.length > 100 ? offset + 100 : null });
   }
@@ -389,6 +407,7 @@ async function route(request, env, githubFetch) {
       try {
         if (operation === 'delete') {
           const result = await deleteFromGitHub(env, row, user, githubFetch);
+          await rememberNews(env,{url:`${env.SITE_ORIGIN}/blogposts/${row.public_slug||row.slug}/`},{remove:true});
           await env.DB.prepare(`UPDATE posts SET deleted_at = ?, schedule_state = 'cancelled', scheduled_at = NULL, next_attempt_at = NULL, lock_until = 0 WHERE id = ? AND lock_until = ?`)
             .bind(new Date().toISOString(), row.id, lock).run();
           return json({ ...result, message: 'Post removed from the source repository. It disappears from the live site after the next successful GitHub Pages deployment.' });
@@ -409,7 +428,7 @@ export async function handleRequest(request, env, githubFetch = fetch) {
     response = json({ error: error instanceof HttpError ? error.message : 'The editorial service is unavailable. Contact the site owner.', ...(error instanceof HttpError && error.code==='OFFERS_STORAGE_UNAVAILABLE'?{code:error.code}:{}) }, error instanceof HttpError ? error.status : 503);
   }
   // Public News XML must not inherit private-desk discovery/cache headers.
-  if(['/news-sitemap.xml','/topics','/topics/'].includes(new URL(request.url).pathname))return response;
+  if(['/news-sitemap.xml','/topics','/topics/','/api/ad-policy','/api/ad-policy/'].includes(new URL(request.url).pathname))return response;
   const headers = new Headers(response.headers);
   if(new URL(request.url).pathname.startsWith('/api/student-offers'))headers.set('X-TG-Offers',OFFERS_RELEASE);
   for (const [key, value] of Object.entries({
@@ -448,6 +467,7 @@ export async function runScheduled(env, githubFetch = fetch, now = Date.now()) {
     env.DB.prepare('DELETE FROM sessions WHERE expires_at < ?').bind(now),
     env.DB.prepare('DELETE FROM login_limits WHERE expires_at < ?').bind(now)
   ]);
+  try{await reconcileNewsCatalog(env,githubFetch)}catch{console.warn('TG_NEWS_RECONCILE_FAILED')}
 }
 export default {
   fetch(request, env) { return handleRequest(request, env); },

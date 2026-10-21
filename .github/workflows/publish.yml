@@ -59,6 +59,7 @@ jobs:
         run: |
           python automation/scan_secrets.py
           node automation/build.mjs
+          node --test automation/test-targeted-update.mjs
           node automation/check.mjs
           npm run test:discover
           npm run test:seo

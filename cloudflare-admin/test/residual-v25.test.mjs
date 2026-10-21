@@ -3,13 +3,30 @@ import {serveNewsSitemap,topicsRedirect,validateAuthor} from '../src/discovery.m
 import {originalProfileUpload} from '../src/profile-upload.mjs';
 import {createHarness,fixture,ORIGIN} from './harness.mjs';
 const profile=JSON.parse(fs.readFileSync(new URL('../../src/author.json',import.meta.url)));
-test('v2.5: ten consecutive bare News requests are 200, recent-only XML; query variants use same implementation',async()=>{
- const now=Date.parse('2026-10-21T10:00:00Z'),hours=[1,47,48,49,-1];const items=hours.map(h=>({url:ORIGIN+'/blogposts/test-'+String(h).replace('-','future')+'/',title:'Evidence & <facts>',datePublished:new Date(now-h*3600000).toISOString()}));
- const env={SITE_ORIGIN:ORIGIN,GITHUB_OWNER:'test-owner',GITHUB_REPO:'test-repository',GITHUB_TOKEN:'mock-only'};
- const send=async(url,o)=>{assert.equal(o.cache,'no-store');assert.equal(o.cf.cacheTtl,0);return Response.json({content:Buffer.from(JSON.stringify(items)).toString('base64')});};
+test('v2.6: ten bare News requests and query variants use the same persistent D1 catalog',async t=>{
+ const h=await createHarness();t.after(()=>h.dispose());
+ const now=Date.now(),hours=[1,47,48,49,-1];
+ const items=hours.map(hours=>({url:ORIGIN+'/blogposts/test-'+String(hours).replace('-','future')+'/',title:'Evidence & <facts>',datePublished:new Date(now-hours*3600000).toISOString()}));
+ const {replaceNews}=await import('../src/runtime-control.mjs');
+ assert.equal(await replaceNews(h.env,items,1),true);
+ let calls=0;const send=async()=>{calls++;throw Error('Fresh persistent catalog must not fetch GitHub');};
  const {handleRequest}=await import('../src/worker.mjs');
- for(let i=0;i<10;i++){const r=await serveNewsSitemap(new Request(ORIGIN+'/news-sitemap.xml'),env,send,now);assert.equal(r.status,200);assert.equal(r.headers.get('x-tg-residual-release'),'v2.5');const xml=await r.text();assert.equal((xml.match(/<url>/g)||[]).length,2);assert(xml.includes('<news:name>TechnoGalaxy</news:name>'));assert(xml.includes('<news:language>en</news:language>'));assert(xml.includes('<news:publication_date>'));assert(xml.includes('Evidence &amp; &lt;facts&gt;'));}
- for(const url of ['/news-sitemap.xml','/news-sitemap.xml?cb=verify21']){const r=await handleRequest(new Request(ORIGIN+url),env,send);assert.equal(r.status,200);assert.equal(r.headers.get('x-tg-residual-release'),'v2.5');}
+ let expected;
+ for(let i=0;i<10;i++){
+  const r=await serveNewsSitemap(new Request(ORIGIN+'/news-sitemap.xml'),h.env,send,now);
+  assert.equal(r.status,200);assert.equal(r.headers.get('x-tg-residual-release'),'v2.6');
+  assert.equal(r.headers.get('x-tg-news'),'rolling-48h-v3');assert.equal(r.headers.get('x-tg-news-catalog'),'persistent-fresh');
+  assert.match(r.headers.get('cache-control'),/no-store/);
+  const xml=await r.text();assert.equal((xml.match(/<url>/g)||[]).length,2);
+  assert(xml.includes('<news:name>TechnoGalaxy</news:name>'));assert(xml.includes('<news:language>en</news:language>'));
+  assert(xml.includes('<news:publication_date>'));assert(xml.includes('Evidence &amp; &lt;facts&gt;'));
+  if(expected===undefined)expected=xml;else assert.equal(xml,expected);
+ }
+ for(const url of ['/news-sitemap.xml','/news-sitemap.xml?cb=verify21']){
+  const r=await handleRequest(new Request(ORIGIN+url),h.env,send);
+  assert.equal(r.status,200);assert.equal(r.headers.get('x-tg-residual-release'),'v2.6');assert.equal(await r.text(),expected);
+ }
+ assert.equal(calls,0);
  for(const method of ['GET','HEAD']){const r=topicsRedirect(new Request(ORIGIN+'/topics/',{method}));assert.equal(r.status,301);assert.equal(r.headers.get('location'),ORIGIN+'/articles/#topics');assert.equal(r.headers.get('cache-control'),'no-store');}
 });
 test('v2.5: profile original intake validates bytes rather than trusting extensions',()=>{
