@@ -4,7 +4,11 @@
   "title": "Four AI chips in orbit: the race to build AI data centers in space",
   "description": "Google put four AI chips in orbit on October 1 to test space-based data centers. SpaceX wants a million more. What the first flight is really proving.",
   "category": "ai",
-  "byline": null,
+  "byline": {
+    "name": "",
+    "organization": "",
+    "explicit": true
+  },
   "keywords": [
     "space data centers",
     "Project Suncatcher",
@@ -29,7 +33,7 @@
   },
   "deskRevision": {
     "postId": "ff84ea53-9631-4ac2-b787-ff8f3982b347",
-    "version": 1
+    "version": 2
   },
   "editorial": {
     "status": "editor-authored",
@@ -37,7 +41,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-21T04:00:00.000Z",
-  "dateModified": "2026-10-21T04:00:00.000Z",
+  "dateModified": "2026-10-21T07:38:32.238Z",
   "image": "blogposts/admin-four-ai-chips-in-orbit-the-race-to-build-ai-data-center-ff84ea53/images/cover.jpg",
   "thumbnail": "blogposts/admin-four-ai-chips-in-orbit-the-race-to-build-ai-data-center-ff84ea53/images/cover.jpg",
   "imageAlt": "Figure 1 — A refrigerator-sized satellite with extended solar panels above Earth",
