@@ -21,6 +21,13 @@ export function validateAuthor(input) {
     if(typeof value!=='string'||!value.trim()||value.length>max||/[\x00-\x1f]/.test(value)||key==='organizationUrl'&&!https(value))throw Error('Invalid author '+key+'.');
     out[key]=value.trim();
   }
+  if(input.badge!==undefined){
+    const badge=input.badge;
+    if(!badge||typeof badge!=='object'||Array.isArray(badge)||!['auto','custom'].includes(badge.mode))throw Error('Choose automatic or custom portrait badge text.');
+    const text=key=>{const value=badge[key];if(typeof value!=='string'||value.length>80||/[\x00-\x1f\x7f-\x9f\u202a-\u202e\u2066-\u2069]/.test(value))throw Error('Use up to 80 plain-text characters for each badge.');return value.trim()};
+    out.badge={mode:badge.mode,portraitText:text('portraitText'),logoText:text('logoText')};
+    if(badge.mode==='custom'&&(!out.badge.portraitText||!out.badge.logoText))throw Error('Enter badge text for both the profile picture and website logo.');
+  }
   out.image=null;
   if(input.image!=null){const im=input.image;
     if(!im||typeof im!=='object'||!/^assets\/images\/author-profile-[a-f0-9]{64}\.(?:jpg|png|webp)$/.test(im.src)||typeof im.alt!=='string'||!im.alt.trim()||im.alt.length>300||/[\x00-\x1f]/.test(im.alt))throw Error('Invalid author profile image.');
@@ -28,6 +35,11 @@ export function validateAuthor(input) {
     if(im.source!==undefined){if(typeof im.source!=='string'||!/^assets\/author-originals\/author-source-[a-f0-9]{64}\.(?:jpg|png|webp|gif|avif|heic|heif|tiff|bmp|ico|mpeg)$/.test(im.source))throw Error('Invalid original profile image.');out.image.source=im.source;}
   }
   return out;
+}
+// A publication mark is not a personal portrait. Custom labels are state-specific.
+export function authorBadge(author){
+  if(author.badge?.mode==='custom')return author.image?author.badge.portraitText:author.badge.logoText;
+  return author.image?`${author.jobTitle} · ${author.organizationName||'TechnoGalaxy'}`:`${author.organizationName||'TechnoGalaxy'} · Publication mark`;
 }
 export function personSchema(author,origin) {
   return {'@context':'https://schema.org','@type':'Person',name:author.name,jobTitle:author.jobTitle,url:origin+AUTHOR_PATH,

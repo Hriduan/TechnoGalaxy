@@ -238,8 +238,8 @@ html[data-motion=paused] .footer .social-button:hover{transform:none}
 .author-role{font-weight:650;color:var(--text)!important}.author-location{font-size:15px!important}.author-expertise{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px;list-style:none;padding:0;margin:24px 0}
 .author-expertise li{margin:0;display:inline-flex;align-items:center;min-height:40px;max-width:100%;line-height:20px;padding:9px 12px;background:var(--surface-2);border:1px solid var(--line);border-radius:8px;font-size:14px}
 .author-links{display:flex;gap:12px;flex-wrap:wrap}.author-links .button{margin-top:0}.author-articles{margin-top:24px}
-.social-actions{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px!important;width:100%;max-width:420px;align-items:stretch}
-.social-actions .social-button{width:auto!important;min-width:0;min-height:48px;border-radius:8px;padding:12px!important;justify-content:flex-start;font-size:14px}
+.social-actions{display:grid!important;grid-template-columns:repeat(2,minmax(max-content,1fr));gap:10px!important;width:100%;max-width:420px;align-items:stretch}
+.social-actions .social-button{box-sizing:border-box;width:auto!important;min-width:max-content;min-height:48px;border-radius:8px;padding:12px!important;justify-content:flex-start;font-size:14px;white-space:nowrap}
 .social-actions .social-facebook{color:#1654a2;background:#edf4ff;border-color:#a5bde1}
 .social-actions .social-instagram{color:#87306f;background:linear-gradient(115deg,#fff4e4,#faecfa);border-color:#d5abc9}
 .social-actions .newsletter-button{grid-column:1 / -1;width:100%!important;min-height:48px;margin:0!important}
@@ -302,10 +302,15 @@ body[data-page=author] .author-facts{display:grid;grid-template-columns:1fr 1fr 
 body[data-page=author] .author-facts dt{font-size:14px;color:var(--muted);line-height:1.5}body[data-page=author] .author-facts dd{margin:6px 0 0;color:var(--text);font-size:24px;font-weight:600;line-height:1.3;letter-spacing:-.025em}body[data-page=author] .author-facts>div:last-child dd{font-size:16px;line-height:1.6;letter-spacing:0}
 /* Exact reference geometry: 340px wrapper; 3px frame; 26/24px radii; 4:5 image. */
 body[data-page=author] .author-portrait{position:relative;width:100%;max-width:340px;margin:0 auto;animation:tg-author-float 6s ease-in-out infinite}
-body[data-page=author] [data-author-portrait-frame]{display:block;box-sizing:border-box;width:100%;height:auto;padding:3px;border:0;border-radius:26px;margin:0;background:linear-gradient(135deg,#8b7bff,#c084fc,#f2c66d,#8b7bff);background-size:300% 300%;animation:tg-author-border-move 6s linear infinite;box-shadow:0 20px 60px rgba(139,123,255,.3)}
+body[data-page=author] [data-author-portrait-frame]{display:block;box-sizing:border-box;width:100%;height:auto;padding:3px;border:0;border-radius:26px;margin:0;background:linear-gradient(135deg,#17634b,#91e1c2,#51bfa4,#17634b);background-size:300% 300%;animation:tg-author-border-move 6s linear infinite;box-shadow:0 20px 60px rgba(23,99,75,.24)}
 body[data-page=author] [data-author-portrait-frame]>.author-monogram{display:block;width:100%!important;height:auto!important;aspect-ratio:4/5;object-fit:cover;object-position:center;border-radius:24px;border:0;margin:0;padding:0;background:#fff}
 body[data-page=author] [data-author-portrait-frame]>.author-logo-fallback{object-fit:contain;padding:36px;background:var(--surface)}
-body[data-page=author] .author-portrait figcaption{font-size:14px;font-weight:600;letter-spacing:.13em;color:var(--muted);text-align:center;line-height:1.5;margin-top:18px}
+/* Portfolio-inspired badge: one caption, inside the same floating figure. */
+body[data-page=author] .author-portrait{margin-bottom:32px}
+body[data-page=author] .author-portrait-badge{position:absolute;left:-26px;bottom:26px;display:flex;align-items:center;gap:10px;box-sizing:border-box;width:max-content;max-width:calc(100% + 12px);margin:0;padding:10px 18px;border-radius:14px;background:color-mix(in srgb,var(--surface) 94%,transparent);border:1px solid var(--line);color:var(--text);font-size:14px;font-weight:600;letter-spacing:0;line-height:1.5;text-align:left;overflow-wrap:anywhere;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);box-shadow:0 8px 24px #09271f1a}
+body[data-page=author] .author-portrait-badge::before{content:"";width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px color-mix(in srgb,var(--accent) 45%,transparent)}
+@media(max-width:900px){body[data-page=author] .author-portrait-badge{left:50%;transform:translateX(-50%);bottom:-16px;max-width:calc(100% + 16px)}}
+@media(forced-colors:active){body[data-page=author] .author-portrait-badge{background:Canvas;color:CanvasText;border-color:CanvasText;box-shadow:none}body[data-page=author] .author-portrait-badge::before{background:CanvasText;box-shadow:none}}
 @keyframes tg-author-border-move{to{background-position:300% 0}}
 @keyframes tg-author-float{50%{transform:translateY(-12px)}}
 body[data-page=author] .author-detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:8px 0 56px}
@@ -330,3 +335,19 @@ html[data-tg-ads="off"] .ad-slot,html[data-tg-ads="off"] [data-ad-slot]{display:
 
 /* Shared shortcut icon system. Text labels and accessible names remain unchanged. */
 .tg-icon-link{display:inline-flex!important;align-items:center;gap:.58rem}.tg-shortcut-icon{width:1.2em;height:1.2em;min-width:1.2em;flex:0 0 1.2em;color:currentColor;overflow:visible}.tg-shortcut-icon .tg-icon-frame{opacity:.28}.tg-shortcut-icon .tg-icon-accent{fill:currentColor;stroke:none}.filter.tg-icon-link,.topic.tg-icon-link{justify-content:flex-start}.footer-links .tg-shortcut-icon,.mobile-nav .tg-shortcut-icon{width:1.08em;height:1.08em;min-width:1.08em}.social-button .tg-shortcut-icon{display:none}
+
+/* Content-safe footer columns. Newsletter spans exactly both social tracks and their gap. */
+.footer .footer-top{display:grid;grid-template-columns:minmax(320px,.95fr) minmax(0,2fr);gap:40px}
+.footer .footer-brand{min-width:0}
+.footer .social-actions{max-width:420px}
+.footer .social-actions .newsletter-button{box-sizing:border-box;min-width:0;white-space:normal;justify-content:flex-start}
+.footer .social-actions .newsletter-button>span:not(.social-arrow){overflow-wrap:normal}
+.footer .social-button>svg,.footer .social-button .social-arrow{flex-shrink:0}
+.footer .footer-links{min-width:0;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start;gap:24px}
+.footer .footer-links>div{min-width:0}
+.footer .footer-links :is(a,.text-button){box-sizing:border-box;align-items:flex-start;min-width:0;white-space:normal}
+.footer .footer-links .tg-shortcut-icon{margin-top:.2em}
+@media(max-width:1100px){.footer .footer-top{grid-template-columns:minmax(0,1fr);gap:32px}.footer .footer-links{max-width:none}.footer .social-actions{max-width:420px}}
+@media(max-width:600px){.footer .footer-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.footer .social-actions{max-width:100%}.footer .social-actions .social-button{gap:8px;padding:10px!important}.footer .social-actions .social-button>svg{width:18px;height:18px}.footer .social-actions .social-arrow{margin-left:auto}}
+/* At narrow/zoomed widths allow a label to wrap, never leave its button. */
+@media(max-width:359px){.footer .social-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.footer .social-actions .social-button{min-width:0;white-space:normal}.footer .social-button>span:not(.social-arrow){min-width:0;overflow-wrap:anywhere}}
