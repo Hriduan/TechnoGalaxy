@@ -37,7 +37,7 @@ test('Portrait animation keeps original sizes and timing, with teal colours and 
 test('Footer keeps content-safe social tracks, spanning newsletter and aligned navigation columns',()=>{
  const s=read('src/client/styles.css');assert(s.includes('repeat(2,minmax(max-content,1fr))'));
  assert(s.includes('min-width:max-content'));assert(s.includes('.social-actions .newsletter-button{grid-column:1 / -1;width:100%!important'));
- assert(s.includes('minmax(320px,.95fr) minmax(0,2fr)'));assert(s.includes('@media(max-width:359px)'));
+ assert(s.includes('minmax(0,18.5rem) minmax(0,1fr)'));assert(s.includes('@media(max-width:359px)'));
  const b=read('automation/build.mjs');for(const url of ['https://www.facebook.com/profile.php?id=61595187130938','https://www.instagram.com/thetechnogalaxy/','https://technogalaxy.substack.com/'])assert(b.includes(url));
 });
 test('Admin badge controls are plain text, preview immediately and preserve master-only authenticated endpoint',()=>{
@@ -61,4 +61,19 @@ test('Actual admin preview switches labels immediately and uses textContent for 
  nodes['author-badge-mode'].value='custom';nodes['author-badge-portrait'].value='<script>not executable</script>';nodes['author-badge-logo'].value='Our publication mark';vm.runInContext('renderAuthorBadge()',ctx);
  assert.equal(nodes['author-badge-preview'].textContent,'<script>not executable</script>');assert.equal(nodes['author-badge-portrait'].required,true);
  vm.runInContext('authorImageUpload=null;renderAuthorImage()',ctx);assert.equal(nodes['author-badge-preview'].textContent,'Our publication mark');
+});
+
+test('Portrait themes preserve teal light mode and restore portfolio purple dark mode only',()=>{
+ const s=read('src/client/styles.css');
+ for(const marker of [':root[data-theme=dark] body[data-page=author] [data-author-portrait-frame]',':root:not([data-theme=light]) body[data-page=author] [data-author-portrait-frame]','linear-gradient(135deg,#8b7bff,#c084fc,#f2c66d,#8b7bff)','background:rgba(14,12,26,.9)','border-color:rgba(192,132,252,.45)','background:#f2c66d'])assert(s.includes(marker));
+ assert(s.includes('linear-gradient(135deg,#17634b,#91e1c2,#51bfa4,#17634b)'));
+});
+test('Professional footer copy and compact social row share the same responsive text-column width',()=>{
+ const b=read('automation/build.mjs'),s=read('src/client/styles.css');
+ for(const text of ['Independent perspectives on technology.','Clear analysis for an informed world.','Thoughtful coverage. Transparent sourcing.'])assert(b.includes(text));
+ assert(!b.includes('A clearer view of the technology<br>shaping everyday life.'));
+ assert(!b.includes('Independent context. Visible evidence.</span>'));
+ assert(s.includes('.footer .footer-brand{min-width:0;width:18.5rem;max-width:100%}'));
+ assert(s.includes('.footer .social-actions{box-sizing:border-box;width:100%;max-width:18.5rem;'));
+ assert(s.includes('.footer .social-button{min-height:44px;gap:8px;padding:10px!important}'));
 });
