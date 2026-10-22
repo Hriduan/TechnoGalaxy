@@ -33,7 +33,7 @@
   },
   "deskRevision": {
     "postId": "fb8363b8-95a3-46c5-81d2-41cedb575e9a",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -41,7 +41,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-22T04:00:00.000Z",
-  "dateModified": "2026-10-22T04:00:00.000Z",
+  "dateModified": "2026-10-22T08:23:44.956Z",
   "image": "blogposts/admin-nvidia-s-rtx-spark-the-ai-superchip-invading-intel-and-fb8363b8/images/cover.jpg",
   "thumbnail": "blogposts/admin-nvidia-s-rtx-spark-the-ai-superchip-invading-intel-and-fb8363b8/images/cover.jpg",
   "imageAlt": "Figure 1 — A laptop with a glowing superchip hovering above its keyboard",
