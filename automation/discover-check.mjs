@@ -15,14 +15,14 @@ const sitemap=fs.readFileSync(path.join(out,'sitemap.xml'),'utf8');assert(sitema
 // The topic hub is retired: only the journal owns the compact topic section.
 const topicRedirect=fs.readFileSync(path.join(out,'topics/index.html'),'utf8');
 assert(topicRedirect.includes('<link rel="canonical" href="https://technogalaxy.tech/articles/">'));
-assert(topicRedirect.includes('<meta name="robots" content="noindex">'));
+assert(!topicRedirect.includes('content="noindex'));
 assert(!topicRedirect.includes('data-post-card'));
 for(const file of walk(out).filter(x=>x.endsWith('.html'))){
  const html=fs.readFileSync(file,'utf8');
  for(const nav of [html.match(/<nav id="mobile-nav"[\s\S]*?<\/nav>/)?.[0],html.match(/<footer[\s\S]*?<\/footer>/)?.[0]])if(nav)assert(!nav.includes('>Browse topics</a>'),file);
 }
 const journal=fs.readFileSync(path.join(out,'articles/index.html'),'utf8');assert(journal.includes('id="topics"'));assert(journal.includes('class="journal-topics"'));
-console.log('PASS: no duplicate Browse topics navigation; old topic hub is noindex redirect with journal canonical; journal topic section retained.');
+console.log('PASS: no duplicate Browse topics navigation; old topic hub is crawlable redirect with journal canonical; journal topic section retained.');
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'tg-discover-'));
 try{
  for(const dir of ['src','blogposts'])fs.cpSync(path.join(root,dir),path.join(temp,dir),{recursive:true});

@@ -130,7 +130,7 @@ def main():
   page(route,p['title'],p['description'],content,'article',cats[p['category']]['accent'],p['image'],schema)
   # Preserve incoming links from the first release without duplicating article text.
   page('posts/'+p['slug']+'/',p['title']+' — moved',p['description'],f'<section class="page-intro"><h1>This guide has moved.</h1><p>The article now lives in its self-contained blogpost folder.</p><a class="button" href="../../blogposts/{p["slug"]}/">Open the guide ↗</a></section>','redirect')
-  redirect=out/'posts'/p['slug']/'index.html';text=redirect.read_text();text=text.replace('</head>',f'<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=../../blogposts/{p["slug"]}/"></head>').replace(origin+'/posts/'+p['slug']+'/',origin+'/blogposts/'+p['slug']+'/');redirect.write_text(text)
+  redirect=out/'posts'/p['slug']/'index.html';text=redirect.read_text();text=text.replace('</head>',f'<meta http-equiv="refresh" content="0;url=../../blogposts/{p["slug"]}/"></head>').replace(origin+'/posts/'+p['slug']+'/',origin+'/blogposts/'+p['slug']+'/');redirect.write_text(text)
  pages=json.loads((ROOT/'src/pages.json').read_text())
  for route,p in pages.items():
   root='../';content=f'<section class="page-intro"><span class="eyebrow">{esc(p["eyebrow"])}</span><h1>{p["heading"]}</h1><p>{esc(p["description"])}</p></section><div class="prose-layout"><article class="prose">{p["body"].replace("{{ROOT}}",root)}</article><aside class="principle-card"><span class="eyebrow">THE TECHNOLOGY JOURNAL</span><h3>Useful perspective.<br>Visible evidence.</h3><p>Technology deserves a closer look. Follow the sources and judge the claims—not the hype.</p><a class="text-link" href="{root}articles/">Explore the journal ↗</a></aside></div>{follow(root)}'
@@ -138,14 +138,14 @@ def main():
  page('404/','A little off orbit','The page you requested could not be found. Return to the TechnoGalaxy journal.', '<section class="error-page"><span class="error-code">404 / OFF ORBIT</span><h1>A little off orbit.</h1><p>This page is not in our galaxy. Head back to the journal or search for a topic that interests you.</p><a class="button" href="../">Back to the signal ↗</a></section>')
  # GitHub Pages serves root 404.html at arbitrary route depths. Absolute project paths avoid broken assets.
  content=(out/'404/index.html').read_text().replace('href="../','href="'+urlparse(origin).path.rstrip('/')+'/').replace('src="../','src="'+urlparse(origin).path.rstrip('/')+'/').replace("new URL('../',location.href)","new URL('"+origin+"/',location.href)")
- (out/'404.html').write_text(content.replace('<meta name="description"','<meta name="robots" content="noindex"><meta name="description"'))
+ (out/'404.html').write_text(content.replace('<meta name="description"','<meta name="description"'))
  public=[{'slug':p['slug'],'title':p['title'],'description':p['description'],'category':p['category'],'categoryLabel':cats[p['category']]['label'],'keywords':p['keywords'],'datePublished':p['datePublished']} for p in posts]
  (out/'assets/js/public-data.js').write_text('window.TG_POSTS='+json.dumps(public,ensure_ascii=False).replace('<','\\u003c')+';\n')
  (out/'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join('<url><loc>'+xml(origin+'/'+r)+'</loc></url>' for r in routes if r!='404/' and not r.startswith('posts/'))+'</urlset>')
  rss='<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>TechnoGalaxy</title><link>'+xml(origin)+'</link><description>Signal. Not noise. Source-linked technology perspectives.</description>'
  from email.utils import format_datetime
  for p in posts[:50]:rss+='<item><title>'+xml(p['title'])+'</title><link>'+xml(origin+'/blogposts/'+p['slug']+'/')+'</link><guid isPermaLink="true">'+xml(origin+'/blogposts/'+p['slug']+'/')+'</guid><description>'+xml(p['description'])+'</description><pubDate>'+format_datetime(datetime.fromisoformat(p['datePublished']))+'</pubDate></item>'
- (out/'feed.xml').write_text(rss+'</channel></rss>');(out/'robots.txt').write_text('User-agent: *\nAllow: /\nSitemap: '+origin+'/sitemap.xml\n')
+ (out/'feed.xml').write_text(rss+'</channel></rss>');(out/'robots.txt').write_text((ROOT/'src/robots.txt').read_text())
  (out/'.nojekyll').touch();(out/'build.json').write_text(json.dumps({'revision':revision,'postCount':len(posts),'routeCount':len(routes),'siteUrl':origin}))
  export_root_homepage(out)
  print(f'Built {len(posts)} source-linked posts, {len(routes)} routes into dist/; release {revision}.')
