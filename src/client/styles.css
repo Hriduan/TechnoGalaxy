@@ -370,3 +370,11 @@ html[data-tg-ads="off"] .ad-slot,html[data-tg-ads="off"] [data-ad-slot]{display:
 @media(max-width:600px){.footer .footer-links{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 12px}.footer .social-actions{max-width:min(100%,18.5rem)}.footer .social-actions .social-button{gap:8px;padding:10px!important}.footer .social-actions .social-button>svg{width:18px;height:18px}.footer .social-actions .social-arrow{margin-left:auto}}
 /* At narrow/zoomed widths allow a label to wrap, never leave its button. */
 @media(max-width:359px){.footer .social-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.footer .social-actions .social-button{min-width:0;white-space:normal}.footer .social-button>span:not(.social-arrow){min-width:0;overflow-wrap:anywhere}}
+
+/* Author badge dot only: exact portfolio pulse, with existing theme colours/glow. */
+body[data-page=author] .author-portrait-badge::before{animation:tg-author-badge-pulse 1.6s infinite}
+@keyframes tg-author-badge-pulse{50%{opacity:.35;transform:scale(.8)}}
+html[data-motion=paused] body[data-page=author] .author-portrait-badge::before{animation:none}
+html.motion-background body[data-page=author] .author-portrait-badge::before{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){body[data-page=author] .author-portrait-badge::before{animation:none!important}}
+@media print{body[data-page=author] .author-portrait-badge::before{animation:none!important}}
