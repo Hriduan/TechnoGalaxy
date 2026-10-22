@@ -5,8 +5,17 @@ import path from 'node:path';
 import os from 'node:os';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { fixture } from './harness.mjs';
+import { fixture } from './fixtures.mjs';
 import { validatePost, articleFiles } from '../src/security.mjs';
+
+// Public redirects consolidate onto the canonical article; they must remain crawlable.
+// Private desk/preview noindex rules are exercised separately by security tests.
+function assertCrawlableRedirect(html, target, label) {
+  const head = html.split('</head>')[0];
+  assert(head.includes('http-equiv="refresh"'), label + ': redirect marker');
+  assert(!/<meta\b[^>]*\b(?:noindex|nofollow|noai|none)\b/i.test(head), label + ': public redirect must not block crawlers');
+  assert(head.includes('rel="canonical" href="https://technogalaxy.tech/blogposts/' + target + '/"'), label + ': canonical must be the destination article');
+}
 
 test('Admin-authored stories use the unchanged public template and stay out of admin discovery', () => {
   const source = fileURLToPath(new URL('../../', import.meta.url));
@@ -26,10 +35,13 @@ test('Admin-authored stories use the unchanged public template and stay out of a
       const destination = path.join(dir, file.path); fs.mkdirSync(path.dirname(destination), { recursive: true }); fs.writeFileSync(destination, file.content, file.encoding === 'base64' ? 'base64' : 'utf8');
     }
     // Include another existing legacy bundle: all redirects, not only this test's first fixture, must be checked correctly.
-    const priorRow = { slug: 'admin-existing-legacy-story-87654321', id: '87654321-1234-1234-1234-123456789abc', owner_id: 'editor_one', public_slug: 'existing-legacy-story-clean-address' };
+    const priorRow = { slug: 'admin-existing-legacy-story-87654321', id: '87654321-1234-1234-1234-123456789abc', owner_id: 'editor_one', public_slug: 'existing-legacy-story-clean-address', planned_date: '2026-10-10T08:00:00.000Z' };
     for (const file of articleFiles(priorRow, validatePost(fixture()), 'First contributor', '2026-10-10T09:30:00.000Z')) {
       const destination = path.join(dir, file.path); fs.mkdirSync(path.dirname(destination), { recursive: true }); fs.writeFileSync(destination, file.content, file.encoding === 'base64' ? 'base64' : 'utf8');
     }
+    const scheduledArticle = JSON.parse(fs.readFileSync(path.join(dir, 'blogposts', priorRow.slug, 'article.json'), 'utf8'));
+    assert.equal(scheduledArticle.datePublished, priorRow.planned_date);
+    assert.equal(scheduledArticle.dateModified, priorRow.planned_date);
     execFileSync(process.execPath, ['automation/build.mjs'], { cwd: dir });
     execFileSync(process.execPath, ['automation/check.mjs'], { cwd: dir });
     execFileSync(process.execPath, ['automation/stage-public.mjs', '--check-only'], { cwd: dir });
@@ -48,14 +60,14 @@ test('Admin-authored stories use the unchanged public template and stay out of a
       assert(text.includes('https://www.facebook.com/profile.php?id=61595187130938'));
       assert(text.includes('https://www.instagram.com/thetechnogalaxy/'));
     }
-    const redirect = fs.readFileSync(path.join(dir, 'dist/blogposts', row.slug, 'index.html'), 'utf8'); assert(redirect.includes('http-equiv="refresh"')); assert(redirect.includes('/blogposts/'+row.public_slug+'/')); assert(redirect.includes('noindex')); assert(fs.existsSync(path.join(dir,'dist/students/index.html'))); assert(fs.readFileSync(path.join(dir,'dist/assets/js/students.js'),'utf8').includes('/api/student-offers'));
+    const redirect = fs.readFileSync(path.join(dir, 'dist/blogposts', row.slug, 'index.html'), 'utf8'); assert(redirect.includes('http-equiv="refresh"')); assert(redirect.includes('/blogposts/'+row.public_slug+'/')); assertCrawlableRedirect(redirect, row.public_slug, row.slug); assert(fs.existsSync(path.join(dir,'dist/students/index.html'))); assert(fs.readFileSync(path.join(dir,'dist/assets/js/students.js'),'utf8').includes('/api/student-offers'));
     const adSlots = ['article-after-cover', 'article-section-4', 'article-section-8', 'article-sidebar', 'article-after-reading', 'page-close'];
     for (const slug of fs.readdirSync(path.join(dir, 'dist/blogposts'))) {
       const text = fs.readFileSync(path.join(dir, 'dist/blogposts', slug, 'index.html'), 'utf8');
       if (text.includes('http-equiv="refresh"')) {
-        assert(text.includes('noindex'), slug + ': redirect must not be indexed');
         const target = text.match(/http-equiv="refresh" content="0;url=\.\.\/\.\.\/blogposts\/([a-z0-9-]+)\//)?.[1];
         assert(target && target !== slug, slug + ': expected a different valid article target');
+        assertCrawlableRedirect(text, target, slug);
         const destination = path.join(dir, 'dist/blogposts', target, 'index.html');
         assert(fs.existsSync(destination), slug + ': redirect target must exist');
         const canonical = fs.readFileSync(destination, 'utf8');
