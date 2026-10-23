@@ -33,7 +33,7 @@
   },
   "deskRevision": {
     "postId": "9f2d98fc-71d5-42f6-98d1-42a84707d583",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -41,7 +41,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-23T04:00:00.000Z",
-  "dateModified": "2026-10-23T04:00:00.000Z",
+  "dateModified": "2026-10-23T05:00:58.587Z",
   "image": "blogposts/admin-why-bytedance-is-asking-mediatek-to-build-its-ai-chips-9f2d98fc/images/cover.jpg",
   "thumbnail": "blogposts/admin-why-bytedance-is-asking-mediatek-to-build-its-ai-chips-9f2d98fc/images/cover.jpg",
   "imageAlt": "Figure 1 — A custom AI processor package with exposed silicon die and circuit traces",
