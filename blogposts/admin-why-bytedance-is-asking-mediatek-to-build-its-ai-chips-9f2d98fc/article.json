@@ -1,0 +1,426 @@
+{
+  "slug": "admin-why-bytedance-is-asking-mediatek-to-build-its-ai-chips-9f2d98fc",
+  "publicSlug": "why-bytedance-is-asking-mediatek-to-build-its-ai-chips",
+  "title": "Why ByteDance is asking MediaTek to build its AI chips",
+  "description": "ByteDance is nearing a custom AI chip deal with MediaTek, blocked from NVIDIA's best hardware by US export rules. Inside AI's custom-silicon era.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "ByteDance",
+    "MediaTek",
+    "custom AI chips",
+    "ASIC",
+    "AI infrastructure",
+    "export restrictions",
+    "data centers",
+    "NVIDIA"
+  ],
+  "takeaways": [
+    "ByteDance is in advanced talks with MediaTek for custom AI data-center chips (ASICs), Bloomberg reported on October 15 — its second custom-silicon arrangement this year after a Qualcomm deal in May.",
+    "US export rules bar ByteDance from NVIDIA's most advanced chips but still allow chip-design partnerships below set performance thresholds — the legal gap the custom-silicon wave is walking through.",
+    "Custom AI ASIC shipments are projected to grow 44.6% in 2026 versus 16.1% for GPUs: as AI moves to inference at scale, purpose-built silicon is winning on economics."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "9f2d98fc-71d5-42f6-98d1-42a84707d583",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "9f2d98fc-71d5-42f6-98d1-42a84707d583",
+    "version": 3
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-10-23T04:00:00.000Z",
+  "dateModified": "2026-10-23T04:00:00.000Z",
+  "image": "blogposts/admin-why-bytedance-is-asking-mediatek-to-build-its-ai-chips-9f2d98fc/images/cover.jpg",
+  "thumbnail": "blogposts/admin-why-bytedance-is-asking-mediatek-to-build-its-ai-chips-9f2d98fc/images/cover.jpg",
+  "imageAlt": "Figure 1 — A custom AI processor package with exposed silicon die and circuit traces",
+  "imageCaption": "Figure 1 — A custom AI processor package with exposed silicon die: ByteDance wants chips engineered around its own workloads. Illustration: TechnoGalaxy (AI-generated)",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/admin-why-bytedance-is-asking-mediatek-to-build-its-ai-chips-9f2d98fc/images/inline-1.jpg",
+      "alt": "Figure 2 — Data center server racks linked by high-speed interconnects",
+      "caption": "Figure 2 — Data center server racks: ByteDance may spend up to $70 billion on AI infrastructure this year. Illustration: TechnoGalaxy (AI-generated)",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/admin-why-bytedance-is-asking-mediatek-to-build-its-ai-chips-9f2d98fc/images/inline-2.jpg",
+      "alt": "Figure 3 — An application-specific chip die with dedicated accelerator blocks",
+      "caption": "Figure 3 — An application-specific chip die: purpose-built silicon strips out the overhead of general-purpose GPUs. Illustration: TechnoGalaxy (AI-generated)",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/admin-why-bytedance-is-asking-mediatek-to-build-its-ai-chips-9f2d98fc/images/inline-3.jpg",
+      "alt": "Figure 4 — Competing processor packages arranged on a circuit board",
+      "caption": "Figure 4 — Competing processor packages: a MediaTek win would challenge the Broadcom–Marvell duopoly. Illustration: TechnoGalaxy (AI-generated)",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "QCOM, AVGO, NVDA Stocks In Focus As ByteDance Reportedly Closes In On A MediaTek Pact For AI Data Center Chips",
+      "url": "https://stocktwits.com/news-articles/markets/equity/qcom-avgo-nvda-stocks-in-focus-as-byte-dance-reportedly-closes-in-on-a-media-tech-pact-for-ai-data-center-chips/cZxWNP1RBA4",
+      "publisher": "StockTwits",
+      "accessedAt": "2026-10-23"
+    },
+    {
+      "id": 2,
+      "title": "ByteDance in talks with MediaTek on custom AI chips as Nvidia access tightens",
+      "url": "https://www.digitaltoday.co.kr/en/view/115655/bytedance-in-talks-with-mediatek-on-custom-ai-chips-as-nvidia-access-tightens",
+      "publisher": "Digital Today",
+      "accessedAt": "2026-10-23"
+    },
+    {
+      "id": 3,
+      "title": "ByteDance nears deal to buy MediaTek's custom AI chips for data centers",
+      "url": "https://technode.com/2026/10/15/bytedance-nears-deal-to-buy-mediateks-custom-ai-chips-for-data-centers/",
+      "publisher": "TechNode",
+      "accessedAt": "2026-10-23"
+    },
+    {
+      "id": 4,
+      "title": "ByteDance in advanced talks to buy MediaTek data-center ASICs",
+      "url": "https://aiweekly.co/alerts/bytedance-in-advanced-talks-to-buy-mediatek-data-center-asics",
+      "publisher": "AI Weekly",
+      "accessedAt": "2026-10-23"
+    },
+    {
+      "id": 5,
+      "title": "Custom AI ASIC Market",
+      "url": "https://www.marketsandmarkets.com/Market-Reports/custom-ai-asic-market-130951669.html",
+      "publisher": "Markets and Markets",
+      "accessedAt": "2026-10-23"
+    },
+    {
+      "id": 6,
+      "title": "The Companies Winning AI Are Starting to Build Their Own Chips",
+      "url": "https://memeburn.com/the-companies-winning-ai-are-starting-to-build-their-own-chips/",
+      "publisher": "MemeBurn",
+      "accessedAt": "2026-10-23"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The deal on the table",
+      "paragraphs": [
+        {
+          "text": "On October 15, 2026, Bloomberg reported that ByteDance, the Chinese technology company behind TikTok, is in advanced talks to buy custom artificial intelligence chips from Taiwan's MediaTek for its data centers [1][3][4]. The chips would be application-specific integrated circuits — ASICs — silicon engineered around a particular customer's computing workloads rather than sold as general-purpose parts [1][4]. The report, carried by multiple outlets within hours, immediately moved markets and refocused attention on the quietest arms race in technology.",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "For all the noise, the deal is not done. No contract has been signed, and the volume of chips under discussion has not been disclosed [2][3]. If the talks do succeed, ByteDance would become MediaTek's second major customer for data-center ASICs after Google [2][4]. Neither ByteDance nor MediaTek has commented publicly on the negotiations, and Reuters said it could not immediately verify the report independently [4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What an ASIC actually is",
+      "paragraphs": [
+        {
+          "text": "To understand why this matters, it helps to know what an ASIC is not: it is not a graphics card you can buy off a shelf. A general-purpose GPU like NVIDIA's can run almost any parallel workload — training a chatbot today, rendering a film tomorrow. An ASIC gives up that flexibility. It is designed, down to the transistor layout, to execute a narrow set of tasks as efficiently as physically possible: chips engineered around a particular customer's computing environment [1][4].",
+          "sourceIds": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "That trade is the whole point. When an AI model moves from research into production and starts serving requests at scale, the workload stops changing and starts repeating. At that point the flexibility of a GPU becomes overhead — transistors, power, and money spent on capability you never use. Purpose-built silicon strips that overhead out, and for a company planning to spend up to $70 billion this year on AI infrastructure, the savings compound fast [1][4].",
+          "sourceIds": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why ByteDance can't just buy NVIDIA",
+      "paragraphs": [
+        {
+          "text": "The obvious question is why ByteDance is shopping for custom chips at all, when NVIDIA sells the world's most capable AI accelerators off the shelf. The answer is export control. US restrictions on semiconductor exports to China make it difficult for ByteDance, Alibaba, and Tencent to secure NVIDIA's most advanced AI processors [2][4]. The rules are designed to slow China's access to frontier AI compute, and at the top end of the market they are working as intended.",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "That leaves ByteDance in an uncomfortable middle. Its AI infrastructure budget — up to $70 billion this year alone — signals compute demand on a historic scale [1][4]. With the straightforward path to top-end GPUs restricted, the company is working every alternative channel: domestic suppliers, which are not fully meeting demand, and custom silicon partnerships structured to stay within the rules [2][4].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The loophole that makes it legal",
+      "paragraphs": [
+        {
+          "text": "Here is the crucial subtlety: the US rules do not ban all chip cooperation with Chinese companies. They set performance thresholds, and partnerships that stay below those thresholds are explicitly permitted. US rules still allow Chinese companies to work directly with chip design firms as long as the performance stays below certain thresholds [2]. Independent trackers confirm the same reading: chip design partnerships below defined performance thresholds give ByteDance and its peers a lawful route past GPU restrictions [4].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "ByteDance has already walked through this door once. In May 2026, the company agreed to buy several million ASICs for AI data centers from Qualcomm — a deal structured the same way, through the same legal gap [2][4]. The MediaTek talks are best understood as a second pass through a proven playbook: diversify suppliers, stay under the thresholds, and build AI infrastructure the export rules were not written to stop [2][4].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "ByteDance's $70 billion buildout",
+      "paragraphs": [
+        {
+          "text": "The chip talks are one line item in a staggering capital program. Bloomberg reports ByteDance is considering capital expenditure of up to $70 billion this year — more than double last year's total — as it builds out its AI infrastructure [1][4]. Independent tracking puts the trajectory higher still: roughly $100 billion in 2027 if business conditions hold, with the company's own guidance framing 2026 AI infrastructure spending at 160 to 200 billion yuan, roughly half of it potentially going toward processors [4].",
+          "sourceIds": [
+            1,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Numbers like these explain the urgency. When you are spending tens of billions on compute, every percentage point of efficiency is worth hundreds of millions — and custom silicon's entire pitch is efficiency. Owning the chip design means tuning hardware to your exact models rather than paying for generality you don't need [1][6].",
+          "sourceIds": [
+            1,
+            4,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "MediaTek's second act",
+      "paragraphs": [
+        {
+          "text": "For MediaTek, this is a coming-out party. The Taiwanese company is best known for smartphone processors, but it has been quietly widening its push into data-center infrastructure, building on capabilities developed in its mobile chip business [2][3]. Landing ByteDance would give it a stronger foothold in a custom-chip market where Qualcomm and Broadcom are already well established [1].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "MediaTek is not starting from zero in custom AI silicon. It is already a major vendor for Google's tensor processing units — the TPUs that power Google's AI cloud [1]. ByteDance would be its second hyperscale ASIC customer, and the validation matters as much as the revenue: winning Google and ByteDance back-to-back would announce MediaTek as a serious new force in custom AI chips [2][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The rivals watching nervously",
+      "paragraphs": [
+        {
+          "text": "The talks are a competitive signal, and the market heard it. Qualcomm and Broadcom shares were in focus after the Bloomberg report, with retail investor sentiment turning bearish on both — and on NVIDIA — as traders priced in ByteDance shifting AI workloads to custom ASICs and reducing its reliance on GPUs [1]. For Qualcomm the sting is sharper: ByteDance was supposed to be its own custom-silicon showcase after the May deal for millions of chips [1][4].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Broadcom has the most to defend. It controls an estimated 60% of the custom AI ASIC co-design market, designing Google's TPUs, Meta's MTIA accelerators, and OpenAI's planned ASIC among others [5]. A MediaTek empowered by ByteDance-scale volumes would be a new challenger in a business where Broadcom is, as market coverage puts it, already well established [1][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Everybody's building their own",
+      "paragraphs": [
+        {
+          "text": "ByteDance is following a playbook the hyperscalers wrote years ago. Amazon, Google, and Microsoft all concluded that standard server hardware was designed for the average customer, not for running the world's largest platforms — so they built their own silicon, tuned precisely to their workloads, from Graviton to TPUs [1][6]. The lesson wasn't just cost. It was control: once you own the hardware stack, you can optimize more aggressively and build things competitors can't simply buy [6].",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Now the AI labs are running the same play. OpenAI has a planned ASIC in Broadcom's co-design pipeline, and Meta's MTIA accelerators are already in the field [5]. The logic compounds over time: a company that designs its own hardware around its own models is solving a problem its competitors haven't even started on — a head start that money alone can't shortcut [6].",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why inference changed the math",
+      "paragraphs": [
+        {
+          "text": "The timing is not accidental. Industry projections put 2026 custom ASIC shipment growth at 44.6% against 16.1% for GPUs — the first time purpose-built silicon is outgrowing merchant GPUs [5][6]. The driver is inference. Training a model is research: architectures shift constantly, and GPUs offer the flexibility to adapt. But once a model ships and inference volumes scale, the workload becomes predictable — and predictable work is exactly what custom silicon is built to devour [5][6].",
+          "sourceIds": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "As models move into production, spending concentrates on serving, and serving rewards chips that do one thing repeatedly without burning through energy and budget [5][6]. General-purpose chips carry overhead that purpose-built chips simply don't need: transistors and power spent on flexibility that production workloads never use. Strip that overhead at data-center scale and the economics flip decisively toward custom silicon [6].",
+          "sourceIds": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The concentrated market underneath",
+      "paragraphs": [
+        {
+          "text": "For all the talk of a gold rush, custom AI silicon is currently a concentrated business. Broadcom and Marvell together control roughly 95% of the custom AI ASIC co-design market, with Broadcom alone holding an estimated 60% share [5]. Broadcom co-designs Google's TPUs, Meta's MTIA, and OpenAI's planned ASIC; Marvell handles Amazon's Trainium and Inferentia lines and Microsoft's Maia [5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "That concentration is precisely what makes the ByteDance talks threatening to incumbents. A MediaTek armed with ByteDance-scale volumes and Google's reference business would be the first credible challenger to the duopoly in years [1][4]. For ByteDance, a second supplier means leverage over pricing and supply; for the industry, it means the custom-silicon club might finally be admitting a new member [1][4].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What could still go wrong",
+      "paragraphs": [
+        {
+          "text": "A necessary dose of skepticism: none of this has happened yet. The talks are advanced but unconfirmed, no contract exists, volumes and pricing are undisclosed, and no target shipment date appears anywhere in the reporting [2][3][4]. Reuters, notably, said it could not independently verify Bloomberg's report — a reminder that single-sourced deal reporting, even from Bloomberg, occasionally dissolves on contact with reality [4].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "There is also the question of what ByteDance actually gets. ASICs excel at fixed, high-volume workloads — but AI model architectures still evolve quickly, and training remains GPU-dominated precisely because GPUs offer the flexibility to adapt when architectures shift [5]. A chip frozen around today's models can age badly if the field moves, which is why even the most aggressive custom-silicon buyers keep buying GPUs too [5][6].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The bottom line",
+      "paragraphs": [
+        {
+          "text": "Step back, and the ByteDance–MediaTek talks are a symptom of a structural shift: AI competition is becoming hardware competition. The companies winning in AI are no longer content to rent compute — they are designing the silicon it runs on, because at sufficient scale, owning the hardware is cheaper, faster, and harder for rivals to copy than renting it [1][6].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Whether this particular deal closes matters less than what it confirms. Export controls set out to slow China's AI buildout; instead, they are accelerating a global custom-silicon industry that reduces everyone's dependence on any single supplier — including NVIDIA [2][4]. The GPU era isn't ending. But the era of AI infrastructure as someone else's general-purpose hardware is [1][6].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is the ByteDance–MediaTek deal confirmed?",
+      "answer": "No. Bloomberg reported advanced talks on October 15, 2026; no contract has been signed, volumes are undisclosed, and neither company has commented. Reuters said it could not independently verify the report [2][3][4].",
+      "sourceIds": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "Why can't ByteDance just buy NVIDIA's AI chips?",
+      "answer": "US export restrictions bar ByteDance, Alibaba, and Tencent from buying NVIDIA's most advanced processors. Partnerships with chip designers are still permitted below set performance thresholds [2][4].",
+      "sourceIds": [
+        2,
+        4
+      ]
+    },
+    {
+      "question": "What is an ASIC, and why does AI want them?",
+      "answer": "An application-specific integrated circuit is silicon designed for particular workloads. As AI models move into production and inference volumes scale, predictable workloads justify purpose-built chips that beat general-purpose GPUs on efficiency [1][5][6].",
+      "sourceIds": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "question": "Who else is building custom AI chips?",
+      "answer": "Google (TPUs), Amazon (Trainium and Inferentia), Microsoft (Maia), and Meta (MTIA) all run custom silicon programs, mostly co-designed with Broadcom or Marvell [1][5].",
+      "sourceIds": [
+        1,
+        5
+      ]
+    },
+    {
+      "question": "Does this mean NVIDIA is in trouble?",
+      "answer": "Not directly. Training remains GPU-dominated because model architectures shift frequently and GPUs adapt. Custom ASICs are taking share in inference, expanding the total AI silicon market rather than simply replacing NVIDIA [5][6].",
+      "sourceIds": [
+        5,
+        6
+      ]
+    }
+  ]
+}
