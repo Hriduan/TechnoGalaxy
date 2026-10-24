@@ -33,7 +33,7 @@
   },
   "deskRevision": {
     "postId": "62d31f91-71a6-4d77-bc40-0d321c7da021",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -41,7 +41,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-24T04:00:00.000Z",
-  "dateModified": "2026-10-24T04:00:00.000Z",
+  "dateModified": "2026-10-24T05:00:39.532Z",
   "image": "blogposts/admin-the-custom-silicon-rebellion-loosening-nvidia-s-grip-on-62d31f91/images/cover.jpg",
   "thumbnail": "blogposts/admin-the-custom-silicon-rebellion-loosening-nvidia-s-grip-on-62d31f91/images/cover.jpg",
   "imageAlt": "Figure 1 — A custom AI accelerator package with high-bandwidth memory stacks in a data center",
