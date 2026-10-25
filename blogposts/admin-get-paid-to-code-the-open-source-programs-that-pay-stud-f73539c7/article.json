@@ -1,0 +1,485 @@
+{
+  "slug": "admin-get-paid-to-code-the-open-source-programs-that-pay-stud-f73539c7",
+  "publicSlug": "get-paid-to-code-the-open-source-programs-that-pay-students",
+  "title": "Get Paid to Code: The Open-Source Programs That Pay Students",
+  "description": "Open source pays real money: GSoC, Outreachy, MLH Fellowship and LFX offer students stipends for remote work. Your 2027 calendar and application playbook.",
+  "category": "computing",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "open source",
+    "GSoC",
+    "Outreachy",
+    "MLH Fellowship",
+    "LFX Mentorship",
+    "student stipends",
+    "internships",
+    "programming"
+  ],
+  "takeaways": [
+    "Several open-source programs pay real stipends — from Outreachy's $7,000 flat payment to Google Summer of Code's purchasing-power-adjusted $1,500–$6,600 — and nearly all of them are fully remote.",
+    "Google Summer of Code dropped its students-only rule years ago: anyone 18 or older who is new to open source can apply, while Outreachy explicitly bars past GSoC interns.",
+    "The 2027 application calendar runs from November to June — MLH Fellowship (~Nov 2026), Summer of Bitcoin and LFX Mentorship (~Jan 2027), Outreachy (~Feb 2027), GSoC (~Mar 2027) — with live dates tracked at osprograms.dev."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "f73539c7-b26f-42a1-8c1a-417ba8005043",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "f73539c7-b26f-42a1-8c1a-417ba8005043",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-10-25T04:00:00.000Z",
+  "dateModified": "2026-10-25T04:00:00.000Z",
+  "image": "blogposts/admin-get-paid-to-code-the-open-source-programs-that-pay-stud-f73539c7/images/cover.jpg",
+  "thumbnail": "blogposts/admin-get-paid-to-code-the-open-source-programs-that-pay-stud-f73539c7/images/cover.jpg",
+  "imageAlt": "Figure 1 — Glowing code brackets and connected contributor nodes on dark graphite",
+  "imageCaption": "Figure 1 — Open-source collaboration, abstracted: paid programs turn public contributions into real stipends. Illustration: TechnoGalaxy (AI-generated)",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/admin-get-paid-to-code-the-open-source-programs-that-pay-stud-f73539c7/images/inline-1.jpg",
+      "alt": "Figure 2 — A laptop displaying a glowing globe of network connections",
+      "caption": "Figure 2 — Remote by default: nearly every paid open-source program runs fully distributed. Illustration: TechnoGalaxy (AI-generated)",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/admin-get-paid-to-code-the-open-source-programs-that-pay-stud-f73539c7/images/inline-2.jpg",
+      "alt": "Figure 3 — An abstract calendar grid with glowing milestone blocks and timeline lines",
+      "caption": "Figure 3 — The 2027 calendar at a glance: application windows run from November through June. Illustration: TechnoGalaxy (AI-generated)",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/admin-get-paid-to-code-the-open-source-programs-that-pay-stud-f73539c7/images/inline-3.jpg",
+      "alt": "Figure 4 — An abstract network of project repository nodes linked by glowing lines",
+      "caption": "Figure 4 — A portfolio of open-source projects: the paid on-ramps span AI, infrastructure, Bitcoin, and civic tech. Illustration: TechnoGalaxy (AI-generated)",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Get Started — Google Summer of Code",
+      "url": "https://summerofcode.withgoogle.com/get-started/",
+      "publisher": "Google",
+      "accessedAt": "2026-10-25"
+    },
+    {
+      "id": 2,
+      "title": "MLH Fellowship 2026 – Full Timeline, Stipend & How to Apply",
+      "url": "https://thefellowships.in/mlh-fellowship/",
+      "publisher": "The Fellowships.in",
+      "accessedAt": "2026-10-25"
+    },
+    {
+      "id": 3,
+      "title": "Promote Outreachy internships",
+      "url": "https://www.outreachy.org/promote/",
+      "publisher": "Outreachy",
+      "accessedAt": "2026-10-25"
+    },
+    {
+      "id": 4,
+      "title": "Mentorship in Open Source — Part 2: The Mentee Playbook",
+      "url": "https://dev.to/kakkoyun/mentorship-in-open-source-part-2-the-mentee-playbook-2ffd",
+      "publisher": "DEV Community",
+      "accessedAt": "2026-10-25"
+    },
+    {
+      "id": 5,
+      "title": "Open Source Programs Tracker — GSoC, Outreachy, LFX & more deadlines",
+      "url": "https://www.osprograms.dev/",
+      "publisher": "osprograms.dev",
+      "accessedAt": "2026-10-25"
+    },
+    {
+      "id": 6,
+      "title": "Summer of Bitcoin 2026: Announcing the Next Generation of Bitcoin Builders",
+      "url": "http://blog.summerofbitcoin.org/summer-of-bitcoin-2026-announcing-the-next-generation-of-bitcoin-builders/",
+      "publisher": "Summer of Bitcoin",
+      "accessedAt": "2026-10-25"
+    },
+    {
+      "id": 7,
+      "title": "Summer 2021 of Open Source Promotion Plan is China's alternative to Google Summer of Code",
+      "url": "https://www.cnx-software.com/2021/05/10/summer-2021-of-open-source-promotion-plan-is-chinas-alternative-to-google-summer-of-code/?amp=1",
+      "publisher": "CNX Software",
+      "accessedAt": "2026-10-25"
+    },
+    {
+      "id": 8,
+      "title": "The Linux Foundation Mentorship Program",
+      "url": "https://docs.linuxfoundation.org/lfx/~gitbook/pdf?page=-M2cDinGy8PDUjGFXpM7&only=yes&limit=100",
+      "publisher": "Linux Foundation",
+      "accessedAt": "2026-10-25"
+    },
+    {
+      "id": 9,
+      "title": "Open Source Programs That Pay You",
+      "url": "https://app.notion.com/p/Open-Source-Programs-That-Pay-You-3ccac1ab6e5980e7aa20d757110db58f",
+      "publisher": "Notion",
+      "accessedAt": "2026-10-25"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The myth that open source doesn't pay",
+      "paragraphs": [
+        {
+          "text": "Most students file open source under \"unpaid resume-padding\": weekend pull requests, a Hacktoberfest t-shirt, a GitHub profile that looks busy. The quiet assumption is that the money in tech lives in internships and the code in public lives on goodwill. That assumption is out of date, and it's costing students real income.",
+          "sourceIds": [
+            2,
+            5
+          ]
+        },
+        {
+          "text": "A whole layer of programs now pays genuine stipends for open-source contribution. Google's Summer of Code, Outreachy, the MLH Fellowship, the Linux Foundation's LFX Mentorship, and a long tail of regional programs all convert public code into paid work. A community-maintained tracker at osprograms.dev lists dozens of them side by side with stipend amounts and deadline windows [5]. The numbers are serious — up to $7,000 for three months of remote work — and several programs are explicitly built around students and early-career developers [2][5].",
+          "sourceIds": [
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How the money actually works",
+      "paragraphs": [
+        {
+          "text": "These payments aren't salaries and they aren't prizes. They're stipends: fixed sums for completing a defined project under mentorship, usually released in installments tied to evaluations. Google Summer of Code releases its stipend as contributors pass each evaluation stage, and the Linux Foundation's applicant guide describes funded mentorships paying out in two installments — one after the midterm evaluation, one on successful completion.",
+          "sourceIds": [
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Many programs adjust for purchasing power, which is why you'll see ranges instead of single figures. Google Summer of Code's stipends are purchasing-power-parity based: the same project pays different dollar amounts depending on the contributor's country, with trackers listing the 2027 range around $1,500–$6,600 for different project sizes [5]. Summer of Bitcoin does the same with its Bitcoin-denominated stipend, calculating each student's amount from a purchasing-power model [6]. The practical upshot is simple: the number on the poster is a range, not a promise, and your country's tier decides where inside it you land.",
+          "sourceIds": [
+            2,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Google Summer of Code: the biggest name",
+      "paragraphs": [
+        {
+          "text": "Google Summer of Code is the program everything else gets measured against. Google matches contributors with open-source organizations for a 12-plus-week project, with experienced mentors guiding the work from proposal to final evaluation [1][5]. It's fully remote, the scale is unmatched — hundreds of participating organizations — and its alumni network stretches across the industry.",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Here's the part that surprises students: Google Summer of Code hasn't been students-only for years. Google's own eligibility page requires contributors to be at least 18 and describes them as \"a student or an open source beginner\" [1]. A mentor writing on DEV Community puts it plainly: the program was originally student-only, but \"for a few years now it's been open to 'beginners to open source,' not just students\" [4]. If you're eighteen or older and new to open source, the door is open whether or not you're currently enrolled anywhere.",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "GSoC money and timing",
+      "paragraphs": [
+        {
+          "text": "The stipend question comes up first in every Google Summer of Code thread, and the honest answer is that it depends. Trackers list the expected 2027 range at roughly $1,500–$6,600, varying with project size — the program offers 90, 175, and 350-hour project tiers — and with the contributor's country through the purchasing-power adjustment [5]. A student in Dhaka and a student in San Francisco doing equivalent work receive different dollar figures for the same hours.",
+          "sourceIds": [
+            5
+          ]
+        },
+        {
+          "text": "On timing, contributor applications are expected around March 2027, with the list of participating organizations announced around February [5]. The application itself isn't a form — it's a project proposal written for a specific organization — and the consistent advice from mentors is to contact the organization weeks before the deadline, not days. Past cycles have run proposal windows from mid-March into April, so the organizations announced in February are the ones to start reading immediately.",
+          "sourceIds": [
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "MLH Fellowship: the internship alternative",
+      "paragraphs": [
+        {
+          "text": "Major League Hacking's Fellowship pitches itself as an alternative to the traditional internship. Instead of joining one company, fellows contribute to real open-source and corporate-sponsored projects in small teams, guided by professional software engineers — fully remote, for twelve weeks [2][3]. The emphasis is on production-quality work: code that survives contact with real users, not tutorial exercises.",
+          "sourceIds": [
+            2,
+            3
+          ]
+        },
+        {
+          "text": "It's open globally to anyone eighteen or older living in a country not under US embargo, and it expects intermediate-to-advanced skill in at least one programming language, with a serious time commitment of twenty to thirty hours a week for the full twelve weeks [2]. The fellowship runs three batches a year — Spring, Summer, and Fall — and admissions are rolling, which creates a real timing dynamic: apply early and your chances are better; apply on the last day and seats may already be gone [2].",
+          "sourceIds": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The MLH stipend question",
+      "paragraphs": [
+        {
+          "text": "Major League Hacking doesn't publish a flat stipend figure the way some programs do. The fellowship offers a need-based educational stipend, adjusted for regional cost of living [2][5]. That design is deliberate: it treats the money as educational support rather than a wage, which is also why the program frames itself as an alternative to internships rather than a job.",
+          "sourceIds": [
+            2,
+            5,
+            9
+          ]
+        },
+        {
+          "text": "For the 2027 calendar, the winter/spring batch is the one to watch, with applications expected around November 2026 [9]. Because admissions roll continuously, the practical strategy is to apply the week applications open rather than the week they close. The application itself leans heavily on a code sample — a real, feature-complete project — followed by a code walkthrough interview where shortlisted candidates explain their architectural decisions [2].",
+          "sourceIds": [
+            2,
+            5,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Outreachy: $7,000 and no experience required",
+      "paragraphs": [
+        {
+          "text": "Outreachy carries the most generous flat stipend on this list: $7,000 for three months of full-time remote work at thirty hours a week, administered by the Software Freedom Conservancy [3]. Projects span programming, UX, documentation, data science, and design — and the program explicitly welcomes applicants with no prior open-source experience, which makes it one of the most accessible paid doors into the field [3][4].",
+          "sourceIds": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "It's designed for people who face under-representation or systemic bias in technology. The official invitation expressly welcomes women, trans men, and genderqueer people, along with US applicants who are Black, Hispanic, Native American, Alaska Native, Native Hawaiian, or Pacific Islander — and generally anyone facing systemic bias in their country's tech industry [3]. Applicants must be eighteen or older, available for the full-time schedule, and free of any other internship or full-time job during the cohort [3][5].",
+          "sourceIds": [
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Outreachy's rules that surprise people",
+      "paragraphs": [
+        {
+          "text": "Two of Outreachy's rules catch applicants off guard, and both are worth knowing before you invest a weekend. First, past Google Summer of Code interns are ineligible — whether or not they finished the program. Outreachy's own eligibility documentation states this plainly, and independent guides repeat it: all GSoC interns, successful or not, cannot apply [3][5]. It's a deliberate design choice to aim the opportunity at people who haven't already had a flagship one.",
+          "sourceIds": [
+            3,
+            5,
+            9
+          ]
+        },
+        {
+          "text": "Second, the cohorts follow a hemisphere rule that determines which round you can join. The May-to-August cohort serves Northern-Hemisphere university students — India is explicitly counted as Northern Hemisphere — while the December-to-March cohort serves Southern-Hemisphere students or non-students from anywhere [3][5]. For the May 2027 cohort, initial applications are expected around early February 2027 [9]; Outreachy's own site notes that initial applications open in January and August each year [3]. Apply to the wrong cohort and you've spent your effort in the wrong place.",
+          "sourceIds": [
+            3,
+            5,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "LFX Mentorship: the Linux Foundation route",
+      "paragraphs": [
+        {
+          "text": "The Linux Foundation's LFX Mentorship is the quiet workhorse of this list. It's a structured, cohort-based program pairing mentees with experienced open-source maintainers — typically one or two mentors per project — for terms running about twelve weeks [4]. Cohorts run several times a year, and every project posting lists its required skills, the mentors' names, and often example issues, which means the application process rewards candidates who actually read the project pages instead of spraying generic applications [4].",
+          "sourceIds": [
+            4,
+            5,
+            8,
+            9
+          ]
+        },
+        {
+          "text": "Funded mentorships carry stipends commonly cited in the $3,000–$6,600 range, varying by region [5], and the Linux Foundation's own documentation describes the full-time track as twelve weeks at forty hours a week, with a twenty-four-week part-time option for those who need it [8]. Three terms run each year [5][9], with applications for the first 2027 term expected around late January 2027 [9]. For students drawn to infrastructure — kernels, cloud-native tooling, networking — this is the most direct paid path into those communities.",
+          "sourceIds": [
+            4,
+            5,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Beyond the big four",
+      "paragraphs": [
+        {
+          "text": "Summer of Bitcoin takes university students worldwide into a twelve-week remote program building Bitcoin open-source software: protocol infrastructure, wallets, developer tooling, privacy tech. Stipends run around $6,600 adjusted by purchasing power and are paid in BTC after midterm and final evaluations [6]. The 2026 cohort placed students with mentors across projects including Bitcoin Core, BDK, Fedimint, and Cashu, and the program's own recap describes moving students \"from onboarding to meaningful public work in code, design, research, and documentation\" within the summer window [6].",
+          "sourceIds": [
+            5,
+            6,
+            7,
+            9
+          ]
+        },
+        {
+          "text": "China's Open Source Promotion Plan, organized with the Institute of Software at the Chinese Academy of Sciences, is explicitly positioned as that country's answer to Google Summer of Code: open to university students worldwide who are at least eighteen, with completion bonuses up to ¥12,000 scaled by project difficulty [7]. Student applications for the next cycle are expected around May–June 2027 [9]. India's Code for GovTech program offers ₹1,00,000 for three months of civic-tech open source, with its next cycle expected around April 2027 [5]. The pattern is global: nearly every major tech region now funds its own paid on-ramp.",
+          "sourceIds": [
+            5,
+            6,
+            7,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Your 2027 application calendar",
+      "paragraphs": [
+        {
+          "text": "Here is the year in order, assembled from current program trackers. Treat every date below as expected rather than confirmed — programs shift their windows, and the official page is always the final word [5][9]:",
+          "sourceIds": [
+            5,
+            9
+          ]
+        },
+        {
+          "text": "November 2026 — MLH Fellowship winter/spring 2027 batch applications open. Rolling admissions mean early beats late.",
+          "sourceIds": [
+            5,
+            9
+          ]
+        },
+        {
+          "text": "January 2027 — Summer of Bitcoin applications open; LFX Mentorship Term 1 2027 applications expected late in the month.",
+          "sourceIds": [
+            5,
+            9
+          ]
+        },
+        {
+          "text": "February 2027 — Outreachy May 2027 cohort initial applications expected early in the month; European Summer of Code applications expected around the same window.",
+          "sourceIds": [
+            5,
+            9
+          ]
+        },
+        {
+          "text": "March 2027 — Google Summer of Code contributor applications expected, with participating organizations announced in February.",
+          "sourceIds": [
+            5,
+            9
+          ]
+        },
+        {
+          "text": "April–May 2027 — Code for GovTech (India) next cycle expected.",
+          "sourceIds": [
+            5,
+            9
+          ]
+        },
+        {
+          "text": "May–June 2027 — Open Source Promotion Plan student applications expected.",
+          "sourceIds": [
+            5,
+            9
+          ]
+        },
+        {
+          "text": "The single most useful bookmark in this article is osprograms.dev, a community tracker that lists these programs with stipends and live deadline windows [5]. Check it monthly. Dates move, new programs appear, and the applicants who start earliest consistently get the best outcomes.",
+          "sourceIds": [
+            5,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How to actually get selected",
+      "paragraphs": [
+        {
+          "text": "The selection advice is strikingly consistent across every program on this list. For the MLH Fellowship, the application lives or dies on the code sample: a feature-complete GitHub repository with a clean README and genuine commit history. Tutorial clones get filtered fast. Shortlisted candidates then face a code walkthrough where they must explain every architectural decision in their submission [2]. There is no shortcut around having built something real.",
+          "sourceIds": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "For Google Summer of Code, it's the proposal plus early contact — mentors consistently say the strongest proposals come from applicants who were already visible in the project's community weeks before the deadline [4]. For Outreachy, organizers report that the strongest applicants contact mentors early, ask questions, and submit contributions steadily through the contribution phase — and they assess whether you can explain your work, not merely produce it [3]. The through-line across all of them: start fixing the project's public issues weeks before applications open, and you apply as a known quantity instead of a stranger. That's the whole game — and it pays.",
+          "sourceIds": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need to be enrolled as a student to apply?",
+      "answer": "Not for most of them. Google Summer of Code accepts anyone 18+ who is a beginner to open source [1]; Outreachy welcomes non-students [3]; the MLH Fellowship takes recent graduates [2]. Only some programs — Summer of Bitcoin, OSPP, Code for GovTech — are specifically student-focused [5][6][7].",
+      "sourceIds": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "question": "Are these programs really remote?",
+      "answer": "Yes. GSoC is a global online program [1]; Outreachy internships are completely remote [3]; the MLH Fellowship is fully remote [2][3]; LFX Mentorship is a remote opportunity [4]; Summer of Bitcoin runs remotely [6].",
+      "sourceIds": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "question": "How much can I realistically earn?",
+      "answer": "Outreachy pays a flat $7,000 [3]; Google Summer of Code pays roughly $1,500–$6,600 adjusted by project size and country [5]; LFX Mentorship stipends are commonly cited at $3,000–$6,600 by region [5]; Summer of Bitcoin pays around $6,600 in BTC adjusted for purchasing power [6]; the MLH Fellowship offers a need-based educational stipend [2][5].",
+      "sourceIds": [
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "question": "Can I do two of these at the same time?",
+      "answer": "Effectively no. Outreachy forbids holding another internship during the cohort [3]; the MLH Fellowship demands 20–30 hours a week [2]; and every program expects genuine full engagement. Plan for one at a time.",
+      "sourceIds": [
+        2,
+        3
+      ]
+    },
+    {
+      "question": "Where do I track deadlines so I don't miss them?",
+      "answer": "Start with the community tracker at osprograms.dev, which lists programs with stipends and deadline windows [5] — then always confirm the dates on the official program page, since windows shift year to year.",
+      "sourceIds": [
+        5
+      ]
+    }
+  ]
+}
