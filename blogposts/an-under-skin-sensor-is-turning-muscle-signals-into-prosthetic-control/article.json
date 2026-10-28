@@ -32,7 +32,7 @@
   },
   "deskRevision": {
     "postId": "80780475-8fcb-421e-932c-c5bc599ab83a",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -40,7 +40,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-28T04:00:00.000Z",
-  "dateModified": "2026-10-28T04:00:00.000Z",
+  "dateModified": "2026-10-28T04:58:00.331Z",
   "image": "blogposts/an-under-skin-sensor-is-turning-muscle-signals-into-prosthetic-control/images/cover.jpg",
   "thumbnail": "blogposts/an-under-skin-sensor-is-turning-muscle-signals-into-prosthetic-control/images/cover.jpg",
   "imageAlt": "Flexible EMG sensor strip with rows of electrode contacts",
