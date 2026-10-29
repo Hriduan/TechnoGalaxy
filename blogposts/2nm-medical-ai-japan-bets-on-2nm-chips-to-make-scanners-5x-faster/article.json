@@ -33,7 +33,7 @@
   },
   "deskRevision": {
     "postId": "688c4035-7cf2-43cd-86d7-fa736d451ac4",
-    "version": 1
+    "version": 2
   },
   "editorial": {
     "status": "editor-authored",
@@ -41,7 +41,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-29T04:00:00.000Z",
-  "dateModified": "2026-10-29T04:00:00.000Z",
+  "dateModified": "2026-10-29T05:02:20.968Z",
   "image": "blogposts/2nm-medical-ai-japan-bets-on-2nm-chips-to-make-scanners-5x-faster/images/cover.jpg",
   "thumbnail": "blogposts/2nm-medical-ai-japan-bets-on-2nm-chips-to-make-scanners-5x-faster/images/cover.jpg",
   "imageAlt": "Figure 1 — A glowing 2nm-class AI inference chip package mounted on a medical imaging device circuit board",
