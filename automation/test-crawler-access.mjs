@@ -13,10 +13,11 @@ test('Explicit search and AI crawler groups allow public content',()=>{
  assert(text.trimEnd().endsWith('Sitemap: https://technogalaxy.tech/sitemap.xml'));
  assert(text.includes('Sitemap: https://technogalaxy.tech/news-sitemap.xml'));
 });
-test('All generated public HTML heads lack restrictive crawler meta directives',()=>{
+test('Public content remains indexable; custom 404 is intentionally noindex',()=>{
  function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):[path.join(dir,e.name)]);}
  let total=0;for(const file of walk(fileURLToPath(new URL('dist/',root))).filter(x=>x.endsWith('.html'))){
  const head=fs.readFileSync(file,'utf8').split('</head>')[0];
+ if(/(?:^|\/)404(?:\/index)?\.html$/.test(file)){assert.match(head,/content="noindex, follow"/);continue;}
  for(const meta of head.matchAll(/<meta\b[^>]*>/gi))if(/(?:name|http-equiv)=["'](?:robots|googlebot|bingbot|x-robots-tag)["']/i.test(meta[0]))assert(!/\b(?:noindex|nofollow|noai|none)\b/i.test(meta[0]),file);
  total++;
  }assert(total>30);

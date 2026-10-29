@@ -2,6 +2,8 @@ name: Build and publish TechnoGalaxy
 on:
   push:
     branches: [main]
+  pull_request:
+    branches: [main]
   # Legacy automatic generation is paused; original schedule is archived in docs.
   workflow_dispatch:
     inputs:
@@ -20,7 +22,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.event.repository.private == false || vars.TG_ACTIONS_FREE_ONLY_CONFIRMED == 'true'
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && (github.event.repository.private == false || vars.TG_ACTIONS_FREE_ONLY_CONFIRMED == 'true')
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
@@ -32,7 +34,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.sha }}
           fetch-depth: 0
           persist-credentials: false
       - name: Verify runner eligibility before dependencies or APIs
@@ -63,6 +65,7 @@ jobs:
           node automation/check.mjs
           npm run test:discover
           npm run test:seo
+          npm run test:repair
           node --test automation/test-crawler-access.mjs
       # Historical Python tests assume the original AI-generated catalog. They
       # must not gate human updates or master removals while the generator is paused.
@@ -133,6 +136,8 @@ jobs:
         run: |
           node automation/build.mjs
           node automation/check.mjs
+          npm run test:repair
+          npm run test:seo
           node automation/stage-public.mjs --check-only
           c++ -std=c++17 -O2 -Wall -Wextra automation/native/site.cpp -o automation/native/tg-site
           automation/native/tg-site --check dist
@@ -196,3 +201,45 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  validate-pr:
+    if: github.event_name == 'pull_request' && (github.event.repository.private == false || vars.TG_ACTIONS_FREE_ONLY_CONFIRMED == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    env:
+      GITHUB_REPOSITORY_VISIBILITY: ${{ github.event.repository.visibility }}
+      TG_ACTIONS_FREE_ONLY_CONFIRMED: ${{ vars.TG_ACTIONS_FREE_ONLY_CONFIRMED || 'false' }}
+      TG_FREE_VERIFIED_AT: ${{ vars.TG_FREE_VERIFIED_AT }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify runner eligibility
+        run: python3 automation/runner_policy.py --strict
+      - name: Install existing build dependencies
+        run: pip install -r automation/requirements.txt
+      - name: Install existing profile video decoder
+        run: sudo apt-get update -qq && sudo apt-get install -y --no-install-recommends ffmpeg
+      - name: Validate public build and publishing integration
+        run: |
+          python3 automation/scan_secrets.py
+          npm test
+          npm run test:seo
+          npm run test:repair
+          node --test automation/test-targeted-update.mjs automation/test-author-footer.mjs automation/test-crawler-access.mjs
+          npm run native:build
+          npm run native:check
+          node automation/stage-public.mjs --check-only
+      - name: Validate restricted editor without deploying
+        run: |
+          npm ci --prefix cloudflare-admin --ignore-scripts --no-audit --no-fund
+          npm test --prefix cloudflare-admin
+          npm run deploy --prefix cloudflare-admin -- --dry-run
