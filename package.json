@@ -15,6 +15,7 @@
     "native:check": "automation/native/tg-site --check dist",
     "native:serve": "automation/native/tg-site --serve dist 8080",
     "test:discover": "node --test cloudflare-admin/test/discovery.test.mjs && node automation/discover-check.mjs",
-    "test:seo": "node automation/seo-check.mjs"
+    "test:seo": "node automation/seo-check.mjs",
+    "test:repair": "node --test automation/test-repair.mjs && python3 automation/validate-artifact.py"
   }
 }

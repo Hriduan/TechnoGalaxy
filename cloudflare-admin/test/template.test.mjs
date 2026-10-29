@@ -13,7 +13,12 @@ import { validatePost, articleFiles } from '../src/security.mjs';
 function assertCrawlableRedirect(html, target, label) {
   const head = html.split('</head>')[0];
   assert(head.includes('http-equiv="refresh"'), label + ': redirect marker');
-  assert(!/<meta\b[^>]*\b(?:noindex|nofollow|noai|none)\b/i.test(head), label + ': public redirect must not block crawlers');
+  // CSP's object-src 'none' is not a crawler directive. Inspect robots metadata only.
+  for (const meta of head.matchAll(/<meta\b[^>]*>/gi)) {
+    if (/\b(?:name|http-equiv)=["'](?:robots|googlebot|bingbot|x-robots-tag)["']/i.test(meta[0])) {
+      assert(!/\b(?:noindex|nofollow|noai|none)\b/i.test(meta[0]), label + ': public redirect must not block crawlers');
+    }
+  }
   assert(head.includes('rel="canonical" href="https://technogalaxy.tech/blogposts/' + target + '/"'), label + ': canonical must be the destination article');
 }
 
@@ -25,7 +30,7 @@ test('Admin-authored stories use the unchanged public template and stay out of a
     fs.mkdirSync(path.join(dir, 'automation'));
     fs.mkdirSync(path.join(dir,'cloudflare-admin/src'),{recursive:true});
     fs.copyFileSync(path.join(source,'cloudflare-admin/src/discovery.mjs'),path.join(dir,'cloudflare-admin/src/discovery.mjs'));
-    for (const file of ['build.mjs', 'author-image.mjs', 'convert-profile.py', 'check.mjs', 'stage-public.mjs']) fs.copyFileSync(path.join(source, 'automation', file), path.join(dir, 'automation', file));
+    for (const file of ['build.mjs', 'author-image.mjs', 'convert-profile.py', 'check.mjs', 'stage-public.mjs', 'prune-public.mjs', 'site-policy.mjs', 'sitemap.mjs', 'validate-source.mjs']) fs.copyFileSync(path.join(source, 'automation', file), path.join(dir, 'automation', file));
     const input = fixture(); input.title = 'Example <script>alert("unsafe")</script> story';
     input.sources = Array.from({ length: 100 }, (_, i) => ({ title: 'Reference ' + (i + 1), url: 'https://example.com/ref-' + i, publisher: 'Example documentation' }));
     input.sections = Array.from({ length: 100 }, (_, i) => ({ heading: 'Section heading ' + (i + 1), paragraphs: ['A useful source-linked explanation for section number ' + (i + 1) + '.'], sourceIds: [i + 1] }));
@@ -100,4 +105,13 @@ test('Legacy automatic generation stays present but disabled', () => {
   const workflow = fs.readFileSync(path.join(root, '.github/workflows/publish.yml'), 'utf8');
   assert(!/^  schedule:/m.test(workflow)); assert(workflow.includes('TG_LEGACY_GENERATOR_ENABLED'));
   for (const file of ['automation/publish.py', 'automation/free_ai.py', 'docs/LEGACY-publish.yml.disabled']) assert(fs.existsSync(path.join(root, file)));
+});
+
+
+test('Public redirect crawler checks distinguish CSP from restrictive robots metadata', () => {
+  const base = '<head><link rel="canonical" href="https://technogalaxy.tech/blogposts/example/"><meta http-equiv="refresh" content="0;url=../../blogposts/example/">';
+  assertCrawlableRedirect(base + '<meta http-equiv="Content-Security-Policy" content="object-src &apos;none&apos;">' + '</head>', 'example', 'CSP allowed');
+  for (const value of ['noindex', 'nofollow', 'none']) {
+    assert.throws(() => assertCrawlableRedirect(base + '<meta name="robots" content="' + value + '"></head>', 'example', 'robots blocked'), /must not block crawlers/);
+  }
 });

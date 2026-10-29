@@ -26,7 +26,7 @@ console.log('PASS: no duplicate Browse topics navigation; old topic hub is crawl
 const temp=fs.mkdtempSync(path.join(os.tmpdir(),'tg-discover-'));
 try{
  for(const dir of ['src','blogposts'])fs.cpSync(path.join(root,dir),path.join(temp,dir),{recursive:true});
- fs.mkdirSync(path.join(temp,'automation'));for(const f of ['build.mjs','author-image.mjs','convert-profile.py'])fs.copyFileSync(path.join(root,'automation',f),path.join(temp,'automation',f));
+ fs.mkdirSync(path.join(temp,'automation'));for(const f of ['build.mjs','author-image.mjs','convert-profile.py','site-policy.mjs','sitemap.mjs','validate-source.mjs','prune-public.mjs'])fs.copyFileSync(path.join(root,'automation',f),path.join(temp,'automation',f));
  fs.mkdirSync(path.join(temp,'cloudflare-admin/src'),{recursive:true});fs.copyFileSync(path.join(root,'cloudflare-admin/src/discovery.mjs'),path.join(temp,'cloudflare-admin/src/discovery.mjs'));
  const bundle=fs.readdirSync(path.join(temp,'blogposts')).find(x=>fs.existsSync(path.join(temp,'blogposts',x,'article.json'))),post=JSON.parse(fs.readFileSync(path.join(temp,'blogposts',bundle,'article.json')));
  for(const key of ['image','thumbnail'])if(post[key])post[key]=post[key].replace('blogposts/'+bundle+'/','blogposts/readiness-new-article-test/');for(const image of post.images)for(const key of ['src','darkSrc','mobileSrc'])if(image[key])image[key]=image[key].replace('blogposts/'+bundle+'/','blogposts/readiness-new-article-test/');post.slug='readiness-new-article-test';delete post.publicSlug;delete post.byline;post.datePublished=new Date(Date.now()-60000).toISOString();post.dateModified=post.datePublished;
@@ -46,6 +46,12 @@ try{
  fs.writeFileSync(path.join(temp,'src/author.json'),JSON.stringify({...custom,image:null}));execFileSync(process.execPath,['automation/build.mjs'],{cwd:temp,stdio:'pipe'});
  const restored=fs.readFileSync(path.join(temp,'dist/author/hriduan-omor-siam/index.html'),'utf8');assert(restored.includes('src="../../assets/icons/mark.svg"'));assert(!('image' in schema(restored).find(x=>x['@type']==='Person')));
  console.log('PASS: optional profile artwork, removal-to-logo fallback, custom article Person/organisation, correct author archive and header/footer shortcut parity.');
- console.log('PASS: isolated NEW article uses NewsArticle + Person + one robots tag and enters News sitemap. No test article published.');
+ // Removal must also rebuild both sitemaps and the final artifact, without stale entries.
+ fs.rmSync(dir,{recursive:true,force:true});execFileSync(process.execPath,['automation/build.mjs'],{cwd:temp,stdio:'pipe'});
+ for(const name of ['sitemap.xml','news-sitemap.xml'])assert(!fs.readFileSync(path.join(temp,'dist',name),'utf8').includes('/blogposts/readiness-new-article-test/'));
+ assert(!fs.existsSync(path.join(temp,'dist/blogposts/readiness-new-article-test/index.html')));
+ assert(!fs.existsSync(path.join(temp,'blogposts/readiness-new-article-test/index.html')));
+ assert(!fs.existsSync(path.join(temp,'posts/readiness-new-article-test/index.html')));
+ console.log('PASS: isolated article addition/removal updates both sitemaps and final artifact. No test article published.');
 }finally{fs.rmSync(temp,{recursive:true,force:true});}
 console.log(`PASS: ${articleCount} existing articles; six fixed article ad slots each; ${htmlCount} HTML pages without duplicate robots; provider-free popup labels; author and topic integration.`);
