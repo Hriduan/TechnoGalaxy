@@ -17,7 +17,7 @@
   ],
   "kind": "explainer",
   "datePublished": "2026-10-06T06:30:00+06:00",
-  "dateModified": "2026-10-20T22:54:20.096Z",
+  "dateModified": "2026-10-30T02:40:13.597Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/tls13-what-https-protects/images/cover.webp",
   "thumbnail": "blogposts/tls13-what-https-protects/images/cover-thumb.webp",
@@ -30,6 +30,13 @@
       "url": "https://www.rfc-editor.org/rfc/rfc8446.html",
       "publisher": "RFC Editor",
       "accessedAt": "2026-10-13"
+    },
+    {
+      "id": 2,
+      "title": "What is Transport Layer Security (TLS)?",
+      "url": "https://www.cloudflare.com/learning/ssl/transport-layer-security-tls/",
+      "publisher": "Cloudflare",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -39,7 +46,8 @@
         {
           "text": "TLS aims to establish a protected communication channel between peers. RFC 8446 describes authentication, confidentiality and integrity as core goals of TLS 1.3. In the common web setting, this helps a browser exchange information with the authenticated server without treating the intervening network as trusted. Understanding those properties is more useful than memorizing a padlock symbol and assuming it covers every risk involved in visiting a site.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -56,7 +64,8 @@
         {
           "text": "The peers complete a handshake before exchanging ordinary protected application data. RFC 8446 describes negotiation of parameters, authentication and establishment of shared keying material. The handshake is not simply an exchange of a permanent secret that both sides will reuse forever. It creates the context used for protected communication in the session, with details that depend on the chosen handshake mode.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -73,7 +82,8 @@
         {
           "text": "In a typical certificate-based web connection, the browser checks the server certificate and its identity binding. RFC 8446 explains server authentication and optional client authentication as distinct aspects of the protocol. A server being authenticated is not equivalent to a person logging into an application account. User login and authorization are normally additional application responsibilities, even when the connection carrying those actions is protected by TLS.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -90,7 +100,8 @@
         {
           "text": "After channel establishment, TLS is intended to protect application-data confidentiality against the network attackers covered by its threat model. The endpoints still receive the plaintext they need to process. A server that receives a form submission can act on that information, and software on the user's device can also affect what is sent or displayed. Encryption in transit is therefore not the same thing as a promise about storage, retention or who has access inside the service.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -285,6 +296,6 @@
   },
   "deskRevision": {
     "postId": "9b0b8ca7-5847-4fed-9760-2d96f871acb1",
-    "version": 2
+    "version": 3
   }
 }
