@@ -32,6 +32,13 @@
       "url": "https://www.analog.com/en/resources/analog-dialogue/articles/practical-filter-design-precision-adcs.html",
       "publisher": "Analog Devices",
       "accessedAt": "2026-10-14"
+    },
+    {
+      "id": 3,
+      "title": "Undersampling Shifts Signal Bandwidths",
+      "url": "https://www.designnews.com/industry/undersampling-shifts-signal-bandwidths",
+      "publisher": "Design News",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -180,6 +187,25 @@
       ]
     },
     {
+      "heading": "When aliasing is used on purpose: bandpass sampling",
+      "paragraphs": [
+        {
+          "text": "Aliasing is not always an accident. In bandpass sampling, also called undersampling, it is used deliberately. The Nyquist rule is about bandwidth, not about the highest frequency itself: a signal that occupies a narrow band away from DC can be sampled at a rate above twice its bandwidth, even when that rate is far below twice its carrier frequency. A bandpass filter first isolates the band of interest and removes everything outside it, then a chosen sample rate folds that band down to baseband, where it can be digitised with a slower, often cheaper converter.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The discipline is stricter, not looser, than baseband sampling. Any energy outside the chosen band that reaches the converter folds in too, so the bandpass filter's job is decisive, and the sample rate must be chosen so the wanted band lands cleanly without overlapping a neighbouring fold. In some Nyquist zones the folding also inverts the spectrum, which the downstream processing must undo. Used this way, aliasing is a controlled frequency translation with a documented band, filter and sample rate — the opposite of the accidental folding this article warns about, and it is no excuse for skipping filtering in an ordinary baseband sensor project.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
       "heading": "A practical measurement checklist",
       "paragraphs": [
         {
@@ -233,7 +259,7 @@
     }
   },
   "datePublished": "2026-10-10T06:30:00+06:00",
-  "dateModified": "2026-10-20T21:52:41.328Z",
+  "dateModified": "2026-10-30T01:11:48.939Z",
   "images": [
     {
       "src": "blogposts/adc-sampling-aliasing-and-antialias-filters/images/editorial-1.webp",
@@ -283,6 +309,6 @@
   },
   "deskRevision": {
     "postId": "b79a188a-499d-44a8-bc6c-7d8e94d8f530",
-    "version": 2
+    "version": 3
   }
 }
