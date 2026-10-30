@@ -25,6 +25,13 @@
       "url": "https://learn.microsoft.com/en-us/azure/foundry-classic/concepts/evaluation-evaluators/rag-evaluators",
       "publisher": "Microsoft Learn",
       "accessedAt": "2026-10-14"
+    },
+    {
+      "id": 2,
+      "title": "RAG Evaluation: Metrics, Tools, and the Context Gap (2026)",
+      "url": "https://atlan.com/know/how-to-evaluate-rag-systems-explained/",
+      "publisher": "Atlan",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -148,6 +155,25 @@
       ]
     },
     {
+      "heading": "Score one question, four ways, on a single card",
+      "paragraphs": [
+        {
+          "text": "Averages hide the diagnosis, so keep one scorecard per question. For each test question, record four readings side by side: whether retrieval found the right evidence, whether the answer stayed supported by that evidence, whether it addressed the question actually asked, and whether it included the critical information. Frameworks such as RAGAS, DeepEval, TruLens and LangSmith implement these as faithfulness, answer relevance, context precision and context recall, but the card itself is the useful artefact: one row, four scores, plus the judge configuration and the retrieved document identifiers behind them.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Read the row as a diagnosis, not a grade. High faithfulness with low answer relevance means the answer is grounded but answers the wrong question, which points back to retrieval or intent. High context precision with low context recall means the retrieved chunks are relevant but incomplete, which points to coverage. Low faithfulness with high context recall means the evidence was there and the generator drifted from it. And even four healthy scores carry one blind spot: every one of them assumes the retrieval index itself is trustworthy, so a stale or wrong document that is faithfully repeated still passes. That is why the card also records document versions and freshness, and why a perfect row is never the end of the review.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
       "heading": "Keep the benchmark reproducible",
       "paragraphs": [
         {
@@ -210,7 +236,7 @@
     }
   },
   "datePublished": "2026-10-11T06:30:00+06:00",
-  "dateModified": "2026-10-20T22:49:50.785Z",
+  "dateModified": "2026-10-30T00:49:27.017Z",
   "images": [
     {
       "src": "blogposts/rag-evaluation-retrieval-groundedness-completeness/images/editorial-1.webp",
@@ -260,6 +286,6 @@
   },
   "deskRevision": {
     "postId": "f27e1453-fc14-4404-84bb-f6bb055dfeb2",
-    "version": 2
+    "version": 3
   }
 }
