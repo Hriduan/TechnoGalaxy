@@ -24,6 +24,13 @@
       "url": "https://www.ti.com/lit/an/slva477b/slva477b.pdf",
       "publisher": "Texas Instruments",
       "accessedAt": "2026-10-14"
+    },
+    {
+      "id": 2,
+      "title": "Duty-cycle is one key to buck converters' output current capability",
+      "url": "https://www.eetimes.com/document.asp?doc_id=1225917",
+      "publisher": "EE Times",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -50,7 +57,8 @@
         {
           "text": "In the ideal steady-state continuous-conduction model, the output-to-input voltage ratio equals the switch duty cycle. Duty cycle is the fraction of each switching period for which the high-side switch conducts. The relationship follows from balancing the inductor's average voltage over a complete cycle. It gives a useful mental picture: changing the balance between the two switching intervals changes the operating point. It does not remove semiconductor losses, timing restrictions or the need to verify that the assumed operating mode applies.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -73,7 +81,8 @@
         {
           "text": "The resulting ripple sits on top of the average current needed by the load. Under the assumed continuous-conduction conditions, the average inductor current supplies the output, while the peak is higher. That is why a current rating cannot be selected from the load's average demand alone. Draw the current waveform with a marked average, minimum and maximum before choosing parts. The sketch immediately makes visible a requirement that can disappear when a design is summarized only as an output voltage and an ampere rating.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -84,7 +93,8 @@
         {
           "text": "TI calculates application peak switch current by adding half the peak-to-peak inductor ripple to the maximum output current. For example, a hypothetical 2-ampere load with 0.6 ampere of peak-to-peak ripple produces a 2.3-ampere peak in this simplified calculation. The arithmetic is straightforward, but the distinction is important: average load current and peak component current answer different questions. Label both numbers so that a later component substitution does not silently discard the ripple allowance.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -101,7 +111,8 @@
         {
           "text": "For otherwise comparable continuous-conduction conditions, increasing inductance reduces current ripple. TI recommends starting with the inductor range in the converter data sheet where one is provided. That advice keeps the calculation tied to the controller the manufacturer actually characterized. Choosing a value far outside the recommended range merely because it makes one equation attractive can ignore the converter's operating requirements. The objective is a compatible design, not the smallest ripple number that can be produced on paper.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -215,7 +226,7 @@
     }
   ],
   "datePublished": "2026-10-12T06:30:00+06:00",
-  "dateModified": "2026-10-20T13:43:47.827Z",
+  "dateModified": "2026-10-30T02:05:40.898Z",
   "images": [
     {
       "src": "blogposts/buck-converter-duty-cycle-current-ripple/images/hero.webp",
@@ -284,7 +295,8 @@
   "publicSlug": "buck-converter-duty-cycle-current-ripple",
   "byline": {
     "name": "Hriduan Omor Siam",
-    "organization": "TechnoGalaxy"
+    "organization": "TechnoGalaxy",
+    "explicit": true
   },
   "publicationChannel": "master-managed",
   "adminOrigin": {
@@ -293,6 +305,6 @@
   },
   "deskRevision": {
     "postId": "eaeb724c-6e16-4786-8b3e-cf12316b0c47",
-    "version": 2
+    "version": 3
   }
 }
