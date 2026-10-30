@@ -24,6 +24,13 @@
       "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CSP",
       "publisher": "MDN Web Docs",
       "accessedAt": "2026-10-14"
+    },
+    {
+      "id": 2,
+      "title": "Mitigate cross-site scripting (XSS) with a strict Content Security Policy (CSP)",
+      "url": "https://web.dev/articles/strict-csp",
+      "publisher": "web.dev",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -84,7 +91,8 @@
         {
           "text": "A nonce is an unpredictable value generated for a response and included both in the policy and on the script elements the server intends to authorize. The browser compares those values. MDN stresses that the nonce must be different for each response and must not be predictable. The value is not an account password or a permanent identifier for a script. Its role is to distinguish the scripts deliberately included in this particular response from executable content an attacker might manage to inject without knowing the selected value.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -101,7 +109,8 @@
         {
           "text": "A hash-based policy identifies allowed script contents through a supported cryptographic digest. MDN describes calculating the hash, encoding it in Base64 and including the result with the appropriate algorithm prefix. The browser hashes the script and compares the value. Unlike a nonce, the hash can stay unchanged while the script bytes remain unchanged. That makes this approach useful for static documents, where generating fresh response-specific markup may not be available and where the build process already knows the exact contents that will be published.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -124,7 +133,8 @@
         {
           "text": "The strict-dynamic keyword changes trust propagation: a script authorized by a nonce or hash may load further scripts without those same explicit markings. That can simplify applications that depend on script loaders, but it also gives trusted code more responsibility. MDN warns about code that creates script elements from potentially unsafe sources. Before enabling that behavior, inspect how the loader chooses new URLs. A policy is only as meaningful as the trust decisions it delegates, and delegation should be a deliberate choice rather than a keyword added without understanding the resulting resource graph.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -152,7 +162,8 @@
         {
           "text": "Content-Security-Policy-Report-Only lets a site observe violations of a proposed policy without blocking them. With an appropriately configured reporting endpoint, the resulting reports can help identify legitimate resources that the proposed rules would reject. This makes it a useful rollout tool, especially for a site with dependencies that are not yet fully inventoried. The important limitation is in the name: a report-only policy does not enforce those restrictions. Describing it as active blocking would give operators and readers a false understanding of the protection currently in place.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -215,7 +226,7 @@
     }
   ],
   "datePublished": "2026-10-13T07:00:00+06:00",
-  "dateModified": "2026-10-20T13:44:31.447Z",
+  "dateModified": "2026-10-30T01:45:26.552Z",
   "images": [
     {
       "src": "blogposts/content-security-policy-nonces-hashes-report-only/images/hero.webp",
@@ -284,7 +295,8 @@
   "publicSlug": "content-security-policy-nonces-hashes-report-only",
   "byline": {
     "name": "Hriduan Omor Siam",
-    "organization": "TechnoGalaxy"
+    "organization": "TechnoGalaxy",
+    "explicit": true
   },
   "publicationChannel": "master-managed",
   "adminOrigin": {
@@ -293,6 +305,6 @@
   },
   "deskRevision": {
     "postId": "6d0daf4f-2337-401e-a529-537039e0b859",
-    "version": 2
+    "version": 3
   }
 }
