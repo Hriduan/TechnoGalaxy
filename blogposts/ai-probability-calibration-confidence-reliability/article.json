@@ -24,6 +24,13 @@
       "url": "https://scikit-learn.org/stable/modules/calibration.html",
       "publisher": "scikit-learn",
       "accessedAt": "2026-10-14"
+    },
+    {
+      "id": 2,
+      "title": "Probability Calibration of Binary Classifiers",
+      "url": "https://www.baeldung.com/cs/probability-calibration-binary-classifiers",
+      "publisher": "Baeldung",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -67,7 +74,8 @@
         {
           "text": "A reliability diagram groups predictions into bins. The horizontal coordinate is the mean predicted probability in a bin; the vertical coordinate is the observed fraction of positives in that bin. Agreement with the diagonal indicates agreement between those two quantities for the represented cases. This is a practical way to inspect calibration rather than treating it as an invisible property of a model. The diagram is still an estimate from data, so its shape depends on the cases included and the binning choices used to construct the display.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -84,7 +92,8 @@
         {
           "text": "The Brier score and log loss are useful proper scoring rules for probabilistic predictions, but scikit-learn cautions against treating them as isolated measures of calibration alone. They reflect calibration, discriminative information and outcome uncertainty together. A lower Brier loss therefore does not necessarily mean that calibration improved. It can accompany changes in the model's ability to distinguish cases. This is an important qualification because a single familiar metric is often easier to report than the more careful explanation needed to understand what changed between two systems.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -101,7 +110,8 @@
         {
           "text": "Calibration fits a mapping from a classifier's output to a probability estimate. The classifier may supply probabilities or a decision score, depending on the method and estimator. This mapping is itself learned from data. It is not a cosmetic formatting operation and should not be fitted on whichever examples happen to be convenient. The scikit-learn guide recommends data independent of the data used to fit the classifier, because predictions on training cases can be more favorable than predictions on genuinely new cases and can bias the calibration mapping.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -135,7 +145,8 @@
         {
           "text": "Sigmoid calibration uses a parametric logistic mapping. Isotonic calibration fits a more flexible nondecreasing relationship. The flexibility can be useful, but it can also overfit when calibration data is limited. Scikit-learn discusses these trade-offs rather than presenting one method as universally superior. Choose based on a defensible evaluation, not on the assumption that a method with fewer shape restrictions must always produce more trustworthy probabilities. More freedom to follow the available observations also means more opportunity to follow noise in an insufficient sample.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -215,7 +226,7 @@
     }
   ],
   "datePublished": "2026-10-14T06:30:00+06:00",
-  "dateModified": "2026-10-20T13:42:52.389Z",
+  "dateModified": "2026-10-30T01:35:37.723Z",
   "images": [
     {
       "src": "blogposts/ai-probability-calibration-confidence-reliability/images/hero.webp",
@@ -284,7 +295,8 @@
   "publicSlug": "ai-probability-calibration-confidence-reliability",
   "byline": {
     "name": "Hriduan Omor Siam",
-    "organization": "TechnoGalaxy"
+    "organization": "TechnoGalaxy",
+    "explicit": true
   },
   "publicationChannel": "master-managed",
   "adminOrigin": {
@@ -293,6 +305,6 @@
   },
   "deskRevision": {
     "postId": "73c9ade4-0e2a-4c11-a459-354a4c4947ef",
-    "version": 2
+    "version": 3
   }
 }
