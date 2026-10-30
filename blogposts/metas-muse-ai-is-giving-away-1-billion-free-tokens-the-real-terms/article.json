@@ -34,7 +34,7 @@
   },
   "deskRevision": {
     "postId": "e927141b-892d-43aa-ad36-fff097ef4741",
-    "version": 4
+    "version": 5
   },
   "editorial": {
     "status": "editor-authored",
@@ -42,7 +42,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-27T04:00:00.000Z",
-  "dateModified": "2026-10-27T04:59:19.174Z",
+  "dateModified": "2026-10-30T00:25:54.103Z",
   "image": "blogposts/metas-muse-ai-is-giving-away-1-billion-free-tokens-the-real-terms/images/cover.jpg",
   "thumbnail": "blogposts/metas-muse-ai-is-giving-away-1-billion-free-tokens-the-real-terms/images/cover.jpg",
   "imageAlt": "A smartphone showing a Muse AI assistant chat interface surrounded by floating golden token coins over circuit traces",
@@ -84,7 +84,28 @@
       "title": "Muse AI — join and invite programme",
       "url": "https://muse.ai/join",
       "publisher": "Meta",
-      "accessedAt": "2026-10-27"
+      "accessedAt": "2026-10-30"
+    },
+    {
+      "id": 2,
+      "title": "Vanda Team",
+      "url": "https://vandatateam.com/blog/muse-invite-code-1-billion-tokens",
+      "publisher": "Vanda Team",
+      "accessedAt": "2026-10-30"
+    },
+    {
+      "id": 3,
+      "title": "SmartScope",
+      "url": "https://smartscope.blog/en/blog/meta-muse-japan-launch-free-plan-limitations-invite-2026/",
+      "publisher": "SmartScope",
+      "accessedAt": "2026-10-30"
+    },
+    {
+      "id": 4,
+      "title": "Neura Market",
+      "url": "https://www.neura.market/news/meta-muse-spark-1-1-coding-ai-developers-api",
+      "publisher": "Neura Market",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -94,7 +115,8 @@
         {
           "text": "Meta's personal AI agent, Muse, comes with a referral programme that sounds almost absurd: invite a friend, and both of you get 1 billion tokens. Free. No credit card. The catch is not where most people think it is — it's in the eligibility rules, the strict 48-hour redemption window, and the fact that a billion tokens is worth far less than the invite-code sites claim. This article lays out the verified terms: what the offer is, who qualifies, how to claim it, and what the tokens are actually worth. Every claim below is sourced; where Meta hasn't published an official answer, we say so.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -105,7 +127,8 @@
         {
           "text": "The 1 billion free tokens are not a developer API grant. They are the consumer referral programme for Muse, Meta's personal AI agent — the product that runs on the Muse Spark model family. The tokens are usage credit inside the Muse app: chats, browser tasks, documents, images and code work. There is a separate, smaller developer offer: $20 in free credits on the paid Meta Model API for Muse Spark 1.1. That is a different programme with different terms. This article covers the consumer referral; the developer credits get their own section below so the two are never confused.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -116,7 +139,8 @@
         {
           "text": "It is a two-sided referral. An existing Muse user shares a personal invite code. A new user creates a Muse account, then redeems the code in Settings within 48 hours of joining. Both accounts receive 1 billion Muse tokens each. The programme was announced by Meta on X on 16 September 2026. The same day, Meta's Chief AI Officer Alexandr Wang posted his own code with the rules in a single line: redeem the code in Settings within 48 hours of joining and both sides get 1 billion Muse tokens. The mechanics are also documented through Meta's official @meta.ai account on Threads. One honest caveat up front: Meta has not published standalone documentation for the referral programme. The fine print below is community-documented from Meta's announcements, help pages and hands-on reports — not from an official terms page. We flag every point that rests on community reporting rather than Meta's own words.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -127,7 +151,8 @@
         {
           "text": "Go to muse.ai/join, or install the Muse app from the App Store or Google Play. Create an account. You must be 18 or older (or the age of majority where you live), and you must be in the United States or Canada. Within 48 hours of creating the account, open Settings → General → Redeem invite code and enter an invite code. Check the usage screen to confirm the 1 billion tokens landed. No credit card is required at any point. That part is genuinely as good as it sounds.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -138,7 +163,8 @@
         {
           "text": "Age: you must be 18+, or the age of majority in your jurisdiction, per Meta's help page. There is no student discount layer or under-18 path. Region: the United States and Canada only. Muse launched in the US on 8 September 2026 and in Canada on 18 September 2026. Everywhere else, the app shows a \"not available in your region\" message. If you are reading this in Bangladesh, India, the UK or anywhere outside those two countries, you cannot currently claim the offer. New accounts only: the redeem option disappears after the first 48 hours of the account's life. One code per account. Each inviter's code has roughly 20 to 30 uses — the owner can invite up to 20 friends, and filling all 20 slots reportedly unlocks early access to unreleased features. No payment required: claiming costs nothing and asks for no card details.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -149,7 +175,9 @@
         {
           "text": "This is the catch that actually bites. The clock starts at account creation, not when you find a code. Create your account on Monday morning, find a code on Wednesday evening, and the redemption option is already gone. If you plan to claim, the order of operations matters: find a working invite code first, then create your account, then redeem immediately. Do not create the account \"to look around\" and redeem later.",
           "sourceIds": [
-            1
+            1,
+            2,
+            3
           ]
         }
       ]
@@ -160,7 +188,8 @@
         {
           "text": "Invite-code listing sites routinely advertise the bonus as \"$50 worth of tokens.\" That figure does not survive contact with Meta's own pricing. Meta publishes no per-token price, but its plan tiers give us honest math. Meta's free tier provides 100 million tokens per week (a figure Mark Zuckerberg stated at launch). The Power plan costs $20 per month for 500 million tokens per week; Maximum costs $100 per month for 3 billion per week. By that math, 1 billion bonus tokens equal roughly ten weeks of free-tier usage — or about $9 of subscription value at Power-plan rates. That is still a genuinely useful amount of AI usage for a student or hobbyist. It is not fifty dollars. Articles and code boards quoting the higher figure are inflating the offer.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -171,7 +200,8 @@
         {
           "text": "Several important details have no official answer, and honest coverage should not fill the gaps with guesses: Expiry — Meta has not published whether referral bonus tokens expire. Some live accounts label them \"never expires,\" but Meta's terms reserve the right to set expiry periods. Treat longevity as uncertain. Stacking — it is unclear whether bonus tokens stack with paid Power or Maximum plans, and in what order Muse spends bonus versus weekly-allocation tokens. End date — no end date for the referral programme has been announced. Referral programmes historically shrink once growth targets are met — this generosity may not last.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -182,7 +212,8 @@
         {
           "text": "Several online guides suggest signing up via a US VPN from unsupported countries. This is bad advice, and we will not dress it up. Meta's terms require you to be in a country where Muse is available. Creating an account through a faked location can get the account — and its tokens — suspended. For readers in Bangladesh and other unsupported regions, the correct move is to wait for an official launch, not to risk an account built on a terms violation. A suspended account keeps none of its billion tokens.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -193,7 +224,8 @@
         {
           "text": "For completeness: developers building on the Muse Spark model can get $20 in free credits on Meta's paid Model API. This applies to Muse Spark 1.1 (priced around $1.25 per million input tokens and $4.25 per million output tokens), and the public preview has been US-only since 9 July 2026. This is a developer API credit, claimed through Meta's developer platform — not the consumer app, not the invite code, not the 1 billion tokens. If you are a student developer, the API credits may actually be the more relevant offer, but they are smaller and come through an entirely different door.",
           "sourceIds": [
-            1
+            1,
+            4
           ]
         }
       ]
@@ -204,7 +236,8 @@
         {
           "text": "Ten weeks of free-tier AI usage is nothing to dismiss. A billion tokens covers an enormous amount of genuine student work: drafting and editing essays, debugging code, working through maths problems step by step, summarising papers, and building small projects with an AI pair programmer. The honest framing is the useful one. This is not \"$50 free.\" It is ten weeks of a capable AI agent at zero cost, with no card required — provided you are in the US or Canada, are 18 or older, and redeem within 48 hours. For eligible students, that is one of the most generous free AI offers currently running.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -226,43 +259,51 @@
         {
           "text": "Is the 1 billion token offer real? Yes. It is Meta's official referral programme for the Muse AI agent, announced on 16 September 2026. Both the referrer and the new user receive 1 billion tokens.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
           "text": "Do I need a credit card? No. Claiming requires no payment details.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
           "text": "Can I claim from Bangladesh / India / the UK? No. The offer is currently US and Canada only. Do not use a VPN to fake your location — that violates Meta's terms and can get the account suspended.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
           "text": "What happens if I miss the 48-hour window? The redemption option disappears. The clock starts at account creation, not when you find a code.",
           "sourceIds": [
-            1
+            1,
+            2,
+            3
           ]
         },
         {
           "text": "Do the tokens expire? Unknown. Meta has not published an official answer; some accounts show \"never expires\" but the terms allow Meta to set expiry.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
           "text": "Is this the same as the $20 developer credit? No. The $20 credit is a separate offer on Meta's paid Model API for developers building on Muse Spark 1.1. The 1 billion tokens are consumer referral credit inside the Muse app.",
           "sourceIds": [
-            1
+            1,
+            4
           ]
         },
         {
           "text": "How much is 1 billion tokens worth? Roughly ten weeks of free-tier usage, or about $9 at paid-plan rates — not the $50 some code sites claim.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -273,43 +314,51 @@
         {
           "text": "Meta's Muse referral gives both sides 1 billion tokens — real, no card required.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
           "text": "Eligibility is narrow: 18+, US/Canada, new accounts, redeem within 48 hours.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
           "text": "The 48-hour clock starts at account creation — find a code before you sign up.",
           "sourceIds": [
-            1
+            1,
+            2,
+            3
           ]
         },
         {
           "text": "Real value is about ten weeks of free use (~$9), not $50.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
           "text": "Expiry, plan stacking and the programme's end date are unpublished — treat them as uncertain.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
           "text": "It is not the developer API offer ($20 credits); keep the two separate.",
           "sourceIds": [
-            1
+            1,
+            4
           ]
         },
         {
           "text": "Outside the US and Canada, wait for launch — don't risk a VPN-created account.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
