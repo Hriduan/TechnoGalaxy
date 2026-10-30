@@ -25,6 +25,13 @@
       "url": "https://www.mathworks.com/help/predmaint/index.html",
       "publisher": "MathWorks",
       "accessedAt": "2026-10-14"
+    },
+    {
+      "id": 2,
+      "title": "Predictive Maintenance with Machine Learning: A Complete Guide",
+      "url": "https://spd.tech/machine-learning/predictive-maintenance/",
+      "publisher": "SPD Technology",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -109,6 +116,25 @@
           "text": "A hypothetical laboratory bearing defect can make a useful learning dataset without proving performance on every industrial bearing. Document the experiment's limitations and separate controlled examples from field data. Also inspect whether a class label accidentally corresponds to a recording session, a sensor change or a unique speed setting. These suggested checks address possible shortcuts rather than alleging a flaw in a particular tool. A diagnosis system becomes more defensible when the task definition, label origin and deployment conditions are visible to the people who rely on it.",
           "sourceIds": [
             1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Check the sensor before you blame the machine",
+      "paragraphs": [
+        {
+          "text": "Before a strange signal is read as wear or damage, check whether the measurement itself can be trusted. A sensor that has drifted out of calibration, a loose mounting, a communication dropout, or a gap in the recording can all produce a pattern that looks like deterioration. The most damaging data-quality problems are exactly these ordinary ones: noise and missing values in a time-series stream, and timestamps that do not line up across sources. A model fed that data can misclassify normal behaviour as anomalous, or miss a genuine failure signature entirely, and neither error is visible in a single accuracy score.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "A practical data-quality check therefore belongs in the workflow before evaluation, not after an alert. Record sensor health alongside the measurement: whether the sensor was in calibration, whether samples arrived on schedule, and whether values stayed inside their expected operating range. When a gap or a fault is found, log it as a gap rather than quietly filling it away, and treat the maintenance action as sensor maintenance or inspection first. That discipline protects the rest of the pipeline: a model evaluated on clean, well-documented data is easier to trust, and a sensor fault caught early never gets the chance to become a false story about a failing machine.",
+          "sourceIds": [
+            1,
+            2
           ]
         }
       ]
@@ -210,7 +236,7 @@
     }
   },
   "datePublished": "2026-10-11T07:00:00+06:00",
-  "dateModified": "2026-10-20T13:41:32.542Z",
+  "dateModified": "2026-10-30T00:39:43.118Z",
   "images": [
     {
       "src": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/editorial-1.webp",
@@ -234,7 +260,7 @@
       "src": "blogposts/ai-predictive-maintenance-sensors-to-decisions/images/editorial-3.webp",
       "alt": "Mechanical bearing beside a compact sensor",
       "caption": "Mechanical bearing beside a compact sensor. AI-generated illustrative artwork, not technical evidence or a product endorsement.",
-      "afterSection": 6,
+      "afterSection": 7,
       "width": 366,
       "height": 258,
       "kind": "ai-editorial"
@@ -250,7 +276,8 @@
   "publicSlug": "ai-predictive-maintenance-sensors-to-decisions",
   "byline": {
     "name": "Hriduan Omor Siam",
-    "organization": "TechnoGalaxy"
+    "organization": "TechnoGalaxy",
+    "explicit": true
   },
   "publicationChannel": "master-managed",
   "adminOrigin": {
@@ -259,6 +286,6 @@
   },
   "deskRevision": {
     "postId": "12f5c036-837d-4b57-9b8c-614f615d25e7",
-    "version": 2
+    "version": 3
   }
 }
