@@ -17,7 +17,7 @@
   ],
   "kind": "explainer",
   "datePublished": "2026-10-06T07:00:00+06:00",
-  "dateModified": "2026-10-20T23:02:42.839Z",
+  "dateModified": "2026-10-30T02:31:50.627Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/zero-trust-resource-access-explained/images/cover.webp",
   "thumbnail": "blogposts/zero-trust-resource-access-explained/images/cover-thumb.webp",
@@ -30,6 +30,13 @@
       "url": "https://csrc.nist.gov/pubs/sp/800/207/final",
       "publisher": "NIST",
       "accessedAt": "2026-10-13"
+    },
+    {
+      "id": 2,
+      "title": "Framework Foundations: Zero Trust Models — CISA, DoD, and NIST",
+      "url": "https://www.cisco.com/c/en/us/products/collateral/security/zero-trust-cisa-dod-nist-sb.pdf",
+      "publisher": "Cisco",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -39,7 +46,8 @@
         {
           "text": "NIST SP 800-207 moves the emphasis of zero trust from fixed network perimeters toward users, assets and resources. The central question becomes whether a particular subject should access a particular resource under the relevant conditions. Being inside an office network is not, by itself, a sufficient reason to grant trust. This makes the model useful for environments with remote work, personally owned devices and services outside an organization-owned network boundary.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -56,7 +64,8 @@
         {
           "text": "Authentication checks the claimed identity or credential relationship of a subject. Authorization asks what that subject may do. NIST's summary treats authentication and authorization as discrete functions before a session to an enterprise resource is established. A successful sign-in is therefore not a blanket permission to read every file, modify every service or administer every account in an organization.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -73,7 +82,8 @@
         {
           "text": "An internal network connection can supply context, but NIST says location alone should not confer implicit trust. Likewise, ownership of a device by the enterprise does not automatically settle every access decision. This challenges a common simplification in which internal is treated as safe and external as dangerous. Real users and resources can cross those boundaries in ordinary work.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -124,7 +134,8 @@
         {
           "text": "Ask whether the capability being granted matches the work that needs to be done. A writer may need to create a new article without changing application code. A deployment process may need to publish static output without receiving editorial account credentials. These examples illustrate least-privilege reasoning. They are not a declaration that a folder naming convention alone enforces isolation.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -285,6 +296,6 @@
   },
   "deskRevision": {
     "postId": "0732d5a1-9656-494e-aa28-96810066348f",
-    "version": 2
+    "version": 3
   }
 }
