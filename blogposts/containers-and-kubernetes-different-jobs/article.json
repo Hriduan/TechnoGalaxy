@@ -17,7 +17,7 @@
   ],
   "kind": "explainer",
   "datePublished": "2026-10-04T07:00:00+06:00",
-  "dateModified": "2026-10-20T22:03:33.862Z",
+  "dateModified": "2026-10-30T08:12:07.336Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/containers-and-kubernetes-different-jobs/images/cover.webp",
   "thumbnail": "blogposts/containers-and-kubernetes-different-jobs/images/cover-thumb.webp",
@@ -30,6 +30,13 @@
       "url": "https://kubernetes.io/docs/concepts/overview/",
       "publisher": "Kubernetes project",
       "accessedAt": "2026-10-13"
+    },
+    {
+      "id": 2,
+      "title": "What is a Container?",
+      "url": "https://www.docker.com/resources/what-container/",
+      "publisher": "Docker",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -39,7 +46,8 @@
         {
           "text": "A container packages an application with the environment it needs within the chosen container model. Kubernetes manages containerized workloads and services. Those are different jobs. Packaging helps make the application deployable, while operating a service requires decisions about placement, availability, networking, storage and updates. Kubernetes' official overview presents the platform as portable and extensible, with declarative configuration and automation, not as a magic process that turns any source folder into a reliable production service.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -56,7 +64,8 @@
         {
           "text": "The Kubernetes overview compares traditional deployment with virtual machines and containers. Containers generally share the host operating-system kernel while presenting isolated process and resource environments. A virtual machine includes its own operating system over virtualized hardware. The differences affect density, startup behavior, compatibility and isolation assumptions. They should not be compressed into the slogan containers are tiny virtual machines, because that analogy hides an important boundary in how the systems work.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -198,7 +207,8 @@
         {
           "text": "Keep the basic distinction in view: a container packages the application; orchestration manages how workloads run. A container makes an application runnable in a defined environment. Kubernetes manages declared workloads using a collection of control mechanisms. Production reliability additionally depends on correct requirements, observable behavior, data recovery and responsible access. Readers should leave knowing which problem each layer addresses and which responsibilities remain outside it. That understanding is more valuable than a diagram filled with fashionable product names or a claim that automatic restarts alone make an application production-ready.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         }
       ]
@@ -285,6 +295,6 @@
   },
   "deskRevision": {
     "postId": "6b7dbc03-eb30-481e-9051-7bca66691f72",
-    "version": 2
+    "version": 3
   }
 }
