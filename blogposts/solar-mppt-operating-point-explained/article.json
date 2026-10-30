@@ -25,6 +25,13 @@
       "url": "https://www.ti.com/lit/an/slva446/slva446.pdf",
       "publisher": "Texas Instruments",
       "accessedAt": "2026-10-14"
+    },
+    {
+      "id": 2,
+      "title": "Optimization of a Photovoltaic Solar Water Pumping System Under Partial Shading Using Intelligent Algorithms",
+      "url": "https://www.preprints.org/manuscript/202609.0855",
+      "publisher": "Preprints.org",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -131,6 +138,25 @@
       ]
     },
     {
+      "heading": "Partial shading turns one peak into several",
+      "paragraphs": [
+        {
+          "text": "Everything so far assumed one smooth peak, and that assumption breaks under partial shading. When part of an array is shaded by a tree, a building or a passing cloud while the rest stays in full sun, the power-voltage curve no longer has a single maximum. It develops multiple peaks: local maxima where a hill-climbing search can settle, and one global maximum that delivers the most power. A perturb-and-observe or incremental-conductance controller that only follows the local slope can therefore lock onto a lower local peak and stay there, believing it has found the best point, while a substantially better operating point exists elsewhere on the curve.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "The remedy is a search that looks at the whole curve, not just its neighbourhood. A global scan sweeps the voltage range, records the complete power curve, and only then settles at the highest peak found. That sweep costs a brief interruption to steady tracking, and it must be repeated when shading changes, so scan timing is itself a design trade-off. For a study project, the useful test is a controlled shading case: record the full power curve first, identify every peak, and only then judge whether a tracking method found the global one. Judging a tracker by its output alone, without that curve, cannot tell a good local peak from the global peak.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
       "heading": "Tracking efficiency is not total system efficiency",
       "paragraphs": [
         {
@@ -210,7 +236,7 @@
     }
   },
   "datePublished": "2026-10-10T07:00:00+06:00",
-  "dateModified": "2026-10-20T22:51:46.626Z",
+  "dateModified": "2026-10-30T00:58:58.854Z",
   "images": [
     {
       "src": "blogposts/solar-mppt-operating-point-explained/images/editorial-1.webp",
@@ -260,6 +286,6 @@
   },
   "deskRevision": {
     "postId": "da677c03-5820-41b6-beb4-b1d2d79600f3",
-    "version": 2
+    "version": 3
   }
 }
