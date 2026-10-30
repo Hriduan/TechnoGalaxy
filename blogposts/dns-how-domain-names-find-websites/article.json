@@ -17,7 +17,7 @@
   ],
   "kind": "explainer",
   "datePublished": "2026-10-05T06:30:00+06:00",
-  "dateModified": "2026-10-20T22:09:07.127Z",
+  "dateModified": "2026-10-30T02:59:11.403Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/dns-how-domain-names-find-websites/images/cover.webp",
   "thumbnail": "blogposts/dns-how-domain-names-find-websites/images/cover-thumb.webp",
@@ -30,6 +30,13 @@
       "url": "https://www.rfc-editor.org/rfc/rfc1034.html",
       "publisher": "RFC Editor",
       "accessedAt": "2026-10-13"
+    },
+    {
+      "id": 2,
+      "title": "CloudFlare DNS is simple, fast and flexible",
+      "url": "https://blog.cloudflare.com/cloudflare-dns-is-simple-fast-and-flexible/",
+      "publisher": "Cloudflare",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -39,7 +46,8 @@
         {
           "text": "Typing a website name gives the browser a label, not yet the server information it needs to retrieve the page. The Domain Name System provides a distributed way to look up information associated with names. Address lookup is a familiar use, but DNS also carries other types of records. RFC 1034 describes the concepts and organization behind the system. It is a foundational document, not a complete inventory of every extension introduced since its publication.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -56,7 +64,8 @@
         {
           "text": "The domain-name system arranges names into a hierarchy. Labels are separated by dots, and the hierarchy lets responsibility be delegated instead of requiring a single server to know every record on the internet. RFC 1034 describes the domain namespace as a tree. The root sits above the named levels, and different portions can be administered by different organizations. The important idea is delegation of responsibility, not a flat worldwide address book maintained in one place.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -73,7 +82,8 @@
         {
           "text": "RFC 1034 describes a resolver as a program that asks name servers for information on a client's behalf. In a typical user experience, a configured recursive resolver performs the larger lookup task and can use cached information. The user's device does not necessarily contact every server in the hierarchy itself for each browser request. The exact resolver path depends on operating-system, browser and network configuration, so a diagram should be treated as a conceptual model rather than a packet trace for every device.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -124,7 +134,8 @@
         {
           "text": "Resolvers can cache answers instead of repeating the full lookup for every request. RFC 1034 describes the time to live, or TTL, as a limit on how long record data can be kept in a cache. The TTL is not an instruction to wait that long before the authoritative server changes its own answer. It is a rule affecting the reuse of a previously obtained answer. This difference explains much of the confusion around DNS updates.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -285,6 +296,6 @@
   },
   "deskRevision": {
     "postId": "203c0fab-89d4-4d2e-9315-459fbaa8e85f",
-    "version": 2
+    "version": 3
   }
 }
