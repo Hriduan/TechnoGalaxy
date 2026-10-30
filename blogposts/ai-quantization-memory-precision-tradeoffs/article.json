@@ -13,7 +13,7 @@
   ],
   "kind": "explainer",
   "datePublished": "2026-10-07T06:30:00+06:00",
-  "dateModified": "2026-10-20T21:57:39.206Z",
+  "dateModified": "2026-10-30T02:22:12.386Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/ai-quantization-memory-precision-tradeoffs/images/cover.webp",
   "thumbnail": "blogposts/ai-quantization-memory-precision-tradeoffs/images/cover-thumb.webp",
@@ -33,7 +33,8 @@
           "text": "Quantization changes the numerical representation used for values in a model. Hugging Face describes using lower-precision data types for weights or activations to reduce memory and computational costs. The idea is different from retrieving better documents, changing a prompt or training a model on a new subject. It is a numerical and deployment decision that may make an existing model practical under tighter resource constraints.",
           "sourceIds": [
             1,
-            2
+            2,
+            3
           ]
         },
         {
@@ -52,7 +53,8 @@
           "text": "A value stored as a 32-bit float takes more bits than one stored as an 8-bit integer. Hugging Face uses the comparison between float32 and int8 to explain a large reduction in the storage needed for those represented values. Moving to four-bit weights can reduce that part further, often by packing two four-bit values into a byte. This arithmetic explains why quantization can be attractive when model weights dominate the storage or memory budget.",
           "sourceIds": [
             1,
-            2
+            2,
+            3
           ]
         },
         {
@@ -106,7 +108,9 @@
         {
           "text": "A quantization method can inspect the weights' numerical range before converting them. Activations require another way to determine relevant ranges. Hugging Face's Optimum guide distinguishes dynamic approaches, which compute ranges during runtime, from static approaches that estimate them in advance using representative data. Calibration is the process of determining those ranges; it is not the same as an independent quality test of the finished model.",
           "sourceIds": [
-            2
+            1,
+            2,
+            3
           ]
         },
         {
@@ -124,7 +128,8 @@
           "text": "Post-training quantization, as its name suggests, is applied after training. Quantization-Aware Training simulates quantization effects during training so that the model can adapt to the approximation. Hugging Face describes this distinction and discusses how training-aware techniques can help preserve accuracy, especially at lower bit widths. These approaches have different requirements; a conversion command is not evidence that the model underwent an adaptation process during training.",
           "sourceIds": [
             1,
-            2
+            2,
+            3
           ]
         },
         {
@@ -268,6 +273,13 @@
       "url": "https://huggingface.co/docs/optimum/en/concept_guides/quantization",
       "publisher": "Hugging Face",
       "accessedAt": "2026-10-13"
+    },
+    {
+      "id": 3,
+      "title": "Quantization (INT8 / FP8 / FP4)",
+      "url": "https://docs.pytorch.org/TensorRT/user_guide/shapes_precision/quantization.html",
+      "publisher": "PyTorch / Torch-TensorRT",
+      "accessedAt": "2026-10-30"
     }
   ],
   "images": [
@@ -333,6 +345,6 @@
   },
   "deskRevision": {
     "postId": "69535741-f803-4ef2-80ad-8cc0dfdd5ff9",
-    "version": 2
+    "version": 3
   }
 }
