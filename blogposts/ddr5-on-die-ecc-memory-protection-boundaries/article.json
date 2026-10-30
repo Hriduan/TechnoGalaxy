@@ -24,6 +24,13 @@
       "url": "https://assets.micron.com/adobe/assets/urn:aaid:aem:5ea148c8-e3fe-489e-8489-99b1b9cdcd3c/renditions/original/as/ddr5-new-features-white-paper.pdf",
       "publisher": "Micron",
       "accessedAt": "2026-10-14"
+    },
+    {
+      "id": 2,
+      "title": "Error Correction Code (ECC) in DDR Memories",
+      "url": "https://www.synopsys.com/articles/ecc-memory-error-correction.html",
+      "publisher": "Synopsys",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -33,7 +40,8 @@
         {
           "text": "A DDR5 specification that mentions on-die ECC can sound like a complete answer to memory reliability. It is not. The phrase identifies error correction inside a DRAM device, which is one part of a larger system. Micron's DDR5 white paper explains that correction takes place during read operations before data leaves the device. That location is the starting point for understanding what the feature does. It also prevents a chip-level capability from being mistaken for a description of everything between memory storage and the software using the data.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -50,7 +58,8 @@
         {
           "text": "Micron describes a codeword containing 128 data bits and eight parity bits, for a total of 136 bits stored during a write. The extra bits provide redundancy used by the error-correction mechanism. On a later read, the device computes a syndrome from that stored codeword and uses it to correct a single-bit error. The important idea is that the stored representation contains more information than the application data alone. The parity bits support a specific correction scheme rather than serving as extra usable memory for the application.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -67,7 +76,8 @@
         {
           "text": "The white paper calls the on-die scheme single-error correction, or SEC. That wording matters. It identifies a capability under a particular error model, not an assurance that any damaged codeword can be reconstructed. Micron describes a Hamming-code arrangement and explains that the eight parity bits used with 128 data bits do not provide double-bit detection in the way a reader might assume from a broader ECC label. The safe reading is the specific capability in the document, not the most generous interpretation of the acronym.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -101,7 +111,8 @@
         {
           "text": "On-die correction happens before the corrected read data is output from the DRAM device. A system-level memory-protection arrangement must be understood at its own boundary, including the controller, module and platform support that the system documents. The on-die feature alone does not establish those details. This distinction is the central buying lesson: a statement about what happens inside the chip is not sufficient evidence for what happens along the rest of the memory path, however similar the acronyms may look in a listing.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -215,7 +226,7 @@
     }
   ],
   "datePublished": "2026-10-13T06:30:00+06:00",
-  "dateModified": "2026-10-20T22:06:20.005Z",
+  "dateModified": "2026-10-30T01:56:18.748Z",
   "images": [
     {
       "src": "blogposts/ddr5-on-die-ecc-memory-protection-boundaries/images/hero.webp",
@@ -294,6 +305,6 @@
   },
   "deskRevision": {
     "postId": "c8e5e077-4893-45fd-b8fc-d7378bb0b32c",
-    "version": 2
+    "version": 3
   }
 }
