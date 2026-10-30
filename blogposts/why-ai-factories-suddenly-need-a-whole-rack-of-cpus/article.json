@@ -1,0 +1,507 @@
+{
+  "slug": "why-ai-factories-suddenly-need-a-whole-rack-of-cpus",
+  "publicSlug": "why-ai-factories-suddenly-need-a-whole-rack-of-cpus",
+  "title": "Why AI factories suddenly need a whole rack of CPUs",
+  "description": "Supermicro and Dell just launched 256-CPU racks built for AI agents. Why the GPU-only data centre is rediscovering the humble CPU — and what it changes.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "AI agents",
+    "CPU rack",
+    "NVIDIA Vera",
+    "agentic AI",
+    "data center CPUs",
+    "AI infrastructure",
+    "Supermicro",
+    "AMD Helion"
+  ],
+  "takeaways": [
+    "Three vendors announced rack-scale CPU systems for AI agents within about ten days — Supermicro's and Dell's 256-CPU NVIDIA Vera racks and AMD's open Helion blueprint — forming a brand-new infrastructure category.",
+    "Agentic AI turns linear inference into branched, looped execution that needs thousands of isolated sandboxes running code, calling tools and enforcing policy — work that is shaped like a CPU problem, not a GPU one.",
+    "NVIDIA's OpenShell and Sentry treat AI agents as untrusted code: policy controls run on the Vera CPUs while BlueField-4 DPUs monitor and quarantine agents out-of-band, without consuming host resources.",
+    "The money is moving too: Supermicro raised its quarterly revenue guidance by roughly $4 billion on AI platform demand, and Dell cites analyst projections of 24x token consumption from agentic AI by 2030."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "955799db-0bbd-4a4e-bccc-ddb400c017b5",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "955799db-0bbd-4a4e-bccc-ddb400c017b5",
+    "version": 1
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-10-30T04:00:00.000Z",
+  "dateModified": "2026-10-30T04:00:00.000Z",
+  "image": "blogposts/why-ai-factories-suddenly-need-a-whole-rack-of-cpus/images/cover.jpg",
+  "thumbnail": "blogposts/why-ai-factories-suddenly-need-a-whole-rack-of-cpus/images/cover.jpg",
+  "imageAlt": "Figure 1 — A rack-scale CPU system with liquid-cooled compute trays for AI agents",
+  "imageCaption": "Figure 1 — A rack-scale CPU system: 256 server CPUs, no GPUs — the new shape of the AI factory. Illustration: TechnoGalaxy (AI-generated)",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/why-ai-factories-suddenly-need-a-whole-rack-of-cpus/images/inline-1.jpg",
+      "alt": "Figure 2 — Thousands of isolated agent sandboxes running across a server rack",
+      "caption": "Figure 2 — Isolated agent sandboxes: each one runs code and tools in its own slice of the rack. Illustration: TechnoGalaxy (AI-generated)",
+      "width": 1210,
+      "height": 681,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/why-ai-factories-suddenly-need-a-whole-rack-of-cpus/images/inline-2.jpg",
+      "alt": "Figure 3 — A server CPU package with high-bandwidth memory and interconnects",
+      "caption": "Figure 3 — A server CPU package: branching, latency-sensitive work that GPUs cannot do well. Illustration: TechnoGalaxy (AI-generated)",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/why-ai-factories-suddenly-need-a-whole-rack-of-cpus/images/inline-3.jpg",
+      "alt": "Figure 4 — A data-centre hall with CPU racks beside GPU infrastructure",
+      "caption": "Figure 4 — The AI factory floor: CPU racks joining GPU systems as first-class infrastructure. Illustration: TechnoGalaxy (AI-generated)",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Supermicro Introduces NVIDIA Vera CPU Rack",
+      "url": "https://www.storagereview.com/news/supermicro-nvidia-vera-cpu-rack-256-cpus-400tb-22500-agent-sandboxes-208kw",
+      "publisher": "StorageReview",
+      "accessedAt": "2026-10-30"
+    },
+    {
+      "id": 2,
+      "title": "Dell Expands AI Factory with NVIDIA at GTC Berlin",
+      "url": "https://www.storagereview.com/news/dell-ai-factory-nvidia-poweredge-m9882-vera-cpu-rack-xe9810-groq-3-gtc-berlin",
+      "publisher": "StorageReview",
+      "accessedAt": "2026-10-30"
+    },
+    {
+      "id": 3,
+      "title": "Dell AI Factory GTC Berlin Adds Inference Chip Tier",
+      "url": "https://www.techtimes.com/articles/329373/20261022/dell-ai-factory-gtc-berlin-adds-inference-chip-tier-gpu-clusters-structurally-cannot-match.htm",
+      "publisher": "Tech Times",
+      "accessedAt": "2026-10-30"
+    },
+    {
+      "id": 4,
+      "title": "AMD's Helion Rack Redefines Infrastructure for AI Agents",
+      "url": "https://www.webpronews.com/amds-helion-rack-redefines-infrastructure-for-ai-agents-with-massive-cpu-scale/",
+      "publisher": "WebProNews",
+      "accessedAt": "2026-10-30"
+    },
+    {
+      "id": 5,
+      "title": "AMD Helion Makes the CPU Rack a First-Class Citizen of the AI Data Center",
+      "url": "https://futurumgroup.com/insights/amd-helion-makes-the-cpu-rack-a-first-class-citizen-of-the-ai-data-center/",
+      "publisher": "Futurum Group",
+      "accessedAt": "2026-10-30"
+    },
+    {
+      "id": 6,
+      "title": "AMD Helion OCP Blueprint Adds Model Router",
+      "url": "https://www.techtimes.com/articles/329005/20261014/amd-helion-ocp-blueprint-adds-model-router-operators-scale-cpus-without-buying-more-gpus.htm",
+      "publisher": "Tech Times",
+      "accessedAt": "2026-10-30"
+    },
+    {
+      "id": 7,
+      "title": "Supermicro Introduces the NVIDIA Vera CPU Rack",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261022sf78620/supermicro-introduces-the-nvidia-vera-cpu-rack-a-256-cpu-100-liquid-cooled-rack-scale-solution-complementing-the-nvidia-vera-rubin-platform-for-agentic-ai-at-scale",
+      "publisher": "Morningstar (PR Newswire)",
+      "accessedAt": "2026-10-30"
+    },
+    {
+      "id": 8,
+      "title": "Supermicro Provides First Quarter of Fiscal Year 2027 Preliminary Business Update",
+      "url": "https://www.businesswire.com/news/home/20261020024291/en/Supermicro-Provides-First-Quarter-of-Fiscal-Year-2027-Preliminary-Business-Update",
+      "publisher": "Business Wire",
+      "accessedAt": "2026-10-30"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The rack with no GPUs in it",
+      "paragraphs": [
+        {
+          "text": "On 22 October, Supermicro announced a 48U rack that contains something you would not have expected in an AI data centre in 2026: no GPUs at all. The SRS-VCPU-256-M0 is a fully liquid-cooled rack built around 256 NVIDIA Vera CPUs — 22,528 cores and 45,056 threads — rated, in Supermicro's own figures, for up to 22,500 concurrent agent sandboxes [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Read that number twice, because it is doing a lot of work: twenty-two thousand five hundred isolated execution environments inside a single rack, with no graphics processor in sight. Three years into the GPU-everything era, one of the world's largest AI server vendors just built its flagship agentic-AI product out of CPUs [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The reason is not nostalgia. The simple chatbots of a few years ago were linear — a prompt went in, tokens came out, and the GPU did nearly all the thinking. AI agents are different: they plan, write code, run that code, call tools, check results and loop back. Every one of those steps is a small, branching, latency-sensitive piece of work — precisely the kind of work a CPU is built for [1].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Ten days that made a category",
+      "paragraphs": [
+        {
+          "text": "Supermicro's announcement did not arrive alone. The day before, at NVIDIA's GTC Berlin event on 21 October, Dell unveiled its own version: the 48U PowerEdge M9882, also packing 256 NVIDIA Vera CPUs for agentic workload execution — orchestration, tool use, code execution and evaluation — with availability expected in the first quarter of 2027 [2].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "Ten days earlier, AMD had already staked its claim at the OCP Global Summit. Helion, AMD's open rack blueprint for agentic AI, includes a CPU-only configuration with up to 32,768 Zen 6 “Venice” EPYC cores — a larger CPU count than either Vera rack — alongside an enterprise configuration pairing EPYC nodes with up to 16 Instinct MI350P GPUs [4]. Three vendors, three announcements, one pattern: the rack-scale CPU system, purpose-built for agents, has become a product category almost overnight [2][4].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "What is new here is not CPUs in the data centre — every GPU server ships with host processors. What is new is the CPU rack as the main event: hundreds of server-class CPUs, their own memory fabric, their own networking and security architecture, sold as the agentic-AI machine rather than as the GPU's sidekick [2][4].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What an agent sandbox actually is",
+      "paragraphs": [
+        {
+          "text": "To see why agents need racks of CPUs, consider what an agent does all day — and where. It writes a script and runs it. It queries a database. It opens a browser, clicks through pages, fills in forms. It calls an external API, waits, parses the response and decides what to do next. Every one of those actions has to happen somewhere safe [6].",
+          "sourceIds": [
+            1,
+            6
+          ]
+        },
+        {
+          "text": "That somewhere is a sandbox: an isolated execution environment — typically a lightweight container or virtual machine — where the agent can run code and touch the outside world without touching anything else. If the agent's code goes wrong, or a prompt-injection attack tricks it into something hostile, the damage stays inside the sandbox [1].",
+          "sourceIds": [
+            1,
+            6
+          ]
+        },
+        {
+          "text": "Now multiply by an enterprise running thousands of agents, each spawning several sandboxes, each needing its own slice of compute, memory and network. Supermicro's stated rationale makes this explicit: agentic AI turns linear inference chains into branched, looped execution with many more intermediate steps — and those steps depend on CPU availability. GPUs still generate the tokens, code and queries; CPU-based sandboxes execute the actions, evaluate results, run tools and orchestrate workflows [1][6].",
+          "sourceIds": [
+            1,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why GPUs can't do this job",
+      "paragraphs": [
+        {
+          "text": "This trips people up, because for years the story has been that GPUs are simply better at AI. True — for what GPUs are good at: massive, regular, parallel arithmetic, the matrix multiplications at the heart of neural-network inference. Give a GPU ten thousand identical calculations and it blazes through them [6].",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "But a sandbox is not ten thousand identical calculations. It is a messy sequence of different things: spawn a process, open a socket, parse some JSON, enforce a policy check, kill a runaway thread. That is branching, interrupt-driven, operating-system-shaped work — full of syscalls and unpredictable control flow. GPUs have no operating system, no fast context switching and no talent for one fiddly task at a time; CPUs were designed for exactly this [1][6].",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "The industry's own rule of thumb tells the story. In standard language-model deployments, one CPU comfortably supports four to eight GPUs — the CPU just feeds the beast. In agentic configurations that ratio is collapsing toward 1:1, because the orchestration layer — routing tool calls, querying databases, triggering APIs, enforcing security policy — has become a first-class workload rather than an afterthought [5][6].",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The sandbox math",
+      "paragraphs": [
+        {
+          "text": "The arithmetic on Supermicro's headline figure reveals what the rack is really for. 256 Vera CPUs with 88 “Olympus” cores each — 22,528 cores, 45,056 threads — rated for up to 22,500 concurrent agent sandboxes [1][3]. Divide threads by sandboxes and you get almost exactly two threads per sandbox: a thin slice, enough for a lightweight container running scripts and API calls, but not for heavy lifting — which is the point, because heavy lifting happens on GPUs elsewhere [1].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The memory story is more generous: up to 400 TB of SOCAMM2 LPDDR5X memory, 1.2 TB/s of bandwidth per CPU — 13.6 GB/s per core — for 300 TB/s across the rack [1]. Agent sandboxes are memory-hungry in a particular way: each holds conversation context, tool schemas, retrieved documents and intermediate results, and thousands of sandboxes means thousands of copies of that working set. Bandwidth matters more than capacity, and 300 TB/s is a serious number [1].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "One honest caveat: Supermicro discloses no memory allocation, workload definition or software configuration behind the 22,500-sandbox rating. Until a reference configuration appears, treat it as a sizing ceiling for lightweight sandboxes — a useful upper bound, not a guaranteed workload [1].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "OpenShell and Sentry: treating agents as untrusted code",
+      "paragraphs": [
+        {
+          "text": "The most interesting part of the Vera rack may not be the silicon — it is the security model. Tens of thousands of agent sandboxes means tens of thousands of pieces of untrusted code: agents that browse the web, execute downloaded scripts and call third-party APIs are exactly what an attacker would love to subvert [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "NVIDIA's answer, detailed at GTC Berlin the same week, is a two-layer architecture: OpenShell plus Sentry. OpenShell is a reference architecture running on the Vera CPUs, applying least-privilege, policy-based runtime controls — each agent gets only the permissions its task requires, and every action is checked against policy as it happens [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Sentry is the cleverer half. It runs on the rack's 64 BlueField-4 data processing units as an out-of-band monitor. Sitting on the DPU rather than the host CPU, it enforces policy, collects attested telemetry and quarantines an agent that steps outside its boundaries in milliseconds — without consuming any host CPU resources [1]. The security layer cannot be starved by the workload it watches, because it does not share that workload's processor. That only works because the DPU is a separate computer with its own view of the system [1].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The plumbing: memory, network and power",
+      "paragraphs": [
+        {
+          "text": "A rack of 256 CPUs is, before anything else, a plumbing problem. NVIDIA's reference specification calls for 64 BlueField-4 DPUs across the rack — Supermicro places four per compute tray, at 200 Gb/s per CPU — on an NVIDIA Spectrum-X Ethernet converged fabric with up to 400 Gb/s of north-south bandwidth [1]. The layout: 32 one-unit trays, each with four dual-CPU nodes — eight Vera CPUs per tray — inside a third-generation NVIDIA MGX chassis [3].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Liquid cooling is not optional at this density; air cannot move heat out of a rack this full. The rack is 100% liquid-cooled throughout, though air-cooled 1U and 2U Vera systems exist in the broader portfolio for sites that cannot take liquid — the same CPUs, minus the plumbing commitment [1].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Power gets its own innovation: the third-generation MGX design offers an 800 VDC sidecar option letting battery backup units sit in the rack instead of a room-scale UPS. Supermicro says this frees floor space, can improve end-to-end power-conversion efficiency, and lowers capital and operating expenditure [1]. Higher-voltage DC distribution has been discussed for years; its arrival in a shipping product line suggests the economics have finally caught up with the theory [1].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Deploy it like any other rack",
+      "paragraphs": [
+        {
+          "text": "One detail that matters for adoption: the Vera CPU rack is designed to deploy standalone or alongside Supermicro's Vera Rubin NVL72 — the GPU rack it complements — sharing the same MGX infrastructure and DLC-2 liquid-cooling stack [1]. A data-centre operator does not want a science project; they want a rack that fits the power, cooling and management they already bought. Supermicro says the NVL72 is now shipping, so the CPU rack lands in an existing ecosystem rather than demanding a new one [1].",
+          "sourceIds": [
+            1,
+            7
+          ]
+        },
+        {
+          "text": "And the rack is, in Supermicro's words, available to quote now — though no ship date has been given, and “available to quote” is a sales milestone, not a delivery one [1]. The pitch from NVIDIA's enterprise leadership is unusually specific for launch marketing. “As enterprises scale agentic AI and reinforcement learning, supporting thousands of concurrent agent workflows requires a new class of high-density CPU infrastructure,” said Chris Marriott, NVIDIA's VP of enterprise platforms — a vendor's framing, but one that names the bet precisely [7].",
+          "sourceIds": [
+            1,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Dell's version — and the money behind it",
+      "paragraphs": [
+        {
+          "text": "Dell read the same playbook differently. Where Supermicro led with full specifications, Dell announced the PowerEdge M9882 at GTC Berlin with the headline facts — 256 Vera CPUs, 48U, agentic workload execution — a Q1 2027 ship window, and no published memory or networking configuration beyond NVIDIA's reference spec [2].",
+          "sourceIds": [
+            2,
+            8
+          ]
+        },
+        {
+          "text": "Dell's news was broader than one rack: the PowerEdge XE9810, a rack-scale inference system built on Groq 3 LPUs across 16 liquid-cooled trays, and the air-cooled two-socket Vera server PowerEdge R8822. The through-line is a new tier in Dell's AI Factory sitting structurally between raw GPU clusters and general servers — and Dell says the platform has passed 6,500 customers, up from 5,000 the prior quarter [2].",
+          "sourceIds": [
+            2,
+            8
+          ]
+        },
+        {
+          "text": "The demand signal is moving balance sheets. On 20 October, Supermicro raised its fiscal Q1 2027 guidance to $18.5–19.5 billion in revenue, up from $14.5–15.5 billion — a roughly $4 billion lift attributed “primarily” to AI platform demand — with gross margin guidance up to 12.0–12.5% [8]. These are preliminary, unaudited figures ahead of the 3 November earnings call, but the direction is unmistakable [8]. Dell's materials, meanwhile, cite analyst projections — Goldman Sachs and Gartner — that agentic AI will drive 24x token consumption while inference costs fall more than 90% by 2030: vendor-cited figures, not independently audited, but they explain why everyone is building for vastly more, vastly cheaper inference [2].",
+          "sourceIds": [
+            2,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "AMD's open alternative",
+      "paragraphs": [
+        {
+          "text": "The third entrant takes a different road. AMD's Helion, announced at the OCP Global Summit, is not a product but an open rack blueprint — a specification any partner can build to, which AMD plans to contribute to the Open Compute Project [4].",
+          "sourceIds": [
+            4,
+            6
+          ]
+        },
+        {
+          "text": "The headline configuration is the CPU-only one: up to 32,768 Zen 6 “Venice” EPYC cores per rack for agent workloads. But Helion is a family of profiles — dense 400W for personal agents, balanced 600W for enterprise, 96-core parts up to 5.0 GHz for technical agents — plus an enterprise configuration pairing EPYC nodes with up to 16 Instinct MI350P GPUs at a claimed 74 petaflops of FP4 [4].",
+          "sourceIds": [
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Two Helion ideas stand out. The first is an integrated token router directing agents' model calls across frontier and open-source models — the rack decides which model answers which subtask, so operators can scale CPUs without buying more GPUs [6]. The second is openness itself: named partners include Cisco, Dell, HPE, Lenovo, Supermicro, Hon Hai, QCT and Wiwynn, with partner configurations expected in November 2026 [4]. NVIDIA's ecosystem is a walled garden with excellent plumbing; AMD bets some buyers would rather own the blueprint. Both bets can be right.",
+          "sourceIds": [
+            4,
+            6
+          ]
+        },
+        {
+          "text": "One caveat: AMD's claim of up to 102 Tbps of networking comes with no published methodology — the company has not explained how it is calculated — so treat it as a headline until the math appears [4].",
+          "sourceIds": [
+            4,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What this means for the CPU market",
+      "paragraphs": [
+        {
+          "text": "Step back and the pattern is bigger than three launches. For a decade, the data-centre CPU was in quiet retreat: every AI announcement was a GPU announcement, and the CPU's job was to stay out of the way. The agent era is reversing that — not because CPUs got faster at AI math, but because the workload grew a dimension GPUs cannot serve [6].",
+          "sourceIds": [
+            2,
+            6
+          ]
+        },
+        {
+          "text": "The ratio tells the story: one CPU per four to eight GPUs was the standard recipe, and agentic configurations are pushing toward 1:1. That implies that in an agentic data centre, roughly half the silicon budget could be CPUs. For Intel and AMD's server businesses, which spent years watching NVIDIA capture the AI spend, this is the most interesting market development in a long time — a new, growing, CPU-shaped hole in the AI factory [6].",
+          "sourceIds": [
+            2,
+            6
+          ]
+        },
+        {
+          "text": "It also reframes the custom-silicon wave. Recent attention has gone to accelerators designed to complement GPUs — the ASIC boom covered in our look at ByteDance's MediaTek talks (https://technogalaxy.tech/blogposts/why-bytedance-is-asking-mediatek-to-build-its-ai-chips/). The CPU rack is the other half of that story: while custom silicon attacks the inference cost problem, the CPU rack attacks the orchestration problem. An AI factory in 2027 may be a sandwich — custom accelerators for tokens, server CPUs for everything the agents actually do [6].",
+          "sourceIds": [
+            2,
+            6
+          ]
+        },
+        {
+          "text": "NVIDIA is notably playing both sides: Vera puts it in the CPU business in a serious way for the first time, competing with the Intel and AMD sockets it used to sit next to — a move our RTX Spark coverage (https://technogalaxy.tech/blogposts/nvidias-rtx-spark-the-ai-superchip-invading-intel-and-amds-turf/) traced from the desktop to the rack [2].",
+          "sourceIds": [
+            2,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What to watch",
+      "paragraphs": [
+        {
+          "text": "Three dates matter. First, 3 November, when Supermicro reports full quarterly results — the preliminary guidance raise will be confirmed or qualified, and analysts will ask how much of the $4 billion lift is Vera-shaped [8]. Second, November 2026, when AMD's Helion partner configurations are expected — the moment the open blueprint meets real hardware [4]. Third, Q1 2027, Dell's ship window for the PowerEdge M9882 [2].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        {
+          "text": "Beyond the calendar, watch for reference configurations. The 22,500-sandbox rating is a ceiling until Supermicro publishes the workload and software stack behind it; the first independent sizing guides will show what these racks actually do per dollar [1]. Watch whether OpenShell attracts an ecosystem — a security architecture is only as good as the policies written for it, and the DPU-based Sentry model needs third-party tooling to reach its potential [1].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        {
+          "text": "And watch the ratio. If 1:1 CPU-to-GPU holds up in real deployments, the data-centre CPU market is about to have its biggest growth story in a decade — built not on beating the GPU, but on doing the work the GPU never could [6].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            6,
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is an AI agent sandbox?",
+      "answer": "A sandbox is an isolated execution environment — usually a lightweight container or virtual machine — where an AI agent runs code, calls tools and touches external systems without affecting anything else. Enterprises running thousands of agents need thousands of sandboxes, each with its own slice of compute, memory and network — exactly what racks like Supermicro's Vera CPU system are built to host [1].",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Why do AI agents need CPUs when GPUs are faster?",
+      "answer": "GPUs are faster at one thing: massive parallel arithmetic, like the matrix multiplications in neural networks. Agent sandboxes do something else — spawning processes, parsing responses, enforcing policy checks, orchestrating workflows — branching, interrupt-driven work that CPUs are designed for and GPUs structurally cannot do well [1][6].",
+      "sourceIds": [
+        1,
+        6
+      ]
+    },
+    {
+      "question": "What is NVIDIA Vera?",
+      "answer": "Vera is NVIDIA's server CPU, built around 88 “Olympus” Arm cores per chip. It is designed to pair with NVIDIA's Rubin GPUs, but the new Vera CPU racks from Supermicro and Dell deploy it standalone — 256 chips per 48U rack — as the compute engine for agentic AI sandboxes [1][3][2].",
+      "sourceIds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "question": "What is the Open Compute Project?",
+      "answer": "The Open Compute Project (OCP) is an industry consortium, founded by Facebook in 2011, that publishes open specifications for data-centre hardware — racks, servers, networking and power. AMD plans to contribute its Helion rack blueprint to OCP, letting any vendor build compatible systems from the open spec [4].",
+      "sourceIds": [
+        4
+      ]
+    },
+    {
+      "question": "CPU vs GPU for AI inference — what's the difference?",
+      "answer": "GPUs handle the parallel math of running neural networks — generating tokens, the “thinking” part. CPUs handle everything around it: feeding data to GPUs, running the agent's code, calling tools and APIs, enforcing security policy. In simple chatbots the first job dominates; in AI agents the second has grown so large it needs racks of its own [1][6].",
+      "sourceIds": [
+        1,
+        6
+      ]
+    }
+  ]
+}
