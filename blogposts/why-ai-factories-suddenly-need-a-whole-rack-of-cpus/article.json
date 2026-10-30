@@ -34,7 +34,7 @@
   },
   "deskRevision": {
     "postId": "955799db-0bbd-4a4e-bccc-ddb400c017b5",
-    "version": 1
+    "version": 2
   },
   "editorial": {
     "status": "editor-authored",
@@ -42,7 +42,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-30T04:00:00.000Z",
-  "dateModified": "2026-10-30T04:00:00.000Z",
+  "dateModified": "2026-10-30T04:30:14.205Z",
   "image": "blogposts/why-ai-factories-suddenly-need-a-whole-rack-of-cpus/images/cover.jpg",
   "thumbnail": "blogposts/why-ai-factories-suddenly-need-a-whole-rack-of-cpus/images/cover.jpg",
   "imageAlt": "Figure 1 — A rack-scale CPU system with liquid-cooled compute trays for AI agents",
