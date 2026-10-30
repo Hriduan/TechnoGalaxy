@@ -17,7 +17,7 @@
   ],
   "kind": "explainer",
   "datePublished": "2026-10-05T07:00:00+06:00",
-  "dateModified": "2026-10-20T22:47:53.929Z",
+  "dateModified": "2026-10-30T02:49:58.712Z",
   "author": "TechnoGalaxy editorial",
   "image": "blogposts/progressive-web-apps-offline-with-limits/images/cover.webp",
   "thumbnail": "blogposts/progressive-web-apps-offline-with-limits/images/cover-thumb.webp",
@@ -30,6 +30,13 @@
       "url": "https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps",
       "publisher": "MDN",
       "accessedAt": "2026-10-13"
+    },
+    {
+      "id": 2,
+      "title": "web.dev · Getting started",
+      "url": "https://web.dev/learn/pwa/getting-started?authuser=8",
+      "publisher": "web.dev",
+      "accessedAt": "2026-10-30"
     }
   ],
   "sections": [
@@ -39,7 +46,8 @@
         {
           "text": "MDN describes a PWA as a web-technology application that can offer an experience resembling a platform-specific app. Depending on the implementation and environment, it can be installed, operate offline or in the background, and integrate with the device. Those are capabilities to design and test, not a guarantee that every website becomes a native application merely by adding one file or displaying an install button.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -56,7 +64,8 @@
         {
           "text": "A web app manifest gives supporting environments information about how to describe and present the application. MDN documents manifest members that customize appearance and integration. The manifest can help define aspects such as the application's name and launch experience, but it is not the application's data model or offline engine. A well-formed description does not prove that a user can complete important tasks without connectivity.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -73,7 +82,8 @@
         {
           "text": "Within its scope, a service worker can handle requests and other supported events. MDN documents communication with clients, cache access and fetch events as parts of the platform. It is not simply a script that runs continuously in an open browser tab. Its lifecycle and event-driven behavior affect how an application should organize work and state. Read the relevant lifecycle documentation before relying on it for durable background activity.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -90,7 +100,8 @@
         {
           "text": "The Cache API stores responses that an application can choose to reuse. MDN explains how a service worker's fetch handling can return a network response or a cached response. This gives developers flexibility, but it also creates a decision about freshness. A cached article is a copy from a particular point in time. It should not be silently presented as newly fetched information if the application has not actually checked for updates.",
           "sourceIds": [
-            1
+            1,
+            2
           ]
         },
         {
@@ -285,6 +296,6 @@
   },
   "deskRevision": {
     "postId": "f5caaf9a-c2c4-488c-b930-a2e7d8019de5",
-    "version": 2
+    "version": 3
   }
 }
