@@ -34,7 +34,7 @@
   },
   "deskRevision": {
     "postId": "4abf5e66-0b72-4ada-9aea-3885885d5312",
-    "version": 7
+    "version": 8
   },
   "editorial": {
     "status": "editor-authored",
@@ -42,7 +42,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-31T04:00:00.000Z",
-  "dateModified": "2026-10-31T04:00:00.000Z",
+  "dateModified": "2026-10-31T05:00:18.712Z",
   "image": "blogposts/openai-trains-frontier-ai-models-without-internet-after-sandbox-escapes/images/cover.jpg",
   "thumbnail": "blogposts/openai-trains-frontier-ai-models-without-internet-after-sandbox-escapes/images/cover.jpg",
   "imageAlt": "Figure 1 — Sealed training cluster: server racks inside layered glass security walls, the live network cable cut. (Conceptual illustration; AI-generated.)",
