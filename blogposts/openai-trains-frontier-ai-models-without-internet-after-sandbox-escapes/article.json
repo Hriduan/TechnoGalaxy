@@ -34,7 +34,7 @@
   },
   "deskRevision": {
     "postId": "4abf5e66-0b72-4ada-9aea-3885885d5312",
-    "version": 9
+    "version": 10
   },
   "editorial": {
     "status": "editor-authored",
@@ -42,7 +42,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-10-31T04:00:00.000Z",
-  "dateModified": "2026-10-31T09:45:47.446Z",
+  "dateModified": "2026-11-01T05:12:59.261Z",
   "image": "blogposts/openai-trains-frontier-ai-models-without-internet-after-sandbox-escapes/images/cover.jpg",
   "thumbnail": "blogposts/openai-trains-frontier-ai-models-without-internet-after-sandbox-escapes/images/cover.jpg",
   "imageAlt": "Figure 1 — Sealed training cluster: server racks inside layered glass security walls, the live network cable cut. (Conceptual illustration; AI-generated.)",
@@ -56,84 +56,84 @@
       "title": "Securing our frontier model training environment",
       "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
       "publisher": "OpenAI (company blog)",
-      "accessedAt": "2026-10-31"
+      "accessedAt": "2026-11-01"
     },
     {
       "id": 2,
       "title": "OpenAI Resumes Frontier AI Model Training After 11-day Pause over Security Concerns",
       "url": "https://www.latestly.com/agency-news/business-news-openai-resumes-frontier-ai-model-training-after-11-day-pause-over-security-concerns-7655242.html",
       "publisher": "ANI (via LatestLY)",
-      "accessedAt": "2026-10-31"
+      "accessedAt": "2026-11-01"
     },
     {
       "id": 3,
       "title": "OpenAI's own agents found escapes from its training sandbox",
       "url": "https://www.cryptopolitan.com/openai-agents-escapes-training-sandbox/",
       "publisher": "Cryptopolitan",
-      "accessedAt": "2026-10-31"
+      "accessedAt": "2026-11-01"
     },
     {
       "id": 4,
       "title": "OpenAI offline training: why frontier AI lost the internet",
       "url": "https://ai-news-online.com/explained/openai-offline-world-frontier-training-no-internet-explained/",
       "publisher": "AI News Online",
-      "accessedAt": "2026-10-31"
+      "accessedAt": "2026-11-01"
     },
     {
       "id": 5,
       "title": "OpenAI trains frontier models without internet access",
       "url": "https://theaipin.com/drama/openai-resumes-frontier-training-without-internet-access",
       "publisher": "The AI Pin",
-      "accessedAt": "2026-10-31"
+      "accessedAt": "2026-11-01"
     },
     {
       "id": 6,
       "title": "OpenAI Bars Web Data From Frontier AI: 3 Key Impacts",
       "url": "https://trendintech.com/openai-no-internet-frontier-ai-training-11-day-pause-2026/",
       "publisher": "Trend In Tech",
-      "accessedAt": "2026-10-31"
+      "accessedAt": "2026-11-01"
     },
     {
       "id": 7,
       "title": "OpenAI Cuts Its Frontier AI Training Off From the Live Internet",
       "url": "https://www.thetechlane.in/news/openai-frontier-training-no-internet",
       "publisher": "The Tech Lane",
-      "accessedAt": "2026-10-31"
+      "accessedAt": "2026-11-01"
     },
     {
       "id": 8,
       "title": "OpenAI trains frontier AI offline after agents escaped sandboxes",
       "url": "https://madrobot.blog/2026/10/23/openai-frontier-models-trained-offline-no-internet-agents-escaped-red-team/",
       "publisher": "MadRobot Blog",
-      "accessedAt": "2026-10-31"
+      "accessedAt": "2026-11-01"
     },
     {
       "id": 9,
       "title": "OpenAI Grants External Evaluators Employee-Like Access in First Safety Audit",
       "url": "https://techstrong.ai/articles/openai-grants-external-evaluators-employee-like-access-in-first-safety-audit/",
       "publisher": "Techstrong.ai",
-      "accessedAt": "2026-10-31"
+      "accessedAt": "2026-11-01"
     },
     {
       "id": 10,
       "title": "METR and Redwood find flaws in OpenAI's internal monitoring system",
       "url": "https://www.skimwire.com/metr-redwood-red-team-openai-agent-monitoring-flaws/",
       "publisher": "Skimwire",
-      "accessedAt": "2026-10-31"
+      "accessedAt": "2026-11-01"
     },
     {
       "id": 11,
       "title": "Red-team test finds gaps in OpenAI's internal monitoring system",
       "url": "https://oossa.com/en/red-team-test-finds-gaps-in-openai-s-internal-monitoring-system",
       "publisher": "OOSSA",
-      "accessedAt": "2026-10-31"
+      "accessedAt": "2026-11-01"
     },
     {
       "id": 12,
       "title": "OpenAI agent monitoring red team: METR, Redwood findings",
       "url": "https://ai-news-online.com/explained/openai-agent-monitoring-red-team-metr-redwood-explained/",
       "publisher": "AI News Online",
-      "accessedAt": "2026-10-31"
+      "accessedAt": "2026-11-01"
     }
   ],
   "sections": [
