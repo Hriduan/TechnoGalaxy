@@ -1,0 +1,526 @@
+{
+  "slug": "study-ai-grows-up-checked-citations-grounded-notes-and-one-trial-every-student-should-read",
+  "publicSlug": "study-ai-grows-up-checked-citations-grounded-notes-and-one-trial-every-student-should-read",
+  "title": "Study AI grows up: checked citations, grounded notes and one trial every student should read",
+  "description": "Two October developments point the same way for students. A research company bought the AI writing tool Jenni AI to ground its citations in a verified database of published papers. Google added study features to Gemini Notebook that build quizzes and reviews from a student's own notes. A large university trial adds a warning: access to an AI tutor without guidance lowered grades. The lesson is sim",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "study AI",
+    "Jenni AI",
+    "Gemini Notebook",
+    "citations",
+    "retrieval practice",
+    "student research",
+    "AI tutoring",
+    "academic integrity"
+  ],
+  "takeaways": [
+    "Study AI is moving from open chat to grounded tools. Jenni AI joins a verified research database. Gemini Notebook builds quizzes and reviews from a student's own notes.",
+    "Access alone does not raise grades. The Maryland trial found lower grades and less practice when students received an answer-first tutor without guidance.",
+    "Use AI for retrieval and self-testing rather than answers. Check every citation against the original source before it reaches an assignment."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "b915baf7-272b-4103-8cad-8f90891444f2",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "b915baf7-272b-4103-8cad-8f90891444f2",
+    "version": 3
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-02T04:00:00.000Z",
+  "dateModified": "2026-11-02T04:00:00.000Z",
+  "image": "blogposts/study-ai-grows-up-checked-citations-grounded-notes-and-one-trial-every-student-should-read/images/cover.jpg",
+  "thumbnail": "blogposts/study-ai-grows-up-checked-citations-grounded-notes-and-one-trial-every-student-should-read/images/cover.jpg",
+  "imageAlt": "An open laptop with a glowing mint screen showing a network of connected research nodes beside a copper magnifying glass on a dark circuit-patterned surface",
+  "imageCaption": "Laptop showing a connected research network beside a copper magnifying glass",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/study-ai-grows-up-checked-citations-grounded-notes-and-one-trial-every-student-should-read/images/inline-1.jpg",
+      "alt": "A tablet showing a glowing citation network beside a stack of blank papers with copper edges",
+      "caption": "Tablet showing a citation network beside a stack of blank papers",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/study-ai-grows-up-checked-citations-grounded-notes-and-one-trial-every-student-should-read/images/inline-2.jpg",
+      "alt": "Mint data streams flowing from dark server cabinets into an open notebook of connected source cards",
+      "caption": "Data streams flowing from server cabinets into a notebook of source cards",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/study-ai-grows-up-checked-citations-grounded-notes-and-one-trial-every-student-should-read/images/inline-3.jpg",
+      "alt": "A wide open mesh of glowing nodes beside a dark circular wall enclosing a small node cluster",
+      "caption": "Open node mesh beside a walled node enclosure",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 8,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Digital Science acquires Jenni AI, connecting 8 million students and researchers to the published research record",
+      "url": "https://www.digital-science.com/press-releases/digital-science-acquires-jenni-ai/",
+      "publisher": "Digital Science",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 2,
+      "title": "Digital Science acquires Jenni AI to bring verified research data to AI-powered academic writing",
+      "url": "https://tech.eu/2026/10/29/digital-science-acquires-jenni-ai-to-bring-verified-research-data-to-ai-powered-academic-writing/",
+      "publisher": "Tech.eu",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 3,
+      "title": "Digital Science Acquires Jenni AI, Linking It to Dimensions Database",
+      "url": "https://www.unite.ai/digital-science-acquires-jenni-ai-linking-it-to-dimensions-database/",
+      "publisher": "Unite.ai",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 4,
+      "title": "Digital Science acquires AI research and writing platform Jenni AI",
+      "url": "https://www.researchinformation.info/news/digital-science-acquires-ai-research-and-writing-platform-jenni-ai/",
+      "publisher": "Research Information",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 5,
+      "title": "Digital Science Acquires Jenni AI, Expanding Research Tools to 8 Million Users",
+      "url": "https://www.citybiz.co/article/926385/digital-science-acquires-jenni-ai-expanding-research-tools-to-8-million-users/",
+      "publisher": "CityBiz",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 6,
+      "title": "3 new study features in Gemini Notebook",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/three-tips-study-gemini-notebook/",
+      "publisher": "Google Blog",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 7,
+      "title": "Gemini Notebook Adds 3 New Study Features for Exams",
+      "url": "https://www.chromegeek.com/3-new-gemini-notebook-features-to-boost-your-workflow/",
+      "publisher": "Chrome Geek",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 8,
+      "title": "Google releases three new features in Gemini Notebook to make studying and learning less overwhelming",
+      "url": "https://www.thetechoutlook.com/new-release/software-apps/google-releases-three-new-features-in-gemini-notebook-to-make-studying-and-learning-less-overwhelming/",
+      "publisher": "The Tech Outlook",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 9,
+      "title": "Google adds co-creation review flow and three study tools to Gemini Notebook",
+      "url": "https://dev.to/coldcasetech/google-adds-co-creation-review-flow-and-three-study-tools-to-gemini-notebook-30m8",
+      "publisher": "DEV Community (ColdCaseTech)",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 10,
+      "title": "Gemini Notebook (NotebookLM) Video Overviews vs Scrimba Explain",
+      "url": "https://scrimba.com/articles/gemini-notebook-video-overviews-vs-scrimba-explain-2026/",
+      "publisher": "Scrimba",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 11,
+      "title": "Study Suggests More Guidance Needed in Use of AI Course Assistants",
+      "url": "https://today.umd.edu/study-suggests-more-guidance-needed-in-use-of-ai-course-assistants",
+      "publisher": "Maryland Today (University of Maryland)",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 12,
+      "title": "The Effects of Course-Integrated AI Tutoring on Student Performance and Engagement: A Randomized University Trial",
+      "url": "https://doi.org/10.26300/y3f8-vh05",
+      "publisher": "Liu, Sweet, Chen et al.",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 13,
+      "title": "New JED Research Shows Link Between Teens' AI Use, Suicidal Thoughts and Behaviors",
+      "url": "https://jedfoundation.org/new-jed-research-shows-link-between-teens-ai-use-suicidal-thoughts-and-behaviors/",
+      "publisher": "The Jed Foundation",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 14,
+      "title": "Most tweens and teens use AI for schoolwork and emotional support, a new survey shows",
+      "url": "https://www.wets.org/all-things-considered/2026-10-28/most-tweens-and-teens-use-ai-for-schoolwork-and-emotional-support-a-new-survey-shows",
+      "publisher": "NPR (WETS)",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 15,
+      "title": "NYC Schools Hit Pause on AI, Draws Clear Line on Student Use",
+      "url": "https://www.govtech.com/education/k-12/nyc-schools-hits-pause-on-ai-draws-clear-line-on-student-use",
+      "publisher": "GovTech",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 16,
+      "title": "New York City adopts one-year moratorium on generative AI in schools",
+      "url": "https://dig.watch/updates/nyc-moratorium-on-generative-ai-in-schools",
+      "publisher": "Digwatch",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 17,
+      "title": "NotebookLM Update News 2026: Every New Feature Explained",
+      "url": "https://felloai.com/notebooklm-update-1m-token-chat-goals-saved-history/",
+      "publisher": "FelloAI",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 18,
+      "title": "AI Tutor Lowered Grades? Blame the Default",
+      "url": "https://www.corelearningexchange.com/blog/ai-tutor-default-settings-2026.html",
+      "publisher": "Core Learning Exchange",
+      "accessedAt": "2026-11-02"
+    },
+    {
+      "id": 19,
+      "title": "New York City Bans Student-Facing GenAI in Grades 2-8 for 2026-27",
+      "url": "https://www.ibtimes.sg/new-york-city-bans-student-facing-genai-grades-2-8-2026-27-94409",
+      "publisher": "IBTimes Singapore",
+      "accessedAt": "2026-11-02"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What changed this week",
+      "paragraphs": [
+        {
+          "text": "Digital Science announced on 29 October 2026 that it has acquired Jenni AI. Jenni AI is an AI research and writing platform used by more than 8 million students and researchers in 189 countries. The deal will connect Jenni AI to Dimensions. Dimensions is Digital Science's database of 171 million research publications. The aim is that sources Jenni AI finds and cites are grounded in the published research record. [1][2][3]",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "The deal lands in a busy month for student AI. Google published three new study features for Gemini Notebook on 16 October 2026. A University of Maryland trial of an AI study assistant reached a wider audience the same month. A Jed Foundation survey of more than 5,500 school students landed on 27 October 2026. Each item points to the same question. Students already use AI heavily. The tools and the rules around them are now catching up. [1][6][11][13]",
+          "sourceIds": [
+            1,
+            6,
+            11,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why the Jenni AI deal matters for students",
+      "paragraphs": [
+        {
+          "text": "Jenni AI is built for academic work from the first idea to a finished draft. Users can upload papers or import reference libraries. They can explore sources, draft and refine writing and check citations against the original material. That workflow is the reason students adopted it. It feels as easy as a general chatbot. It is shaped around sources rather than open chat. [1][2]",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Digital Science says Jenni AI will continue as a standalone product under its own name. The team, pricing and subscription plans stay the same. Jenni AI joins Overleaf, Papers AI and ReadCube in the company's portfolio. Overleaf supports collaborative writing in LaTeX. ReadCube provides reference management. Papers AI brings data, analysis and writing together. For a student the practical point is continuity. The tool they already use is not shutting down. Its sources are about to get a stronger backbone. [2][5]",
+          "sourceIds": [
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What checked citations actually mean",
+      "paragraphs": [
+        {
+          "text": "Digital Science chief executive Stephen Leicht framed the deal around verifiable citations. He argued that a general-purpose tool cannot give a student a citation checked against the actual paper. Inside Digital Science every source Jenni AI suggests can be verified against Dimensions and its 171 million publications. That is the promise. It matters because citation errors are a real risk in AI-assisted work. A fluent paragraph with a fake reference is worse than no paragraph at all. [1][2]",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Disclosure is a second problem the deal touches. A September 2026 Oxford University Press survey of more than 2,600 researchers found that 74 percent were unsure which uses of AI they should disclose. Almost half said they had not fully disclosed their AI use. Grounded tools do not solve disclosure on their own. They make one part easier. A student can point to a real paper behind a claim rather than a chatbot sentence with no source at all. [4][5]",
+          "sourceIds": [
+            4,
+            5
+          ]
+        },
+        {
+          "text": "None of this means the integration is finished. Digital Science says the Dimensions connection will arrive over the coming months. It starts with the publication database and full-text search. Until it ships, Jenni AI users should treat the deal as a direction rather than a finished feature. Check citations by hand in the meantime. That habit stays valuable after the integration lands. [1][2]",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Gemini Notebook's three new study features",
+      "paragraphs": [
+        {
+          "text": "Google published three new study features for Gemini Notebook on 16 October 2026. The first is a 60-second Short Video Overview for a tricky concept. Google presents it as a quick explainer a student can watch on the go or share with a classmate. The second is an Interactive Learning Overview under Reports. It walks a student through notes, lectures and readings step by step. It weaves together summaries and studio outputs like slides, quizzes and flashcards. The third is a set of expanded quiz formats. [6][7][8]",
+          "sourceIds": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "text": "The quiz formats now include short-answer, multi-select and fill-in-the-blank questions. After a quiz or a flashcard review a student can ask the notebook for feedback. The feedback points to weak spots and suggests where to focus next. The Interactive Learning Overview is grounded strictly in the student's own coursework. That grounding is the key difference from a general chatbot. Answers trace back to material the student supplied rather than to training data alone. [6][7]",
+          "sourceIds": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The Review toggle: check before it renders",
+      "paragraphs": [
+        {
+          "text": "Google announced a second change on 19 October 2026. Gemini Notebook gained a Review toggle for Slide Decks and Video Overviews. With the toggle on, a student can open outline notes for slides or producer notes for video before anything renders. The student can add feedback, ask for a summary at the start or swap the order of a scene. Only then does the student select Proceed to produce the final version. Google said the co-creation capabilities are rolling out globally to all users over the following week. [9][10]",
+          "sourceIds": [
+            9,
+            10
+          ]
+        },
+        {
+          "text": "One discrepancy is worth noting. A check on 23 October 2026 found the help pages still listing the review step for AI Ultra subscribers only. The announcement described a global rollout to all users. Students should not assume the toggle is live in their account until they see it. The feature matters because it puts a human check between a plan and a finished output. That check is exactly where errors get caught. [9][10]",
+          "sourceIds": [
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Grounded tools versus general chatbots",
+      "paragraphs": [
+        {
+          "text": "The distinction running through both stories is grounding. A general chatbot answers from patterns in its training data. It can sound confident about a paper that does not exist. A grounded tool answers from sources the student supplied or from a verified database. The answer still needs checking. The check is possible because the source is visible. [6][8]",
+          "sourceIds": [
+            6,
+            8
+          ]
+        },
+        {
+          "text": "Gemini Notebook was renamed from NotebookLM on 16 July 2026. The rename came with a wider set of study tools. A free tier still exists alongside paid tiers. Free use moved to compute-based limits after Google replaced daily quotas in September 2026. That detail matters for students on a budget. Small questions no longer burn a full day of allowance. [10][17]",
+          "sourceIds": [
+            10,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The Maryland trial: access alone lowered grades",
+      "paragraphs": [
+        {
+          "text": "The caution comes from a large randomised trial at the University of Maryland. Researchers ran the trial across 30 instructors and 2,379 undergraduates in the autumn 2025 semester. Some sections received a course-integrated virtual study assistant built on GPT-4o. The assistant used retrieval from instructor-selected course materials. Comparable sections of the same courses did not receive it. The paper appeared as an Annenberg Institute working paper in October 2026. [11][12]",
+          "sourceIds": [
+            11,
+            12
+          ]
+        },
+        {
+          "text": "Students offered the tutor finished with lower final grades. In the exact-match sample the drop was 0.37 standard deviations. That is roughly four points on a 100-point scale. Participation in instructor-designed online activities fell further. The drop there was 0.90 standard deviations. Page views, active days and discussion responses all fell. Homework scores showed no measurable change. Students still submitted homework. They stopped doing much of the surrounding practice that builds a mark. [12][18]",
+          "sourceIds": [
+            12,
+            18
+          ]
+        },
+        {
+          "text": "Use was low. Only about 15 percent of students offered the assistant ever opened it. Most requests asked for answers or explanations rather than practice or feedback. Effects were larger for first-generation students. The university's own report notes that giving students access may have signalled broad acceptance of AI tools. Students may then have turned to other AI agents outside the course system. [11][12][18]",
+          "sourceIds": [
+            11,
+            12,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the trial does not prove",
+      "paragraphs": [
+        {
+          "text": "This section is analysis, not a new finding. The Maryland result does not show that every AI tutor harms learning. It tested one assistant in one configuration. Most instructors left it in answer mode. The authors limit their conclusions to that assistant as configured. A tutor built around forced retrieval and feedback could behave differently. That design has not been tested at this scale in a trial like this one. [11][12][18]",
+          "sourceIds": [
+            11,
+            12,
+            18
+          ]
+        },
+        {
+          "text": "The paper is a working paper. It has not completed peer review. Numbers can move as review proceeds. The result also measures access rather than use. Most students in tutor sections never opened the tool. The grade effect still appeared. That pattern suggests the signal of access mattered as much as the tool itself. Universities should read it as a warning about unguided rollout rather than a verdict on AI in study. [11][12]",
+          "sourceIds": [
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The rules around students are tightening",
+      "paragraphs": [
+        {
+          "text": "Schools are also drawing firmer lines. New York City announced a one-year moratorium on student-facing generative AI on 2 September 2026. The moratorium covers children from pre-kindergarten through eighth grade in the 2026-27 school year. It affects nearly 600,000 students. Companion chatbots are banned across all grades. High school students receive AI literacy modules and a small number of supervised pilots instead of open access. [15][16]",
+          "sourceIds": [
+            15,
+            16
+          ]
+        },
+        {
+          "text": "The Jed Foundation survey shows why schools feel pressure. More than 5,500 middle and high school students across 21 United States schools answered questions between October 2025 and April 2026. Fifty-eight percent said they use chatbots for help with schoolwork. Fifty-seven percent turn to chatbots when sad, stressed, lonely or overwhelmed. Students who used AI for homework reported higher levels of loneliness and a history of suicidal thoughts. The charity is clear about limits. The findings show links rather than proof of cause. The survey covers 21 schools in the charity's programmes rather than a national sample. [13][14]",
+          "sourceIds": [
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A study loop that keeps the practice in your hands",
+      "paragraphs": [
+        {
+          "text": "This section is practical guidance drawn from the evidence above. It is not a study finding. Start with your own notes. Upload lectures, readings and problem sets into a grounded notebook. Ask the notebook to quiz you before it explains anything. Answer from memory first. Then check the answer against the source the notebook cites. [6][11]",
+          "sourceIds": [
+            6,
+            11
+          ]
+        },
+        {
+          "text": "Use short video overviews only for concepts that resist reading. A 60-second video can unlock a diagram or a formula. It cannot replace working through problems. Use the feedback after a quiz to choose the next topic. Do not paste the quiz question into a general chatbot for the answer. That move recreates the Maryland pattern. The tool answers. The practice disappears. [6][11][12]",
+          "sourceIds": [
+            6,
+            11,
+            12
+          ]
+        },
+        {
+          "text": "Keep the human parts of study intact. Attend office hours. Discuss problems with classmates. Write drafts from sources you have actually opened. Disclosure rules vary by course and institution. Read them before submitting AI-assisted work. When a rule is unclear, ask the instructor. A short question now beats a disclosure problem later. [4][5]",
+          "sourceIds": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What to watch next",
+      "paragraphs": [
+        {
+          "text": "Three developments are worth watching. The Dimensions integration into Jenni AI arrives over the coming months. Students should watch whether it changes the free tier or the citation display. New York City's Technology in Schools Coalition will publish recommendations for future school years in April 2027. The Maryland team has shared guidance with instructors in courses that already offer the assistant. Watch whether guided use produces different results from the first trial. [1][11][15][19]",
+          "sourceIds": [
+            1,
+            11,
+            15,
+            19
+          ]
+        },
+        {
+          "text": "The wider question is whether grounded tools can show learning gains in a trial like Maryland's. No comparable trial evidence for grounded study tools has appeared yet. Claims about grades should be treated as marketing until a randomised study backs them. Students can run their own small test. Use a grounded tool for one topic and plain notes for another. Compare quiz scores after a week. The comparison is rough. It still beats trusting a sales page. [11][12]",
+          "sourceIds": [
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What we still do not know",
+      "paragraphs": [
+        {
+          "text": "Several questions stay open. The Dimensions integration has no firm launch date. Pricing for Jenni AI after the deal is unchanged today. Future pricing is unannounced. The Review toggle rollout may still be incomplete in some accounts. Google has not confirmed completion. Each gap changes what a student actually meets on screen. [1][2][9]",
+          "sourceIds": [
+            1,
+            2,
+            9
+          ]
+        },
+        {
+          "text": "The biggest unknown is learning itself. Grounded tools reduce one failure mode. They show sources. They do not force practice. The Maryland trial suggests practice is where learning happens. A tool that makes answers easier without making practice stick could still hurt grades at scale. That hypothesis needs its own trial. Until then the safest rule is boring. Practise first. Check second. Trust the source rather than the sentence. [11][12]",
+          "sourceIds": [
+            11,
+            12
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will Jenni AI change its price or shut down after the acquisition? [2][5]",
+      "answer": "No change has been announced. Digital Science says Jenni AI continues as a standalone product under its own name with the same team, pricing and subscription plans. Future pricing is unannounced, so students should watch the product pages rather than assume today's terms last for ever. [2][5]",
+      "sourceIds": [
+        2,
+        5
+      ]
+    },
+    {
+      "question": "Can I use Gemini Notebook study features without paying? [10][17]",
+      "answer": "A free tier exists alongside paid tiers. Free use moved to compute-based limits after Google replaced daily quotas in September 2026. Some video formats and the Review toggle may vary by tier while rollouts complete. Check the feature in your own account before planning study around it. [10][17]",
+      "sourceIds": [
+        10,
+        17
+      ]
+    },
+    {
+      "question": "Does grounded mean accurate? [6][8]",
+      "answer": "No. Grounded means an answer traces to sources you supplied or to a verified database. A traced answer can still misread a source. Open the cited paper and check the passage before you rely on it. Grounding makes checking possible. It does not replace checking. [6][8]",
+      "sourceIds": [
+        6,
+        8
+      ]
+    },
+    {
+      "question": "Should I stop using AI study tools after the Maryland trial? [11][12]",
+      "answer": "The trial argues for guidance rather than abstinence. It tested one assistant in an answer-first configuration without clear guidance for students or instructors. Use AI for quizzes, feedback and source checks. Keep practice, lectures and discussion in your week. If a tool mostly hands you answers, change how you use it. [11][12]",
+      "sourceIds": [
+        11,
+        12
+      ]
+    },
+    {
+      "question": "Can my school or university block these tools? [15][16]",
+      "answer": "Yes. Policies vary by institution and country. New York City banned student-facing generative AI from pre-kindergarten through eighth grade for the 2026-27 school year while keeping supervised high school pilots. Your institution may set different rules. Read them before the term starts. [15][16]",
+      "sourceIds": [
+        15,
+        16
+      ]
+    },
+    {
+      "question": "How do I cite AI-assisted work honestly? [4][5]",
+      "answer": "Follow your course rules first. A September 2026 survey found most researchers unsure which AI uses need disclosure. Keep the original sources you actually opened. Note where AI helped with drafting or searching when your rules ask for disclosure. Ask the instructor when a rule is unclear. [4][5]",
+      "sourceIds": [
+        4,
+        5
+      ]
+    }
+  ]
+}
