@@ -33,7 +33,7 @@
   },
   "deskRevision": {
     "postId": "05690526-5927-43a4-b894-7fbc440bdc60",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -41,7 +41,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-03T04:00:00.000Z",
-  "dateModified": "2026-11-03T04:00:00.000Z",
+  "dateModified": "2026-11-03T05:03:44.784Z",
   "image": "blogposts/cisco-gitlab-and-ivanti-three-remote-access-flaws-under-active-attack-in-one-week/images/cover.jpg",
   "thumbnail": "blogposts/cisco-gitlab-and-ivanti-three-remote-access-flaws-under-active-attack-in-one-week/images/cover.jpg",
   "imageAlt": "A dark firewall gateway appliance with glowing mint network lines flowing through it and copper cables on a circuit-patterned surface",
