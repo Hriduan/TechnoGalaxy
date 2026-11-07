@@ -34,7 +34,7 @@
   },
   "deskRevision": {
     "postId": "991e65af-11cb-41d2-92bc-d0cabf47e948",
-    "version": 4
+    "version": 5
   },
   "editorial": {
     "status": "editor-authored",
@@ -42,7 +42,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-07T04:00:00.000Z",
-  "dateModified": "2026-11-07T04:00:00.000Z",
+  "dateModified": "2026-11-07T05:02:25.039Z",
   "image": "blogposts/one-robots-txt-line-to-opt-out-of-ai-training/images/cover.jpg",
   "thumbnail": "blogposts/one-robots-txt-line-to-opt-out-of-ai-training/images/cover.jpg",
   "imageAlt": "A dark metal gate across a glowing circuit path with one shared keyhole lit in mint and copper fittings on graphite panels.",
