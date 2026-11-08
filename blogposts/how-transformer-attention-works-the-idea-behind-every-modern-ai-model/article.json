@@ -34,7 +34,7 @@
   },
   "deskRevision": {
     "postId": "6e489831-b794-42ce-81ae-ef5b15dfcaee",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -42,7 +42,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-08T04:00:00.000Z",
-  "dateModified": "2026-11-08T04:00:00.000Z",
+  "dateModified": "2026-11-08T05:03:09.883Z",
   "image": "blogposts/how-transformer-attention-works-the-idea-behind-every-modern-ai-model/images/cover.jpg",
   "thumbnail": "blogposts/how-transformer-attention-works-the-idea-behind-every-modern-ai-model/images/cover.jpg",
   "imageAlt": "A glowing web of emerald and mint beams linking dark abstract nodes over a graphite field with copper accents.",
