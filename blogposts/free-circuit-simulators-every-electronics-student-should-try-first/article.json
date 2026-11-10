@@ -35,7 +35,7 @@
   },
   "deskRevision": {
     "postId": "67197bef-7d2c-4f37-9afe-5f985352091b",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -43,7 +43,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-10T04:00:00.000Z",
-  "dateModified": "2026-11-10T04:00:00.000Z",
+  "dateModified": "2026-11-10T05:02:29.896Z",
   "image": "blogposts/free-circuit-simulators-every-electronics-student-should-try-first/images/cover.jpg",
   "thumbnail": "blogposts/free-circuit-simulators-every-electronics-student-should-try-first/images/cover.jpg",
   "imageAlt": "A dark graphite printed circuit board with glowing mint traces, copper pads and surface-mounted components",
