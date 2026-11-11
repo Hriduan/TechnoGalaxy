@@ -1,0 +1,497 @@
+{
+  "slug": "google-school-ai-opt-in-what-students-must-know-before-search-changes",
+  "publicSlug": "google-school-ai-opt-in-what-students-must-know-before-search-changes",
+  "title": "Google school AI opt-in: what students must know before Search changes",
+  "description": "Google switches school AI tools off by default for student accounts. Here is what stays on plus what needs school approval before Search changes.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Google school AI controls",
+    "Guided Learning Classroom",
+    "student Search access",
+    "K-12 AI opt-in",
+    "Google education policy"
+  ],
+  "takeaways": [
+    "Google will turn four school products off by default for K-12 student accounts until a school administrator switches each one on.",
+    "A school can switch Search on without switching standalone Gemini tools on. It cannot switch on a version of Search with AI stripped out.",
+    "Guided Learning is live worldwide in Google Classroom now. Its Search version starts as a pilot in selected United States schools later in November 2026.",
+    "One short Tokyo trial found larger test gains with Guided Learning. It does not prove long-term gains for school pupils.",
+    "Students should ask their school which products it will switch on plus which approved study route replaces Search if Search stays off."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "098de1dd-b75f-4d37-987b-8c831a9d104f",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "098de1dd-b75f-4d37-987b-8c831a9d104f",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-11T04:00:00.000Z",
+  "dateModified": "2026-11-11T04:00:00.000Z",
+  "image": "blogposts/google-school-ai-opt-in-what-students-must-know-before-search-changes/images/cover.jpg",
+  "thumbnail": "blogposts/google-school-ai-opt-in-what-students-must-know-before-search-changes/images/cover.jpg",
+  "imageAlt": "Abstract emerald lens shape over dark graphite circuit lines with copper nodes, no text, no living creatures",
+  "imageCaption": "Cover illustration: a search lens over circuit lines in emerald, graphite plus copper. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1210,
+  "imageHeight": 807,
+  "images": [
+    {
+      "src": "blogposts/google-school-ai-opt-in-what-students-must-know-before-search-changes/images/inline-1.jpg",
+      "alt": "Abstract dashboard tiles in emerald, mint plus graphite with copper toggles switched off, no text, no living creatures",
+      "caption": "Context illustration: dashboard tiles showing switched-off school tools. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/google-school-ai-opt-in-what-students-must-know-before-search-changes/images/inline-2.jpg",
+      "alt": "Abstract stepped path through graphite blocks with emerald markers plus copper connectors, no text, no living creatures",
+      "caption": "Mechanism illustration: a stepped guided path through study blocks. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 5,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/google-school-ai-opt-in-what-students-must-know-before-search-changes/images/inline-3.jpg",
+      "alt": "Abstract junction with two diverging routes in emerald plus copper over a graphite field, no text, no living creatures",
+      "caption": "Perspective illustration: two search routes diverging from one junction. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 12,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Responsible AI for schools with Guided Learning",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-learning-era-updates-2026/?utm_campaign=fullarticle&utm_medium=referral&utm_source=inshorts",
+      "publisher": "Google Blog",
+      "accessedAt": "2026-11-11"
+    },
+    {
+      "id": 2,
+      "title": "Google will let schools disable its AI tools, but not without sacrificing Search",
+      "url": "https://techcrunch.com/2026/11/03/google-will-let-schools-disable-its-ai-tools-but-not-without-sacrificing-search/",
+      "publisher": "TechCrunch",
+      "accessedAt": "2026-11-11"
+    },
+    {
+      "id": 3,
+      "title": "Google will let schools skip AI tools, but they have to give up search, too",
+      "url": "https://arstechnica.com/ai/2026/11/google-will-let-schools-skip-ai-tools-but-they-have-to-give-up-search-too/",
+      "publisher": "Ars Technica",
+      "accessedAt": "2026-11-11"
+    },
+    {
+      "id": 4,
+      "title": "Guided Learning research and new Google Classroom features",
+      "url": "https://blog.google/products-and-platforms/products/education/guided-learning-uk-japan/",
+      "publisher": "Google Blog",
+      "accessedAt": "2026-11-11"
+    },
+    {
+      "id": 5,
+      "title": "Google responds to outrage over removing search in schools that ban AI",
+      "url": "https://www.cnbc.com/2026/11/03/google-responds-to-outrage-over-removing-search-in-schools-that-ban-ai.html",
+      "publisher": "CNBC",
+      "accessedAt": "2026-11-11"
+    },
+    {
+      "id": 6,
+      "title": "Google offers tepid response to accusations it would hold Search hostage if schools restrict AI tools",
+      "url": "https://siliconangle.com/2026/11/03/google-offers-tepid-response-to-accusations-it-would-hold-search-hostage-if-schools-restrict-ai-tools/",
+      "publisher": "SiliconANGLE",
+      "accessedAt": "2026-11-11"
+    },
+    {
+      "id": 7,
+      "title": "Google will cut Search for K-12 students in schools that keep AI off",
+      "url": "https://ppc.land/google-will-cut-search-for-k-12-students-in-schools-that-keep-ai-off/",
+      "publisher": "PPC Land",
+      "accessedAt": "2026-11-11"
+    },
+    {
+      "id": 8,
+      "title": "Guided Learning Comes to Google Search as School AI Goes Off",
+      "url": "https://techaeris.com/2026/11/03/guided-learning-comes-to-google-search/",
+      "publisher": "Techaeris",
+      "accessedAt": "2026-11-11"
+    },
+    {
+      "id": 9,
+      "title": "Google strips Search from schools that entirely reject AI tools",
+      "url": "https://community.designtaxi.com/topic/45413-google-strips-search-from-schools-that-entirely-reject-ai-tools/",
+      "publisher": "Design Taxi",
+      "accessedAt": "2026-11-11"
+    },
+    {
+      "id": 10,
+      "title": "Google Expands Guided Learning and Plans Opt-In K-12 AI Access",
+      "url": "https://www.unite.ai/google-expands-guided-learning-and-plans-opt-in-k-12-ai-access/",
+      "publisher": "Unite.ai",
+      "accessedAt": "2026-11-11"
+    },
+    {
+      "id": 11,
+      "title": "Schools that turn off Google's AI will lose Search for students too",
+      "url": "https://techprolonged.com/2026/11/schools-that-turn-off-googles-ai-will-lose-search-for-students-too/",
+      "publisher": "TechProlonged",
+      "accessedAt": "2026-11-11"
+    },
+    {
+      "id": 12,
+      "title": "Schools Can Switch Off Google's AI for Students, but Lose Search Too",
+      "url": "https://www.androidpure.com/google-schools-ai-search-k12/",
+      "publisher": "AndroidPure",
+      "accessedAt": "2026-11-11"
+    },
+    {
+      "id": 13,
+      "title": "Google backs off tying school Search access to Gemini, but keeps AI in Search",
+      "url": "https://superpowerdaily.com/posts/google-backs-off-tying-school-search-access-to-gemini-but-keeps-ai-in-search",
+      "publisher": "Superpower Daily",
+      "accessedAt": "2026-11-11"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "1. What changed on 3 November 2026",
+      "paragraphs": [
+        {
+          "text": "Google published a school update on 3 November 2026 that changes the starting point for classroom AI. Chris Phillips, Google vice president plus general manager for education, set out a new default in which access stays off until a school administrator acts. The announcement arrived alongside Guided Learning in Classroom plus a Search pilot plan. It drew fast coverage because Search sits at the centre of the change [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "TechCrunch reported the same day that Google plans to disable AI tools for K-12 students next year unless school administrators explicitly switch them on. Ars Technica reported a rollout in the coming months with administrators enabling products as the change reaches schools. The two reports differ in timing language. They agree on the direction of travel: off by default plus administrator action required [2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "2. The four products in the new default",
+      "paragraphs": [
+        {
+          "text": "Google named four products in its controls update. The list covers Gemini plus Gemini Notebook plus Gemini in Classroom plus Google Search. Each product serves a different study job. Gemini acts as a general assistant. Gemini Notebook works from a student's own notes plus readings. Gemini in Classroom sits inside classwork. Search remains the everyday route to web sources [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "The scope matters because students often treat these tools as one bundle. Google describes the access rule in bundle terms: access to these products will be entirely off for K-12 student accounts until school administrators explicitly turn them on. TechCrunch plus Ars Technica both list the same four products. That shared list gives students a clear question to ask at school: which of the four will our school switch on [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "3. Why Search sits inside the argument",
+      "paragraphs": [
+        {
+          "text": "Search became the flashpoint because Google now treats Search plus AI as one integrated product for school accounts. Phillips told The New York Times that Search plus AI are deeply integrated. TechCrunch plus The Verge reporting relayed that explanation on 3 November 2026. A school that restricts AI altogether therefore faces a Search problem as well as an AI problem [2][7].",
+          "sourceIds": [
+            2,
+            3,
+            7
+          ]
+        },
+        {
+          "text": "Ars Technica framed the result in stark terms. It said a school must allow all of the AI or none of it where Search access is at stake. The reasoning runs like this: AI Overviews plus AI Mode now sit inside Search. A school cannot keep ordinary Search while removing every AI feature from it. Students at a school that leaves Search off would see a school message saying the service is unavailable [3][7].",
+          "sourceIds": [
+            2,
+            3,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "4. The clarification that changed the headline",
+      "paragraphs": [
+        {
+          "text": "Early headlines suggested a school must accept Gemini itself to keep Search. Google pushed back on that reading within hours. Its News from Google account said the announcements give schools more choice, not less. It said schools can switch on one, two or all of the services individually. That clarification separates standalone Gemini tools from Search [6][13].",
+          "sourceIds": [
+            5,
+            6,
+            13
+          ]
+        },
+        {
+          "text": "The correction still leaves a hard limit in place. A school can keep standalone Gemini products off while switching Search on. It cannot obtain a conventional Search stripped of generative AI. CNBC reporting plus later clarification coverage agree on this distinction. Search with AI features remains the only Search on offer through a school account [5][13].",
+          "sourceIds": [
+            5,
+            6,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "5. Guided Learning in Classroom today",
+      "paragraphs": [
+        {
+          "text": "Guided Learning is the study mode at the heart of the announcement. Google describes it as an interactive study tool that coaches a student through problem solving with open-ended questions plus step-by-step breakdowns. The design goal is productive struggle: a student stays challenged without becoming so overwhelmed that study stops. That goal marks a shift away from answer-first help [1][4].",
+          "sourceIds": [
+            1,
+            4,
+            10
+          ]
+        },
+        {
+          "text": "Google Classroom gained Guided Learning worldwide on 3 November 2026. A teacher assigns a Guided Learning activity. A student then works through it one to one with Gemini anchored in class material. Teachers receive real-time insight into where a class needs extra support. Google plus independent coverage of the launch agree on the Classroom date plus the teacher-assigned design [1][10].",
+          "sourceIds": [
+            1,
+            4,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "6. Guided Learning in Search next",
+      "paragraphs": [
+        {
+          "text": "Search will test the same coaching idea in a narrower setting first. Google said it is building Guided Learning capabilities into Search for student accounts. When its systems understand that a student seeks certain types of homework help, Search will walk that student through a topic or problem step by step. A pasted physics problem or a book report request would trigger prompts for critical thinking rather than a direct answer [1][8].",
+          "sourceIds": [
+            1,
+            8
+          ]
+        },
+        {
+          "text": "The Search version starts as a pilot in selected United States schools later in November 2026. Google said it will gather educator feedback before expanding to other districts in the coming months. Tech coverage confirms the pilot scope plus the feedback-first sequence. Students outside the pilot schools should not expect the Search coaching mode to appear at once [1][8].",
+          "sourceIds": [
+            1,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "7. What the Tokyo trial does and does not prove",
+      "paragraphs": [
+        {
+          "text": "Google pointed to trial evidence for Guided Learning. A randomised controlled trial at the University of Tokyo involved more than 300 students studying a statistics lesson for half a day. All students had standard online resources. Half also had Guided Learning in the Gemini app. Students using standard tools alone improved by 5.3 percentage points between pre-test plus post-test [4][8].",
+          "sourceIds": [
+            4,
+            8
+          ]
+        },
+        {
+          "text": "Students with Guided Learning improved by 8.1 percentage points in the same session. Google describes that result as roughly 1.5 times the learning gain. The trial design supports a narrower claim: guided coaching helped in one short statistics session. It does not prove lasting gains across subjects, age groups or school terms. Students should treat the figure as promising early evidence rather than settled proof [4][8].",
+          "sourceIds": [
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "8. A second pilot plus a funding signal",
+      "paragraphs": [
+        {
+          "text": "Google also cited classroom testing beyond Tokyo. A four-week pilot with Ark ran across three secondary schools in the United Kingdom. Teachers used Guided Learning across four subjects in that pilot. Google said feedback from schools plus educators shaped the Classroom launch. That testing history matters because it shows teacher input before the global rollout rather than after it [4][10].",
+          "sourceIds": [
+            4,
+            10
+          ]
+        },
+        {
+          "text": "Funding forms a second signal about scale. Google.org committed more than 9.5 million dollars across five organisations building AI tools with plus for educators. The recipients named in coverage include the City University of New York plus Fab AI plus the Krause Center. Money alone does not prove classroom value. It does show that Google expects educator-facing AI work to continue beyond one product launch [4][10].",
+          "sourceIds": [
+            4,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "9. What students should ask their school this week",
+      "paragraphs": [
+        {
+          "text": "Students gain little from guessing about a school decision that administrators control. A short set of questions gives a clearer picture. Ask which of the four products the school plans to switch on. Ask whether Search will stay on for student accounts. Ask when the change reaches your school. Ask which approved study route the school recommends if Search stays off [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "text": "Keep the conversation practical plus polite. Teachers plus administrators face the same incomplete timetable that students face. Google said it will share more specifics with schools in the coming months ahead of rollout. A school that cannot answer today may still be waiting for those specifics. A written answer from the school beats a rumour in a class group chat [1][6].",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "10. If your school account loses Search",
+      "paragraphs": [
+        {
+          "text": "A lost school Search account does not remove every study route. School libraries, textbooks, class reading lists plus teacher-recommended sources remain available. Ask a teacher or librarian which approved catalogue, encyclopaedia or subject database covers your topic. Many schools hold licences plus collections that students rarely use because Search feels faster. A librarian can often point to a stronger source than a first-page web result [2][7].",
+          "sourceIds": [
+            2,
+            6,
+            7,
+            13
+          ]
+        },
+        {
+          "text": "Use only routes your school approves. Do not try to work around a school account setting with a trick account, a borrowed login or an unapproved tool. That path risks a school discipline problem plus a weaker source trail for your work. A clean method also protects your assignments: a teacher can check a library source, a textbook chapter plus a class handout without chasing a hidden route [6][13].",
+          "sourceIds": [
+            2,
+            6,
+            7,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "11. How to use Guided Learning well",
+      "paragraphs": [
+        {
+          "text": "Guided Learning works best when a student treats it as a coach rather than an answer machine. Work through each prompt before asking for the next step. Write the reasoning in your own words at each stage. Check the final result against a textbook, a class note or a trusted source. That checking habit matters because Google warns that generative AI products can make mistakes [1][4].",
+          "sourceIds": [
+            1,
+            4,
+            10
+          ]
+        },
+        {
+          "text": "Keep notes from each guided session in one place. Record the question, the steps you tried plus the point where you got stuck. That record turns a chat into revision material. It also helps a teacher see genuine effort rather than a polished final answer with no working shown. Students who keep that record build exam-ready notes while they study [4][10].",
+          "sourceIds": [
+            1,
+            4,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "12. What remains unknown",
+      "paragraphs": [
+        {
+          "text": "Several important details remain open. Google has not published a single effective date for the full controls rollout. Reports point to early 2027 plus the coming months without naming one day. Google has not named the pilot schools for Search. Coverage also leaves the full country scope unclear for school accounts outside the United States [2][5].",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "text": "Long-term learning evidence remains thin as well. The Tokyo trial covered one half-day session. The United Kingdom pilot ran four weeks across three schools. Neither result answers whether guided coaching lifts results across a full school year. Students should watch for peer-reviewed follow-up plus independent replication before treating Guided Learning as proven at scale [4][8].",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "13. The bottom line for students",
+      "paragraphs": [
+        {
+          "text": "The story for students is simpler than the headlines suggest. School AI starts off by default. School administrators decide which products return. Search returns only with its AI features attached. Guided Learning offers a coaching path in Classroom now plus a Search pilot soon. Those four facts shape every practical decision that follows [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "Act on what you control. Ask your school for its plan. Learn the Guided Learning method while it is available in Classroom. Keep approved library plus textbook routes ready in case Search stays off. Check every AI output against a source you trust. A student who follows that routine stays ready whatever decision a school makes [1][4].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will my school Google account lose Search?",
+      "answer": "It depends on your school decision. Search starts off by default under the new controls. Your school must switch Search on for student accounts. A school that leaves Search off gives students a school message saying the service is unavailable.",
+      "sourceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "question": "Can my school keep Search while blocking all AI?",
+      "answer": "No. A school can keep standalone Gemini tools off while switching Search on. It cannot switch on a version of Search with AI stripped out. Search on a school account still includes AI Overviews plus AI Mode features.",
+      "sourceIds": [
+        5,
+        6,
+        13
+      ]
+    },
+    {
+      "question": "Is Guided Learning the same as getting answers from Gemini?",
+      "answer": "No. Guided Learning coaches a student through a problem with open-ended questions plus step-by-step breakdowns. It aims to keep a student working through concepts rather than skipping straight to a final answer.",
+      "sourceIds": [
+        1,
+        4,
+        10
+      ]
+    },
+    {
+      "question": "When does the Search pilot start?",
+      "answer": "Google said the Search pilot starts in selected United States schools later in November 2026. Google will gather educator feedback before expanding to other districts in the coming months.",
+      "sourceIds": [
+        1,
+        8
+      ]
+    },
+    {
+      "question": "Does the Tokyo trial prove Guided Learning raises grades long term?",
+      "answer": "No. The trial covered one half-day statistics session with more than 300 university students. It found larger short-term gains with Guided Learning. It does not prove long-term gains for school pupils across subjects or terms.",
+      "sourceIds": [
+        4,
+        8
+      ]
+    },
+    {
+      "question": "What should I do first if Search disappears from my school account?",
+      "answer": "Ask a teacher or librarian for approved alternatives. Use school library sources, textbooks plus class reading lists. Use only routes your school approves for coursework.",
+      "sourceIds": [
+        2,
+        6,
+        7,
+        13
+      ]
+    }
+  ]
+}
