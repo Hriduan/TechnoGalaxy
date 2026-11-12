@@ -35,7 +35,7 @@
   },
   "deskRevision": {
     "postId": "45b8853e-36c4-4a13-8f7c-58847197f8a2",
-    "version": 5
+    "version": 6
   },
   "editorial": {
     "status": "editor-authored",
@@ -43,7 +43,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-12T04:00:00.000Z",
-  "dateModified": "2026-11-12T04:00:00.000Z",
+  "dateModified": "2026-11-12T05:04:40.095Z",
   "image": "blogposts/together-compiler-ai-agents-retune-open-models-overnight/images/cover.jpg",
   "thumbnail": "blogposts/together-compiler-ai-agents-retune-open-models-overnight/images/cover.jpg",
   "imageAlt": "Emerald GPU server rack with copper pipes plus flowing mint token streams over dark graphite, no text, no living creatures",
