@@ -1,0 +1,543 @@
+{
+  "slug": "kimi-k3-1-pro-open-weights-a-2-8-trillion-parameter-model-anyone-can-run",
+  "publicSlug": "kimi-k3-1-pro-open-weights-a-2-8-trillion-parameter-model-anyone-can-run",
+  "title": "Kimi K3.1 Pro open weights: a 2.8-trillion-parameter model anyone can run",
+  "description": "Moonshot published the 1.56 TB weights of Kimi K3.1 Pro on 4 November. Here is what you get, what it costs to run and where the licence draws its lines.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Kimi K3.1 Pro",
+    "Moonshot AI",
+    "open weights",
+    "mixture of experts",
+    "MXFP4",
+    "AI model download",
+    "Terminal-Bench",
+    "AI licence"
+  ],
+  "takeaways": [
+    "Moonshot published the complete weights of Kimi K3.1 Pro on Hugging Face on 4 November 2026, twelve days after the model first appeared behind an API.",
+    "The model carries 2.8 trillion total parameters with only 104 billion active per token, a design that keeps a giant model affordable to run.",
+    "Independent testing puts it fourth on the Artificial Analysis Intelligence Index, three points behind the best closed model, with the highest Terminal-Bench 4.0 score the tester has recorded.",
+    "Running it yourself needs serious hardware: a 1.56 TB download plus a cluster of data-centre GPUs, so most readers will still use it hosted.",
+    "The licence reads like MIT with two conditions attached and both bite only at very large scale.",
+    "Moonshot deliberately removed cyber-related training data before this release, trading away some offensive security capability on purpose."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "ddb15454-7400-46f7-8dca-8f7c30289ea3",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "ddb15454-7400-46f7-8dca-8f7c30289ea3",
+    "version": 2
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-13T04:00:00.000Z",
+  "dateModified": "2026-11-13T04:00:00.000Z",
+  "image": "blogposts/kimi-k3-1-pro-open-weights-a-2-8-trillion-parameter-model-anyone-can-run/images/cover.jpg",
+  "thumbnail": "blogposts/kimi-k3-1-pro-open-weights-a-2-8-trillion-parameter-model-anyone-can-run/images/cover.jpg",
+  "imageAlt": "A dark server rack with a glowing emerald lattice of connected nodes representing a large AI model.",
+  "imageCaption": "One server, 2.8 trillion parameters: the scale of Kimi K3.1 Pro. Conceptual illustration, not a photograph of real hardware.",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/kimi-k3-1-pro-open-weights-a-2-8-trillion-parameter-model-anyone-can-run/images/inline-1.jpg",
+      "alt": "A long ribbon of document pages flowing into a wide glowing window frame.",
+      "caption": "A one-million-token context window holds a whole codebase in a single prompt. Conceptual illustration.",
+      "width": 1800,
+      "height": 771,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/kimi-k3-1-pro-open-weights-a-2-8-trillion-parameter-model-anyone-can-run/images/inline-2.jpg",
+      "alt": "A routing diagram showing one glowing token path reaching a few lit blocks among hundreds of dark blocks in a grid.",
+      "caption": "Mixture of experts: only 16 of 896 experts activate for each token. Conceptual illustration.",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/kimi-k3-1-pro-open-weights-a-2-8-trillion-parameter-model-anyone-can-run/images/inline-3.jpg",
+      "alt": "Stacked storage shards connected by glowing lines to eight dark GPU blocks in a row.",
+      "caption": "The 1.56 TB download needs eight data-centre GPUs to run. Conceptual illustration.",
+      "width": 1800,
+      "height": 771,
+      "afterSection": 4,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Introducing Kimi K3.1 Pro",
+      "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro",
+      "publisher": "Moonshot AI",
+      "accessedAt": "2026-11-13"
+    },
+    {
+      "id": 2,
+      "title": "moonshotai/Kimi-K3.1-Pro",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "publisher": "Moonshot AI",
+      "accessedAt": "2026-11-13"
+    },
+    {
+      "id": 3,
+      "title": "Kimi K3.1 Pro: Benchmarks, $2/$10 Price, Open Weights Nov 4",
+      "url": "https://explainx.ai/blog/kimi-k3-1-pro-open-weights-benchmarks-price-terminal-bench-nov-4-2026",
+      "publisher": "ExplainX",
+      "accessedAt": "2026-11-13"
+    },
+    {
+      "id": 4,
+      "title": "Kimi K3.1 Pro Open Weights Released: Licence, Rank & API Price",
+      "url": "https://www.aiproleague.com/articles/kimi-k3-1-pro-open-weights/",
+      "publisher": "AI Pro League",
+      "accessedAt": "2026-11-13"
+    },
+    {
+      "id": 5,
+      "title": "Kimi K3.1 Pro's weights are out. What it takes to run, and how to use it now",
+      "url": "https://enjoy.dev/blog/kimi-k3-1-pro/",
+      "publisher": "Enjoy.dev",
+      "accessedAt": "2026-11-13"
+    },
+    {
+      "id": 6,
+      "title": "Kimi K3.1 Pro: Open Weights Out, Price and Benchmarks",
+      "url": "https://cellcog.ai/blog/kimi-k3-1-release-date/",
+      "publisher": "CellCog",
+      "accessedAt": "2026-11-13"
+    },
+    {
+      "id": 7,
+      "title": "Best Open-Source LLMs",
+      "url": "https://theairankings.com/best-open-source-llms/",
+      "publisher": "The AI Rankings",
+      "accessedAt": "2026-11-13"
+    },
+    {
+      "id": 8,
+      "title": "Kimi K3.1 Pro: Specs, Benchmarks, Pricing & Comparisons",
+      "url": "https://kingy.ai/blog/kimi-k3-1-pro/",
+      "publisher": "Kingy",
+      "accessedAt": "2026-11-13"
+    },
+    {
+      "id": 9,
+      "title": "Kimi K3.1 Pro: Benchmarks, Pricing and How to Use It",
+      "url": "https://felloai.com/kimi-k3-1/",
+      "publisher": "Fello AI",
+      "accessedAt": "2026-11-13"
+    },
+    {
+      "id": 10,
+      "title": "Moonshot AI Releases Full Weights For 2.8 Trillion Parameter Kimi K3.1 Pro",
+      "url": "https://startupfortune.com/moonshot-ai-releases-full-weights-for-28-trillion-parameter-kimi-k31-pro/",
+      "publisher": "Startup Fortune",
+      "accessedAt": "2026-11-13"
+    },
+    {
+      "id": 11,
+      "title": "Moonshot's Kimi K3.1 Pro lands just behind Claude Opus 5.5, with open weights due November 4",
+      "url": "https://www.thinkfacility.com/blog/kimi-k3-1-pro-open-weight-model-1m-context/",
+      "publisher": "Think Facility",
+      "accessedAt": "2026-11-13"
+    },
+    {
+      "id": 12,
+      "title": "Skymizer and MiTAC Computing to Showcase a 2.8-Trillion-Parameter AI Model Running on a Single Air-Cooled Server at SC26",
+      "url": "https://www.prnewswire.com/news-releases/skymizer-and-mitac-computing-to-showcase-a-2-8-trillion-parameter-ai-model-running-on-a-single-air-cooled-server-at-sc26--302929328.html",
+      "publisher": "PR Newswire",
+      "accessedAt": "2026-11-13"
+    },
+    {
+      "id": 13,
+      "title": "Kimi K3.1 Pro: agentic benchmarks and the routing call",
+      "url": "https://nexforce.ai/en/blog/kimi-k3-1-pro-agentic-benchmarks-routing",
+      "publisher": "Nexforce",
+      "accessedAt": "2026-11-13"
+    },
+    {
+      "id": 14,
+      "title": "Kimi K3.1 Pro",
+      "url": "https://artificialwatch.com/model/kimi-k3-1",
+      "publisher": "ArtificialWatch",
+      "accessedAt": "2026-11-13"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A download, not a launch",
+      "paragraphs": [
+        {
+          "text": "Kimi K3.1 Pro is not new. Moonshot AI released it on 23 October 2026, live the same day in its Kimi apps plus Kimi Work plus Kimi Code plus the Kimi API [1][3]. What changed on 4 November is the thing that matters most to builders: the full model weights went public on Hugging Face as moonshotai/Kimi-K3.1-Pro, with no access gate and no waitlist [4][5][10]. Anyone can now download the model, run it on hardware they control and fine-tune it instead of renting access through Moonshot's servers.",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            5,
+            10
+          ]
+        },
+        {
+          "text": "That distinction matters because \"open\" gets used loosely in AI marketing. An API is a service. Weights are the model itself. When weights are public, a team can inspect the model, host it inside its own network, keep prompts off a vendor's servers and keep using it if the vendor changes its pricing or its terms. Moonshot had promised the weights by 4 November at launch and it kept that promise on the day [1][3].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            5,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How big is 2.8 trillion, really",
+      "paragraphs": [
+        {
+          "text": "The headline number is 2.8 trillion total parameters [2][4]. Parameters are the learned numbers inside a model and more of them usually means more capacity to store patterns from training data. Kimi K3.1 Pro sits in the same size class as the largest models anyone has published weights for. Its full weight set fills about 1.56 TB of storage, which is more than most laptops hold in total [4][5].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Yet the number that decides your electricity bill is much smaller. Only 104 billion parameters activate for any given token [2][3]. That is still a large model, roughly the size of a frontier model from two years ago yet less than four percent of the total. The rest of the specification: 93 layers, 896 experts, a 160,000-token vocabulary and a 1,048,576-token context window [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why only 104 billion parameters wake up",
+      "paragraphs": [
+        {
+          "text": "Kimi K3.1 Pro is a mixture-of-experts model, which means its parameters are organised into specialist blocks called experts [2][3]. For each token, a small routing network picks 16 of the 896 experts plus two shared experts that always run [2]. The other 880 experts sit idle for that token. The result is a model that stores far more knowledge than it spends on any single word.",
+          "sourceIds": [
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Training a dense model with 2.8 trillion parameters that all fire at once would need a datacentre most companies cannot build. A sparse model stores that capacity and pays only for the slice it uses. The trade is complexity: routing adds engineering risk and a bad router can starve some experts while overworking others. Moonshot also swapped in Gated DeepSeek Sparse Attention layers to make long contexts cheaper [2].",
+          "sourceIds": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The 1.56 terabyte problem",
+      "paragraphs": [
+        {
+          "text": "Open weights are only as open as the download allows. Kimi K3.1 Pro ships as 96 safetensors shards totalling about 1.56 TB [4][5][10]. That is a download most home connections will measure in days and storage most laptops do not have. The weights use MXFP4, a four-bit floating point format, with MXFP8 activations [2][6]. The model was trained with quantization in mind so the step down to four-bit weights would cost less accuracy.",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            6,
+            10,
+            12
+          ]
+        },
+        {
+          "text": "TechnoGalaxy covered the trade-offs of quantization in an earlier explainer [AI quantization](https://technogalaxy.tech/blogposts/ai-quantization-making-a-model-smaller-without-skipping-the-checks/) and the same logic applies here: smaller numbers mean a smaller model but every bit you remove is a detail the model can no longer express [2][6]. Skymizer and MiTAC Computing showed the hardware scale on 5 November: Kimi K3 running on one air-cooled server with eight HTX301 cards and 2 TB of memory [12].",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            6,
+            10,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What it takes to run it at home",
+      "paragraphs": [
+        {
+          "text": "The blunt answer is that most readers will not run this model at home. Moonshot's model card recommends three inference engines, vLLM plus SGLang plus TokenSpeed and the simplest documented setup needs eight data-centre GPUs, such as one NVIDIA B300 node or two GB300 trays [2][5]. A laptop will not do it. A gaming desktop will not do it. The model needs server hardware that costs more than most cars. That is the arithmetic of a 1.56 TB model: the weights alone need more memory than any single consumer card holds.",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            13
+          ]
+        },
+        {
+          "text": "For everyone else, the hosted route is the practical one. Kimi K3.1 Pro stays available through the Kimi API at two dollars per million input tokens and ten dollars per million output tokens, with cached input at twenty cents [3][6][13]. Those rates are a third lower than Kimi K3 charged and the model also runs on third-party gateways such as OpenRouter [3][4]. The open weights matter most to teams with a reason to self-host: data residency rules, custom fine-tuning or a workload large enough that renting stops making sense.",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Moonshot's own scoreboard",
+      "paragraphs": [
+        {
+          "text": "Every model launch comes with a scoreboard and every scoreboard is written by the lab that built the model. Moonshot's headline number is Terminal-Bench 4.0, a test that puts coding agents through realistic terminal tasks with strict pass conditions. Kimi K3.1 Pro scores 65.7 percent, ahead of GPT-6 Astra at 58.2 percent and just behind Claude Opus 5.5 at 66.4 percent [1][3][11].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            11
+          ]
+        },
+        {
+          "text": "Two numbers in the same table deserve a pause. On SWE Marathon, a test of long software engineering tasks, Kimi K3.1 Pro scores 51.7 percent against 46.3 for Opus 5.5 [1][2]. On Terminal-Bench-Science, a science-flavoured sibling of the coding test, it scores only 38.1 percent while GPT-6 Astra reaches 68.1 [2]. On ProgramBench it scores 31.5 against 65.0 for Opus 5.5 [2]. A model can be excellent at one kind of work and ordinary at another and Moonshot's own table shows both.",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What independent testers found",
+      "paragraphs": [
+        {
+          "text": "Vendor numbers need outside checks and Kimi K3.1 Pro has had several within days of launch. Artificial Analysis, an independent evaluation group, gave the model 55 points on its Intelligence Index, placing it fourth among the models it tracks, behind Claude Opus 5.5 at 58 and ahead of most of the open field [8][9][11]. The same group measured 67 percent on Terminal-Bench 4.0, the highest score it has recorded on that test, ahead of Claude Sonnet 5.5 at 64 percent [9][13]. LiveBench, another independent suite, gave Kimi K3.1 Pro 71.3 overall in its 25 October release, against 64.6 for Kimi K3 and 74.0 for DeepSeek V4.1 Flash [8].",
+          "sourceIds": [
+            8,
+            9,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "text": "There is one wrinkle worth naming plainly. Artificial Analysis later moved to a new version of its index, v5.0, under which Kimi K3.1 Pro reads 46 rather than 55 [8][14]. That is not a nine-point fall in the model. The evaluation mix changed, so the two numbers measure different things. Treat the older 55 as the launch-era score and the newer 46 as the current board: the two numbers measure different things.",
+          "sourceIds": [
+            8,
+            9,
+            11,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where the shine wears off",
+      "paragraphs": [
+        {
+          "text": "A fair reading of Kimi K3.1 Pro has to include the tests where it stumbles and there are several. Humanity's Last Exam, a famously hard set of expert questions, is one: the model scores 51.1 on the full set and 39.4 on the Diamond subset, behind every major closed rival Moonshot lists [2]. They test the kind of knowledge work the model is marketed for and the gap there is real.",
+          "sourceIds": [
+            2,
+            11
+          ]
+        },
+        {
+          "text": "Hands-on testing tells a similar story. KingBench, a practical review that asked the model to build six real pieces of software, scored it 5.37 out of 10 or 53.7 percent [11]. That is a respectable result for an open model and it is also a long way from the polish of the best closed systems on the same tasks. A model that aces a terminal benchmark can still produce a clumsy app when asked to build one end to end. None of this makes Kimi K3.1 Pro a weak model. It makes it a specific one: very strong at terminal coding, strong at 3D creation and finance, merely good at hard science questions.",
+          "sourceIds": [
+            2,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The hallucination cut",
+      "paragraphs": [
+        {
+          "text": "One of the most interesting claims in Moonshot's launch material is about factual accuracy. On Kimi Hallu Bench Hard, an internal stress test built from prompts designed to catch factual errors, the model's claim-level hallucination rate fell from 23.4 percent for Kimi K3 to 8.3 percent [1][11]. The share of responses containing at least one factual error fell to 42.4 percent of its predecessor's rate [1]. For a model meant to do research and finance work, where a wrong number can cost real money, that improvement matters more than most benchmark points.",
+          "sourceIds": [
+            1,
+            11
+          ]
+        },
+        {
+          "text": "Moonshot is careful to add the caveat and it deserves repeating. The hallucination bench is a stress test, not a measure of everyday error rates. Its prompts are deliberately crafted to probe situations where models are prone to errors, so the reported rates do not represent how often the model gets things wrong in daily use [1]. The honest reading is directional: the new model makes fewer factual mistakes than the old one on hard prompts and it still makes them. What would settle the question is independent factual-accuracy testing on the open weights, which had not appeared by the time of writing.",
+          "sourceIds": [
+            1,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The cyber data Moonshot removed",
+      "paragraphs": [
+        {
+          "text": "The most unusual part of this release is what Moonshot took out. As Kimi K3.1 Pro grew more capable during training, Moonshot found that its vulnerability research ability was rising with it. Tracing the cause, the team found cyber-related content embedded in the general training corpus plus cyber tasks present in the reinforcement learning mix [1]. For the open-weight release, Moonshot identified and removed cyber-related data from both training stages, while keeping the general coding tasks the model needs to stay useful [1][11].",
+          "sourceIds": [
+            1,
+            11
+          ]
+        },
+        {
+          "text": "The cost of that decision is measurable. On xdev-bench-hard, an internal benchmark of expert-curated vulnerability discovery tasks, the checkpoint without cyber data removal solves 90.5 percent of problems, while the released Kimi K3.1 Pro reaches 81.0 percent [1]. Moonshot calls that a deliberate trade: the team gave up nearly ten points of offensive security capability so the open model would not extend the frontier of what attackers can do with downloadable weights [11]. Whether that balance is right is a genuine debate.",
+          "sourceIds": [
+            1,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Read the licence before you build on it",
+      "paragraphs": [
+        {
+          "text": "\"Open weights\" is not the same as \"open source\" and Kimi K3.1 Pro is a clear example of why the distinction matters. The model ships under its own Kimi K3.1 Pro License, described as MIT-style, which is a permissive base with conditions attached [4][6][7]. For most people it works like a permissive licence: you may use, copy, change, fine-tune and sell products built on the model, as long as you keep its copyright notice [5]. A student, a researcher, a startup or a small team can download the model and build on it without asking permission.",
+          "sourceIds": [
+            4,
+            5,
+            6,
+            7,
+            14
+          ]
+        },
+        {
+          "text": "Two conditions bite at large scale. A model-as-a-service business with more than 20 million dollars in revenue over twelve months needs a separate agreement with Moonshot before commercial use [7][14]. A product with more than 100 million monthly active users or more than 20 million dollars in monthly revenue, must display \"Kimi K3.1-Pro\" in its interface [7][14]. Internal use is exempt from the display condition and the revenue threshold for hosting businesses is the one that will matter most to cloud providers [6][14]. Before building a business on these weights, read the licence file in the repository itself.",
+          "sourceIds": [
+            4,
+            5,
+            6,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Price, speed and the Highspeed twin",
+      "paragraphs": [
+        {
+          "text": "Moonshot released a second model alongside Kimi K3.1 Pro: Kimi K3.1 Pro Highspeed, which the company says runs two to three times faster than the standard model [1][13]. It costs four dollars per million input tokens and twenty dollars per million output tokens, double the standard rates [13][14]. The trade is the familiar one in model serving: speed costs money and the right choice depends on whether your users are waiting.",
+          "sourceIds": [
+            1,
+            3,
+            6,
+            13,
+            14
+          ]
+        },
+        {
+          "text": "The standard model's pricing is the more interesting number. At two dollars in and ten dollars out per million tokens, Kimi K3.1 Pro costs a third less than Kimi K3 did, while scoring far higher on the tests that matter [3][6]. Artificial Analysis puts the cost at 2.11 dollars per index task, against 5.98 dollars for Claude Opus 5.5, for a model three points behind it on the same index [13]. That is the arithmetic that will pull teams toward this model: near-frontier quality at roughly a third of the price of the best closed alternative. Prices move quickly in this market, so check the live pricing page before you budget a project around these figures [3][13].",
+          "sourceIds": [
+            1,
+            3,
+            6,
+            13,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where Kimi sits in the open-weight race",
+      "paragraphs": [
+        {
+          "text": "Kimi K3.1 Pro arrives in a crowded month for open weights. Mistral released Mistral Large 4 as an open-weight trillion-parameter model on 5 November and TechnoGalaxy covered that release the same day [Mistral Large 4](https://technogalaxy.tech/blogposts/mistral-large-4-goes-open-weight-a-trillion-parameter-model-anyone-can-download-with-one-l/). Meta's Muse Spark Open arrived in October as a downloadable frontier model with its own catches [Muse Spark Open](https://technogalaxy.tech/blogposts/metas-muse-spark-open-a-frontier-model-you-can-download-and-the-catch/). Each release pushes the open field a little closer to the closed frontier and each one has a different compromise: Mistral's licence condition, Muse Spark's terms, Kimi's hardware appetite.",
+          "sourceIds": [
+            7,
+            14
+          ]
+        },
+        {
+          "text": "What makes Kimi K3.1 Pro stand out is the combination of capability and completeness. It is the most capable open-weight model on the independent evidence, scoring 55 on the Artificial Analysis index at launch, ten points above its nearest open rival on some boards [7][14]. It is also a complete release: full weights, a stated licence, documented hardware requirements and a candid account of what was removed from training. The download is 1.56 TB and the hardware is eight data-centre GPUs. For the teams that can pay that price, the model is now theirs to keep.",
+          "sourceIds": [
+            7,
+            14
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I download Kimi K3.1 Pro for free?",
+      "answer": "Yes. The full weights are public on Hugging Face as moonshotai/Kimi-K3.1-Pro, with no access gate and no waitlist [4][5]. The download itself is free but running the model needs about 1.56 TB of storage plus server-grade GPUs, so the hardware is the real cost [5][10].",
+      "sourceIds": [
+        4,
+        5,
+        10
+      ]
+    },
+    {
+      "question": "How big is Kimi K3.1 Pro?",
+      "answer": "It has 2.8 trillion total parameters, with 104 billion active per token, spread across 896 experts of which 16 are selected for each token [2][3]. The weight files total about 1.56 TB across 96 shards [4][10]. Its context window holds 1,048,576 tokens [1][2].",
+      "sourceIds": [
+        1,
+        2,
+        3,
+        4,
+        10
+      ]
+    },
+    {
+      "question": "What hardware do I need to run Kimi K3.1 Pro?",
+      "answer": "Moonshot recommends the vLLM, SGLang or TokenSpeed inference engines and the simplest documented setup needs eight data-centre GPUs [2][5]. A laptop or gaming desktop cannot run it. Most users will use the hosted API instead, at two dollars per million input tokens and ten dollars per million output tokens [3][6].",
+      "sourceIds": [
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "question": "How does Kimi K3.1 Pro compare with Claude Opus 5.5?",
+      "answer": "On Moonshot's own numbers it scores 65.7 percent on Terminal-Bench 4.0 against 66.4 for Opus 5.5 [1][3]. Artificial Analysis scores it 55 on its Intelligence Index against 58 for Opus 5.5 and records 67 percent on Terminal-Bench 4.0, the highest it has measured [8][9]. Opus 5.5 costs roughly three times as much per task [13].",
+      "sourceIds": [
+        1,
+        3,
+        8,
+        9,
+        13
+      ]
+    },
+    {
+      "question": "Is Kimi K3.1 Pro really open source?",
+      "answer": "Not in the strict sense. It ships under Moonshot's own Kimi K3.1 Pro License, which is MIT-style with conditions: large hosting businesses need a separate agreement and very large products must display the model name [6][7][14]. For most individuals and small teams it works like a permissive licence [5].",
+      "sourceIds": [
+        5,
+        6,
+        7,
+        14
+      ]
+    },
+    {
+      "question": "Why did Moonshot remove cyber data from training?",
+      "answer": "Moonshot found the model's vulnerability research ability rising during training and removed cyber-related data from both training stages before the open release, so the downloadable model would not extend the frontier of offensive cyber capability [1][11]. The released model scores 81.0 percent on the internal xdev-bench-hard test against 90.5 percent for the version without that removal [1].",
+      "sourceIds": [
+        1,
+        11
+      ]
+    }
+  ]
+}
