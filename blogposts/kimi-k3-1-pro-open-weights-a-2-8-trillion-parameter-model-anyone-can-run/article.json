@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "ddb15454-7400-46f7-8dca-8f7c30289ea3",
-    "version": 2
+    "version": 3
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-13T04:00:00.000Z",
-  "dateModified": "2026-11-13T04:00:00.000Z",
+  "dateModified": "2026-11-13T05:03:24.819Z",
   "image": "blogposts/kimi-k3-1-pro-open-weights-a-2-8-trillion-parameter-model-anyone-can-run/images/cover.jpg",
   "thumbnail": "blogposts/kimi-k3-1-pro-open-weights-a-2-8-trillion-parameter-model-anyone-can-run/images/cover.jpg",
   "imageAlt": "A dark server rack with a glowing emerald lattice of connected nodes representing a large AI model.",
