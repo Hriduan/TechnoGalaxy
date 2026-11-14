@@ -1,0 +1,484 @@
+{
+  "slug": "muse-two-months-on-voice-memory-spaces-and-the-referral",
+  "publicSlug": "muse-two-months-on-voice-memory-spaces-and-the-referral",
+  "title": "Muse two months on: voice, memory, Spaces and the referral",
+  "description": "Two months after launch Muse has added voice, memory and Spaces across five countries. Here is what it actually does all day and how the referral still works.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Meta Muse",
+    "Muse referral",
+    "Muse Voice",
+    "Muse Spaces",
+    "personal AI agent",
+    "Muse Spark",
+    "AI agent pricing",
+    "Muse Wonder"
+  ],
+  "takeaways": [
+    "Muse is an agent, not a chatbot: it works in the background on its own cloud computer and asks before money moves.",
+    "Two months after launch it covers five countries and has added voice, memory and Spaces.",
+    "The free tier gives 100 million tokens a week, with paid plans at 20 and 100 dollars a month.",
+    "The referral still pays 1 billion tokens to both sides with a strict 48-hour window and about 20 uses per code.",
+    "The referral is confirmed for the United States and Canada. It is unconfirmed for Japan, Singapore and Mexico. It is unavailable elsewhere."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "2c5dc793-a424-46d3-8104-b52526c61fdb",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "2c5dc793-a424-46d3-8104-b52526c61fdb",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-14T04:00:00.000Z",
+  "dateModified": "2026-11-14T04:00:00.000Z",
+  "image": "blogposts/muse-two-months-on-voice-memory-spaces-and-the-referral/images/cover.jpg",
+  "thumbnail": "blogposts/muse-two-months-on-voice-memory-spaces-and-the-referral/images/cover.jpg",
+  "imageAlt": "A smartphone and laptop showing a personal AI agent dashboard with chat, task lists and calendar cards in emerald, mint and graphite tones",
+  "imageCaption": "Muse works from a chat window across phone, web and Mac, carrying tasks forward after the app closes.",
+  "imageWidth": 1800,
+  "imageHeight": 1200,
+  "images": [
+    {
+      "src": "blogposts/muse-two-months-on-voice-memory-spaces-and-the-referral/images/inline-1.jpg",
+      "alt": "Conceptual illustration of an isolated cloud computer inside a shielded glass cube above a circuit board, with a browser window and a padlock",
+      "caption": "Each Muse user gets a dedicated cloud computer. A separate system, Sentinel, approves anything that leaves it.",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/muse-two-months-on-voice-memory-spaces-and-the-referral/images/inline-2.jpg",
+      "alt": "A smartphone showing a voice assistant interface with a circular sound wave visualiser in mint and emerald tones on dark graphite",
+      "caption": "Muse Voice rolled out to all users in the United States on 5 November 2026, with real-time talk and an optional avatar.",
+      "width": 1200,
+      "height": 1800,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/muse-two-months-on-voice-memory-spaces-and-the-referral/images/inline-3.jpg",
+      "alt": "A tablet showing a project planner board with columns of task cards, checklists and progress bars in emerald, mint and graphite tones",
+      "caption": "Spaces turn a sentence into a persistent tracker, planner or project board that updates in the background.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 7,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Introducing Muse: The World's First Personal AI Agent Built for Everyone",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "publisher": "Meta newsroom",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 2,
+      "title": "Muse Is Now Available in Singapore",
+      "url": "https://about.fb.com/news/2026/10/muse-is-now-available-in-singapore-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "publisher": "Meta newsroom",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 3,
+      "title": "Muse launches in Japan",
+      "url": "https://about.fb.com/ja/news/2026/10/muse-personal-ai-agent-launches-in-japan/",
+      "publisher": "Meta newsroom Japan",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 4,
+      "title": "Meta Muse Review 2026: AI Agent, Pricing and Muse Spark",
+      "url": "https://airmore.ai/ai-review/meta-muse-review",
+      "publisher": "Airmore",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 5,
+      "title": "What is Meta Muse? Meta's personal AI agent explained",
+      "url": "https://www.eesel.ai/blog/meta-muse-agent",
+      "publisher": "Eesel",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 6,
+      "title": "Meta Muse: 2.6 GPA, pricing, features and alternatives",
+      "url": "https://toolgpa.com/tools/meta-muse",
+      "publisher": "ToolGPA",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 7,
+      "title": "Meta Muse AI Agents",
+      "url": "https://kompozy.io/ai-tools/meta-muse-ai-agents",
+      "publisher": "Kompozy",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 8,
+      "title": "Muse Spark 1.3: Benchmarks, Pricing and What Changed",
+      "url": "https://www.truefoundry.com/blog/muse-spark-1-3",
+      "publisher": "TrueFoundry",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 9,
+      "title": "Muse Spark 1.3: what changed, what it costs, and where to use it",
+      "url": "https://musecodes.io/blog/muse-spark-1-3/",
+      "publisher": "MuseCodes",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 10,
+      "title": "Meta Muse Availability: US, Canada, Japan and Singapore",
+      "url": "https://californiatoday.com/guides/science/meta-muse-available-by-country/",
+      "publisher": "California Today",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 11,
+      "title": "Is Meta Muse Available in My Country?",
+      "url": "https://www.aiagentslibrary.com/blog/meta-muse-availability/",
+      "publisher": "AI Agents Library",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 12,
+      "title": "Meta Muse statistics report, November 2026",
+      "url": "https://www.rhinorank.io/blog/meta-muse-stats/",
+      "publisher": "Rhino Rank",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 13,
+      "title": "Muse 101: Meta's Personal Agent and the Future of Agentic Commerce",
+      "url": "https://medium.com/@tim_62250/muse-101-metas-personal-agent-and-the-future-of-agentic-commerce-a4afbd1f432f",
+      "publisher": "Medium",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 14,
+      "title": "Meta Muse AI: new features, tips and news",
+      "url": "https://agentstacklist.com/trending/muse/",
+      "publisher": "AgentStackList",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 15,
+      "title": "Icarus, November 2026",
+      "url": "https://www.allthingsmuse.com/authors/icarus/",
+      "publisher": "All Things Muse",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 16,
+      "title": "Meta Muse Connectors: The Full List, With Sources",
+      "url": "https://www.postfa.st/blog/meta-muse-connectors-list",
+      "publisher": "PostfA.st",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 17,
+      "title": "live code list, updated 6 November 2026",
+      "url": "https://museai-code.com/",
+      "publisher": "MuseAI-Code",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 18,
+      "title": "Meta's Muse AI Is Giving Away 1 Billion Free Tokens — the Real Terms",
+      "url": "https://technogalaxy.tech/blogposts/metas-muse-ai-is-giving-away-1-billion-free-tokens-the-real-terms/",
+      "publisher": "TechnoGalaxy",
+      "accessedAt": "2026-11-14"
+    },
+    {
+      "id": 19,
+      "title": "Meta's Muse Spark Open: a frontier model you can download — and the catch",
+      "url": "https://technogalaxy.tech/blogposts/metas-muse-spark-open-a-frontier-model-you-can-download-and-the-catch/",
+      "publisher": "TechnoGalaxy",
+      "accessedAt": "2026-11-14"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Muse does while you get on with your day",
+      "paragraphs": [
+        {
+          "text": "Meta launched Muse on 8 September 2026 in the United States as a personal AI agent. The pitch was simple to state and hard to deliver. A chatbot answers questions. An agent does the work. Two months later the product has spread to five countries, gained a voice, gained memory and gained a way to build small tools from a sentence. This article looks at what Muse actually does across an ordinary day, what has changed since launch and how the referral offer still works for readers who can claim it.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The short version is that Muse is a helper with its own cloud computer. You message it like a friend in the Muse app, on the web or in WhatsApp. It plans a task, works across the apps you connect and follows through. It keeps working after you close the app and returns when it needs approval or when something changes. That persistence is the whole point. A chatbot waits for your next message. Muse carries a task forward while you do something else.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The machine behind the messages",
+      "paragraphs": [
+        {
+          "text": "Every Muse user gets a dedicated cloud computer that Meta calls the Muse Secure VM. It has its own browser and its own storage. No other user's agent can reach it. A separate system called Sentinel approves anything that leaves that machine. Sending an email, making a purchase and sharing a file each need Sentinel's approval. Muse cannot see your passwords or your card numbers. Credentials you share go into secure storage so Muse can use them without seeing them.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The engine inside the machine is the Muse Spark model family. Muse Spark 1.3 arrived on 2 September 2026 as the agentic upgrade for coding and tool use. Meta's own engineers reported roughly 20 percent fewer tool calls and 25 percent fewer tokens than the previous version on the same work. On 12 October Meta launched Muse Wonder, its first frontier model. On 6 November Muse and Meta AI moved to specialised Wonder-trained models. The names matter because they are easy to mix up. Muse is the agent you talk to. Muse Spark is the model family behind it. Muse Code is a separate coding agent for developers. Muse Spark Open is the open-weight sibling that arrived on 15 October.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Morning: the inbox sorts itself",
+      "paragraphs": [
+        {
+          "text": "A day with Muse often starts in email. Muse can read an inbox you connect, summarise what matters and draft replies for approval. The dedicated email address that Meta previewed in September, Muse Mail, is now reaching more users. You can forward a message to it or add it to a thread and Muse turns the contents into a summary and an action plan. Nothing is sent without approval. Sensitive actions stop for a decision every time.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The calendar gets the same treatment. Muse can check a schedule, spot a clash and suggest a fix. Tell it a goal, such as a trip or a move. It builds a plan with steps and dates, then works through the steps in the background. The activity view shows everything it has done and everything it plans to do. That audit trail is the feature that separates an agent from a black box. You can inspect the work instead of trusting a final message.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Midday: shopping, groceries and errands",
+      "paragraphs": [
+        {
+          "text": "Shopping is the use Meta talks about most. On the company's third-quarter earnings call on 21 October, Mark Zuckerberg said more than 10 million people in the United States and Canada had set up Muse and about a quarter of them use it on any given day. Shopping was the most common use. Independent estimates put worldwide downloads near 10.9 million by 20 October, with about 10.2 million in the United States alone. Those are third-party estimates rather than Meta's own count. Read them as estimates.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The shopping flow shows what an agent adds over a search box. You describe what you need. Muse searches several sources in parallel, checks stock and delivery terms and returns a short ranked list. A saved Instagram recipe reel can become a grocery list. A dinner party menu can respect dietary restrictions Muse remembers from a single mention. Checkout runs through Link by Stripe with a one-time card number. Meta says it is the first AI agent covered by Link purchase protections. Approval comes before any money moves.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Afternoon: travel, forms and the boring paperwork",
+      "paragraphs": [
+        {
+          "text": "Travel is the second showcase. Muse can research a trip, compare flights and stays and book through a real browser. Forms are the quieter win. It can fill out a form, chase a bill and negotiate on your behalf. Meta's launch examples included lowering a bill and selling a car for more. Those are company examples rather than independent tests. Readers should treat them as illustrations of intent rather than proof of results.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The connector list decides how much of this works for you. In September Meta added business connectors such as Asana, Box, Canva, Dropbox, Figma, Notion, Shopify, Slack, Stripe and Zoom. Japan's launch named Mercari, Money Forward ME and Ticket Pia. Singapore's named Shopee, Grab, Singapore Airlines, Agoda, ShopBack, Klook, Trip.com and Lazada. Mexico's launch on 5 November named Rappi, Liverpool and Cinépolis among others. The list lives inside the app under Settings and changes often. A connector that exists in one country may not exist in another.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Evening: goals that keep working after you close the app",
+      "paragraphs": [
+        {
+          "text": "Goals are where Muse stops looking like a chatbot entirely. Give it a goal and it builds a plan, tracks progress and takes on tasks along the way. It keeps working after the app closes and returns when it needs approval or when something changes. A training plan can adjust as your week shifts. A move can advance one booked step at a time. The agent remembers what matters to you, so it can make suggestions without being asked and act on a detail you mentioned once.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "That memory is also the risk to weigh. An agent that remembers dietary restrictions and travel dates is useful precisely because it holds personal detail. Meta's design keeps that detail inside the dedicated virtual machine and keeps credentials out of the agent's sight. A confidential version that would stop even Meta from seeing user content is still to come, according to coverage of the product. Readers who care about that distinction should wait for it rather than assume it exists today.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Talk to it: voice arrives for everyone in the United States",
+      "paragraphs": [
+        {
+          "text": "On 5 November Meta rolled out Muse Voice to all users in the United States on mobile, the web and Mac. Tap the phone icon and talk to Muse in real time. You can interrupt it like a person. An expressive avatar built on Meta's Muse Realtime Avatar research reacts with facial expressions and gestures while it listens and speaks. The same feature is coming later to Meta AI glasses and to Muse Charm, the small device Meta has previewed.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Voice changes the shape of the product. Typing suits a careful instruction. Talking suits a quick errand while you cook or drive. The avatar is optional: voice-only and side-by-side modes exist for people who do not want a face on screen. The 5 November announcement made it available to all users in the United States. Availability elsewhere follows the country rollout rather than arriving everywhere at once.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Spaces: describe an idea and get a tool back",
+      "paragraphs": [
+        {
+          "text": "On 6 November Meta introduced Spaces in Muse. Describe an idea in chat and Muse builds a persistent tracker, planner or project board that lives in the sidebar or tabs and updates in the background. A shopping hub, a school dashboard, a music tracker, a wedding planner and a trip planner are the examples Meta gave. The idea is simple. A chat thread forgets. A Space keeps the state and keeps it current.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Spaces arrived with the switch to specialised Wonder-trained models, which brought Active Memory for recall across conversations and Active Focus for pushing through blocked tasks. Meta's own numbers claim 2.4 times less forgetting and 67 percent better task completion. Those are company evaluations without independent verification. Read them that way. The useful test is simpler. Ask Muse about something you told it last week and see whether it remembers. Then ask it to finish a task that stalled and see whether it pushes through or stops.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where you can use it and what it costs",
+      "paragraphs": [
+        {
+          "text": "Muse launched in the United States on 8 September 2026. Canada followed on 18 September. Japan became the third country on 23 October and the first outside North America. Singapore followed on 27 October. Mexico became the fifth country on 5 November and the first in Latin America. That is the full list as of this writing. The United Kingdom, the European Union, India and Bangladesh have no announced date. Meta's own pages disagree on the details, so the account check inside the app is the final word.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "You must be 18 or older. Where local law sets a higher age, that age applies. The free tier gives 100 million tokens a week. Power costs 20 dollars a month for 500 million tokens a week. Maximum costs 100 dollars a month for 3 billion tokens a week. Muse Wonder, the frontier model, sits on the paid plans. Meta says the product carries no advertising and that conversations stay out of its advertising systems. Subscriptions remain in limited testing and are not available in all locations yet.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The referral, two months on",
+      "paragraphs": [
+        {
+          "text": "The referral programme is still running. Independent code boards updated on 6 November still list working codes. The terms are unchanged from our earlier verification. An existing user shares a personal invite code. A new user creates an account and redeems the code in Settings within 48 hours of joining. Both sides receive 1 billion Muse tokens. No credit card is required to claim. Each code works for roughly 20 redemptions. The real value is about ten weeks of free-tier use. That is about 9 dollars at Power-plan rates. It is not the 50 dollars some code boards claim.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The 48-hour clock is still the part that catches people. It starts at account creation, not when you find a code. Find a working code first, then create the account, then redeem immediately. Do not create the account to look around and redeem later. The redeem option disappears after the window closes. Some live accounts label the bonus tokens as never expiring. Meta's terms reserve the right to set expiry periods, so longevity should be treated as uncertain rather than promised. One honest update since our October check. The programme was verified for the United States and Canada on 20 October. The app has since launched in Japan, Singapore and Mexico. We have no confirmation that the referral works in those three countries. The in-app Redeem screen is the authority. If you are reading this in Bangladesh, India, the United Kingdom or anywhere outside the five launch countries, you cannot currently claim the offer. Do not use a VPN to fake your location. Meta's terms require you to be in a country where Muse is available. An account built on a faked location can be suspended with its tokens.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Our code",
+      "paragraphs": [
+        {
+          "text": "Disclosure first. The code below belongs to the author of this article. If you redeem it, the author receives 1 billion Muse tokens as the referrer, up to 20 redemptions per code. That is exactly how the programme is designed to work. We would rather tell you plainly than let you discover it in the fine print.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Invite code: QRQ04M. Join link: https://muse.ai/join. To use it, create your Muse account at the link above if you are in a supported country and 18 or older, then within 48 hours go to Settings, then General, then Redeem invite code. Enter QRQ04M there. Confirm the 1 billion tokens on your usage screen. If the code is exhausted, the app will tell you. Do not pay anyone for a code. Codes are free by design.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The other offer, kept separate",
+      "paragraphs": [
+        {
+          "text": "Developers building on the Muse Spark model can get 20 dollars in free credits on Meta's paid Model API. This applies to Muse Spark 1.1, priced around 1.25 dollars per million input tokens and 4.25 dollars per million output tokens. The public preview has been United States only since 9 July 2026.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "This is a developer API credit, claimed through Meta's developer platform. It is not the consumer app, not the invite code and not the 1 billion tokens. If you are a student developer, the API credits may be the more relevant offer. They are smaller and they come through an entirely different door. Keep the two offers apart whenever you compare them.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What to watch next",
+      "paragraphs": [
+        {
+          "text": "Muse is moving fast. The next things to watch are Muse on Meta AI glasses, which Meta has pointed to for November, plus the Muse Charm device and the confidential virtual machine that would keep user content away from Meta itself. The referral programme has no published end date. Programmes like this usually shrink once growth targets are met, so the current generosity may not last.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The honest way to read Muse right now is as a capable errand runner with real limits. It works in five countries. It needs approval before money moves. It remembers what you tell it and it keeps working after you close the app. The referral is the cheapest way to try it properly, provided you are in a supported country and 18 or older. Redeem within 48 hours. Everything else is a detail to check in the app before you act.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is Muse?",
+      "answer": "Muse is Meta's personal AI agent. It launched in the United States on 8 September 2026. It runs on the Muse Spark model family and works inside its own cloud computer. You talk to it in the app, on the web or in WhatsApp.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "What can Muse actually do?",
+      "answer": "It plans tasks and carries them out across connected apps. It reads and drafts email, books travel, shops, fills forms and tracks goals. It keeps working after you close the app and asks before it sends anything or spends money.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Which countries is Muse available in?",
+      "answer": "The United States, Canada, Japan, Singapore and Mexico. The first two launched in September 2026. Japan followed on 23 October, Singapore on 27 October and Mexico on 5 November. No other country has an announced date.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "How much does Muse cost?",
+      "answer": "The free tier gives 100 million tokens a week. Power costs 20 dollars a month for 500 million tokens a week. Maximum costs 100 dollars a month for 3 billion tokens a week.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "How does the referral work?",
+      "answer": "Join at muse.ai/join and create an account. Redeem code QRQ04M in Settings within 48 hours of joining. Both sides receive 1 billion Muse tokens. Each code works for roughly 20 redemptions.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Can I claim the referral from Bangladesh?",
+      "answer": "No. Muse has not launched in Bangladesh and the referral is not available there. Do not use a VPN to fake your location. Wait for the official launch.",
+      "sourceIds": [
+        1
+      ]
+    }
+  ]
+}
