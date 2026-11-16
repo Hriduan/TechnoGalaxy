@@ -1,0 +1,431 @@
+{
+  "slug": "student-verification-playbook-how-to-get-approved-for-free-benefits",
+  "publicSlug": "student-verification-playbook-how-to-get-approved-for-free-benefits",
+  "title": "Student verification playbook: how to get approved for free benefits",
+  "description": "Most student-benefit rejections are fixable paperwork mistakes. Here is what GitHub, JetBrains, Google and SheerID check, so your claim passes first time.",
+  "category": "computing",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "student verification",
+    "SheerID",
+    "GitHub Student Developer Pack",
+    "JetBrains student license",
+    "Google AI Pro students",
+    "free student benefits",
+    "student discount verification",
+    "ISIC card"
+  ],
+  "takeaways": [
+    "Prepare one clean document packet — a dated enrolment letter as a native PDF plus your school email — and reuse it for every application.",
+    "GitHub Education verification unlocks the widest shelf of free tools, so apply there first.",
+    "Bootcamps and short courses do not qualify for JetBrains or GitHub. Long-term accredited enrolment is the test.",
+    "Free years that need a card will charge you when they end. Set the cancellation reminder on the day you claim."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "1ca4e055-9c66-460c-ad9c-16b99a02f951",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "1ca4e055-9c66-460c-ad9c-16b99a02f951",
+    "version": 6
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-16T04:00:00.000Z",
+  "dateModified": "2026-11-16T04:00:00.000Z",
+  "image": "blogposts/student-verification-playbook-how-to-get-approved-for-free-benefits/images/cover.jpg",
+  "thumbnail": "blogposts/student-verification-playbook-how-to-get-approved-for-free-benefits/images/cover.jpg",
+  "imageAlt": "A student ID card, an enrolment letter and a laptop arranged on a dark emerald desk with copper accents, conceptual illustration.",
+  "imageCaption": "A student ID card, an enrolment letter and a laptop on an emerald desk.",
+  "imageWidth": 1800,
+  "imageHeight": 1200,
+  "images": [
+    {
+      "src": "blogposts/student-verification-playbook-how-to-get-approved-for-free-benefits/images/inline-1.jpg",
+      "alt": "A three-step verification path shown as connected emerald and copper shapes for a database record, an email envelope and a stamped document, conceptual illustration.",
+      "caption": "Three verification paths: records, email and documents.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/student-verification-playbook-how-to-get-approved-for-free-benefits/images/inline-2.jpg",
+      "alt": "A magnifying glass over a student document with a copper check mark on a dark graphite background, conceptual illustration.",
+      "caption": "A close check of a student document.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 7,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/student-verification-playbook-how-to-get-approved-for-free-benefits/images/inline-3.jpg",
+      "alt": "A wall calendar with a copper circle around a renewal date beside a graduation cap on a dark graphite background, conceptual illustration.",
+      "caption": "Renewal dates circled on a calendar beside a graduation cap.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 9,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "GitHub Student Developer Pack: What's Included, Who's Eligible and How to Apply",
+      "url": "https://devhunt.org/blog/github-student-pack-essentials",
+      "publisher": "DevHunt",
+      "accessedAt": "2026-11-16"
+    },
+    {
+      "id": 2,
+      "title": "GitHub Student Developer Pack (2026): Pro, Copilot, Azure",
+      "url": "https://www.geek.college/i/github-student-developer-pack",
+      "publisher": "Geek College",
+      "accessedAt": "2026-11-16"
+    },
+    {
+      "id": 3,
+      "title": "GitHub Student Developer Pack 2026: What to Claim",
+      "url": "https://bookmarksfor.dev/learning/github-student-developer-pack",
+      "publisher": "Bookmarks for Devs",
+      "accessedAt": "2026-11-16"
+    },
+    {
+      "id": 4,
+      "title": "GitHub Student Developer Pack and Copilot: Guide for Indian Students",
+      "url": "https://www.certtulen.in/blogs/github-student-developer-pack-copilot-india/",
+      "publisher": "Certtulen",
+      "accessedAt": "2026-11-16"
+    },
+    {
+      "id": 5,
+      "title": "I am a student in an online course, bootcamp, training class, or similar program. Am I eligible for a free license?",
+      "url": "https://sales.jetbrains.com/hc/en-gb/articles/11557859965074-I-am-a-student-in-an-online-course-bootcamp-training-class-or-similar-program-Am-I-eligible-for-a-free-license",
+      "publisher": "JetBrains Licensing and Purchasing FAQ",
+      "accessedAt": "2026-11-16"
+    },
+    {
+      "id": 6,
+      "title": "JetBrains Student License (2026): Free IDEs and AI Trial for Students",
+      "url": "https://grabaicredits.com/en/deals/jetbrains-student-license",
+      "publisher": "GrabAICredits",
+      "accessedAt": "2026-11-16"
+    },
+    {
+      "id": 7,
+      "title": "Google AI Pro Free for Students 2026: Claim by December 31",
+      "url": "https://perkstack.co/blog/google-ai-pro-free-students",
+      "publisher": "PerkStack",
+      "accessedAt": "2026-11-16"
+    },
+    {
+      "id": 8,
+      "title": "Gemini for Students: Free Year by Country (2026)",
+      "url": "https://www.studytexter.com/academic-writing/gemini-for-students",
+      "publisher": "StudyTexter",
+      "accessedAt": "2026-11-16"
+    },
+    {
+      "id": 9,
+      "title": "SheerID Student Verification 2026: How It Works and Fixes",
+      "url": "https://www.getaiperks.com/en/ai/sheerid-student-verification",
+      "publisher": "GetAIperks",
+      "accessedAt": "2026-11-16"
+    },
+    {
+      "id": 10,
+      "title": "Free AI Tools for Students: Verification Guide",
+      "url": "https://aicredits.tech/blog/how-to-get-ai-tools-free-as-student",
+      "publisher": "AI Credits",
+      "accessedAt": "2026-11-16"
+    },
+    {
+      "id": 11,
+      "title": "Azure for College Students — Offer Details",
+      "url": "https://azure.microsoft.com/en-us/pricing/offers/ms-azr-0170p",
+      "publisher": "Microsoft Azure",
+      "accessedAt": "2026-11-16"
+    },
+    {
+      "id": 12,
+      "title": "Notion Pricing 2026: Free vs Plus, Dated",
+      "url": "https://www.engineerfoodie.in/pricing/notion/",
+      "publisher": "Engineer Foodie",
+      "accessedAt": "2026-11-16"
+    },
+    {
+      "id": 13,
+      "title": "AI Tools for Students: 8 Tools With Verified Prices, Free Plans and Expiry Dates",
+      "url": "http://inoryva.blogspot.com/2026/11/ai-tools-for-students-8-tools-with.html",
+      "publisher": "Inoryva",
+      "accessedAt": "2026-11-16"
+    },
+    {
+      "id": 14,
+      "title": "Unable to verify student status on SheerID to claim the 12-month student offer",
+      "url": "https://support.google.com/googleone/thread/463195381",
+      "publisher": "Google Support",
+      "accessedAt": "2026-11-16"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The gate nobody explains",
+      "paragraphs": [
+        {
+          "text": "Every year technology companies set aside free software, cloud credits and AI subscriptions for students. The offers are real and the total value runs into thousands of dollars. DevHunt counted 83 partner listings on the GitHub Student Developer Pack page alone in November 2026 [1]. Yet most students who try to claim them hit the same wall. The application form asks for proof and the proof gets rejected. Nothing on the offer page explains what went wrong.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Verification is the gate and it is also the part nobody writes about. Companies cannot hand out free professional tools on trust, so they outsource the check to a service or run one of their own. The check looks for three things: that you are enrolled, that you are enrolled right now and that the name on your documents matches the name on your account [9][10]. Get those three right and most applications pass. Get one wrong and the same application can fail three times in a row.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Three ways a company checks you are a student",
+      "paragraphs": [
+        {
+          "text": "Most student checks follow one of three paths. The fastest is an automatic match against enrolment records. SheerID, the verification service behind the big AI offers, starts by checking your name and date of birth against an authoritative source such as a university registrar. If the match succeeds you may never see a document upload screen at all [9][10].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The second path is a school email loop or a single sign-on. The company sends a link to your university address or asks you to sign in through your school portal. The third path is document review, where a person or an automated reader checks a file you upload. That path takes the longest. SheerID says document review usually takes a few minutes, while Google warns that a manual check for its student plan can take up to 48 hours [9][10].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "GitHub Education: the master key",
+      "paragraphs": [
+        {
+          "text": "If you claim one thing first, claim the GitHub Student Developer Pack. It is a free bundle of developer tools for verified students and it unlocks the widest shelf of offers in this guide. The pack page listed 83 partner offers in November 2026, including a free domain, Azure credit and a JetBrains licence [1]. One verification opens all of them.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The eligibility test is broader than most students expect. You must be at least 13 years old, enrolled in a degree- or diploma-granting programme and able to prove it with documents [1][2][3]. High school and homeschool enrolment both count. You also need a personal GitHub account because organisation accounts do not qualify. Teachers and school staff are not eligible for the pack itself [3].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The GitHub proof that actually passes",
+      "paragraphs": [
+        {
+          "text": "GitHub accepts four kinds of proof: a photo of your school ID showing a current enrolment date, your class schedule, your transcript or an affiliation or enrolment verification letter. The document must clearly show at least one date and your current academic status [1][2][3]. A letter on school letterhead with the current academic year is the closest match for many students outside the United States, where a dated student ID is less common [4].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Two details trip up good applications. First, the school name on your documents should match the school you select in the form. Second, GitHub also treats you as ineligible if your degree ends in the current academic session, so apply early in your final year rather than in your last weeks [1]. You can still apply without a school email address as long as your documents prove enrolment, although GitHub asks for one when other students from your school have verified with an academic email [1][2]. Guides disagree on how often GitHub re-checks eligibility, with one reporting monthly checks and another a two-year validity window, so treat your proof as something to keep current rather than a one-time pass [4][10].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "JetBrains: who qualifies and who does not",
+      "paragraphs": [
+        {
+          "text": "JetBrains gives students and faculty every desktop IDE free through its educational licensing, including IntelliJ IDEA Ultimate, PyCharm Professional, WebStorm and the .NET tools. The licence lasts one year and you can renew it while you remain a student [6]. Verification runs through an official university email address, an ISIC or ITIC card or a GitHub Student Developer Pack account [6].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The boundary is the length of your programme. JetBrains requires enrolment in an accredited programme that takes one or more years of full-time study. Its licensing FAQ, updated 30 September 2026, states plainly that students in short-term online courses, bootcamps and training classes do not qualify [5]. The old bootcamp coupon programme is being retired and no new coupons are issued after 1 October 2026 [5]. If you are in a bootcamp, the honest route is the free core tier of IntelliJ IDEA or PyCharm rather than a student licence you cannot hold [5][6].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Google AI Pro: a free year with a card attached",
+      "paragraphs": [
+        {
+          "text": "Google launched its student offer on 19 August 2026: one year of a paid Google AI plan free for eligible college students. Students in the United States get Google AI Pro, normally priced at $19.99 a month. Students in more than 140 other markets get the cheaper Google AI Plus tier instead. Canada is excluded from both tiers, along with Albania, Bolivia, Hong Kong, Macau and Tunisia [7][8].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Three conditions catch students out. You must be 18 or older and enrolled at a higher education institution. You verify through SheerID and you must redeem by 31 December 2026, with the 12 months starting on the day you claim. And a valid payment method is required at sign-up even though you are not charged during the free year [7][8]. Unless you cancel, Google AI Pro charges $19.99 a month automatically the day the year ends. Sign in with a personal Google account, not a school-issued Workspace account. Set a calendar reminder for eleven months out on the day you claim [7][8].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "SheerID: the checker behind the big AI offers",
+      "paragraphs": [
+        {
+          "text": "SheerID is the company that runs the student check for the ChatGPT, Google Gemini and Perplexity student offers. It has no consumer account of its own and verification never happens on its own website. The check runs inside the brand's offer flow and each brand decides who is eligible, not SheerID [9][10]. That matters when something goes wrong because SheerID can only help with the verification step, not with the purchase that follows.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The check starts with your first name, last name and date of birth matched against an authoritative data source. If no record is found it moves down a fixed order of checks: school single sign-on, an email loop or a document upload [9][10]. The instant paths take seconds. Document review takes longer and the result is tied to the account you verified with. Google states plainly that student verification cannot be transferred to another account, so the account you sign in with at the start is the account that must finish the claim [9].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The documents that pass and the ones that get binned",
+      "paragraphs": [
+        {
+          "text": "When SheerID falls back to document review, the reviewer looks for four things on the page: your first name, your last name, your school's name and a date showing you are enrolled in the current term [9][10][14]. An official enrolment verification letter from your registrar is the strongest single document because it states all four in one place. A current-term class schedule, a registration or tuition receipt and a transcript showing classes currently in progress are also listed as acceptable [14].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The rejections follow a pattern. Student IDs without expiry dates are almost always rejected automatically unless paired with a date from the current term or the last 90 days [14]. Screenshots of university portals or class schedules are frequently rejected because they lack official branding, headers or document metadata [14]. Word files are rejected automatically, so submit a PDF [9]. Redacting personal details is allowed but it can raise the chance of rejection. And after three failed document attempts the verification errors out and you must start over, so fix the document before you retry rather than resubmitting the same file [9].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "No school email? You still have routes in",
+      "paragraphs": [
+        {
+          "text": "Many students outside the United States and Europe study at schools that never issue an email address. That does not end the story. GitHub accepts a dated enrolment letter or a school web page explaining that no email is issued, as long as the documents prove enrolment [1]. As alternatives to a university email, JetBrains accepts an ISIC or ITIC card (the international student identity card) or a GitHub Student Developer Pack account [6].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Notion takes a different approach again. Its pricing FAQ states that the Plus plan with a one-member limit is free for students and educators who sign up with a school email. Thousands of school email domains are eligible rather than only .edu addresses [12]. The catch is that Notion does not accept student IDs or other documentation to verify. Each school email works once for one workspace. K-12 students and educators are pointed to the Free plan instead [12]. Where email is the only accepted route, ask your institution for an official letter first and use it wherever documents are accepted.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "After approval: renewals, graduation and the fine print",
+      "paragraphs": [
+        {
+          "text": "Approval is not permanent. JetBrains licences last one year and renew while you remain a student [6]. Notion re-verifies your status once a year with your school email [12]. Google re-checks eligibility each year to maintain access [7]. Azure for Students gives $100 in credits usable within 12 months with no credit card required. You can renew each year while you study. The subscription is disabled if you exhaust the credit and you have 90 days to upgrade to pay-as-you-go [11]. Put the renewal date in your calendar the day you are approved.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Every one of these licences is for non-commercial educational use only. JetBrains states that explicitly and the same spirit runs through most student programmes [6]. Freelance work on a student licence is a terms violation, not a clever workaround. Graduation softens the landing in one place: JetBrains offers former student licence holders a 40% discount on a personal subscription for two years after the student licence expires [6]. Azure has a separate Starter offer for younger students, since the main Azure student offer requires you to be 18 or older and enrolled full-time at an accredited degree-granting institution [11].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "When an offer has no student route at all",
+      "paragraphs": [
+        {
+          "text": "Not every popular tool has a student discount and the honest guides say so. Claude has no individual student discount, only institutional access through Claude for Education. OpenAI's four-month free ChatGPT Plus offer for students ended on 31 October 2026 and no replacement had been verified by 1 November, so a student who wants Plus now pays the same $20 a month as everyone else [10][13].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Perplexity does have a student route. Its Education Pro plan is verified through SheerID and costs about $10 a month after verification, against a standard Pro price of $17 a month billed annually [9][13]. The free tier still gives three Pro searches a day and one research query a month, which is enough for many students without any payment at all [13]. The lesson is to check the vendor's own page on the day you claim, because offers change without notice and a guide written even a month ago can already be wrong. GitHub briefly paused new Student plan sign-ups in April 2026 and reopened them in June, which is why an old post can claim the pack is closed when it is not [1].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Your one-page claim packet",
+      "paragraphs": [
+        {
+          "text": "The practical move is to build one document packet before you apply for anything. Start with an official enrolment letter from your registrar as a native PDF, with your full name, your school's name and the current term dates all visible [9][10][14]. Add a dated class schedule or transcript as a second document. Make sure the name on every document matches the name on every account exactly, including middle names and spelling. Check that the date of birth on your Google account matches the one you give SheerID [9].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Then apply in an order that compounds. GitHub Education first, because its verification unlocks the pack and also serves as proof for JetBrains [1][6]. JetBrains second, using the GitHub account or your university email. Google AI Pro third, before the 31 December 2026 deadline, on a personal Google account with a card you control and a cancellation reminder set [7]. Keep the packet in one folder and refresh it each term. The students who claim the most are rarely the ones with the best grades. They are the ones whose paperwork was ready before the deadline arrived.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Do I need a .edu email address to get student benefits?",
+      "answer": "No. GitHub accepts dated documents without a school email. JetBrains accepts an ISIC card or a GitHub Student Pack account [1][6]. Some offers do need a school email, including Notion's Education plan and Azure for Students, so check each programme's own page [11][12].",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "How long does GitHub Education verification take?",
+      "answer": "GitHub does not publish an approval time. Guides report that approval can take days or even weeks when verification has grown strict, so apply well before you need the tools and keep your proof current [1].",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Why did SheerID reject my student ID?",
+      "answer": "The most common cause is a missing current date. IDs without expiry dates are usually rejected unless paired with a date from the current term [14]. Screenshots of portals are also frequently rejected. Submit one official PDF, such as an enrolment letter, with your name, school and current term visible [9][10].",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Can I use a student licence for freelance work?",
+      "answer": "No. Student licences are for non-commercial educational use only. JetBrains states this explicitly and most student programmes carry the same rule [6]. Freelance or client work needs a paid licence.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "What happens when my Google AI Pro free year ends?",
+      "answer": "Unless you cancel, Google charges $19.99 a month automatically on the day the year ends [7][8]. If you cancel, your storage drops to 15 GB. Set a reminder eleven months after you claim.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "I am in a bootcamp. Can I get a JetBrains student licence?",
+      "answer": "No. JetBrains requires a programme of one or more years of full-time study at an accredited institution [5]. The bootcamp coupon programme stopped issuing coupons after 1 October 2026 [5]. Use the free core tier of IntelliJ IDEA or PyCharm instead.",
+      "sourceIds": [
+        1
+      ]
+    }
+  ]
+}
