@@ -1,0 +1,418 @@
+{
+  "slug": "meta-muse-ember-tiny-model-matches-claude-haiku-at-a-third-of-the-cost",
+  "publicSlug": "meta-muse-ember-tiny-model-matches-claude-haiku-at-a-third-of-the-cost",
+  "title": "Meta Muse Ember: Tiny Model Matches Claude Haiku at a Third of the Cost",
+  "description": "Meta's smallest Muse model matches Claude Haiku 5.5 on the Artificial Analysis index at $0.14 a task against $0.41. What the numbers prove and what they hide.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Muse Ember",
+    "Meta Muse Ember",
+    "AI agent models",
+    "Claude Haiku 5.5",
+    "Artificial Analysis Intelligence Index",
+    "Muse Code",
+    "low-cost AI models",
+    "agentic AI"
+  ],
+  "takeaways": [
+    "Ember is Meta's smallest Muse model, built for the repeated work of agents at $0.10 per million input tokens and $0.50 per million output tokens.",
+    "It matches Claude Haiku 5.5's best Artificial Analysis Intelligence Index score of 36 at about $0.14 per task against $0.41.",
+    "The saving comes from fewer tokens per finished task, not a lower per-token rate, so measure cost per task when trialling it.",
+    "It trails Haiku on real engineering mergeability and on factual knowledge, so it suits supervised volume work rather than solo judgement calls.",
+    "Weights are closed and no parameter count was given, so access runs through Meta's API and resellers only."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "0dbff6cf-a333-470a-84af-176d4d61e7ae",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "0dbff6cf-a333-470a-84af-176d4d61e7ae",
+    "version": 3
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-17T04:00:00.000Z",
+  "dateModified": "2026-11-17T04:00:00.000Z",
+  "image": "blogposts/meta-muse-ember-tiny-model-matches-claude-haiku-at-a-third-of-the-cost/images/cover.jpg",
+  "thumbnail": "blogposts/meta-muse-ember-tiny-model-matches-claude-haiku-at-a-third-of-the-cost/images/cover.jpg",
+  "imageAlt": "A small glowing ember-orange model core on a dark graphite circuit board with mint traces and copper pads.",
+  "imageCaption": "Muse Ember: a small model core built for high-volume agent work.",
+  "imageWidth": 1800,
+  "imageHeight": 600,
+  "images": [
+    {
+      "src": "blogposts/meta-muse-ember-tiny-model-matches-claude-haiku-at-a-third-of-the-cost/images/inline-1.jpg",
+      "alt": "A conceptual diagram of one planner node handing small repeated tasks to many compact worker nodes, mint and copper on graphite",
+      "caption": "One planner hands repeated subtasks to many small worker models",
+      "width": 1800,
+      "height": 900,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/meta-muse-ember-tiny-model-matches-claude-haiku-at-a-third-of-the-cost/images/inline-2.jpg",
+      "alt": "A stream of glowing mint tokens flowing through a compact dark model core and emerging as finished task outputs, conceptual illustration",
+      "caption": "Tokens flow through the compact core and emerge as finished tasks",
+      "width": 1800,
+      "height": 900,
+      "afterSection": 4,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/meta-muse-ember-tiny-model-matches-claude-haiku-at-a-third-of-the-cost/images/inline-3.jpg",
+      "alt": "A long document strip feeding into a small glowing model chip beside a finished checklist, dark graphite with mint and copper accents",
+      "caption": "A million-token context feeds the small model while a checklist marks tasks done",
+      "width": 1800,
+      "height": 771,
+      "afterSection": 7,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Introducing Our Smallest, Most Efficient Model: Muse Ember",
+      "url": "https://research.meta.ai/blog/muse-ember",
+      "publisher": "Meta",
+      "accessedAt": "2026-11-17"
+    },
+    {
+      "id": 2,
+      "title": "Meta releases Muse Ember, a new lightweight model for agent execution",
+      "url": "https://techcrunch.com/2026/11/09/meta-releases-muse-ember-a-new-lightweight-model-for-agent-execution/",
+      "publisher": "TechCrunch",
+      "accessedAt": "2026-11-17"
+    },
+    {
+      "id": 3,
+      "title": "Meta Releases Muse Ember for Lower-Cost Agent and Coding Work",
+      "url": "https://www.unite.ai/meta-releases-muse-ember-for-lower-cost-agent-and-coding-work/",
+      "publisher": "Unite.ai",
+      "accessedAt": "2026-11-17"
+    },
+    {
+      "id": 4,
+      "title": "Muse Ember Price, Benchmarks and Claude Haiku Comparison",
+      "url": "https://shiftdelete.net/en/muse-ember",
+      "publisher": "ShiftDelete",
+      "accessedAt": "2026-11-17"
+    },
+    {
+      "id": 5,
+      "title": "Meta Launches Muse Ember for Low-Cost Agentic Tasks",
+      "url": "https://www.testingcatalog.com/meta-launches-muse-ember-for-low-cost-agentic-tasks/",
+      "publisher": "TestingCatalog",
+      "accessedAt": "2026-11-17"
+    },
+    {
+      "id": 6,
+      "title": "Muse Ember: Meta's Smallest Model, Price and Benchmarks",
+      "url": "https://cellcog.ai/blog/muse-ember/",
+      "publisher": "CellCog",
+      "accessedAt": "2026-11-17"
+    },
+    {
+      "id": 7,
+      "title": "Meta Muse Ember: Small Model, AI Agents",
+      "url": "https://madrobot.blog/2026/11/09/meta-muse-ember-small-model-ai-agents/",
+      "publisher": "madrobot",
+      "accessedAt": "2026-11-17"
+    },
+    {
+      "id": 8,
+      "title": "Meta releases Muse Ember on its Model API at $0.10 per million input tokens",
+      "url": "https://www.rackline.news/story/5asfno?from=front&start=2i95ly",
+      "publisher": "Rackline",
+      "accessedAt": "2026-11-17"
+    },
+    {
+      "id": 9,
+      "title": "Muse Ember Benchmarks",
+      "url": "https://officechai.com/ai/muse-ember-benchmarks/",
+      "publisher": "OfficeChai",
+      "accessedAt": "2026-11-17"
+    },
+    {
+      "id": 10,
+      "title": "Meta's Muse Ember, Muse Spark 1.3, and Muse Wonder land on Google Cloud",
+      "url": "https://cryptobriefing.com/meta-muse-models-google-cloud/",
+      "publisher": "Crypto Briefing",
+      "accessedAt": "2026-11-17"
+    },
+    {
+      "id": 11,
+      "title": "What is Muse Ember? Meet Meta's New Low-Cost AI Model",
+      "url": "https://ccstartup.com/blog/2026/11/10/what-is-muse-ember-meet-metas-new-low-cost-ai-model/",
+      "publisher": "CCStartup",
+      "accessedAt": "2026-11-17"
+    },
+    {
+      "id": 12,
+      "title": "Meta Muse Ember Launch: Cheap AI Model",
+      "url": "https://www.izz.co.in/2026/11/meta-muse-ember-launch-cheap-ai-model.html",
+      "publisher": "IZZ",
+      "accessedAt": "2026-11-17"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A small model with a specific job",
+      "paragraphs": [
+        {
+          "text": "Meta released Muse Ember on Monday 9 November 2026 and called it the smallest and most efficient model in the Muse family [1][2][3]. The release matters less for what Ember is than for what it is for. Meta built it for the repetitive work AI agents do all day: tool calls, coding subtasks, routing, extraction and long document parsing [1][2]. That is a different design target from the flagship models that chase the hardest reasoning problems. Ember is a volume worker rather than a showpiece.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The timing is part of the story. Ember arrives as the fourth Muse model after Spark in April 2026, the open-weights Glimmer in August and Wonder in October [2][10]. Each one has a distinct job. Spark handles coding, Wonder handles the hardest reasoning and Ember handles the sheer quantity of small steps that fill an agent session. Meta's own pitch sums up the split in one line: Wonder plans and Ember handles the volume [1][3].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The price tag in plain numbers",
+      "paragraphs": [
+        {
+          "text": "Ember costs $0.10 per million input tokens, $0.004 per million cached input tokens and $0.50 per million output tokens [1][2][4]. It is available from the same day on the Meta Model API and in Muse Code under the model ID muse-ember-1.0, with Responses API support [1][3]. There is also a listing on OpenRouter and, since the launch, availability through Google Cloud managed APIs [3][10]. For a developer the headline is simple: the model is cheap to call and it is already where the tools are.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Yet the per-token rates tell only half the story. Those rates match the standard short-context rates of Claude Haiku 5.5 and OpenAI's GPT-6 Luna, as The New Stack noted in coverage quoted by ShiftDelete [4]. Ember's saving comes from using fewer tokens to finish a task, not from a lower rate. That distinction matters because a cheap model that rambles can cost more than a dear one that answers in one pass. Meta's cost claim is therefore a claim about efficiency rather than price alone [1][4].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why agent work burns so many tokens",
+      "paragraphs": [
+        {
+          "text": "An agent session is not one question and one answer. A coding agent may read a file, run a test, read the failure, patch the code and run the test again, repeating the loop dozens of times. Each step is a separate model call with its own context. The small steps dominate the bill even when the hard thinking happens once. That is the workload Ember is built for [1][2][6].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The same pattern shows up outside coding. A document agent may extract the same clause from a hundred contracts or route a thousand support messages to the right queue. Each call is easy on its own. Together they form the bulk of what teams pay for. A model that is slightly weaker per call but far cheaper per finished job changes the economics of the whole pipeline [1][3][6].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The headline benchmark, read carefully",
+      "paragraphs": [
+        {
+          "text": "Meta's headline number comes from the Artificial Analysis Intelligence Index. At maximum reasoning effort Ember scores 36, matching Claude Haiku 5.5's best score of 36.2, while GPT-6 Luna tops out at 28 [1][3][6]. The cost per task is where the two part ways: about $0.14 for Ember against about $0.41 for Haiku [1][3]. No model on the full Artificial Analysis leaderboard scores higher for less per task, which puts Ember on what Meta calls the efficiency frontier [1][5].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Read the number with its caveats attached. The figures are vendor-published: Meta's own evaluations plus Artificial Analysis Index version 5, which reset the leaderboard with mostly private datasets [9]. A benchmark score is also a single number that hides the shape of a model. Two models can share a 36 while behaving very differently on the tasks a reader actually cares about. The rest of this article looks at where Ember's 36 comes from and where it breaks down. Readers who want the background on the mechanism behind these scores can start with our explainer on how transformer attention works [1][6][7].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where Ember wins on agent tests",
+      "paragraphs": [
+        {
+          "text": "On agent and coding benchmarks at maximum reasoning, Ember leads its rivals by wide margins in several places. AutomationBench-AA gives Ember 37.8% against 13.9% for Haiku and 20.2% for Luna. Agents' Last Exam gives 61.6 against 57.0 and 57.1. The Coding Agent Index gives 46 against 37 and 31, while Terminal-Bench 4.0 gives 40.9 against 39.2 and 16.4 [1][3][7]. These are the tests that look most like the daily work of an agent: running tools, finishing multi-step jobs and writing code that passes checks.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The pattern is consistent rather than a single lucky result. Ember beats Luna at every reasoning setting Meta plotted and it beats or matches Haiku on most agent-flavoured tests while costing roughly a third as much per task [1][4][5]. For a team that runs thousands of small agent steps a day, that combination is the whole argument. The model does not need to be the smartest in the room. It needs to be good enough at the repeated step and cheap enough to run all day [1][2][6].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where the bigger models still win",
+      "paragraphs": [
+        {
+          "text": "Ember's limits show up exactly where judgement matters most. On FrontierCode 2.0-AA, a test of real engineering tasks judged on whether the resulting code could merge, Ember trails Haiku 5.5 by 27.2% to 34.9% [1][6][7]. A model can pass a terminal coding test yet still produce changes a human reviewer would reject. The gap is a warning against handing Ember unsupervised control of a production codebase [1][4].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Factual knowledge is the other weak spot. Artificial Analysis puts Ember's AA-Omniscience accuracy at 21.1% against 34.7% for Haiku. The model declines 64% of trivia-style questions [6]. That caution may be a feature rather than a flaw: a small model that says it does not know is safer than one that invents an answer. Still, a reader who needs a model to recall facts from its own weights should look elsewhere. Ember is built to work with documents in front of it rather than to remember the world [1][6].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A million tokens of working memory",
+      "paragraphs": [
+        {
+          "text": "Ember takes a 1 million token context window and can return up to 512,000 output tokens in a single response [1][3][6]. In practical terms that means a whole codebase or a large set of documents can sit inside one call. Long context is what makes the volume-worker role possible: the model can hold the project, the tests and the history of the session together while it works through the small steps [1][2].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Long context has a price of its own. Rackline's reading of the Model API listing notes a higher long-context tier above 200,000 input tokens, at $0.30 per million input, $0.012 cached and $1.50 output [8]. That detail is single-sourced so far and worth checking against Meta's own pricing page before budgeting a long-context workload. Even at the higher tier, though, the shape of the deal stays the same: the cost follows how much the model reads and writes, not a flat fee [1][8].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Eyes and ears as well as text",
+      "paragraphs": [
+        {
+          "text": "Ember is natively multimodal. It takes text, images, audio and video as input, so it can read screenshots, charts and scanned documents, work from voice memos and meeting recordings and operate a computer directly from screenshots [1][2][6]. On OSWorld 2.1, a test of computer use, it scores 69.5 on partial completion against 68.9 for Haiku [1][6]. The numbers are close, yet they point at the same idea: a volume model that can see the screen is useful for the fiddly steps humans hand off.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Multimodality also fits the document work Meta highlights. Box, one of the early testers, used Ember to check contracts clause by clause against a company's negotiation rules and assign an overall risk rating [1][11]. That is extraction at scale: the same judgement applied a hundred times with the document in view. A text-only model could not do the screenshot and scan part of that job at all [1][3].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Wonder plans, Ember executes",
+      "paragraphs": [
+        {
+          "text": "Ember is the first model trained using Muse Wonder Full, Meta's largest model [1][2][3]. The training link is the point. A big model can generate the training signal for a small one, teaching it the patterns of the repeated steps without handing over the full weight of the big model. Meta's framing is that Wonder plans the complicated job and Ember runs the volume [1][3][7].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The family now has a clear shape. Wonder, unveiled on 12 October 2026, handles the toughest reasoning. Spark 1.3, updated on 2 September, focuses on coding. Glimmer, the open-weights release from August, is the one developers can download and run themselves. Ember is the cheap, fast tier where models like Haiku operate [2][10][12]. A team can now split a job across the family instead of forcing one model to do everything, which is a different kind of openness from the gated approach Google took with Gemini 4 Carbon, a model we covered in our explainer on Google's gated frontier model [1][10].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Early testers and their numbers",
+      "paragraphs": [
+        {
+          "text": "Meta named Box, Cline, Oracle, Cloudflare and You.com as early testers [1][3][8]. The most concrete numbers come from Cloudflare and You.com. Cloudflare's chief technology officer said Ember ran up to 30% faster at the tail than the comparable model tested. You.com reported a 95th-percentile response time of 2.2 seconds on its coding tasks [1][3][7]. Tail latency is the number users actually feel: the slowest calls set the pace of an agent session, so a faster tail means fewer long pauses.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Cline's founder called Ember purpose-built for subagent work like coding and document analysis [6]. That language matters because it shows how developers are expected to use the model: not as the agent itself but as the worker inside a bigger agent. The planner decides, the subagent executes and Ember is the subagent [1][6][7]. Early tester quotes are chosen by the vendor, so they should be read as direction rather than proof. Still, the direction is consistent with the benchmarks [1][3].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Safety checks before release",
+      "paragraphs": [
+        {
+          "text": "Before release Meta evaluated Ember under its Superintelligence Scaling Framework, covering chemical and biological risks, cybersecurity and loss of control [1][3][8]. The model stayed below the framework's high-risk thresholds. It received the same core safety training as the larger Muse models and was tested for resistance to prompt injection and for seeking human input before high-impact actions [1][3][7].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Safety testing is not a guarantee and Meta does not present it as one. The framework sets thresholds and the model passed them, which is a floor rather than a seal of approval. For a model designed to take actions through tools, the injection tests matter most: an agent that follows instructions hidden in a document it reads can do real damage. Readers who deploy Ember in tool-calling roles should keep human approval on the consequential steps whatever the test results say [1][8].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who should try it first",
+      "paragraphs": [
+        {
+          "text": "Ember makes most sense for developers and students who already run agents and feel the bill. If a project calls a model hundreds of times a day for extraction, routing, testing or small coding subtasks, Ember is worth a trial against the current default. The trial should measure cost per finished task rather than cost per token, since that is where Ember claims its edge [1][4][6]. Students can try it in Muse Code, where the model is available on every plan. Readers curious about the consumer side of the Muse family can read our earlier piece on the free token offer [1][3].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "It makes less sense as a first model for open-ended questions or as the sole judge of production code. The knowledge gap and the FrontierCode result both point the same way: pair Ember with a stronger model for planning and review. Keep a human in the loop for merges. Used that way it is a practical tool rather than a headline. The cheapest model is the one that finishes the job correctly. Ember's case rests on finishing the small jobs correctly at scale [1][6][7].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is Muse Ember?",
+      "answer": "Muse Ember is Meta's smallest and most efficient Muse model, released 9 November 2026 for the repetitive work AI agents do all day, including tool calls, coding subtasks, routing, extraction and long document parsing.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "How much does Muse Ember cost?",
+      "answer": "Meta lists $0.10 per million input tokens, $0.004 per million cached input tokens and $0.50 per million output tokens, with a higher tier above 200,000 input tokens reported by Rackline.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Is Muse Ember better than Claude Haiku 5.5?",
+      "answer": "On the Artificial Analysis Intelligence Index both score 36 at maximum reasoning, while Ember costs about $0.14 per task against Haiku's $0.41. Ember also leads on several agent benchmarks, yet Haiku wins on FrontierCode mergeability and on factual knowledge tests.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Can I download Muse Ember?",
+      "answer": "No. Meta has not released the weights and has not disclosed a parameter count, so Ember runs only through the Meta Model API, Muse Code and resellers such as Google Cloud.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "What is Muse Ember bad at?",
+      "answer": "Factual recall from its own weights is the weak spot: Artificial Analysis puts its AA-Omniscience accuracy at 21.1% against 34.7% for Haiku. It declines 64% of trivia-style questions. It also trails Haiku on FrontierCode 2.0 engineering tasks judged on mergeability.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "How do I use Muse Ember in Muse Code?",
+      "answer": "It is available in Muse Code as muse-ember-1.0 on every plan. It is also on the Meta Model API with Responses API support. Pick it for high-volume subtasks and keep a stronger model or a human reviewer on planning and merges.",
+      "sourceIds": [
+        1
+      ]
+    }
+  ]
+}
