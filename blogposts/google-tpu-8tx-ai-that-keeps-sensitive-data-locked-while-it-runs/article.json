@@ -35,7 +35,7 @@
   },
   "deskRevision": {
     "postId": "899b6af3-eb90-4a73-b7cf-398c2d260c6d",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -43,7 +43,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-18T04:00:00.000Z",
-  "dateModified": "2026-11-18T04:00:00.000Z",
+  "dateModified": "2026-11-18T05:03:11.758Z",
   "image": "blogposts/google-tpu-8tx-ai-that-keeps-sensitive-data-locked-while-it-runs/images/cover.jpg",
   "thumbnail": "blogposts/google-tpu-8tx-ai-that-keeps-sensitive-data-locked-while-it-runs/images/cover.jpg",
   "imageAlt": "Abstract emerald accelerator chip sealed inside layered graphite vault walls with copper seals, no text, no living creatures.",
