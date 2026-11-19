@@ -1,0 +1,462 @@
+{
+  "slug": "gemini-robotics-2-5-robots-that-learn-faster-on-the-factory-floor",
+  "publicSlug": "gemini-robotics-2-5-robots-that-learn-faster-on-the-factory-floor",
+  "title": "Gemini Robotics 2.5: robots that learn faster on the factory floor",
+  "description": "DeepMind says its new robot model learns dexterous work faster and handles real factory jobs at 96% success. Here is what changed plus what still needs proof.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Gemini Robotics 2.5",
+    "vision-language-action model",
+    "robot dexterity",
+    "Apptronik Apollo 2",
+    "Mercedes-Benz robot pilot",
+    "ASIMOV-Jailbreak",
+    "robot safety benchmark",
+    "embodied AI"
+  ],
+  "takeaways": [
+    "DeepMind introduced Gemini Robotics 2.5 on 10 November 2026, its most capable vision-language-action model to date, evaluated across more than 200 distinct tasks.",
+    "The model reports 30% to 100% higher success rates plus 20% to 30% faster task completion than previous baselines, with the gains varying by task type.",
+    "On active Mercedes-Benz lines, Apptronik Apollo 2 robots reached 96% success at automotive kitting, while a person doing the same repetitive job gets it right virtually every time.",
+    "Safety work includes inference-time reasoning guidance plus the open ASIMOV-Jailbreak benchmark, though the headline 99.5% jailbreak figure belongs to Gemini 4 Argon rather than to the 2.5 action model.",
+    "The model is partner-only with no public API plus it still runs on cloud servers, so independent testing plus the EU Machinery Regulation deadline of 20 January 2027 are the next real tests."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "c4eaa5ec-15a0-4dae-b26b-01f525be1dca",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "c4eaa5ec-15a0-4dae-b26b-01f525be1dca",
+    "version": 6
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-19T04:00:00.000Z",
+  "dateModified": "2026-11-19T04:00:00.000Z",
+  "image": "blogposts/gemini-robotics-2-5-robots-that-learn-faster-on-the-factory-floor/images/cover.jpg",
+  "thumbnail": "blogposts/gemini-robotics-2-5-robots-that-learn-faster-on-the-factory-floor/images/cover.jpg",
+  "imageAlt": "Robotic gripper arm above a factory conveyor with small metal brackets in emerald plus mint light over dark graphite with copper accents, no text, no living creatures.",
+  "imageCaption": "Cover illustration: a robotic gripper arm above a factory conveyor carrying metal brackets. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1800,
+  "imageHeight": 1013,
+  "images": [
+    {
+      "src": "blogposts/gemini-robotics-2-5-robots-that-learn-faster-on-the-factory-floor/images/inline-1.jpg",
+      "alt": "Robotic arm sorting small metal parts from a bulk bin into neat organised trays on a factory line in emerald plus mint light over graphite with copper accents, no text, no living creatures",
+      "caption": "Context illustration: a robotic arm sorting metal parts from a bulk bin into organised trays. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/gemini-robotics-2-5-robots-that-learn-faster-on-the-factory-floor/images/inline-2.jpg",
+      "alt": "Abstract three-stage flow with a camera lens shape plus a speech form plus a robotic gripper shape connected by glowing copper paths on dark graphite, no text, no living creatures",
+      "caption": "Mechanism illustration: vision, language and action as three connected stages. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/gemini-robotics-2-5-robots-that-learn-faster-on-the-factory-floor/images/inline-3.jpg",
+      "alt": "Factory floor with robotic arms at workstations along a straight conveyor plus a curving conveyor in emerald light over dark graphite with copper accents, no text, no living creatures",
+      "caption": "Perspective illustration: robotic arms along diverging conveyor paths on a factory floor. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Gemini Robotics 2.5: Accelerating Physical Intelligence",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "publisher": "Google DeepMind",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": 2,
+      "title": "Google DeepMind releases new advanced robotics AI model and next-generation gene prediction model",
+      "url": "https://siliconangle.com/2026/11/11/google-deepmind-releases-new-advanced-robotics-ai-model-and-next-generation-gene-prediction-model/",
+      "publisher": "SiliconANGLE",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": 3,
+      "title": "DeepMind Launches Gemini Robotics 2.5, but 99.5% Robot Jailbreak Score Is for Gemini 4 Argon",
+      "url": "https://www.techtimes.com/articles/330435/20261111/deepmind-launches-gemini-robotics-25-995-robot-jailbreak-score-gemini-4-argon.htm",
+      "publisher": "TechTimes",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": 4,
+      "title": "Google DeepMind releases Gemini Robotics 2.5 to partners and an open ASIMOV-Jailbreak robot safety benchmark",
+      "url": "https://mlq.ai/news/google-deepmind-releases-gemini-robotics-2-5-to-partners-and-an-open-asimov-jailbreak-robot-safety-benchmark/",
+      "publisher": "MLQ.ai",
+      "accessedAt": "2026-11-19"
+    },
+    {
+      "id": 5,
+      "title": "Gemini Robotics 2.5: 96% Kitting, New Safety Bench",
+      "url": "https://explainx.ai/blog/gemini-robotics-2-5-mercedes-kitting-asimov-jailbreak-2026",
+      "publisher": "ExplainX",
+      "accessedAt": "2026-11-19"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The essential signal",
+      "paragraphs": [
+        {
+          "text": "On 10 November 2026 Google DeepMind introduced Gemini Robotics 2.5, the newest version of its robot control model. The lab calls it the most capable vision-language-action model it has built so far. A vision-language-action model takes in what a robot sees plus an instruction in plain language plus turns both into physical movement [1][2][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "The announcement matters because it moves the conversation away from laboratory demonstrations toward workplaces that already exist. DeepMind tested the model across more than 200 distinct tasks plus put it to work on active car production lines with Apptronik plus Mercedes-Benz. The headline from that factory test is a 96% success rate at automotive kitting, the repetitive job of sorting parts into trays in the exact order each vehicle needs [1][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "That number deserves attention plus scrutiny in equal measure. A robot that succeeds 96 times in 100 attempts is a genuine step forward for machine dexterity. It is also a robot that fails four times in 100 attempts on a line where a person doing the same repetitive job gets it right virtually every time. The rest of this article looks at what improved, what the factory test actually proved plus what remains unproven.",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What a vision-language-action model actually does",
+      "paragraphs": [
+        {
+          "text": "A robot on a factory floor faces a different problem from a chatbot. A chatbot answers in words. A robot must turn words plus camera images into grip force plus arm angles plus timing, then adjust when the world refuses to cooperate. A vision-language-action model, usually shortened to VLA, tries to do all three steps inside one model rather than chaining separate systems together [1][4].",
+          "sourceIds": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "The vision part reads the scene through cameras. The language part interprets the instruction, whether that instruction names an object or describes a goal. The action part produces the movement. DeepMind says Gemini Robotics 2.5 handles all three with wider skill breadth plus faster learning than its predecessors, which lets one model serve many robot bodies instead of needing a separate brain for each machine [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "That generality is the point of the exercise. Previous Gemini Robotics models already ran on more than one robot type. Version 2.5 extends the same idea: the same model drives Apptronik Apollo 2, a humanoid with a five-finger hand that has 22 degrees of freedom, plus the Franka Duo platform with two-fingered parallel grippers [1][3]. The language half of the model rests on the attention mechanism behind modern AI. Our explainer on how transformer attention works covers that idea from first principles at https://technogalaxy.tech/blogposts/how-transformer-attention-works-the-idea-behind-every-modern-ai-model/.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Dexterity in numbers",
+      "paragraphs": [
+        {
+          "text": "DeepMind evaluated the model across more than 200 distinct tasks. The public examples sound deliberately ordinary: serving food with tongs, tying a bow on a gift box plus pipetting liquid. Ordinary is the point. These jobs combine tool use plus handling of soft or flexible objects plus delicate touch, the exact mix that has kept robots out of unstructured work for years [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Against previous baselines the model achieved a 30% to 100% higher success rate depending on the type of task while completing tasks 20% to 30% faster. The range matters. A 30% gain on one task type plus a doubling on another are different stories, so the headline range should be read as a spread across task types rather than a single improvement figure [1][4][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Ars Technica noted that these figures come from laboratory testing. That caveat does not make the numbers meaningless. It means they describe performance under controlled conditions with defined task batteries, not a full working shift with changing parts plus tired operators plus unexpected faults. The factory test exists precisely to answer the question the lab numbers cannot [2].",
+          "sourceIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The Mercedes-Benz factory test",
+      "paragraphs": [
+        {
+          "text": "DeepMind partnered with Apptronik plus Mercedes-Benz to run Apollo 2 humanoids on active automotive production lines in Kecskemét, Hungary plus Sindelfingen, Germany. The robots performed automotive kitting autonomously: reaching into bulk bins, picking up metal automotive brackets plus placing them into sequencing containers in the exact order each vehicle on the line needs [1][3].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The result was a 96% success rate. DeepMind describes the work as a proof of concept plus calls the result promising progress toward widespread industrial use. Two models shared the job. Gemini Robotics ER, the embodied reasoning model, kept track of the workflow across many steps. Gemini Robotics 2.5, the actions model, controlled the hands plus arms. The split mirrors how people work: one part of the mind tracks the plan while another handles the hands [1][4][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Apptronik chief executive Jeff Cardenas said Apollo improved dramatically after weeks of post-training with the new model, according to coverage of the announcement. The pilot configuration is what the 96% figure describes. It does not describe every factory, every part or every shift pattern [3].",
+          "sourceIds": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why 96% is not enough yet",
+      "paragraphs": [
+        {
+          "text": "A factory line is an unforgiving place to be almost right. Every failed pick can stall a sequence, force a human intervention or send a wrong part down the line. Ars Technica reported that a person doing this kind of repetitive task gets it right virtually every time. DeepMind director Kanishka Rao told the same publication that closing the last 4% gap will be a steep road [2].",
+          "sourceIds": [
+            2
+          ]
+        },
+        {
+          "text": "DeepMind robotics head Carolina Parada framed the trade-off behind that gap. A model can be tuned to be very good at one particular application at the cost of generalisation. Or it can push on generalisation plus accept that it may not reach 99.9% reliability in every application. That is an honest statement of the tension at the heart of general-purpose robotics: the wider a robot can reach, the harder it becomes to make it flawless at any single job [2].",
+          "sourceIds": [
+            2
+          ]
+        },
+        {
+          "text": "The gap also has a practical shape. A 96% success rate on one defined kitting task does not answer how the system behaves when parts change shape, when bins run low, when lighting shifts or when a new vehicle variant arrives on the line. Those are the conditions a factory actually lives with. Until the model is tested across them, 96% should be read as a promising pilot result rather than a deployment guarantee.",
+          "sourceIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Two models, one robot",
+      "paragraphs": [
+        {
+          "text": "The Mercedes-Benz pilot reveals how DeepMind structures its robot stack. Gemini Robotics 2.5 is the actions model. It turns camera input plus instructions into movement. Gemini Robotics ER is the embodied reasoning model. It tracks multi-step workflows, resolves uncertainty plus decides what should happen next. In the pilot, ER kept the kitting sequence straight while 2.5 handled the picking plus placing [1][5].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "This division also explains the safety figures, which need careful reading. DeepMind released a new open benchmark called ASIMOV-Jailbreak alongside the model. It contains hundreds of prompts that disguise unsafe requests across dozens of scenes, designed to test whether a robot can be talked into doing something dangerous. Ars Technica reports the dataset holds 1,500 prompts plus that the full set is available on Hugging Face [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "DeepMind says Gemini 4 Argon, its frontier language model, achieves 99.5% jailbreak resistance on that benchmark, up from 82% for the previous baseline, Gemini Robotics ER 2. That 99.5% figure belongs to Argon, a reasoning model, not to Gemini Robotics 2.5, the action model that moves the robot arms. TechTimes flagged exactly this distinction in its coverage. Readers should also know that Ars Technica reported a slightly different figure, 98.8% with Argon in the loop plus 73.5% for ER 2 alone, which suggests the numbers depend on the exact evaluation setup. Either way, no ASIMOV-Jailbreak score for the 2.5 action model itself appears in the announcement [1][2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Safety you can steer",
+      "paragraphs": [
+        {
+          "text": "Beyond benchmarks, DeepMind says Gemini Robotics 2.5 uses inference-time reasoning guidance to steer around physical hazards in real time. The idea resembles safety classifiers around a language model: an extra layer of reasoning watches the plan as it executes plus steers the robot away from trouble before contact happens. DeepMind reports this capability boosted safe task completion around obstacles by 33% plus around nearby people by 43% [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Those gains matter because the environments DeepMind targets are shared with people. A warehouse robot that works behind a fence can be caged. A robot that hands tools to a technician or works beside people on a line cannot. Steering that keeps a safe distance from a person is a precondition for working alongside people at all, not a refinement [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "There is also a limit worth stating plainly. A benchmark score plus a steering improvement describe how a model behaves on tested prompts plus tested scenes. They do not prove a robot is safe in deployment. Ars Technica noted that no standard safety test yet exists for this kind of AI, which leaves buyers plus regulators to judge safety claims without a shared yardstick [2].",
+          "sourceIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The simulation engine behind the speed",
+      "paragraphs": [
+        {
+          "text": "One of the more interesting claims in the announcement is not about the robot at all. It is about how the robot learned. DeepMind credits Gemini 4 Argon, its frontier model, with accelerating the robotics research itself. Argon rolled out in late September 2026, so the robotics team had roughly six weeks with it before the 2.5 announcement [1][4].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Argon acted as a simulation engine. It generated thousands of varied simulated practice runs from a real camera scene plus built realistic digital twins of workspaces. Combined with real training demonstrations, that let the robot generalise to new scenes plus objects faster than training on real demonstrations alone. Argon could also help researchers work out why a task failed from video footage plus test the best fix in simulation plus directly on real robots [1][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "This is a pattern worth watching beyond robotics. A strong general model that can simulate plus diagnose physical work becomes a tool for building the next specialised model. The speed of the 2.5 release owes something to that loop, not only to the robot model itself.",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who can use it now",
+      "paragraphs": [
+        {
+          "text": "Gemini Robotics 2.5 is rolling out to DeepMind robotics partners, including Agile Robots, Apptronik plus Boston Dynamics. There is no public API, no price plus no general availability date. Nobody outside the partner group can call this model today, plus DeepMind has not said when that will change [1][2][4].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "The model also still runs on cloud servers, according to Ars Technica. That adds latency between seeing plus acting, which matters when a gripper must react to a slipping part in fractions of a second. Cloud latency is a serving cost problem as much as a robotics problem. Our look at agents that retune open model serving overnight covers the same trade-off at https://technogalaxy.tech/blogposts/together-compiler-ai-agents-retune-open-models-overnight/. DeepMind has experimented with on-device robotics models. The current release remains cloud-based for the heavy reasoning [2].",
+          "sourceIds": [
+            2
+          ]
+        },
+        {
+          "text": "For readers who want to work with the release directly, the inspectable piece is the safety benchmark. ASIMOV-Jailbreak is open source plus available on Hugging Face, so researchers plus students can examine the prompts plus the evaluation scripts even while the model itself stays behind a partner wall [1][3].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What this means for students and builders",
+      "paragraphs": [
+        {
+          "text": "Robotics is becoming a software career as much as a hardware one. The 2.5 release shows why. The scarce skill is no longer only building a gripper. It is training plus evaluating plus safety-testing a model that controls that gripper, then proving it works on a real line rather than in a laboratory [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Students who want to follow this field have a free starting point in the ASIMOV-Jailbreak dataset on Hugging Face. Reading the prompts shows what unsafe robot instructions look like plus how test designers disguise them. Building a small evaluation harness around a public model teaches the same skill DeepMind applies at scale: define the behaviour you want, test the behaviour you fear plus record both honestly [1][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "The wider lesson applies to any engineering student. The Mercedes-Benz pilot succeeded because two models divided the work, because simulation multiplied the training data plus because the team published the benchmark alongside the claim. Those are habits worth copying: split hard problems, simulate before deploying plus make your safety claims checkable by others. The chip workforce gap we covered earlier at https://technogalaxy.tech/blogposts/the-chip-workforce-gap-how-students-can-enter-a-127-000-worker-shortage/ shows the same demand from the other side: employers need people who can build plus verify these systems, not only people who can describe them.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What to watch next",
+      "paragraphs": [
+        {
+          "text": "Three milestones will show whether Gemini Robotics 2.5 becomes industrial infrastructure or remains a launch story. The first is independent testing. Watch for robotics labs plus manufacturers outside Google who run the model on their own lines plus publish their own success rates, including the failures [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "The second milestone is regulation. The EU Machinery Regulation, which treats machine-learning software as a safety component, applies from 20 January 2027. That deadline gives safety claims a legal frame for the first time, plus it will force robot makers to show their workings rather than only their benchmarks [3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "The third milestone is reliability over time. Watch whether partner deployments keep their success rates as parts change, shifts rotate plus new vehicle variants arrive. A pilot that holds 96% for a week is interesting. A deployment that holds its rate across months of changing conditions is infrastructure. Until those milestones arrive, the fair summary is measured: DeepMind has shown a robot learning faster plus working on a real line, with numbers that deserve independent checking before anyone builds a factory around them.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is Gemini Robotics 2.5?",
+      "answer": "Gemini Robotics 2.5 is Google DeepMind vision-language-action model, announced on 10 November 2026. It turns camera input plus plain-language instructions into robot movement in one model.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "How well does it work in a real factory?",
+      "answer": "In a proof of concept with Apptronik plus Mercedes-Benz, Apollo 2 robots reached a 96% success rate at automotive kitting on active production lines in Kecskemét, Hungary plus Sindelfingen, Germany.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Is Gemini Robotics 2.5 available to the public?",
+      "answer": "No. It is rolling out to robotics partners including Agile Robots, Apptronik plus Boston Dynamics. There is no public API, no price plus no general availability date.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "What is ASIMOV-Jailbreak?",
+      "answer": "ASIMOV-Jailbreak is an open-source benchmark that tests whether robot AI can be talked into unsafe actions through prompts that disguise unsafe requests. Ars Technica reports it holds 1,500 prompts plus the dataset is on Hugging Face.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "What does the 99.5% jailbreak score actually describe?",
+      "answer": "It is Gemini 4 Argon resistance score on ASIMOV-Jailbreak, up from 82% for Gemini Robotics ER 2. It is not a score for the Gemini Robotics 2.5 action model itself.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "What is a vision-language-action model?",
+      "answer": "A vision-language-action model combines seeing plus understanding instructions plus producing movement in one model, so a robot can act on what it sees plus what it is told without separate systems for each step.",
+      "sourceIds": [
+        1
+      ]
+    }
+  ]
+}
