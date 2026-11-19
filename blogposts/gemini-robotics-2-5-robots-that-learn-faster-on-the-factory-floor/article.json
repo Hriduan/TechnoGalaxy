@@ -35,7 +35,7 @@
   },
   "deskRevision": {
     "postId": "c4eaa5ec-15a0-4dae-b26b-01f525be1dca",
-    "version": 6
+    "version": 7
   },
   "editorial": {
     "status": "editor-authored",
@@ -43,7 +43,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-19T04:00:00.000Z",
-  "dateModified": "2026-11-19T04:00:00.000Z",
+  "dateModified": "2026-11-19T05:04:18.411Z",
   "image": "blogposts/gemini-robotics-2-5-robots-that-learn-faster-on-the-factory-floor/images/cover.jpg",
   "thumbnail": "blogposts/gemini-robotics-2-5-robots-that-learn-faster-on-the-factory-floor/images/cover.jpg",
   "imageAlt": "Robotic gripper arm above a factory conveyor with small metal brackets in emerald plus mint light over dark graphite with copper accents, no text, no living creatures.",
