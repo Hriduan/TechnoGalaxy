@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "b2257436-6e6a-4d05-8354-d0460da192ce",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-20T04:00:00.000Z",
-  "dateModified": "2026-11-20T04:00:00.000Z",
+  "dateModified": "2026-11-20T05:01:09.637Z",
   "image": "blogposts/gemini-4-hydrogen-googles-fast-model-for-everyday-ai-agents/images/cover.jpg",
   "thumbnail": "blogposts/gemini-4-hydrogen-googles-fast-model-for-everyday-ai-agents/images/cover.jpg",
   "imageAlt": "Emerald server rack with mint light streams flowing through copper channels over dark graphite, no text, no living creatures",
