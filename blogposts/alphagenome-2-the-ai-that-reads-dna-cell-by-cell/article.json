@@ -35,7 +35,7 @@
   },
   "deskRevision": {
     "postId": "67f4673b-5325-4fec-b7ed-5ea8af2a9ed3",
-    "version": 5
+    "version": 6
   },
   "editorial": {
     "status": "editor-authored",
@@ -43,7 +43,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-21T04:00:00.000Z",
-  "dateModified": "2026-11-21T04:00:00.000Z",
+  "dateModified": "2026-11-21T05:05:03.724Z",
   "image": "blogposts/alphagenome-2-the-ai-that-reads-dna-cell-by-cell/images/cover.jpg",
   "thumbnail": "blogposts/alphagenome-2-the-ai-that-reads-dna-cell-by-cell/images/cover.jpg",
   "imageAlt": "A glowing DNA double helix in emerald and mint unspooling into branching cell shapes on a dark graphite background.",
