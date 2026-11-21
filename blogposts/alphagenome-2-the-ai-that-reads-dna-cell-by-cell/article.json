@@ -1,0 +1,426 @@
+{
+  "slug": "alphagenome-2-the-ai-that-reads-dna-cell-by-cell",
+  "publicSlug": "alphagenome-2-the-ai-that-reads-dna-cell-by-cell",
+  "title": "AlphaGenome 2: the AI that reads DNA cell by cell",
+  "description": "DeepMind's AlphaGenome 2 predicts how DNA variants act in single cell types, recovering nearly twice as many causal variants. Free for non-commercial research.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "AlphaGenome 2",
+    "Google DeepMind",
+    "DNA variant prediction",
+    "single-cell genomics",
+    "GWAS",
+    "ETS2",
+    "genomics AI",
+    "gene regulation"
+  ],
+  "takeaways": [
+    "AlphaGenome 2 is a conditional DNA model: it takes a million-letter DNA sequence plus one cell type or cell state and predicts how variants change gene activity in that cell.",
+    "On the TenK10K immune-cell benchmark it recovered 30 percent of causal variants at 90 percent precision against 16 percent for its predecessor, with direction right 43 percent of the time against 23 percent.",
+    "It reproduced the ETS2 bowel disease finding computationally, singling out variant rs2836882 and localising the effect to gut macrophages, in about 30 minutes against a year and a half of laboratory work.",
+    "It generalises to new cell states without retraining: a small single-cell snapshot becomes the condition, as shown on unseen COVID-19 vaccine data.",
+    "It is free for non-commercial research through the AlphaGenome API with Colab tutorials, while commercial use sits in a private preview and the weights are not yet released."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "67f4673b-5325-4fec-b7ed-5ea8af2a9ed3",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "67f4673b-5325-4fec-b7ed-5ea8af2a9ed3",
+    "version": 5
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-21T04:00:00.000Z",
+  "dateModified": "2026-11-21T04:00:00.000Z",
+  "image": "blogposts/alphagenome-2-the-ai-that-reads-dna-cell-by-cell/images/cover.jpg",
+  "thumbnail": "blogposts/alphagenome-2-the-ai-that-reads-dna-cell-by-cell/images/cover.jpg",
+  "imageAlt": "A glowing DNA double helix in emerald and mint unspooling into branching cell shapes on a dark graphite background.",
+  "imageCaption": "AlphaGenome 2 reads the same DNA sequence differently in each cell type. Conceptual illustration.",
+  "imageWidth": 1800,
+  "imageHeight": 600,
+  "images": [
+    {
+      "src": "blogposts/alphagenome-2-the-ai-that-reads-dna-cell-by-cell/images/inline-1.jpg",
+      "alt": "One DNA strand shown three times with different gene segments lit in mint and copper for a heart cell, an immune cell and a brain cell",
+      "caption": "The same DNA sequence switches different genes on in different cells. Conceptual illustration.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/alphagenome-2-the-ai-that-reads-dna-cell-by-cell/images/inline-2.jpg",
+      "alt": "A diagram-style illustration of a DNA sequence and a cell-state token feeding into layered graphite blocks that output a gene-activity prediction",
+      "caption": "AlphaGenome 2 takes a DNA sequence plus one cell condition and predicts the effect in that cell. Conceptual illustration.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/alphagenome-2-the-ai-that-reads-dna-cell-by-cell/images/inline-3.jpg",
+      "alt": "A grid of cell-type columns with variant markers, one signal glowing bright mint in a single column while the rest stay dim",
+      "caption": "Precomputed scores map each variant to the cell types where it acts. Conceptual illustration.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 7,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "publisher": "Google DeepMind",
+      "accessedAt": "2026-11-21"
+    },
+    {
+      "id": 2,
+      "title": "DeepMind's ultra-powerful AI for genome mapping wows scientists",
+      "url": "https://www.nature.com/articles/d41586-026-03673-0",
+      "publisher": "Nature",
+      "accessedAt": "2026-11-21"
+    },
+    {
+      "id": 3,
+      "title": "Google DeepMind's AlphaGenome 2 Predicts Cell-State Variant Effects",
+      "url": "https://www.unite.ai/google-deepminds-alphagenome-2-predicts-cell-state-variant-effects/",
+      "publisher": "Unite.AI",
+      "accessedAt": "2026-11-21"
+    },
+    {
+      "id": 4,
+      "title": "Google DeepMind Launches AlphaGenome 2, a Conditional Model for Cell-Type-Specific Variant Prediction",
+      "url": "https://epyhia.com/google-deepmind-launches-alphagenome-2-a-conditional-model-for-cell",
+      "publisher": "Epyhia",
+      "accessedAt": "2026-11-21"
+    },
+    {
+      "id": 5,
+      "title": "DeepMind launches AlphaGenome 2: DNA variant predictions, cell by cell",
+      "url": "https://aifrontierpost.com/articles/alphagenome-2-cell-specific-dna-variant-predictions/",
+      "publisher": "AI Frontier Post",
+      "accessedAt": "2026-11-21"
+    },
+    {
+      "id": 6,
+      "title": "DeepMind's AlphaGenome 2 Finds Disease Variants Cell by Cell",
+      "url": "https://artificialscience.org/2026/11/deepminds-alphagenome-2-finds-disease-variants-cell-by-cell/",
+      "publisher": "Artificial Science",
+      "accessedAt": "2026-11-21"
+    },
+    {
+      "id": 7,
+      "title": "AlphaGenome 2 Explained: What It Can and Can't Do",
+      "url": "https://digitechinfo.net/alphagenome-2-deepmind-dna-model-explained/",
+      "publisher": "DigiTechInfo",
+      "accessedAt": "2026-11-21"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The question every genome study hits",
+      "paragraphs": [
+        {
+          "text": "Every cell in your body carries the same DNA. A heart muscle cell and an immune cell fighting an infection read that shared instruction book in completely different ways. Each one switches a different set of genes on and off to do its job. Genome-wide association studies have now linked thousands of DNA variants to traits and disease. The hard part has always been the next step. A variant sits somewhere in the genome. Which cell does it act in and which gene does it touch? Answer that and you have a mechanism.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "On 11 November 2026 Google DeepMind announced AlphaGenome 2, a model built to answer exactly that question. Give it a stretch of DNA up to a million letters long plus one specific cell type or cell state. It predicts how that stretch is read in that cell: which genes turn active, how the DNA is packaged and accessed and how a single-letter change would alter any of it. The first AlphaGenome, released last year, predicted molecular activity across bulk tissues all at once. That breadth came with a blind spot. A variant that matters only in one rare cell type can vanish inside a tissue average. AlphaGenome 2 trades breadth for precision and asks the question cell by cell.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Same DNA, different cells",
+      "paragraphs": [
+        {
+          "text": "Picture one book read by a thousand different readers, each one following different passages. Your DNA sequence stays fixed from cell to cell. What changes is regulation. Chemical marks on the DNA and the way it folds inside the nucleus decide which genes a cell can reach. A variant sitting in a regulatory switch called an enhancer may do nothing in most cells while driving disease in one specific type. Averaging across a tissue blends the signal of the cell that matters with the silence of dozens that do not.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Most disease-linked variants live in non-coding territory. They do not change a protein directly. They change when or where or how strongly a gene is used. A model that can predict the effect of a variant inside a named cell type tells the laboratory where to look first.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What changed: a conditional model",
+      "paragraphs": [
+        {
+          "text": "AlphaGenome 2 rebuilds the architecture around one idea. The first model took a million-letter DNA sequence and predicted molecular activity across thousands of tissue experiments in parallel. That parallel design spread the model's capacity thin. AlphaGenome 2 works the other way round. It takes the same million-letter stretch plus one biological condition at a time, a tissue, a cell type or a cell state. It feeds that condition into every stage of the network.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "The condition can come from a reference catalogue of cell types or it can be generated on the fly from a researcher's own single-cell experiment. DeepMind's cell encoder compresses a fresh single-cell gene-activity snapshot into a representation of that cell state and hands it to the model as its condition. That design choice is what lets the model handle cells it has never seen. The design also enables cross-modality imputation. Feed the model one kind of measurement, such as single-cell gene activity. It can then predict properties nobody measured, such as chromatin accessibility. The model predicts gene expression, histone modifications and chromatin accessibility, the same core readouts as its predecessor. It adds DNA methylation, a readout researchers had widely requested.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The training set: 107 million cells across 68 tissues",
+      "paragraphs": [
+        {
+          "text": "A conditional model is only as good as the conditions it has seen. DeepMind trained AlphaGenome 2 on bulk and single-cell data from human and mouse samples, including more than 107 million individual cell profiles across 68 tissues. The training covered 637 types of human cell and 311 kinds of mouse cell, according to Nature's report of the launch.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "There is a cost to this design. Every condition needs its own prediction run. A genome-wide atlas with AlphaGenome 2 would mean running the model once per cell type per variant, which is impractical at scale. DeepMind keeps the original model in service for broad scans for that reason. The first model's Atlas already holds predictions for all nine billion possible single-letter changes in the human genome. AlphaGenome 2 is the instrument you reach for after the broad scan has told you where to look.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The headline numbers: 30 percent against 16 percent",
+      "paragraphs": [
+        {
+          "text": "The flagship test is a single-cell map of 28 primary immune cell types called TenK10K. On that dataset DeepMind reports that AlphaGenome 2 identified 30 percent of putatively causal expression-linked variants at 90 percent precision. The original AlphaGenome, fine-tuned on single-cell data, managed 16 percent. The direction of the gene effect, whether a variant turns a gene up or down, came out right 43 percent of the time against 23 percent before. Both figures are DeepMind's own evaluations and they have not yet been independently replicated.",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Nearly double sounds like a leap and it is real progress. It also leaves most of the problem unsolved. A 30 percent recovery rate means roughly seven in ten likely causal variants still went unnoticed on that test. The direction of the effect was resolved less than half the time. DeepMind's own paper says so and independent coverage has stressed the same point.",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The bowel disease test: a year and a half in 30 minutes",
+      "paragraphs": [
+        {
+          "text": "Benchmarks persuade statisticians. Worked examples persuade everyone else. DeepMind's strongest demonstration revisits the ETS2 finding from 2024. The original study showed that a variant in a distant regulatory switch drives inflammatory bowel disease by overactivating the ETS2 gene in gut immune cells. AlphaGenome 2 was asked to look across immune cell types in the gut and find the same answer from sequence alone. It singled out the causal variant, known as rs2836882, from a seven-variant credible set. It showed that the variant selectively boosts ETS2 in gut macrophages while leaving other cell types and genes largely untouched.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "James Lee, the immunologist and geneticist at the Francis Crick Institute who led the original study, told Nature that the model reached in about 30 minutes an answer his team had needed a year and a half of experiments to reach. A model that reproduces it in half an hour suggests a genuine shortcut for the next discovery. The test also shows what cell-type precision buys. The variant sits roughly 290 kilobases from the ETS2 gene, far too distant for a naive reading of the genome to connect the two. The effect appears only in gut monocytes and macrophages. A tissue-level model would have diluted that signal across every other cell in the gut. AlphaGenome 2 kept the signal where it belonged.",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "New cell states without retraining: the vaccine test",
+      "paragraphs": [
+        {
+          "text": "The second worked example tests something benchmarks cannot. DeepMind gave the model single-cell data from a COVID-19 mRNA vaccine study it had never seen. The model distinguished vaccine-activated immune T cells from resting ones. It then predicted that a variant linked to severe COVID-19 disrupts gene activity more strongly when T cells are in that activated state, an effect that would be invisible in unactivated cells.",
+          "sourceIds": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "Biology is not a fixed catalogue of cell types. Cells change state when they meet a pathogen, a vaccine or a drug. A model that only knows the cells in its training data would go blind at exactly the moment a researcher needs it most. AlphaGenome 2 accepts a snapshot of gene activity from just a few dozen cells, compresses it into a cell-state representation and uses that as its condition. DeepMind reports that it can match or outperform models trained or fine-tuned directly on those new datasets.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "From variants to genes: enhancer maps in real human cells",
+      "paragraphs": [
+        {
+          "text": "The hardest step in human genetics is not finding a variant. Genome-wide association studies have already flagged thousands of stretches of DNA linked to disease. The hard step is naming the exact causal variant, the gene it controls and the cell where it acts. AlphaGenome 2 attacks that step in two ways.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "First, enhancer-to-gene mapping. Many disease-linked variants sit in distant regulatory switches called enhancers, which makes their effects hard to trace. Experimental CRISPR screens that map these links mostly use stable lab-grown cell lines, so scientists often lack wiring diagrams for specific cells in the human body. AlphaGenome 2 extends enhancer-gene mapping to primary human cell types, such as brain astrocytes, the cells that support and protect neurons. That helps researchers connect a regulatory variant to its target gene in the specific cell where disease unfolds. Second, causal variant pinpointing across complex traits. Across traits from height to type 2 diabetes, the precomputed scores help identify the variants and cell types most likely involved. When the model is confident it also predicts whether a variant turns a gene's activity up or down. The scores cover hundreds of human cell and tissue conditions, which turns a genome-wide association hit into a concrete hypothesis a laboratory can test.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What researchers can use today: the API, Colab and the catch",
+      "paragraphs": [
+        {
+          "text": "AlphaGenome 2 is available from launch day for non-commercial research through the AlphaGenome API, with commercial research in a private preview. Interactive Colab tutorials for expression conditioning ship alongside it, so a researcher can try the conditioning workflow without setting up infrastructure. The company is inviting use cases from the community through a form open until 30 November, with selected projects eligible for additional quota and credits.",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "The access terms are the part most readers should read twice. Non-commercial API use is free, with query rates that vary with demand. Commercial research needs an invitation to the private preview. The model itself cannot be downloaded and run locally. Its weights have not been released and DeepMind's paper notes that they will follow final publication. That is a deliberate contrast with the open-weights releases TechnoGalaxy has covered this year, where anyone can download the model and run it on hardware they control. AlphaGenome 2 is a service you query, not a file you own.",
+          "sourceIds": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "That distinction shapes who benefits first. A university laboratory with a research question can start today at no cost. A company that wants to build a product on top of the model joins a queue. The trade-off is dependence. If DeepMind changes the API terms or the preview never opens, there is no local copy to fall back on.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The honest limits: what the model still misses",
+      "paragraphs": [
+        {
+          "text": "Every claim in this article comes with a limit and DeepMind states most of them plainly. The model is for research use only. It has not been validated or approved for clinical or diagnostic purposes. It predicts molecular effects, not disease. It estimates how a variant changes gene activity in a cell. It cannot diagnose anyone and it cannot tell you what will happen to you.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The performance limits are equally plain. On the flagship benchmark the model still misses about seven in ten likely causal variants. Its accuracy drops further for variants outside accessible chromatin, where one reported measure falls to an area under the curve of 0.63. The model learns correlations from observational steady-state profiles rather than causal relationships. It remains unclear whether it can predict responses to gene knockouts, overexpression or dynamic state transitions. The headline test was an immune-cell dataset, so performance in other parts of the body is less established. The model is also computationally heavier than its predecessor because every condition needs its own prediction run. The technical paper is a preprint that has not yet been peer-reviewed and no independent replication has been confirmed at launch. The numbers in this article are DeepMind's own evaluations, reported by the company and covered by Nature and other outlets on the day of the announcement. Treat them as a strong first signal rather than a settled result.",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What comes next: Antigravity skills and a community call",
+      "paragraphs": [
+        {
+          "text": "DeepMind's announcement ends with a direction of travel rather than a finished product. The next step is AlphaGenome 2 Skills in Google Antigravity, the company's agentic development platform. The idea is to pair a specialised model with a general agent that can plan experiments, run analyses or draft reports. That combination is still a plan, not a product. It deserves to be read as one.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The company is also widening the data behind the model. Through ongoing collaborations, including with researchers at the Wellcome Sanger Institute, DeepMind is working to profile a wider spectrum of human cell types, developmental lineages and perturbed cellular states. The community call runs alongside that work: researchers can submit use cases by 30 November and share feedback in a community forum that will shape the roadmap. What to watch next is straightforward. First, the peer-reviewed paper and the release of the model weights, both promised after final publication. Second, independent replication of the TenK10K numbers by groups outside DeepMind. Third, the first discoveries that cite AlphaGenome 2 as the tool that found them, rather than the tool that confirmed them.",
+          "sourceIds": [
+            1,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Try it yourself: a free path for students and new researchers",
+      "paragraphs": [
+        {
+          "text": "For a student or a new researcher, AlphaGenome 2 is unusually accessible for a frontier model. The non-commercial API is free and the Colab tutorials walk through expression conditioning step by step. You do not need a GPU cluster or a grant. You need a research question, a little Python and a single-cell dataset to condition on.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Three habits will keep the work honest. First, treat every prediction as a hypothesis, not a result, until a laboratory or an independent dataset confirms it. Second, read the limits before the benchmarks: the 30 percent recovery rate, the preprint status and the research-only licence are part of the tool, not footnotes to it. Third, keep the distinction between a model and a clinic firmly in mind. AlphaGenome 2 predicts what a DNA letter does inside a cell. It does not predict what will happen to a person.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is AlphaGenome 2?",
+      "answer": "It is Google DeepMind's second-generation DNA sequence model, announced on 11 November 2026. It predicts how DNA variants affect gene activity in a specific human cell type or cell state, rather than across broad tissues.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "How is it different from the first AlphaGenome?",
+      "answer": "The first model predicted molecular activity across many tissues in parallel from a million-letter DNA sequence. AlphaGenome 2 is conditional: it predicts for one tissue, cell type or state at a time, which lets it resolve effects that tissue averages would hide.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Can AlphaGenome 2 diagnose disease?",
+      "answer": "No. DeepMind states plainly that the models are for research use only and have not been validated or approved for clinical or diagnostic purposes. It predicts molecular effects in cells, not outcomes in people.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "How accurate is it?",
+      "answer": "On DeepMind's TenK10K immune-cell test it identified 30 percent of likely causal variants at 90 percent precision, against 16 percent for the original model fine-tuned on single-cell data. That is nearly double yet still leaves about seven in ten unrecovered. The figures are the company's own evaluations from a preprint that has not yet been peer-reviewed.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Who can use it and what does it cost?",
+      "answer": "Non-commercial researchers can use it today through the AlphaGenome API at no cost, with interactive Colab tutorials included. Commercial research is in a private preview. The model weights have not been released, so it is a service you query rather than a file you download.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "What is the ETS2 result?",
+      "answer": "In 2024 researchers at the Francis Crick Institute showed that a variant in a distant regulatory switch drives inflammatory bowel disease by overactivating the ETS2 gene in gut immune cells. AlphaGenome 2 reproduced that finding from sequence alone, singling out variant rs2836882 and showing the effect concentrated in gut macrophages. The original work took about a year and a half of experiments. The model reached the same answer in about 30 minutes.",
+      "sourceIds": [
+        1
+      ]
+    }
+  ]
+}
