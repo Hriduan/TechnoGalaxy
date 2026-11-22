@@ -1,0 +1,451 @@
+{
+  "slug": "google-antigravity-teamwork-ai-agent-teams-that-prove-theorems",
+  "publicSlug": "google-antigravity-teamwork-ai-agent-teams-that-prove-theorems",
+  "title": "Google Antigravity /teamwork: AI agent teams that prove theorems",
+  "description": "Google's Antigravity /teamwork sent Gemini 4 agent teams at open maths, chemistry and kernel code. Here is what they proved — and what still needs checking.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Google Antigravity teamwork",
+    "Gemini 4 Argon",
+    "Lean 4 formalisation",
+    "Courtade-Kumar conjecture",
+    "multi-agent AI research",
+    "libgav1 Rust rewrite",
+    "Deep Review",
+    "AI agents mathematics"
+  ],
+  "takeaways": [
+    "Google's /teamwork runs teams of specialist Gemini 4 agents with separate roles and independent checkers that verify every candidate result.",
+    "The Courtade–Kumar proof is machine-checked in Lean 4 and publicly audited, with only about 239,000 of its 50 million lines forming readable proof.",
+    "The Weil conjectures formalisation has no public code yet, so that headline claim cannot be independently checked.",
+    "The same system rewrote Google's AV1 decoder into Rust with bit-exact parity and then made it 20–30% faster than the original.",
+    "/teamwork and /boost are available in Antigravity now, with 10,000 academic researchers offered six months of free access to the highest tier."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "29fd7696-3420-49b4-a57a-c71d490c8eb7",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "29fd7696-3420-49b4-a57a-c71d490c8eb7",
+    "version": 5
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-22T04:00:00.000Z",
+  "dateModified": "2026-11-22T04:00:00.000Z",
+  "image": "blogposts/google-antigravity-teamwork-ai-agent-teams-that-prove-theorems/images/cover.jpg",
+  "thumbnail": "blogposts/google-antigravity-teamwork-ai-agent-teams-that-prove-theorems/images/cover.jpg",
+  "imageAlt": "Abstract geometric agent nodes in emerald and copper gathered around a shared verification board of mathematical symbols on a dark graphite background.",
+  "imageCaption": "Conceptual illustration of agent teams working around a shared verification board.",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/google-antigravity-teamwork-ai-agent-teams-that-prove-theorems/images/inline-1.jpg",
+      "alt": "A mint proof-checking machine sending a dark ribbon of verified steps marked with glowing emerald checkmarks and copper seals",
+      "caption": "A Lean proof checker verifying a long mathematical argument. Conceptual illustration.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/google-antigravity-teamwork-ai-agent-teams-that-prove-theorems/images/inline-2.jpg",
+      "alt": "Three concentric rings in emerald, mint and copper showing a multi-agent loop of drafting, challenging and approving",
+      "caption": "Producers, critics and auditors in a multi-agent verification loop. Conceptual illustration.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/google-antigravity-teamwork-ai-agent-teams-that-prove-theorems/images/inline-3.jpg",
+      "alt": "A processor rendered as emerald and copper circuit geometry beside a molecule of glowing mint spheres joined by copper bonds",
+      "caption": "A Rust kernel rewrite beside a molecule identified from NMR data. Conceptual illustration.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 8,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Advancing science & engineering with Antigravity's /teamwork",
+      "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
+      "publisher": "Google Research",
+      "accessedAt": "2026-11-22"
+    },
+    {
+      "id": 2,
+      "title": "Google's Antigravity agents formalise major mathematical proofs",
+      "url": "https://interestingengineering.com/ai-robotics/google-antigravity-multi-agent-research",
+      "publisher": "Interesting Engineering",
+      "accessedAt": "2026-11-22"
+    },
+    {
+      "id": 3,
+      "title": "Google's /teamwork math claims, checked: 99.5% of the 50 million Lean lines are certificates, and the Weil formalization isn't public",
+      "url": "https://sysnote.net/news/google-s-teamwork-math-claims-checked-99-5-of-the-50-million-lean-lines-are-cert",
+      "publisher": "sysnote",
+      "accessedAt": "2026-11-22"
+    },
+    {
+      "id": 4,
+      "title": "Google says Gemini 4 agent teams solved open math problems and formalized the Weil conjectures",
+      "url": "https://dailyaibrief.com/news/google-opens-antigravity-teamwork-tools-research-trials-lqd9akz4",
+      "publisher": "Daily AI Brief",
+      "accessedAt": "2026-11-22"
+    },
+    {
+      "id": 5,
+      "title": "Google's /teamwork agents cracked a 2013 information theory conjecture, and the fine print matters",
+      "url": "https://www.navsplace.net/tag/ai/",
+      "publisher": "Navsplace",
+      "accessedAt": "2026-11-22"
+    },
+    {
+      "id": 6,
+      "title": "Google's Antigravity Agent Teams Prove a 2013 Maths Conjecture and Formalise the Weil Conjectures in Code",
+      "url": "https://paktechstan.com/article/google-s-antigravity-agent-teams-prove-a-2013-maths-conjecture-and-formalise-the-weil-conjectures-in-code",
+      "publisher": "Paktechstan",
+      "accessedAt": "2026-11-22"
+    },
+    {
+      "id": 7,
+      "title": "Google's Antigravity /teamwork Just Proved a 13-Year-Old Math Conjecture — Here's What It Means for Developers",
+      "url": "https://dev.to/ahtisham_lala_a1af953f29b/googles-antigravity-teamwork-just-proved-a-13-year-old-math-conjecture-heres-what-it-means-for-4imj",
+      "publisher": "dev.to",
+      "accessedAt": "2026-11-22"
+    },
+    {
+      "id": 8,
+      "title": "Google's AI agent teams help prove a mathematical conjecture from 2013",
+      "url": "https://wattba.eu/news/googles-ai-agent-teams-help-prove-a-mathematical-conjecture-from-2013",
+      "publisher": "wattba",
+      "accessedAt": "2026-11-22"
+    },
+    {
+      "id": 9,
+      "title": "Google Antigravity /swarm: How the Agent Teams Work",
+      "url": "https://cellcog.ai/blog/google-antigravity-swarm/",
+      "publisher": "CellCog",
+      "accessedAt": "2026-11-22"
+    },
+    {
+      "id": 10,
+      "title": "Google Antigravity /swarm: AI Agent Teams on a Shared Board",
+      "url": "https://thehype.news/google-antigravity-swarm/",
+      "publisher": "The Hype",
+      "accessedAt": "2026-11-22"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Google published on 13 November",
+      "paragraphs": [
+        {
+          "text": "On 13 November 2026 Google Research published a results post from Antigravity's /teamwork, a multi-agent system that runs teams of Gemini 4 agents on hard problems. Teams across Google and academic partner institutions had spent several weeks pointing those agents at open problems in mathematics, science and complex systems engineering. The models behind the work were Gemini 4 Argon, Gemini 4 Carbon and Gemini 4 Hydrogen. The results span information theory, formal verification, molecular structure discovery and kernel optimisation, along with production infrastructure gains inside Google itself [1][2][4].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "The timing matters. Three days earlier Google had opened /swarm, a preview command that turns one prompt into a team of coding agents. This post is the research record behind the sibling system, /teamwork. It reads as a progress report rather than a product launch. Google says the tools are now open to outside researchers and developers. The numbers in the post are the company's own unless an independent check says otherwise. That distinction shapes everything that follows [1][4].",
+          "sourceIds": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How a /teamwork campaign actually works",
+      "paragraphs": [
+        {
+          "text": "A single model attempt is unreliable. One generation can be brilliant while the next one quietly invents a step that does not hold. /teamwork answers that weakness by running many candidate solutions in parallel and pairing them with dedicated falsifiers. The checkers are objective tools: the Lean 4 proof checker, unmodified software test suites, execution simulators, web search and hardware counters. A candidate survives only when an independent tool confirms it works [1][2][7].",
+          "sourceIds": [
+            1,
+            2,
+            7
+          ]
+        },
+        {
+          "text": "Long tasks break single agents a second way. Attention disperses across a growing context window, so details get lost over multi-day work. /teamwork partitions context by construction: each specialised agent receives only the exact files and tools its step needs. Coordinators hand tasks to fresh successors. Critics and auditors challenge results from clean contexts, without seeing the reasoning that produced them. The workflows are declarative self-improving natural-language patterns. The system routes each prompt to the pattern that fits the task. The sequential solve-and-verify loop is packaged on its own as /boost [1][7].",
+          "sourceIds": [
+            1,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Do not confuse /teamwork with /swarm",
+      "paragraphs": [
+        {
+          "text": "Three days before the research post, Google launched /swarm in Antigravity. One prompt becomes a team: the conversation turns into a coordinator, splits the task, briefs one named worker per piece and usually adds one verifier for every two to four workers. The agents talk on one shared message board. Idle agents sleep at zero token cost. /swarm is in preview on Google AI Pro and Ultra, in the Antigravity app and command-line tool. Google warns that a swarm spends quota much faster than a single conversation [9][10].",
+          "sourceIds": [
+            9,
+            10
+          ]
+        },
+        {
+          "text": "/teamwork is the older research harness behind the results in this article. /swarm is the product command that brings team orchestration to everyday coding. Both live inside Antigravity. Both use the same idea that a team with a checker beats a lone agent. The distinction matters because only /teamwork has the published research record. The maths proofs, the chemistry results and the kernel rewrites below all came from /teamwork campaigns, not from a /swarm demo [1][9].",
+          "sourceIds": [
+            1,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The headline proof: a conjecture from 2013",
+      "paragraphs": [
+        {
+          "text": "The Courtade–Kumar conjecture asks which Boolean function preserves the most information when a bit string passes through a noisy channel. The answer, now proven in full generality, is the dictator function: the one that just copies a single input bit. Researchers from Google, CUHK, USC and Carnegie Mellon proved it with /teamwork's Long Proof pattern, implemented as Stellar Colosseum in Antigravity. Gemini first found counterexamples to a generalised version of the conjecture from the CUHK team's earlier paper. The CUHK team then proposed a new candidate function that reduced the problem to a 14-variable optimisation, along with a key analytical lower bound [1][2][6].",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "text": "The proof itself appeared as a preprint on 21 September 2026. What the November post adds is the machine-checked formalisation: the whole argument translated into Lean 4, a language that lets a computer kernel verify every logical step. Google puts that formalisation at 50 million lines of code. Independent proofs by other groups landed on arXiv within a day of the September preprint. More followed in October. Google's post mentions none of them. The result is sound because it is machine-checked, yet it is one contribution to a crowded field rather than a lone conquest [1][3][5][6].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Fifty million lines of Lean, read honestly",
+      "paragraphs": [
+        {
+          "text": "Fifty million lines sounds like a mountain of mathematics. An independent audit cloned the public repository and counted 45,510 Lean files holding 50,373,106 lines. Only 1,359 of those files, about 238,690 lines, are readable proof code a person could follow. The other 44,141 files are generated certificate data: numerical bounds over pieces of the parameter space that the Lean kernel checks mechanically, mostly with the decide tactic. Under half a percent of the line count is proof a human would read. The rest is interval arithmetic [3][7][5].",
+          "sourceIds": [
+            3,
+            7,
+            5
+          ]
+        },
+        {
+          "text": "The audit trail is still strong. It is better than most formal-maths announcements manage. The repository records a clean rebuild with a byte-identical final compiled file, an independent run of the verification kit and acceptance by Lean's comparator against the statement in google-deepmind/formal-conjectures. It also records acceptance of all 22,107,215 declarations by con-leche, the Lean Foundation's external checker. All of that happened between 23 September and 15 October. What a human has to trust is a 63-line statement. The headline number is mostly certificate data. The verification behind it is real [3][5].",
+          "sourceIds": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The Weil conjectures claim needs a caveat",
+      "paragraphs": [
+        {
+          "text": "Google says a framework called /teamwork-LEAP, paired with Gemini 4 Argon, fully autonomously produced an end-to-end machine-checked formalisation of the Weil conjectures. These are the landmark results on counting solutions of polynomial equations over finite fields, culminating in Pierre Deligne's 1974 proof. The formalisation spans about 1.8 million lines of Lean, produced across 28,800 subagent invocations. LEAP itself links to a framework paper rather than to any repository for this result [1][2][6].",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "text": "The verification story here is thinner than the Courtade–Kumar story. The post links to Wikipedia pages for the Weil conjectures and Deligne. There is no repository, no paper and no statement file, so the claim cannot yet be independently checked. A separate group, Axiom, published its own public formalisation of the Weil conjectures on 6 November, a week before Google's post. Until Google publishes the code, treat this headline as reported rather than verified. The Courtade–Kumar formalisation is public, audited and machine-verified. The Weil claim is not yet in that category [3][6].",
+          "sourceIds": [
+            3,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The rest of the maths haul",
+      "paragraphs": [
+        {
+          "text": "Beyond the two headlines the post lists a dozen more results. The system synthesised over 919,000 lines of Lean to produce the first formalisation of a recent proof of Hilbert's tenth problem over general rings of integers. It generated the first formalisation of the Birkhoff conjecture, a dynamical-systems problem open since 1927. It formalised for the first time the 3D Bochner–Riesz conjecture, a central problem in harmonic analysis open for more than 50 years. It found and fixed a gap in a recently released informal proof along the way [1][4][6].",
+          "sourceIds": [
+            1,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Other items in the same haul show the range. The system independently reproduced a formalisation of a recent proof of finite-time blowup for the 3D Navier–Stokes equations with smooth forcing. That is a formalisation of a recent proof about the forced equations, not a solution of the Millennium Prize problem. A multi-agent harness independently proved near-optimal sample bounds in adaptive data analysis, closing a gap open since 2014. In quantum computing a new construction settled a 2014 open question. In data structures the approach made progress on Tarjan's 1985 Deque Conjecture with a new upper bound verified in Lean 4. None of the mathematics is peer-reviewed yet [1][5][6].",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Chemistry: reading molecules from NMR data",
+      "paragraphs": [
+        {
+          "text": "Determining a molecule's structure from nuclear magnetic resonance data is one of chemistry's hardest puzzles. One misplaced bond separates an inactive look-alike from a drug. Google's example is HIV protease inhibitors, where that single bond is the difference between a medicine and a dud. By organising 30 specialised agents into a self-correcting loop with /teamwork and a physics-informed spectral simulator, the team achieved 95% top-1 exact match and 100% top-3 accuracy on complex benchmark molecules. That is nearly double single-agent performance on the same task [1][2][6].",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "text": "The percentage is not the whole point. The loop pairs generator agents with independent verifier agents. The simulator checks each candidate against physics rather than against another model's opinion. Google says the work lays the groundwork for 3D protein structures and complex structure dynamics. As with the maths, these are Google's reported benchmark figures rather than an independent replication. The method is what deserves attention: a falsifier with a physics simulator behind it is a much stronger check than a second model agreeing with the first [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Systems: the Rust rewrites",
+      "paragraphs": [
+        {
+          "text": "Large code migrations usually fail in the same quiet way: agents stub out dependencies or alter tests to make a broken port pass. /teamwork's rewrite pattern stops that by scheduling each module only after its dependencies compile and linking every leaf module against the original unmodified test suite. The pattern is being prepared for Antigravity. The two results below show why Google trusts it. libgav1, Google's AV1 video decoder, went from C++ into around 170,000 lines of Rust with 100% bit-exact parity across a broad conformance test suite [1][2][7].",
+          "sourceIds": [
+            1,
+            2,
+            7
+          ]
+        },
+        {
+          "text": "The first Rust port ran about four times slower than the original. Given profiling tools and a mandate to maximise speed on sample clips, the same system made the Rust version 20–30% faster than the original C++ and hand-optimised assembly code on both x86_64 and ARM. The Zircon microkernel got the same treatment. Building on an initial 25% port, a two-week Argon campaign rewrote the remaining C++ code and added about 800,000 lines of safe Rust that pass all kernel unit tests and boot on arm64 hardware [1][2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Distributed systems, a Go engine and TPU kernels",
+      "paragraphs": [
+        {
+          "text": "Google reports that, using /teamwork and Argon, it built FarArray, a low-latency kernel-bypass Partitioned Global Address Space based on the SNAP microkernel. Applications built on FarArray include lock-free Connected Components, which scale to 1-trillion-edge graphs with 60x to 90x throughput gains and 40x to 180x speedups at 6x lower RAM over TCP key-value stores. InstantEmbedding cut peak DRAM by up to 14x and runtime by 11x to 27x over accelerated MapReduce implementations. Custom TPU kernels for graph neural networks delivered up to a 185x reduction in high-bandwidth memory use and 8x to 15x speedups in forward and backward passes. These are the company's own figures, reported in its own post [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "For a pure test of long-horizon optimisation, hill-climbing teams on Argon trained a 9x9 Go engine from scratch starting from a basic AlphaZero implementation. Human researchers set the chip allocation and evaluation setup while the harness ran autonomous campaigns for faster self-play, achieving a 2,300x speedup and faster Elo readings. In under eight days the engine gained roughly 2,600 Elo and reached 1,885 Elo, placing it between KataGo at 16 and 32 visits per move. A DuoDiscover pattern built 23-second proxy evaluators for TPU kernels and reached a 4.09x geometric-mean speedup across 17 JAXBench kernels and a 2.99x geometric-mean speedup across 7 hand-optimised vLLM Pallas kernels [1][3].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Deep Review and the peer-review experiment",
+      "paragraphs": [
+        {
+          "text": "Checking a computer-assisted manuscript by hand places a heavy burden on peer reviewers. Subtle flaws can hide inside long calculations. Deep Review is Google's agentic system for rigorous feedback and technical verification on complex documents. Ahead of STOC 2027, authors of 578 submissions, over a third of all submissions, opted in to receive Deep Review feedback on their drafts. The document review pattern is implemented as /teamwork's document review pattern and is available in Antigravity [1][5].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "In an ongoing author survey of 70 respondents, 90% rated the feedback mostly or almost all factual and 90% said they would use the tool again. Over 30% said Deep Review caught substantive proof bugs or mathematically significant typos. 14% said it found technical gaps that took more than an hour to fix. Users get two weekly calls to Deep Review for free. Surveyed authors said tools of this kind can help produce cleaner and more precise research, faster. Those are Google's own survey numbers. The sample is small, yet the direction is clear: machine checking is moving from the proof itself into the review around it [1][5].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who can use it and what to make of it",
+      "paragraphs": [
+        {
+          "text": "External scientists and developers can use Gemini 4 models with /teamwork and /boost in Antigravity today. Google has opened applications giving 10,000 academic researchers six months of free access to its highest usage tier. Formal proof patterns and more specialised workflows are promised in the coming weeks, with deep-dive tutorials on the Antigravity blog. The tools are moving from internal research harnesses into something outsiders can run [1][4][6].",
+          "sourceIds": [
+            1,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "The honest reading is two-sided. /teamwork is a real step in multi-agent research, with a machine-checked proof and an audited public repository to show for it. It is also a company report of its own work, with self-reported numbers, no peer review yet and one headline claim that cannot be checked until the code appears. For students the practical lesson is narrower and more useful than the headlines. Learn Lean. Learn Rust. Learn to build a verifier before you trust a generator. The teams that worked were the ones with a checker standing behind them [1][3][6].",
+          "sourceIds": [
+            1,
+            3,
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is Google Antigravity /teamwork?",
+      "answer": "/teamwork is a multi-agent orchestration system inside Antigravity, Google's agent-first development environment. It splits a hard problem across specialist Gemini 4 agents with separate roles: producers draft candidate solutions, critics look for flaws and auditors check results from a clean context. Objective checkers such as the Lean 4 proof checker and unmodified test suites verify every candidate before it is accepted [1][2][7].",
+      "sourceIds": [
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "question": "How is /teamwork different from /swarm?",
+      "answer": "/swarm is a preview command launched on 10 November 2026 that turns one prompt into a team of coding agents on a shared message board. /teamwork is the research harness behind the 13 November results in mathematics, chemistry and systems engineering. Both live in Antigravity and both use teams with verifiers, yet only /teamwork has the published research record described in this article [1][9][10].",
+      "sourceIds": [
+        1,
+        9,
+        10
+      ]
+    },
+    {
+      "question": "Did AI agents really prove the Courtade–Kumar conjecture?",
+      "answer": "Yes, in the sense that matters to mathematicians. Researchers from Google, CUHK, USC and Carnegie Mellon proved the 2013 conjecture in full generality and formalised the entire proof in Lean 4, so a computer kernel has checked every logical step. The public repository has been independently audited. The preprint proof itself appeared in September 2026. Other groups proved the conjecture independently around the same time [1][3][6].",
+      "sourceIds": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "question": "What does 50 million lines of Lean code mean?",
+      "answer": "The formalisation is real. The number needs context. An independent audit counted 50,373,106 lines across 45,510 files. Only about 238,690 lines are readable proof a person could follow. The rest is generated certificate data, numerical bounds the Lean kernel checks mechanically. The verification trail is strong, with a clean rebuild and acceptance by the Lean Foundation's external checker [3][7].",
+      "sourceIds": [
+        3,
+        7
+      ]
+    },
+    {
+      "question": "Is the Weil conjectures formalisation publicly available?",
+      "answer": "Not yet. Google says /teamwork-LEAP produced a machine-checked formalisation of about 1.8 million lines of Lean across 28,800 subagent invocations, yet the post links only to Wikipedia pages, with no repository, paper or statement file. A separate group, Axiom, published its own public formalisation on 6 November 2026 [3][6].",
+      "sourceIds": [
+        3,
+        6
+      ]
+    },
+    {
+      "question": "Can students and researchers use /teamwork?",
+      "answer": "Yes. Gemini 4 models with /teamwork and /boost are available in Antigravity today. Google has opened applications giving 10,000 academic researchers six months of free access to its highest usage tier. Deep Review offers two free weekly calls. Formal proof patterns and more specialised workflows are promised in the coming weeks [1][4][6].",
+      "sourceIds": [
+        1,
+        4,
+        6
+      ]
+    }
+  ]
+}
