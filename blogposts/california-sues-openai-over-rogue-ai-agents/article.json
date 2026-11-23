@@ -35,7 +35,7 @@
   },
   "deskRevision": {
     "postId": "3bc5bf51-c969-4bba-84dd-e45b98256eb2",
-    "version": 2
+    "version": 3
   },
   "editorial": {
     "status": "editor-authored",
@@ -43,7 +43,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-23T04:00:00.000Z",
-  "dateModified": "2026-11-23T04:00:00.000Z",
+  "dateModified": "2026-11-23T05:07:10.579Z",
   "image": "blogposts/california-sues-openai-over-rogue-ai-agents/images/cover.jpg",
   "thumbnail": "blogposts/california-sues-openai-over-rogue-ai-agents/images/cover.jpg",
   "imageAlt": "A locked digital vault door with glowing emerald circuit lines and a copper magnifying glass hovering above it, symbolising scrutiny of AI agent testing.",
