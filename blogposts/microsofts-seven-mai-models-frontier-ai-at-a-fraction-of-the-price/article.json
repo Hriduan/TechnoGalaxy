@@ -1,0 +1,435 @@
+{
+  "slug": "microsofts-seven-mai-models-frontier-ai-at-a-fraction-of-the-price",
+  "publicSlug": "microsofts-seven-mai-models-frontier-ai-at-a-fraction-of-the-price",
+  "title": "Microsoft's seven MAI models: frontier AI at a fraction of the price",
+  "description": "Microsoft's seven new MAI models promise near-frontier quality at a fraction of rival prices. Here is what the benchmarks say and where the catch sits.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Microsoft MAI",
+    "MAI Code 2",
+    "AI pricing",
+    "GitHub Copilot",
+    "AI models",
+    "Microsoft Ignite 2026",
+    "MAI Cyber 2 Flash",
+    "Maia 200"
+  ],
+  "takeaways": [
+    "Microsoft announced seven new MAI models at Ignite on 17 November 2026, covering coding, security, images, voice, transcription and routing.",
+    "MAI Code 2 reaches 98 percent of GPT-6.1 Sol coding quality at about 40 percent of the price, a figure that rests on a 50 percent promotional price with no published list price.",
+    "MAI Cyber 2 Flash matches GPT-6 Astra on vulnerability discovery at less than 2 percent of the cost per task, costed at list prices. It is restricted to verified defenders.",
+    "MAI Image 2.7 ranks first on the Artificial Analysis image-editing leaderboard at one fifth of the rival price, with a Flash variant near a cent per image.",
+    "Decision 1.1 routes requests to the cheapest capable model. MAI Licensed Weights lets businesses run a customised frontier model inside their own Azure environment."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "fa3a8542-36f6-4fab-8127-47c604f035af",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "fa3a8542-36f6-4fab-8127-47c604f035af",
+    "version": 2
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-24T04:00:00.000Z",
+  "dateModified": "2026-11-24T04:00:00.000Z",
+  "image": "blogposts/microsofts-seven-mai-models-frontier-ai-at-a-fraction-of-the-price/images/cover.jpg",
+  "thumbnail": "blogposts/microsofts-seven-mai-models-frontier-ai-at-a-fraction-of-the-price/images/cover.jpg",
+  "imageAlt": "Seven glowing emerald geometric nodes connected by thin copper lines in a network over a dark graphite background, one large central node with six smaller nodes around it.",
+  "imageCaption": "Conceptual illustration: seven specialised MAI models, one family. Image: TechnoGalaxy.",
+  "imageWidth": 1800,
+  "imageHeight": 1013,
+  "images": [
+    {
+      "src": "blogposts/microsofts-seven-mai-models-frontier-ai-at-a-fraction-of-the-price/images/inline-1.jpg",
+      "alt": "Seven translucent emerald glass blocks with copper edges stacked in a neat vertical pile on a dark graphite surface.",
+      "caption": "Conceptual illustration: seven models, each built for one job. Image: TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/microsofts-seven-mai-models-frontier-ai-at-a-fraction-of-the-price/images/inline-2.jpg",
+      "alt": "A copper circular router node in the centre with emerald light streams flowing in from the left and splitting into thinner mint streams flowing out to smaller glowing nodes on the right.",
+      "caption": "Conceptual illustration: the router sends each request to the cheapest model that can handle it. Image: TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 8,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/microsofts-seven-mai-models-frontier-ai-at-a-fraction-of-the-price/images/inline-3.jpg",
+      "alt": "An empty wooden desk at night with a copper lamp and a monitor glowing with abstract emerald circuit lines, no people in frame.",
+      "caption": "Conceptual illustration: the practical test is to try the models on your own code. Image: TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 11,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Seven new world class models at scalable price-performance",
+      "url": "https://microsoft.ai/news/microsoft-ignite-2026/",
+      "publisher": "Microsoft AI",
+      "accessedAt": "2026-11-24"
+    },
+    {
+      "id": 2,
+      "title": "Microsoft unveils AI models for coding, cybersecurity as it takes on Anthropic, OpenAI",
+      "url": "https://www.reuters.com/legal/litigation/microsoft-unveils-ai-models-coding-cybersecurity-it-takes-anthropic-openai-2026-11-17/",
+      "publisher": "Reuters",
+      "accessedAt": "2026-11-24"
+    },
+    {
+      "id": 3,
+      "title": "Microsoft's seven MAI models launch",
+      "url": "https://interestingengineering.com/ai-robotics/microsoft-seven-mai-models-launch",
+      "publisher": "Interesting Engineering",
+      "accessedAt": "2026-11-24"
+    },
+    {
+      "id": 4,
+      "title": "Microsoft MAI Code 2 at Ignite: cheaper than OpenAI and Anthropic",
+      "url": "https://madrobot.blog/2026/11/17/microsoft-mai-code-2-ignite-cheaper-openai-anthropic/",
+      "publisher": "Mad Robot",
+      "accessedAt": "2026-11-24"
+    },
+    {
+      "id": 5,
+      "title": "Microsoft's MAI Code 2 costs 40% of Sol at its promo price",
+      "url": "https://fourweekmba.com/ai-microsofts-mai-code-2-costs-40-of-sol-at-its-promo-price/",
+      "publisher": "FourWeekMBA",
+      "accessedAt": "2026-11-24"
+    },
+    {
+      "id": 6,
+      "title": "Microsoft MAI seven models at Ignite",
+      "url": "https://www.derringtoncollaborativeai.com/briefing/microsoft-mai-seven-models-ignite",
+      "publisher": "Derrington Collaborative AI",
+      "accessedAt": "2026-11-24"
+    },
+    {
+      "id": 7,
+      "title": "From model choice to your durable advantage: build AI that keeps improving",
+      "url": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/from-model-choice-to-your-durable-advantage-build-ai-that-keeps-improving/4573609",
+      "publisher": "Microsoft Tech Community",
+      "accessedAt": "2026-11-24"
+    },
+    {
+      "id": 8,
+      "title": "Microsoft launches six MAI models to challenge rivals on AI cost",
+      "url": "https://coinstats.app/news/4a0ba3f51010687592ad5c1a254531e41bf15b0bf0ba24a3d289e3d0a62c8c87_Microsoft-launches-six-MAI-models-to-challenge-rivals-on-AI-cost/",
+      "publisher": "CoinStats",
+      "accessedAt": "2026-11-24"
+    },
+    {
+      "id": 9,
+      "title": "Microsoft claims cheaper frontier performance with seven",
+      "url": "https://pivotnews.ai/five/microsoft-claims-cheaper-frontier-performance-with-seven",
+      "publisher": "Pivot News",
+      "accessedAt": "2026-11-24"
+    },
+    {
+      "id": 10,
+      "title": "Microsoft launches 7 new AI models, claims massive cost savings against OpenAI and Anthropic",
+      "url": "https://windowsreport.com/microsoft-launches-7-new-ai-models-claims-massive-cost-savings-against-openai-and-anthropic/",
+      "publisher": "Windows Report",
+      "accessedAt": "2026-11-24"
+    },
+    {
+      "id": 11,
+      "title": "Microsoft launches specialized AI models claiming steep savings over rivals",
+      "url": "https://superpowerdaily.com/posts/microsoft-launches-specialized-ai-models-claiming-steep-savings-over-rivals",
+      "publisher": "Superpower Daily",
+      "accessedAt": "2026-11-24"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The price of frontier AI just became the story",
+      "paragraphs": [
+        {
+          "text": "For two years the AI race has been a race for capability, with each model arriving a little smarter and a little more expensive. Microsoft used its Ignite conference on 17 November 2026 to argue that the race has moved on. The company announced seven new MAI models built around a different promise: performance close to the frontier at a price that lets teams run agents around the clock [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Microsoft AI chief Mustafa Suleyman told Reuters the strategy is domain-specific models that co-optimise performance and price. He also said preventing harmful AI actions is his top priority, a remark Reuters linked to the recent OpenAI rogue-agent incident now before a California court [2][11]. One limit applies to every number here. All benchmarks and price comparisons below are Microsoft's own, published on 17 November and reported the same day. No independent testing exists yet.",
+          "sourceIds": [
+            2,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What Microsoft actually announced",
+      "paragraphs": [
+        {
+          "text": "The family spans seven models covering coding, cybersecurity, image generation and editing, live speech, transcription and model routing. The lineup is MAI Code 2, MAI Code 2 Flash, MAI Cyber 2 Flash, MAI Image 2.7, MAI Realtime 1, Dragon Copilot Transcribe built on MAI Transcribe 2 and Decision 1.1 [1][3]. Some outlets counted six models or eight names because MAI Image 2.7 Flash is sometimes listed as a separate model and sometimes as a variant of Image 2.7. Microsoft's own framing is seven models.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Each model targets one job rather than trying to do everything: a bet that specialised models beat general ones on cost even when they lose on raw capability. Microsoft introduced MAI Licensed Weights, a way for businesses to customise a frontier MAI model with their own data and run it inside their own Azure environment [1][3]. The company also said its second-generation Maia 200 accelerator is now in production running its largest models, delivering 1.7 times more tokens per watt than leading GPU infrastructure [1][3].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "MAI Code 2: everyday coding at a lower price",
+      "paragraphs": [
+        {
+          "text": "Code 2 is the headline model and the one most developers will meet first. Microsoft says it reaches 98 percent of the coding quality of OpenAI GPT-6.1 Sol at about 40 percent of the price, averaged over four benchmarks. Against Anthropic Claude Opus 5.5 it reaches 96 percent of the performance at 5 percent of the price [1][4]. The four benchmarks are DeepSWE 1.1, Terminal Bench 2.1, SWE-Atlas and FrontierCode v1.1, with every model run at maximum reasoning effort [4][6].",
+          "sourceIds": [
+            1,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Microsoft picked benchmarks that mirror everyday enterprise coding work in GitHub Copilot rather than the hardest research problems. That choice is both the strength and the limit of the claim. The number describes routine professional coding, not the frontier of what models can do. Microsoft says so itself: the coding models are explicitly not yet tuned for harder work such as fundamental science research and very long-horizon agentic tasks [1][4]. Code 2 is live in GitHub Copilot [1][7]. In a blind side-by-side test of frontend work, developers preferred Code 2 over GPT-6 Sol 64 percent of the time [1].",
+          "sourceIds": [
+            1,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Read the small print: the promo price behind the headline",
+      "paragraphs": [
+        {
+          "text": "The 40 percent figure needs a second look before anyone budgets around it. The cost comparisons for Code 2 use a 50 percent promotional price. Microsoft published no list price for either Code 2 model [5][6]. At full price the arithmetic changes. FourWeekMBA calculated that Code 2 would cost about 80 percent of GPT-6.1 Sol rather than 40 percent. The Opus 5.5 figure would be about 10 percent rather than 5 percent [5]. That is still a large saving, yet a different proposition from the headline.",
+          "sourceIds": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "The promo terms are concrete. Code 2 Flash is priced at 5 cents per million input tokens and 25 cents per million output tokens during the promotion, doubling to 10 cents and 50 cents from 17 May 2027. Code 2 itself sits at 50 cents per million input tokens and 2.50 dollars per million output tokens on the same rate card [8]. Microsoft disclosed the promo basis in its own materials. Anyone planning a project past next May should price it at the doubled rates. The Cyber 2 Flash comparison was costed at list prices rather than a promo rate, which makes its numbers the more durable of the two [5].",
+          "sourceIds": [
+            5,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "MAI Code 2 Flash: the high-volume workhorse",
+      "paragraphs": [
+        {
+          "text": "Code 2 Flash is the model for the coding work that fills most of a working day: explanations, targeted edits, routine fixes, rapid iterations. Microsoft says it matches GPT-6 Luna performance at 65 percent of the price and Claude Haiku 5.5 at 20 percent of the price, measured across three coding benchmarks for day-to-day routine tasks: DeepSWE 1.1, Terminal Bench 2.1 and SWE-Atlas [1][4]. The comparison set is deliberately modest: Flash is not trying to beat the best models in the world, only to handle the bulk of ordinary work at a price that makes heavy use affordable.",
+          "sourceIds": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "That is where the economics get interesting for students and small teams. A model that costs 5 cents per million input tokens during its promotion can absorb the exploratory use that a premium model would punish: repeated explanations of unfamiliar code, draft after draft of a small utility or a long debugging session with many turns [8]. The risk is the reverse: if the model is too weak for a task, the time lost to wrong answers costs more than the tokens saved. Flash is available in GitHub Copilot and in a limited-access preview in Microsoft Foundry [1][7]. Whether it reaches Copilot's free tier is worth checking before planning a project around it.",
+          "sourceIds": [
+            1,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "MAI Cyber 2 Flash: security work for less than 2 percent of the cost",
+      "paragraphs": [
+        {
+          "text": "Cyber 2 Flash is the most striking claim in the announcement and the one with the clearest practical use. Microsoft says it completed 92.3 percent of tasks on the CyberGym-E2E benchmark for real-world vulnerability discovery, against 91.5 percent for OpenAI GPT-6 Astra, at less than 2 percent of the cost per task, with a one-million-token context window [4][6]. A security model that matches the best rival while costing a fiftieth as much per task would change how often teams can afford to scan their own systems.",
+          "sourceIds": [
+            4,
+            6
+          ]
+        },
+        {
+          "text": "The list price behind that claim is 10 cents per million input tokens and 50 cents per million output tokens, which Microsoft presents as 1 percent of GPT-6 Astra's 10 dollars and 50 dollars [6][5]. Output tokens also cost 86 percent less than its predecessor, MAI Cyber 1.1 Flash [1]. Two limits matter here. First, Microsoft excluded 92 of CyberGym-E2E's 905 tasks from scoring for every model, because they drew on the same open-source projects and vulnerability reports as some training data [4][6]. Second, Cyber 2 Flash is restricted to verified defenders through Microsoft's Codename MDASH system and replaces the existing model there for eligible customers from mid-December 2026 [4][9].",
+          "sourceIds": [
+            1,
+            4,
+            5,
+            6,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "MAI Image 2.7: the top-ranked image editor",
+      "paragraphs": [
+        {
+          "text": "Image 2.7 takes the number one spot on the Artificial Analysis image-editing leaderboard, outperforming GPT Image 2.6 Sunburst at one fifth of the price, about 35 dollars per 1,000 images, with the Flash variant at about 10 dollars per 1,000 [1][6]. For text-to-image generation the same model ranks fourth, which Microsoft presents as making it the second-best lab overall [1]. The editing rank is the more useful number, since editing fills real design workflows.",
+          "sourceIds": [
+            1,
+            6
+          ]
+        },
+        {
+          "text": "The price gap matters because image work is volume work. A team that generates hundreds of variants while testing a layout pays for every one of them. A fivefold price difference compounds fast. The Flash variant exists for that high-volume scenario, bringing image generation down to roughly a cent per image [1]. Both Image 2.7 variants are available in Microsoft Foundry [1]. The ranking comes from Artificial Analysis, an independent leaderboard, which gives the number more weight than a purely internal benchmark. A leaderboard still measures a fixed set of editing tasks rather than the messy reality of a client brief.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "MAI Realtime 1 and Dragon Copilot Transcribe: voice at scale",
+      "paragraphs": [
+        {
+          "text": "Realtime 1 is Microsoft's first speech-to-speech model, built for natural low-latency conversation. In Microsoft's own evaluations it outperformed GPT-Realtime 2.1 across external and Dynamics 365 benchmarks. It starts at 1 cent per audio minute [1][10]. A cent a minute lets a support team or a tutoring service keep a voice agent running all day without watching the meter. The model is available to try in MAI Labs, with registration open for wider access [1].",
+          "sourceIds": [
+            1,
+            10
+          ]
+        },
+        {
+          "text": "The more proven voice product in the family is Dragon Copilot Transcribe, built on MAI Transcribe 2. It already powers 10 million patient encounters a month, with multilingual error rates halved. It is in the hands of a third of physicians in the United States [1]. Those are deployment numbers rather than benchmark numbers. They carry a different kind of weight. Transcribe is a working product with a measured user base while Realtime 1 is a new capability whose benchmark win still needs independent confirmation.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Decision 1.1: the router that picks the cheapest good model",
+      "paragraphs": [
+        {
+          "text": "Decision 1.1 is the least glamorous model in the family and possibly the most important for anyone paying the bill. It is a routing model that sits in front of other models and sends each request to the cheapest one that can handle it, so bigger pricier models are only used when genuinely needed [1][9]. Microsoft says it is 50 times faster and 79 times cheaper than GPT-6.1 Sol, scores 68 on Artificial Analysis's Decision Index against 62 for the previous version. It is already used by 4,000 customers [1][9].",
+          "sourceIds": [
+            1,
+            9
+          ]
+        },
+        {
+          "text": "Routing is the quiet answer to the cost problem behind this announcement. Most requests sent to a frontier model do not need a frontier model. A simple classification, a short summary or a routine code edit can be handled by a small cheap model with no visible loss of quality. The expensive model only earns its price on the hard cases. The catch is that a router is only as good as its judgement. Teams adopting one should measure the error rate on their own traffic rather than trusting a leaderboard [1][9], because a router that misroutes 5 percent of requests can erase the savings it was bought to deliver.",
+          "sourceIds": [
+            1,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "MAI Licensed Weights: frontier models under your own control",
+      "paragraphs": [
+        {
+          "text": "Licensed Weights is the part of the announcement aimed at boardrooms rather than developers. It lets a business take a frontier MAI model, customise it with proprietary data and run it securely inside its own Azure environment, keeping control over access while data and adaptations stay its own [1][3]. Microsoft frames the offer around a concern it hears again and again: leaders do not want to pour their intelligence into someone else's model. They also do not trust open weights whose origin and behaviour they cannot verify [1].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The example Microsoft gives is AT&T, which developed a MAI custom model for 5G network operation analytics that outperformed GPT-6.1 Sol at 50 times cheaper cost [1]. That is a single customer story from the vendor, not an independent case study. Some organisations will never send their most valuable data to a shared model. Licensed Weights is Microsoft's answer to that refusal. The offer signals a second wave: owning a version of that intelligence tuned to one company's data and running inside its own walls.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Maia 200: the chip underneath the announcement",
+      "paragraphs": [
+        {
+          "text": "No model family runs on good intentions. Microsoft used the same announcement to confirm that its second-generation Maia 200 accelerator is now in production running its largest models, delivering 1.7 times more tokens per watt than leading GPU infrastructure, with deployment across the United States, Europe and Australia [1][3]. The chip is the reason the prices in this article are possible at all: a model running on your own silicon costs power and hardware rather than a rival's margin.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "That link between hardware and price is the deeper story of the announcement. It connects directly to a trend TechnoGalaxy has followed all year: AI companies of every size moving away from general-purpose GPUs toward chips built for their own workloads. Our earlier guide to that shift is \"The custom-silicon rebellion loosening NVIDIA's grip on AI\" at https://technogalaxy.tech/blogposts/the-custom-silicon-rebellion-loosening-nvidias-grip-on-ai/ The 1.7 times figure is Microsoft's own claim. It compares tokens per watt against leading GPU infrastructure rather than against a named chip [1]. A ratio without a named baseline is hard to check. The verifiable part is simpler: Maia 200 is in production and it is running Microsoft's largest models.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What this means if you build with AI",
+      "paragraphs": [
+        {
+          "text": "The honest summary is narrower than the headlines and more useful than the scepticism. Microsoft has not beaten the frontier labs on capability. It has built a family of specialised models that get close enough on everyday work at a price that changes what teams can afford. The coding models say so themselves: they are tuned for everyday developer work, not for fundamental science or very long-horizon agent tasks [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "For developers the next step is practical. Code 2 and Code 2 Flash are already inside GitHub Copilot, so the test costs nothing [1][7]. Try Code 2 on a real task and try Flash on the routine half of your workload. Then compare the results against the model you use now. Our guides \"Free AI tools every student should actually use\" at https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/ and \"Free developer tools every student should claim before graduating\" at https://technogalaxy.tech/blogposts/free-developer-tools-every-student-should-claim-before-graduating/ cover the wider free tier landscape. For teams the question is whether the whole system delivers the same quality at a lower monthly bill. Both are worth a pilot on real traffic before any commitment [1][3]. The benchmarks here are a starting point, not a verdict. The verdict comes from your own workload, measured in your own money, over a month of real use.",
+          "sourceIds": [
+            1,
+            3,
+            7
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What are Microsoft MAI models?",
+      "answer": "MAI models are Microsoft's own family of AI models, announced at Ignite on 17 November 2026. The seven-model family covers coding, cybersecurity, image editing, live speech, transcription and model routing, with each model specialised for one job rather than general purpose use [1][3].",
+      "sourceIds": [
+        1,
+        3
+      ]
+    },
+    {
+      "question": "Is MAI Code 2 cheaper than GPT-6.1 Sol?",
+      "answer": "Microsoft says Code 2 reaches 98 percent of GPT-6.1 Sol coding quality at about 40 percent of the price, averaged over four benchmarks. The comparison uses a 50 percent promotional price, so at full price the cost would be about 80 percent of Sol. The figures are Microsoft's own and no independent testing existed at launch [1][5].",
+      "sourceIds": [
+        1,
+        5
+      ]
+    },
+    {
+      "question": "Where can I try MAI Code 2?",
+      "answer": "MAI Code 2 is available in GitHub Copilot. Code 2 Flash is also in a limited-access preview in Microsoft Foundry [1][7]. The fastest test is to switch models inside Copilot and run both on your own code.",
+      "sourceIds": [
+        1,
+        7
+      ]
+    },
+    {
+      "question": "What is MAI Cyber 2 Flash?",
+      "answer": "It is Microsoft's security model for finding vulnerabilities in real software. It completed 92.3 percent of tasks on the CyberGym-E2E benchmark against 91.5 percent for GPT-6 Astra, at less than 2 percent of the cost per task. It is restricted to verified defenders through Microsoft's MDASH system [4][6].",
+      "sourceIds": [
+        4,
+        6
+      ]
+    },
+    {
+      "question": "What is Maia 200?",
+      "answer": "Maia 200 is Microsoft's second-generation AI accelerator chip. Microsoft says it is now in production running its largest models and delivers 1.7 times more tokens per watt than leading GPU infrastructure. It is the hardware that makes the MAI price cuts possible [1][3].",
+      "sourceIds": [
+        1,
+        3
+      ]
+    }
+  ]
+}
