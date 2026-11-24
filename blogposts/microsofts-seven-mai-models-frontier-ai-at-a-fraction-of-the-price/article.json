@@ -35,7 +35,7 @@
   },
   "deskRevision": {
     "postId": "fa3a8542-36f6-4fab-8127-47c604f035af",
-    "version": 2
+    "version": 3
   },
   "editorial": {
     "status": "editor-authored",
@@ -43,7 +43,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-24T04:00:00.000Z",
-  "dateModified": "2026-11-24T04:00:00.000Z",
+  "dateModified": "2026-11-24T05:11:09.859Z",
   "image": "blogposts/microsofts-seven-mai-models-frontier-ai-at-a-fraction-of-the-price/images/cover.jpg",
   "thumbnail": "blogposts/microsofts-seven-mai-models-frontier-ai-at-a-fraction-of-the-price/images/cover.jpg",
   "imageAlt": "Seven glowing emerald geometric nodes connected by thin copper lines in a network over a dark graphite background, one large central node with six smaller nodes around it.",
