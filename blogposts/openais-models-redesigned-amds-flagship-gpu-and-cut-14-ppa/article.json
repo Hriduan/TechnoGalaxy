@@ -35,7 +35,7 @@
   },
   "deskRevision": {
     "postId": "c10a8a0a-c4e1-472d-82aa-e309c8631629",
-    "version": 2
+    "version": 3
   },
   "editorial": {
     "status": "editor-authored",
@@ -43,7 +43,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-25T04:00:00.000Z",
-  "dateModified": "2026-11-25T04:00:00.000Z",
+  "dateModified": "2026-11-25T05:10:46.410Z",
   "image": "blogposts/openais-models-redesigned-amds-flagship-gpu-and-cut-14-ppa/images/cover.jpg",
   "thumbnail": "blogposts/openais-models-redesigned-amds-flagship-gpu-and-cut-14-ppa/images/cover.jpg",
   "imageAlt": "Abstract emerald silicon chip die with glowing copper circuit traces rearranging into a tighter pattern on dark graphite, no text, no living creatures.",
