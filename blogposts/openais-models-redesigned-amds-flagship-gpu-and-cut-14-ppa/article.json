@@ -1,0 +1,494 @@
+{
+  "slug": "openais-models-redesigned-amds-flagship-gpu-and-cut-14-ppa",
+  "publicSlug": "openais-models-redesigned-amds-flagship-gpu-and-cut-14-ppa",
+  "title": "OpenAI's models redesigned AMD's flagship GPU and cut 14% PPA",
+  "description": "OpenAI's models rewrote AMD's flagship GPU circuits for up to 14% better power, performance and area. The changes are already heading for silicon.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "OpenAI chip design",
+    "AMD GPU PPA",
+    "Jalapeño chip",
+    "GPT-Synopsys",
+    "SystemVerilog RTL",
+    "RISC-V AI",
+    "AI-designed chips",
+    "chip design automation"
+  ],
+  "takeaways": [
+    "OpenAI reported on 18 November 2026 that its models delivered up to 14% better power, performance and area on AMD's flagship GPU designs by rewriting SystemVerilog RTL.",
+    "AMD has already put some of the model-written changes into a design sent for manufacturing and written the rest into production design files.",
+    "OpenAI's own Jalapeño inference chip carries the same approach: model-proposed changes cut standard-cell area by about 13% in the vector unit and 10% in the matrix unit and were proven in silicon.",
+    "On two open-source RISC-V cores, the newest model GPT-6.2 Astra scored highest across 9,881 test runs, roughly doubling the previous generation on one core.",
+    "The results are vendor-reported. AMD has published no figures of its own and no finished AMD silicon has been measured yet."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "c10a8a0a-c4e1-472d-82aa-e309c8631629",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "c10a8a0a-c4e1-472d-82aa-e309c8631629",
+    "version": 2
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-25T04:00:00.000Z",
+  "dateModified": "2026-11-25T04:00:00.000Z",
+  "image": "blogposts/openais-models-redesigned-amds-flagship-gpu-and-cut-14-ppa/images/cover.jpg",
+  "thumbnail": "blogposts/openais-models-redesigned-amds-flagship-gpu-and-cut-14-ppa/images/cover.jpg",
+  "imageAlt": "Abstract emerald silicon chip die with glowing copper circuit traces rearranging into a tighter pattern on dark graphite, no text, no living creatures.",
+  "imageCaption": "Cover illustration: a chip die whose copper traces rearrange into a tighter pattern. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/openais-models-redesigned-amds-flagship-gpu-and-cut-14-ppa/images/inline-1.jpg",
+      "alt": "Abstract dark graphite data centre hall with rows of server racks glowing with emerald lights and thin copper cabling, no text, no living creatures",
+      "caption": "Context illustration: a data centre hall where thousands of accelerators run the models that design their successors. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 738,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/openais-models-redesigned-amds-flagship-gpu-and-cut-14-ppa/images/inline-2.jpg",
+      "alt": "Abstract magnified chip floorplan with emerald logic blocks joined by flowing copper interconnect streams, one stream rerouted into a shorter straighter path, no text, no living creatures",
+      "caption": "Mechanism illustration: a chip floorplan with copper interconnects, one stream rerouted into a shorter path. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/openais-models-redesigned-amds-flagship-gpu-and-cut-14-ppa/images/inline-3.jpg",
+      "alt": "Abstract three emerald accelerator chip packages standing in a row on dark graphite, growing larger from left to right, with copper edge accents, no text, no living creatures",
+      "caption": "Perspective illustration: three accelerator packages in a row, each larger than the last. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 9,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Advancing chip design with OpenAI models",
+      "url": "https://openai.com/index/advancing-chip-design-with-our-models",
+      "publisher": "OpenAI",
+      "accessedAt": "2026-11-25"
+    },
+    {
+      "id": 2,
+      "title": "OpenAI Reports Model-Driven Gains in AMD Flagship Chip Designs",
+      "url": "https://www.unite.ai/openai-reports-model-driven-gains-in-amd-flagship-chip-designs/",
+      "publisher": "Unite.AI",
+      "accessedAt": "2026-11-25"
+    },
+    {
+      "id": 3,
+      "title": "OpenAI Chip Design: 14% PPA Gains on AMD's GPU",
+      "url": "https://i10x.ai/news/openai-chip-design-amd-gpu-14-percent-ppa-jalapeno",
+      "publisher": "i10x",
+      "accessedAt": "2026-11-25"
+    },
+    {
+      "id": 4,
+      "title": "OpenAI and Synopsys Announce GPT-Synopsys: Frontier Intelligence to Revolutionize Chip Design",
+      "url": "https://investor.synopsys.com/news/news-details/2026/OpenAI-and-Synopsys-Announce-GPT-Synopsys-Frontier-Intelligence-to-Revolutionize-Chip-Design/default.aspx",
+      "publisher": "Synopsys",
+      "accessedAt": "2026-11-25"
+    },
+    {
+      "id": 5,
+      "title": "OpenAI's Models Redesigned AMD's Flagship GPU — 14% Better in Under Five Months",
+      "url": "https://paktechstan.com/article/openai-s-models-redesigned-amd-s-flagship-gpu-14-better-in-under-five-months",
+      "publisher": "PakTechStan",
+      "accessedAt": "2026-11-25"
+    },
+    {
+      "id": 6,
+      "title": "Custom AI Silicon: OpenAI, Anthropic, Hyperscalers, Huawei and the Battle with Nvidia, AMD and Broadcom",
+      "url": "https://techblog.comsoc.org/2026/10/25/custom-ai-silicon-openai-anthropic-hyperscalers-and-the-battle-with-nvidia-amd-and-broadcom/",
+      "publisher": "IEEE ComSoc Technology Blog",
+      "accessedAt": "2026-11-25"
+    },
+    {
+      "id": 7,
+      "title": "OpenAI's Jalapeño chip bets that cheaper AI is about moving less data",
+      "url": "https://www.i-scoop.eu/openai-jalapeno-chip/",
+      "publisher": "i-scoop",
+      "accessedAt": "2026-11-25"
+    },
+    {
+      "id": 8,
+      "title": "OpenAI Eyes Google Chip Ownership as Three-Vendor Silicon Strategy Takes Shape",
+      "url": "https://www.techtimes.com/articles/329677/20261029/openai-eyes-google-chip-ownership-three-vendor-silicon-strategy-takes-shape.htm",
+      "publisher": "TechTimes",
+      "accessedAt": "2026-11-25"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The result in one paragraph",
+      "paragraphs": [
+        {
+          "text": "On 18 November 2026 OpenAI published a technical report with a claim the chip industry has been waiting to see tested on real hardware. Its frontier models rewrote the circuit code of AMD's flagship GPU designs and delivered up to 14% better power, performance and area than baselines AMD engineers had already optimised hard. OpenAI describes the work as roughly a year of design progress compressed into less than five months. AMD has already included some of the model-written changes in a design sent for manufacturing and added the rest to its production design files for future versions.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "That last sentence is what separates this report from a benchmark demo. A percentage on a slide is easy to dismiss. A change inside a design that has gone to the factory is not. The report also covers AMD's next-generation flagship CPU, where AMD verified single-digit percentage gains across key blocks using model-written designs.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What PPA actually measures",
+      "paragraphs": [
+        {
+          "text": "PPA stands for power, performance and area. Chip engineers use the three together because improving one usually costs another. A faster circuit often burns more power. A smaller circuit often runs slower. When OpenAI says up to 14% PPA improvement it means the combined trade-off moved in the right direction by that much on the blocks the models touched.",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "The number needs its context kept beside it. Fourteen percent is a maximum on one set of flagship GPU designs, not an average across every block. OpenAI gave no breakdown of the figure between power, speed and area. It named no AMD product. It reported no measurements from finished AMD silicon. The honest reading is narrower than the headline and still striking: on designs that had already been through heavy human optimisation, a model found another tenth or so of headroom.",
+          "sourceIds": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "A tenth matters at this scale because a data centre buys thousands of accelerators and pays for every watt they draw for years. A 14% improvement in the power-performance-area balance feeds directly into the cost of running models, which is where most AI infrastructure spending now sits.",
+          "sourceIds": [
+            3,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How a model rewrites a circuit",
+      "paragraphs": [
+        {
+          "text": "Chips are described in code before they are built. Engineers write SystemVerilog RTL, a hardware description language that spells out what each circuit does cycle by cycle. OpenAI's models worked directly on this code. They read the RTL, reasoned about what each block was doing and rewrote it so the same behaviour came out cheaper in power, faster in execution or smaller in area.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "OpenAI's own description of the capability is bold. The company wrote that it has observed the model reason about RTL at the level of an expert microarchitect. The model can rewrite circuits that perform calculations, circuits that control operations and circuits that move data between blocks. That is the whole job of a digital designer, stated as three verbs: compute, control and move.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The work started modestly. OpenAI began using GPT-o3 mini to help design Jalapeño, its first custom inference chip, in early 2025. Even that early model found improvements worth keeping. The team scaled the approach to newer models and harder blocks.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Verification is the safety net",
+      "paragraphs": [
+        {
+          "text": "A model that rewrites circuits is only useful if every rewrite can be trusted. A wrong change in RTL does not crash a program. It ships as broken silicon. OpenAI's answer is to keep the model inside the industry's existing verification workflow rather than beside it. Every rewrite went through Synopsys electronic design automation tools, which checked that the rewritten block behaved identically to the original and measured the power, performance and area trade-offs.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "This is the detail that makes the report credible as engineering rather than as a demo. Functional equivalence checking is the standard proof that a modified circuit still does its job. The model proposes and the tools dispose. A change that fails a check never reaches a design file. A change that passes is measured rather than believed.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What AMD is putting into silicon",
+      "paragraphs": [
+        {
+          "text": "The AMD work has two parts. On the flagship GPU, model-written changes delivered up to 14% PPA improvement against heavily optimised baselines. Some of those changes are already in a design AMD sent for manufacturing. The rest sit in production design files for future versions. On the upcoming next-generation flagship CPU, AMD verified single-digit percentage PPA gains across key blocks using designs the models wrote.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Read that carefully and one gap stands out. AMD has not published its own figures. The 14% and the single-digit CPU results come from OpenAI's post alone. No independent party has run the same flow and confirmed the numbers. That does not make the numbers wrong. It makes them single-source claims from a company with a commercial interest in the result. Any honest account has to say so.",
+          "sourceIds": [
+            3,
+            5
+          ]
+        },
+        {
+          "text": "The context around the collaboration is commercial as well. OpenAI and AMD already have a deep supply relationship, including a six-year agreement for AMD infrastructure. OpenAI also holds rights to buy up to 160 million AMD shares. The design work sits inside a partnership, not at arm's length, which is one more reason to want AMD's own numbers before treating the headline as settled fact.",
+          "sourceIds": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Jalapeño: the chip that proved it first",
+      "paragraphs": [
+        {
+          "text": "Before AMD, there was Jalapeño. OpenAI unveiled its first custom inference chip with Broadcom on 24 June 2026. The chip is an accelerator built from scratch for running large language models rather than training them. OpenAI designed the architecture, Broadcom handled silicon implementation and networking and TSMC manufactures the silicon. Initial deployment is planned for the end of 2026 with wider rollout through 2027.",
+          "sourceIds": [
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "text": "Jalapeño is where the model-assisted design method grew up. OpenAI started using GPT-o3 mini on the chip in early 2025. The team estimates that model-proposed changes cut standard-cell area by about 13% in the vector unit and 10% in the matrix unit. These optimisations were proven in silicon during the chip's bring-up.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Two examples show what the model actually did. One multiplier redesign in the matrix unit used about 15% less cell area in synthesis while cutting latency from two clock cycles to one. A separate adder redesign cut cell area by about 15% while keeping its two-cycle latency. The chip went from first RTL code to tape-out in roughly nine months, a pace OpenAI calls the fastest high-performance ASIC cycle it knows of.",
+          "sourceIds": [
+            1,
+            2,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The RISC-V scoreboard",
+      "paragraphs": [
+        {
+          "text": "Production results tell you what happened once. A controlled evaluation tells you whether the capability is improving. OpenAI ran both. It tested five model generations, GPT-5.5, GPT-5.6 Sol, GPT-6 Astra, GPT-6.1 Sol and GPT-6.2 Astra, on PicoRV32 and Ibex. PicoRV32 is a compact core designed for reprogrammable chips called FPGAs. Ibex is the embedded processor inside OpenTitan's security chip. Each is a complete processor core for embedded and microcontroller-class workloads.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "The evaluation covered 9,881 scored runs across both tasks, both cores and all token budgets. Each model received the original hardware description and was asked to raise throughput. At a comparable budget of about 112,000 tokens per run, GPT-6.2 Astra had the highest average score on both cores. On PicoRV32 its score at that budget was about twice GPT-6 Astra's. GPT-6.1 Sol also outscored GPT-5.6 Sol on both cores.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Throughput was measured honestly. For each core OpenAI took the geometric mean of instructions per clock across hidden workloads and multiplied it by the maximum clock frequency estimated with Yosys, an open-source synthesis tool. The best observed throughput under the same constraints scored 1.0 and the averages included zero-scoring runs, so failures dragged the average down rather than being quietly dropped.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Building from a spec beats fixing old code",
+      "paragraphs": [
+        {
+          "text": "The second task in the evaluation is the more interesting one. Instead of improving an existing core, each model received written requirements and templates showing how the core connects to the rest of the system. The model chose how data would move through the core and how to divide the work into stages. At about 112,000 tokens per run, all five models scored higher when they designed a core from written requirements than when they tried to improve the existing design.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "OpenAI is candid about why that gap may flatter the models. Designing from a specification lets a model drop features found in the original cores, such as performance counters and additional instructions, that do little to improve throughput on the test workloads. Those omissions could explain part of the score advantage. Requiring the features, tightening the circuit-area limit and checking timing after physical synthesis would make the test more representative of production chip design.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "That caveat is worth more than it looks. It shows a lab willing to mark its own homework. A model that designs a fast core by quietly deleting the instrumentation engineers rely on has not beaten the human design. It has changed the assignment. The fix is to write the assignment properly. OpenAI says so in its own report.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "GPT-Synopsys and the tool-using model",
+      "paragraphs": [
+        {
+          "text": "The report points at a next step that could matter more than any single percentage. OpenAI is partnering with Synopsys to train GPT-Synopsys, a specialised model that uses Synopsys electronic design automation tools the way expert chip designers do. The agreement was signed on 30 September 2026. It is multi-year, covers joint development and go-to-market work and includes revenue sharing. OpenAI licenses Synopsys tools to train the model.",
+          "sourceIds": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "The idea is to move the model from advising on designs to operating the tools that build them. Engineers would delegate objectives such as PPA optimisation and timing closure. Agents would run the tools, interpret results and iterate toward verified outcomes for engineer review.",
+          "sourceIds": [
+            4,
+            2
+          ]
+        },
+        {
+          "text": "Trust is the gating question for a tool that touches production designs. Synopsys says customer design data will not be used to train GPT-Synopsys. The data is encrypted at rest and in transit, with configurable retention, audit and permission controls. No release date or price has been announced, so the promise is real but the product is not yet something a chip team can buy.",
+          "sourceIds": [
+            4,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why the chip industry should pay attention",
+      "paragraphs": [
+        {
+          "text": "Step back and the pattern is bigger than one report. Google, Amazon, Microsoft, Meta, OpenAI and Anthropic are all building their own AI silicon to cut their dependence on Nvidia. Google added two TPU systems in November. OpenAI has Jalapeño. Anthropic is assembling an in-house chip-design team. The companies buying the most compute now want to design it too.",
+          "sourceIds": [
+            6,
+            1
+          ]
+        },
+        {
+          "text": "Model-assisted design accelerates that shift in two ways. First, it shortens design cycles. If a model can find in months what used to take a hardware generation, GPUs, CPUs and custom accelerators can iterate faster. Second, it lowers the expertise barrier. A small team with a strong model and trusted verification tools can attempt optimisations that once needed a large senior design group.",
+          "sourceIds": [
+            3,
+            6
+          ]
+        },
+        {
+          "text": "The economics point the same way. Jalapeño is reported to deliver 1.5 to 1.9 times more tokens per watt than Nvidia's Blackwell systems from a 700-watt part, according to company-reported figures. The chip is not for sale. OpenAI uses it internally for ChatGPT, Codex and its API. The message to the industry is that the largest AI lab now treats silicon as a core capability rather than a purchase decision.",
+          "sourceIds": [
+            7,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What is still unproven",
+      "paragraphs": [
+        {
+          "text": "A fair report needs its limits stated plainly. This one has several. AMD has published no figures of its own. No third party has reproduced the 14% result. No AMD product has been named as the carrier of the model-written changes, so no outsider can check which shipping chip benefits. No measurements from finished AMD silicon exist yet.",
+          "sourceIds": [
+            3,
+            5
+          ]
+        },
+        {
+          "text": "The evaluation limits matter too. Timing was not checked after physical synthesis, which is where a design that looks fast on paper can fail in silicon. The specification-based scores carry the omitted-features caveat described above. OpenAI has said nothing about what the work costs to run per block.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "GPT-Synopsys is a plan, not a product. The partnership is signed and early customer engagements are underway. There is no release date, no price and no public demonstration of the model driving Synopsys tools end to end on a production design. Until those arrive, the right stance is interested and sceptical in equal measure.",
+          "sourceIds": [
+            4,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What this means if you are learning chip design",
+      "paragraphs": [
+        {
+          "text": "For students the report is useful in a different way. It names the exact skills the industry is about to reward. The work sits at the meeting point of two fields. Digital design is one, where you write RTL and reason about pipelines and area. Machine learning is the other, where you steer a model and check its output. The chip workforce gap is already wide, with tens of thousands of unfilled roles. A student who can work both sides of that meeting point is suddenly very employable.",
+          "sourceIds": [
+            1,
+            6
+          ]
+        },
+        {
+          "text": "The encouraging part is how open the practice ground is. The evaluation used PicoRV32 and Ibex, both open-source cores, plus Yosys, an open-source synthesis tool. A student can download the same cores, read the same RTL and attempt the same optimisation task the models faced.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Start with the fundamentals rather than the model. Learn what RTL describes and how a pipeline stage works. Learn to read a synthesis report and to check functional equivalence. Then use a model the way OpenAI does: as a proposer of changes that must survive verification, never as an authority. The engineers who will thrive are the ones who can tell when the model is wrong.",
+          "sourceIds": [
+            1,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is PPA in chip design?",
+      "answer": "PPA stands for power, performance and area. It is the three-way trade-off chip engineers optimise together, because a faster circuit often uses more power and a smaller circuit often runs slower. OpenAI reported up to 14% PPA improvement on AMD's flagship GPU designs.",
+      "sourceIds": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "question": "Did an AI design a whole chip on its own?",
+      "answer": "No. OpenAI's models rewrote parts of the circuit code for Jalapeño and for AMD's GPU and CPU designs. Every change was checked with Synopsys verification tools. Engineers stayed in charge of the design and the review.",
+      "sourceIds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "question": "What is Jalapeño?",
+      "answer": "Jalapeño is OpenAI's first custom inference chip, unveiled with Broadcom on 24 June 2026. It is built for running large language models rather than training them. TSMC manufactures it, with initial deployment planned for the end of 2026.",
+      "sourceIds": [
+        1,
+        7
+      ]
+    },
+    {
+      "question": "What is GPT-Synopsys?",
+      "answer": "GPT-Synopsys is a specialised model OpenAI and Synopsys are building together under a multi-year agreement signed on 30 September 2026. It is meant to operate Synopsys electronic design automation tools the way expert chip designers do. No release date or price has been announced.",
+      "sourceIds": [
+        1,
+        4
+      ]
+    },
+    {
+      "question": "Can students try the same chip design tasks?",
+      "answer": "Yes. OpenAI evaluated its models on PicoRV32 and Ibex, both open-source RISC-V cores. It measured results with Yosys, an open-source synthesis tool. Students can download the same cores and attempt the same optimisation tasks for free.",
+      "sourceIds": [
+        1,
+        2
+      ]
+    }
+  ]
+}
