@@ -1,0 +1,525 @@
+{
+  "slug": "gemini-4-neon-the-middle-model-that-outruns-carbon",
+  "publicSlug": "gemini-4-neon-the-middle-model-that-outruns-carbon",
+  "title": "Gemini 4 Neon: the middle model that outruns Carbon",
+  "description": "Google's Gemini 4 Neon pairs near-Carbon reasoning with three times the speed at $3 per million tokens and replaces Argon for Pro subscribers.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Gemini 4 Neon",
+    "Google Gemini",
+    "AI coding model",
+    "Gemini API pricing",
+    "AI agents",
+    "Artificial Analysis Intelligence Index",
+    "Google Antigravity",
+    "thinking levels"
+  ],
+  "takeaways": [
+    "Gemini 4 Neon launched 18 November 2026 as the middle tier of the Gemini 4 family, between Carbon and Hydrogen, and replaces Argon in the Gemini app.",
+    "It scores 61 on the Artificial Analysis Intelligence Index at its xhigh thinking level, third overall, and leads the Coding Agent Index at 58.6.",
+    "Google reports task completion three times faster than Carbon at 60 percent of the cost, with a 32 percent lower cost per task at the default high level.",
+    "Pricing is $3 per million input tokens and $15 per million output tokens, with a 1 million-token window and four thinking levels from low to xhigh.",
+    "Neon is available through the paid Gemini API, the Gemini app for Pro and Ultra subscribers, Antigravity and Gemini for business, and Orchestrator can pair Neon as planner with Hydrogen as executor.",
+    "Every headline figure is vendor-reported and awaits independent reproduction, and the safety numbers come from Google’s own evaluations."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "73c58a99-7835-42ac-8149-f60340b5e282",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "73c58a99-7835-42ac-8149-f60340b5e282",
+    "version": 6
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-26T04:00:00.000Z",
+  "dateModified": "2026-11-26T04:00:00.000Z",
+  "image": "blogposts/gemini-4-neon-the-middle-model-that-outruns-carbon/images/cover.jpg",
+  "thumbnail": "blogposts/gemini-4-neon-the-middle-model-that-outruns-carbon/images/cover.jpg",
+  "imageAlt": "Glowing neon-green tiered structure between darker graphite tiers with copper accent lines, no text, no living creatures.",
+  "imageCaption": "Cover illustration: a glowing neon middle tier rising between darker model tiers in emerald plus mint over graphite with copper accents. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/gemini-4-neon-the-middle-model-that-outruns-carbon/images/inline-1.jpg",
+      "alt": "Three abstract tiers in emerald plus mint plus graphite with copper accents, the middle tier glowing neon green, no text, no living creatures",
+      "caption": "Context illustration: the three-tier Gemini 4 family with Neon glowing in the middle. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/gemini-4-neon-the-middle-model-that-outruns-carbon/images/inline-2.jpg",
+      "alt": "A circular balance dial with mint light beams on one side and emerald glow on the other over a graphite console with copper markers, no text, no living creatures",
+      "caption": "Mechanism illustration: a balance dial weighing reasoning depth against task speed. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/gemini-4-neon-the-middle-model-that-outruns-carbon/images/inline-3.jpg",
+      "alt": "Six glowing workspace panels connected by mint light streams to a central hexagonal plan node over graphite with copper accents, no text, no living creatures",
+      "caption": "Perspective illustration: parallel agent workspaces orchestrated from a single plan node. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 8,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Introducing Gemini 4 Neon",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
+      "publisher": "Google",
+      "accessedAt": "2026-11-26"
+    },
+    {
+      "id": 2,
+      "title": "Gemini 4 Neon launches: Carbon quality at Flash speeds, for AI Pro",
+      "url": "https://9to5google.com/2026/11/18/gemini-4-neon-announcement/",
+      "publisher": "9to5Google",
+      "accessedAt": "2026-11-26"
+    },
+    {
+      "id": 3,
+      "title": "Google's latest midtier model Gemini 4 Neon is three times faster than Carbon and wins on some metrics",
+      "url": "https://siliconangle.com/2026/11/18/googles-latest-midtier-model-gemini-4-neon-is-three-times-faster-than-carbon-and-wins-on-some-metrics/",
+      "publisher": "SiliconANGLE",
+      "accessedAt": "2026-11-26"
+    },
+    {
+      "id": 4,
+      "title": "Google launches Gemini 4 Neon with Opus 5.5-level coding performance at 25% lower API token prices",
+      "url": "https://venturebeat.com/technology/google-launches-gemini-4-neon-with-opus-5-5-level-coding-performance-at-25-lower-api-token-prices",
+      "publisher": "VentureBeat",
+      "accessedAt": "2026-11-26"
+    },
+    {
+      "id": 5,
+      "title": "Google releases Gemini 4 Neon AI model, rivals Claude Opus 5.5 and GPT-6.2 Sol",
+      "url": "https://www.digitaltrends.com/computing/google-says-gemini-4-neon-can-hang-with-claude-opus-5-5-and-gpt-6-2-sol-for-less/",
+      "publisher": "Digital Trends",
+      "accessedAt": "2026-11-26"
+    },
+    {
+      "id": 6,
+      "title": "Gemini 4 Neon brings 3x faster performance to complex coding tasks",
+      "url": "https://interestingengineering.com/ai-robotics/google-gemini-4-neon-faster-coding-research",
+      "publisher": "Interesting Engineering",
+      "accessedAt": "2026-11-26"
+    },
+    {
+      "id": 7,
+      "title": "Google ships Gemini 4 Neon, its fourth new Gemini model in a month",
+      "url": "https://the-decoder.com/google-ships-gemini-4-neon-its-fourth-new-gemini-model-in-a-month/",
+      "publisher": "The Decoder",
+      "accessedAt": "2026-11-26"
+    },
+    {
+      "id": 8,
+      "title": "Gemini 4 Neon in Google Antigravity",
+      "url": "https://antigravity.google/blog/gemini-4-neon-in-google-antigravity/",
+      "publisher": "Google Antigravity",
+      "accessedAt": "2026-11-26"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The middle tier arrives",
+      "paragraphs": [
+        {
+          "text": "On 18 November 2026 Google introduced Gemini 4 Neon, the fourth model in its Gemini 4 family in about four weeks. It follows the frontier model Carbon, the fast model Hydrogen and the earlier Argon tier, yet Neon is not another step up the same ladder. It is the middle ground Google had left empty: frontier-level reasoning for complex work that still finishes quickly [1][3][5].",
+          "sourceIds": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "The launch matters because the family was getting hard to choose from. Carbon handles the hardest long-horizon projects and Hydrogen covers fast everyday execution. The work in between — a tangled codebase, a long research brief, a multi-step agent job — had no obvious home. Argon was supposed to fill that gap and Google positioned it for the majority of software engineering and knowledge work, yet within a month Neon has taken its place [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Google frames Neon as the balance point, promising frontier-level intelligence with fast end-to-end task completion across complex software engineering, knowledge work and science workflows [1]. The rest of this article tests that promise against the numbers Google published and the independent checks that exist so far.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where Neon sits in the family",
+      "paragraphs": [
+        {
+          "text": "The Gemini 4 family now has a clear shape. Carbon stays at the top for the deepest long-horizon reasoning. Hydrogen stays at the bottom for rapid everyday execution. Neon sits between them, built for complex coding, analytical reasoning and production-grade enterprise workflows [1][2][5].",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "text": "That division mirrors how teams already split their work. A senior engineer designs the system while capable colleagues write the code, run the tests and check the change. Google makes the same split explicit across three models now: Carbon for architectural judgement, Neon for demanding daily coding and agentic work and Hydrogen for fast execution [1]. Our earlier look at Hydrogen explains the fast end of that split: https://technogalaxy.tech/blogposts/gemini-4-hydrogen-googles-fast-model-for-everyday-agents/.",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "The naming tells the same story. Carbon is a heavy element and Hydrogen is the lightest. Neon sits in the middle of the periodic table and Google uses the name to signal a model that balances depth with speed rather than choosing one over the other [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The model picker, redrawn",
+      "paragraphs": [
+        {
+          "text": "Neon replaces Argon outright. In the Gemini app the model picker now reads Auto, Everyday help with Hydrogen, Deeper analysis with Neon and Code and complex work with Carbon [2]. Argon leaves the picker entirely and the older 3.1 Pro model goes away at the same time, while 3.5 Flash-Lite becomes Auto for paid users [2][5].",
+          "sourceIds": [
+            2,
+            5
+          ]
+        },
+        {
+          "text": "The change is visible the moment a subscriber opens the app. Digital Trends reports that Neon has taken Argon's place under the Deeper analysis heading, with Hydrogen under Everyday help [5]. For paying users the choice is now a simple question of depth: everyday help, deeper analysis or the hardest work.",
+          "sourceIds": [
+            5
+          ]
+        },
+        {
+          "text": "What the picker hides is how fast this reshuffle happened. Argon launched alongside Carbon on 10 November and Neon replaces it eight days later [2][3]. A family that turns over its middle tier in just over a week moves at a pace its own users will need to keep up with.",
+          "sourceIds": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The headline number: 61",
+      "paragraphs": [
+        {
+          "text": "The most quoted figure in the launch is a single score. At its highest xhigh thinking level Neon scores 61 on the Artificial Analysis Intelligence Index, placing it third overall behind larger and slower models [1][3][4]. Artificial Analysis confirmed the placement itself, so the headline number has a check outside Google [3].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "The two models ahead of it set the context. Anthropic's Claude Fable 5.2 scores 65 and OpenAI's GPT-6.2 Astra scores 62, which puts Neon just behind the two biggest frontier models while running far faster than either [3]. Google's own comparison table puts Neon ahead of Claude Opus 5.5 at 59 and GPT-6.2 Sol at 57 on the same index [5].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "The honest limit is that one index never tells the whole story. An intelligence score blends many tasks into a single number and a model can lead on the blend while trailing on the specific work a reader cares about. The sections below break the headline apart benchmark by benchmark.",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Coding is where Neon leads",
+      "paragraphs": [
+        {
+          "text": "Neon makes its strongest case in code. It ranks first overall on the Artificial Analysis Coding Agent Index at 58.6 and scores 65.2 percent on Terminal-Bench 4.1, with 46.2 percent at its default high setting on FrontierCode 2.0 [1][2][6]. Those are the tests that track real developer work: multi-file debugging, refactoring across repositories and long agent sessions that hold together end to end.",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "text": "Google also points to its own harness results. On SWE-sweep Neon leads the mini-SWE harness at 12.8 percent and more than triples to a state-of-the-art 39.0 percent inside Google Antigravity, which Google presents as evidence that its own agent harness unlocks more of the model [1]. That last figure is a vendor measurement on a vendor harness, so it deserves more caution than the independent indexes.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Knowledge work and the long tail",
+      "paragraphs": [
+        {
+          "text": "Beyond code, Neon posts strong results across the knowledge-work benchmarks. It ranks second on the Vals Index at 70.9 percent and lands on the Pareto frontier there, while taking first place on both the Legal Research Bench and the Tax Agent Bench [1][2][4]. VentureBeat notes that the peer results come from public leaderboards whose snapshots predate Neon's release [4].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "The automation results are striking too. Neon takes first place on Zapier's AutomationBench at 56.3 percent and on Andon Labs' Vending-Bench 2 at 16,843 dollars, a long-horizon simulation of running a business [1][2]. It also scores 73.5 percent on Chartography for reading dense professional charts and performs on par with leading models on Agents' Last Exam version 1.1 at 75.8 percent [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Science and maths",
+      "paragraphs": [
+        {
+          "text": "Neon also leads on the science benchmarks Google chose to highlight. It is best in class on Terminal-Bench Science at 70.5 percent, on RiemannBench at 84.0 percent and on HLE-Diamond at 71.3 percent [1][2]. Those tests cover quantitative analysis, mathematics and technical research problems rather than everyday chat.",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "text": "The science results matter because they test reasoning rather than recall. A model can answer a factual question from memory yet fail a multi-step derivation that needs each step to follow from the last. Scores in the seventies and eighties on these benchmarks suggest Neon holds its reasoning together across longer chains, which is the same skill its coding results depend on [1][6].",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "text": "Here too the vendor caveat applies. The benchmarks are public tests with published methods, which makes them far more checkable than an internal evaluation, yet the figures still come from Google's own runs.",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Three times faster at 60 percent of the cost",
+      "paragraphs": [
+        {
+          "text": "The claim Google pushes hardest is not a score but a trade. In early evaluations Neon matched or exceeded Carbon in overall quality while completing tasks three times faster, according to Glean's AI product lead Thai Tran in Google's announcement [1][4]. SiliconANGLE reports the same comparison: Neon completes most tasks about three times as quickly as Carbon at costs of about 60 percent lower [3].",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "The cost figures give the claim shape. At its default high thinking level Neon pairs a high Artificial Analysis Intelligence Index score with a 32 percent lower cost per task than Carbon, with roughly 50 to 80 percent lower cost per task than top competing frontier models on the Vals Index and Agent Arena [1]. At xhigh it still costs 36 percent or more less per task than competing models at their highest setting [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Speed has a measured form too. Once it starts generating output, Neon streams about 110 tokens per second at xhigh, according to the launch-day reading from benchmark tracker Priors reported by VentureBeat, against 59 tokens per second for Carbon [4]. VentureBeat also notes that Google gives no absolute completion times for a matched Neon and Carbon workload, so the three-times figure rests on Google's own task measurements rather than a stopwatch anyone can repeat [4].",
+          "sourceIds": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What it costs",
+      "paragraphs": [
+        {
+          "text": "Neon is priced at $3 per million input tokens and $15 per million output tokens, with cached input at $0.15 per million tokens, a 95 percent discount [1][2][4]. The context window is 1 million tokens, the same as its siblings. The model ships with four thinking levels from low to xhigh with high as the default [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "The price only makes sense against the family. Neon costs twice as much per token as Hydrogen at $1.50 and $7.50, yet it sits above Carbon and Argon's introductory rate of $2 and $10 until 30 November [2][3]. From 1 December Carbon and Argon rise to $4 and $20, which leaves Neon 25 percent cheaper than the frontier tier on both input and output [2][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Students and small teams should read the price list with care. Neon has no free tier in the API and the Gemini app needs a paid Pro or Ultra subscription, so the practical entry point for a learner stays the free Hydrogen tier in Search and the free tools covered in our guide at https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/.",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where you can use it",
+      "paragraphs": [
+        {
+          "text": "Neon rolls out across Google's surfaces from launch day. Developers reach it through the paid Gemini API in Google AI Studio and Android Studio, while Pro and Ultra subscribers can select it in the Gemini app and in Google Antigravity. Enterprises get it through Gemini for business by API or model dropdown [1][4][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "The Antigravity rollout carries the most interesting detail. Orchestrator in Google Antigravity now supports pairing Neon as the planner with Hydrogen as the executor inside a single session [2]. That is a step up from the Carbon-planner pairing announced with Hydrogen: a cheaper planner directing the same fast workers, which suits teams that run many parallel agents under one plan [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Access is narrower than the model itself in one place. Neon for cyber rolls out to trusted defenders over the coming days as part of the Fairwind Program, the same gated channel Carbon uses for its cyber variant [1]. Neon is available to paying subscribers while its cyber variant starts behind a defender programme, a split worth remembering when judging the launch.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Safety at frontier speed",
+      "paragraphs": [
+        {
+          "text": "A faster model that acts on its own raises the stakes for safety and Google's announcement spends real space on it. Neon builds on the Gemini 4 safety and security stack, keeping Carbon-level protections against severe misuse and prompt injection while advancing further on model alignment and agentic behaviour [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Neon matched Carbon with 0.0 percent cheating on Terminal-Bench 4.0 and took shortcuts on just 2.45 percent of tasks on Google's coding cheating evaluation, the lowest rate of any Gemini 4 model [1]. It reached a 0.09 percent misaligned action rate on Google's agentic safety suite and a 99.2 percent pass rate on its agent honesty evaluation [1]. On indirect prompt injection it resisted every attack in the Gray Swan benchmark at its highest thinking level, matching the 0.0 percent attack success rate reached only by other Gemini models [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Everyday safeguards are tuned for precision as well as strength. Google says Neon refuses just 1.98 percent of tasks on Terminal-Bench 4.0 and 0 percent on Terminal-Bench Science in the misuse categories, while cutting under-service by 43 to 56 percent and overreach by 15 to 35 percent across effort levels [1]. Those are internal evaluations rather than independent tests.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The cyber variant",
+      "paragraphs": [
+        {
+          "text": "Neon also ships a cyber-focused story that Carbon introduced. It produces more secure code than Carbon across easy, medium and hard challenges on AutoBaxBench, reaching state of the art on the hard tier at 76 percent [1][6]. On WebExploitBench version 1.2 it is state of the art at 51.26 percent at half the cost of competing large models [1].",
+          "sourceIds": [
+            1,
+            6
+          ]
+        },
+        {
+          "text": "The defence lifecycle gets its own figures. Neon reaches state of the art on SEC-bench Pro at 90.5 percent while costing roughly half as much per challenge, achieves frontier-level performance on ExploitGym using half the tokens of Carbon and reaches 70.7 percent on CWE-bench version 2, a 3.4 percent uplift over Carbon [1]. Interesting Engineering reports the same headline figures in its own coverage of the announcement [6].",
+          "sourceIds": [
+            1,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who should try it first",
+      "paragraphs": [
+        {
+          "text": "Developers should try Neon first where Carbon feels slow and Hydrogen feels thin: issue resolution across a large codebase, multi-step refactoring, long agent sessions and production-grade enterprise workflows, all tasks Google names for the model [1][2]. The four thinking levels double as a teaching tool: run the same prompt at low and at high and compare what the extra reasoning actually buys.",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "Students and small teams get the most from the free tier and the Search upgrade that already shipped with Hydrogen. Neon itself needs a paid subscription or paid API access, so a learner should test agent ideas on the free Hydrogen tier first and move to Neon only when a task genuinely needs deeper reasoning [1][4]. The thinking levels make that decision visible: if low handles the job, the extra spend buys nothing.",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "Enterprises weighing a switch should watch Orchestrator rather than the model alone. A planner-worker split that pairs a cheaper planner with fast executors is a budget argument as much as a technical one [2]. The catch is access: Orchestrator starts with Pro and Ultra subscribers, so most teams will meet Neon solo before they meet it orchestrated [1][4].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "What to watch next is straightforward. Independent testers need to repeat the Terminal-Bench and Agent Arena numbers on hardware and prompts they control, Argon users need to check whether the swap changes anything they relied on and everyone should watch the 1 December price change. Until those checks land, Neon is best read as a strong vendor claim with a clear mechanism and a price that invites testing.",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Gemini 4 Neon free to use?",
+      "answer": "No. Neon needs the paid Gemini API or a Google AI Pro or Ultra subscription in the Gemini app and Antigravity. The free route for learners stays Hydrogen, which runs in Search for all users and offers a rate-limited free tier in the API [1][4].",
+      "sourceIds": [
+        1,
+        4
+      ]
+    },
+    {
+      "question": "How is Neon different from Gemini 4 Carbon?",
+      "answer": "Carbon is a frontier model built for deep long-horizon reasoning on hard problems. Neon is the middle tier for complex coding and agentic workflows. Google reports Neon matching or beating Carbon on quality while finishing tasks three times faster at 60 percent of the cost [1][3].",
+      "sourceIds": [
+        1,
+        3
+      ]
+    },
+    {
+      "question": "Does Neon replace Argon?",
+      "answer": "Yes. Neon takes Argon's place in the Gemini app model picker under Deeper analysis, while Carbon keeps Code and complex work and Hydrogen keeps Everyday help. The older 3.1 Pro model also goes away and 3.5 Flash-Lite becomes Auto for paid users [2][5].",
+      "sourceIds": [
+        2,
+        5
+      ]
+    },
+    {
+      "question": "What are the four thinking levels?",
+      "answer": "Low, medium, high and a new xhigh tier. High is the default. Each level trades reasoning depth against latency and cost, so users only wait and pay for the depth a task requires [1][2].",
+      "sourceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "question": "How much does Gemini 4 Neon cost?",
+      "answer": "The API charges $3 per million input tokens and $15 per million output tokens, with cached input at $0.15 per million. From 1 December Carbon and Argon rise to $4 and $20, which leaves Neon 25 percent cheaper than the frontier tier [1][2][4].",
+      "sourceIds": [
+        1,
+        2,
+        4
+      ]
+    }
+  ]
+}
