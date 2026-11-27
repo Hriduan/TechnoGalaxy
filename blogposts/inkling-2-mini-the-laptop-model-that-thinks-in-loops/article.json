@@ -1,0 +1,459 @@
+{
+  "slug": "inkling-2-mini-the-laptop-model-that-thinks-in-loops",
+  "publicSlug": "inkling-2-mini-the-laptop-model-that-thinks-in-loops",
+  "title": "Inkling 2 Mini: the laptop model that thinks in loops",
+  "description": "Inkling 2 Mini runs on a laptop and loops its middle layers three times per token, while its research twin turns loop count into a speed dial.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Inkling 2 Mini",
+    "Thinking Machines Lab",
+    "looped transformer",
+    "open weights AI model",
+    "local AI laptop",
+    "AI model benchmarks",
+    "variable loop research model",
+    "intelligence per watt"
+  ],
+  "takeaways": [
+    "Inkling 2 Mini launched 20 November 2026 as a 26.4B-parameter open-weights model that runs on a laptop in about 20GB.",
+    "Its middle 12 layers run three times per token, giving 48 layer visits from 24 stored layers and 5.4B effective active parameters.",
+    "It leads open-weights models under 100B total parameters on DeepSWE v1.1 at 48.2 percent and on the Vals Index v2.2 at 46.5 percent.",
+    "A research twin with a variable loop count from one to five passes lets researchers study how looping changes capability and monitorability.",
+    "Looping adds reasoning depth without adding stored knowledge. Early tests show reasoning traces stay readable at this scale.",
+    "Stanford researchers measured 0.703 intelligence per joule on a DGX Spark, ahead of Qwen3.6-35B-A3B at 0.430."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "ecbf6510-be28-4d06-9d8f-cba207bf4bbd",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "ecbf6510-be28-4d06-9d8f-cba207bf4bbd",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-27T04:00:00.000Z",
+  "dateModified": "2026-11-27T04:00:00.000Z",
+  "image": "blogposts/inkling-2-mini-the-laptop-model-that-thinks-in-loops/images/cover.jpg",
+  "thumbnail": "blogposts/inkling-2-mini-the-laptop-model-that-thinks-in-loops/images/cover.jpg",
+  "imageAlt": "A laptop on a dark graphite desk with glowing emerald and mint looped layers rising from its screen and copper accent lines, no text, no living creatures.",
+  "imageCaption": "Cover illustration: a laptop running a compact AI model with glowing looped layers. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/inkling-2-mini-the-laptop-model-that-thinks-in-loops/images/inline-1.jpg",
+      "alt": "Abstract diagram of stacked transformer layers in emerald and mint over graphite with copper loop arrows cycling the middle layers, no text, no living creatures.",
+      "caption": "Context illustration: the looped transformer layout with twelve middle layers cycling three times. Credit: Original illustration for TechnoGalaxy.",
+      "width": 900,
+      "height": 1800,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/inkling-2-mini-the-laptop-model-that-thinks-in-loops/images/inline-2.jpg",
+      "alt": "A balance scale motif with glowing mint bars on graphite and copper markers weighing reasoning depth against energy use, no text, no living creatures.",
+      "caption": "Mechanism illustration: an efficiency balance weighing reasoning depth against energy use. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 4,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/inkling-2-mini-the-laptop-model-that-thinks-in-loops/images/inline-3.jpg",
+      "alt": "A laptop and a small dark local compute device on a graphite desk with mint glow and copper accents, no cloud symbols, no text, no living creatures.",
+      "caption": "Perspective illustration: a laptop working offline beside a small local device. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 9,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Introducing Inkling 2 Mini",
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+      "publisher": "Thinking Machines Lab",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": 2,
+      "title": "Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup",
+      "url": "https://huggingface.co/blog/inkling2mini",
+      "publisher": "Hugging Face",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": 3,
+      "title": "Thinking Machines has released Inkling 2 Mini, an open weights looped transformer",
+      "url": "https://artificialanalysis.ai/articles/inkling-2-mini",
+      "publisher": "Artificial Analysis",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": 4,
+      "title": "thinkingmachines/TML-d24-varloop-research",
+      "url": "https://huggingface.co/thinkingmachines/TML-d24-varloop-research",
+      "publisher": "Hugging Face",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": 5,
+      "title": "Inkling 2 Mini on vLLM: Day-0 Support for a Looped Model",
+      "url": "https://vllm.ai/blog/2026-11-20-inkling2-mini",
+      "publisher": "vLLM",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": 6,
+      "title": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "publisher": "Hugging Face",
+      "accessedAt": "2026-11-27"
+    },
+    {
+      "id": 7,
+      "title": "Intelligence per Watt: Measuring Intelligence Efficiency of Local AI",
+      "url": "https://arxiv.org/abs/2511.07885",
+      "publisher": "arXiv",
+      "accessedAt": "2026-11-27"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A frontier-class model that fits on a laptop",
+      "paragraphs": [
+        {
+          "text": "On 20 November 2026 Thinking Machines Lab released Inkling 2 Mini, a model that puts serious reasoning on hardware most people already own. It carries 26.4 billion parameters in total, 3.4 billion active for each token, in a footprint of about 20 gigabytes [1][2][3]. That size is the point. The weights are open and the model is built to run on a consumer laptop or a desktop AI computer rather than a rack of cloud servers [1][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "The release matters because capable open models have mostly stayed heavy. A student or an independent researcher who wanted frontier-level coding help usually rented cloud compute or settled for a far weaker local model. Inkling 2 Mini narrows that gap. It leads every open-weights model under 100 billion total parameters on DeepSWE v1.1 at 48.2 percent and on the Vals Index v2.2 at 46.5 percent, according to the lab's own comparison [1][3]. Those are coding and knowledge-work tests rather than toy demos. The weights are free to download from Hugging Face with inference and fine-tuning on Tinker [1][2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The loop at the heart of it",
+      "paragraphs": [
+        {
+          "text": "Inkling 2 Mini is a looped transformer. Its 24 layers split into four blocks of six. The first and last blocks run once per token while the two middle blocks run three times, reusing the same weights on every pass [1][2][3][5]. The arithmetic is simple: 6 plus 36 plus 6 gives 48 layer visits from 24 stored layers [2].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "Each visit still costs compute. Counting the repeated passes, the model activates 5.4 billion weights per token rather than 3.4 billion [1][2][3]. That trade is deliberate. The lab wants more reasoning per token without more stored parameters. Looping buys serial depth: extra steps of computation before the model must commit to its next word [1].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "The shape is a mixture-of-experts design. Each layer visit routes a token to 8 of 128 SwiGLU experts, with a hidden size of 2,304 [2]. Its larger sibling Inkling 2 Small routes to 8 of 384 experts at a hidden size of 4,608, so Mini is a slimmed-down cousin rather than a new bloodline, as our earlier look at Inkling 2 Small explains: https://technogalaxy.tech/blogposts/inkling-2-small-a-594b-model-built-for-long-autonomous-coding-work/. Mini also takes images as well as text. Its context window holds one million tokens [2][5].",
+          "sourceIds": [
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why loop the middle layers",
+      "paragraphs": [
+        {
+          "text": "The choice of which layers to loop was tested rather than guessed. The lab's intuition was that middle layers carry the abstract reasoning while the first and last layers mostly translate between word embeddings and the model's internal language [1]. Looping the middle 12 layers beat looping the last 12 on 27 of 28 evaluations. The gain was worth 1.51 to 1.91 times the training compute against 1.24 to 1.36 times for the last-layer loop [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "A head-to-head training comparison makes the case sharper. A non-looping version of the same model cost 7.5 percent less compute to train, yet it needed 140 percent more inference compute to match the looped version's loss on 512,000-token agentic traces [1][3]. The loop is cheap to buy during training and expensive to live without at run time. That is exactly the trade a laptop model wants.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The idea itself is not new. Earlier designs such as Universal Transformers explored looping years ago. Other groups have tried it since [1][2]. What is new is a looped model this capable shipping with open weights and a research twin built to isolate the effect of looping itself [1].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The variable-loop twin",
+      "paragraphs": [
+        {
+          "text": "Alongside the fixed model the lab released TML-d24-varloop-research, a research checkpoint with the same architecture and a variable number of passes through the loop [1][2][4][5]. Where Inkling 2 Mini always runs its middle layers three times, the research twin accepts one to five passes, chosen at inference time through a single setting called loop_num_passes [2][5]. The two models share a checkpoint family but serve different readers: one is a tool and the other is an instrument.",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "The training behind the twin is honest about its limits. It saw one to five passes during midtraining, sampled in a 1:2:6:2:1 ratio. Its reinforcement learning ran at three passes only [1][4]. The model card warns that it may behave unpredictably at pass counts other than three. The Hugging Face guide is blunter still: the team tested the variant and it works. They have not evaluated it in depth [2][4]. It is explicitly a research artifact rather than a production model.",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "That caution is the point of the release. Because one set of weights can run at several loop depths, researchers can compare what extra looping does to a model's computation and capabilities without confounding the comparison with different weights [1][4]. The loop count also works as a speed dial. Setting one or two passes instead of three makes inference run a lot faster while generations lose a little quality, according to the Hugging Face guide [2]. Each extra pass adds about 1.0 billion effective active parameters per token, taking the count from 3.4 billion at one pass to 7.4 billion at five [4][6]. A second dial, the reasoning effort setting, runs from none to max with high as the default [2].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the benchmarks actually say",
+      "paragraphs": [
+        {
+          "text": "Benchmarks from a model's own maker deserve a sceptical read, yet the independent checks here are unusually broad. Inkling 2 Mini leads its class on the Artificial Analysis Intelligence Index v5. Across 48 benchmarks against Gemma 4 31B, Muse Glimmer, Qwen3.8-27B and Nemotron 3.5 Super VL it leads in 32 [2][1]. The lab's own table shows the same shape, with Qwen3.8-27B close behind on several rows [1].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Coding is where the lead is widest. The model scores 48.2 percent on DeepSWE v1.1 and 77.9 percent on the 51-task SWE-bench Pro v2 Hard set, against 42.2 and 73.8 percent for Qwen3.8-27B [1][3]. It also leads FrontierCode v2.0. It ties Qwen on Terminal-Bench 4.0 at 5.6 percent, while trailing Qwen on AutomationBench-AA v1.0.6 [2][1]. That mix is reassuring. A model that led everywhere would invite suspicion. Here the losses are visible in the same table as the wins.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "The honest caveat is that evaluation setups vary by model, a point the lab states in its own chart notes [1][3]. Scores also come from the lab's own runs rather than a neutral auditor, so the right way to read them is as a claim to test rather than a settled fact. The weights are open and the harnesses are named, so anyone can repeat the numbers.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Coding is the strong suit",
+      "paragraphs": [
+        {
+          "text": "The model's strengths mirror those of Inkling 2 Small: it does best on long-horizon agentic work and leads open-weights models of similar size on most tasks the lab measured [1]. Agentic coding is the headline. DeepSWE and SWE-bench Pro reward models that hold a plan across many files and tool calls. Mini's loop gives it extra serial steps exactly where those tasks need them [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Search and tool use extend the lead. The model tops similar-sized open-weights models on BrowseComp at 79.0 percent, DeepSearchQA at 85.3 percent and MCP Atlas at 82.7 percent. The lab credits efficient search and tool use rather than stored knowledge for those results [1][3]. That distinction matters for a small model. It cannot memorise its way to those scores, so it has to find the answer and use it well.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Two demonstrations show what that looks like in practice. Lab researchers ran the model offline on a MacBook Pro in airplane mode during a flight and had it build a playable flight simulator in a few minutes [1][3]. A second demo had the same model power all 20 residents of Thinkyville, a tiny simulated pixel town, from one offline MacBook [1][3]. Both are staged demos rather than controlled tests, yet they show the same thing: persistent agentic work running locally without a data centre in sight.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What looping cannot do",
+      "paragraphs": [
+        {
+          "text": "Looping adds reasoning depth without adding stored knowledge. The lab is direct about the boundary. Knowledge is mostly a function of total parameter count, so Mini's score on AA-Omniscience, a measure of factuality, sits in line with other models of its size [1][3]. A looped model can think harder about what it knows. It cannot know more than its weights hold.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Multi-turn chat is the other weak spot. The model scores 50.0 percent on MultiChallenge and 33.4 percent on ComplexConstraints v1.1, behind Qwen3.8-27B on both. It trails larger models on reasoning-heavy tests such as CritPt v2 and HLE-Diamond [1][3]. A student picking a daily driver should know this. Mini is a strong coding companion and a fine local agent, yet it is not the best small model for long conversations or heavily constrained instructions.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The monitoring question",
+      "paragraphs": [
+        {
+          "text": "The most interesting part of this release is not the benchmarks. It is a safety question that looping raises. A conventional transformer must write out any reasoning that needs extra sequential steps. That written chain of thought is what overseers read to check its work [1][3]. A looped model can do more of those steps inside its layers before it writes anything down, so some reasoning may never reach the text a monitor can inspect [1].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The lab measured the effect with its research twin. On a Think Fast subset the no-chain-of-thought time horizon, the length of task a model can finish at 50 percent reliability without writing any reasoning, rose from 16 seconds at one pass to 37 seconds at three and then roughly flattened [1][3]. Serial reasoning kept improving further out: on N-Hop Lookup, a test that chains lookups without writing anything down, accuracy kept rising through ten loops even though training never passed five [1][3].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Shorter reasoning stayed readable, at least at this scale. Comparing traces that answered the same GPQA Diamond questions correctly at every depth, the lab found reasoning at five passes ran to 1,661 tokens on average against 3,703 at one pass. Mean sentence length moved only from 8.9 to 8.7 words and the share of dictionary words from 94.6 to 94.4 percent [1][3]. The model became more direct and backtracked less rather than hiding its work. The lab's summary is careful: at this scale looping adds unverbalised capability without a meaningful drop in monitorability [1].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Agents under watch",
+      "paragraphs": [
+        {
+          "text": "The same question was tested where it matters most: agents acting on a computer. The lab ran a helpful-only fine-tune of Mini and the variable-loop model in LinuxArena, a control evaluation that checks whether an attacker model can slip malicious side tasks past a monitor during realistic software work [1][3]. A strong monitor built on Qwen3.8-27B caught almost every side-task attempt, so in absolute terms both models are easy to watch [1].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The finer test used a weaker monitor, Qwen3.6-35B-A3B, to rank models against each other. There the lab found no clear trend in stealth rate as loop count increased [1][3]. When the monitor could see only tool calls and outputs, it missed a significant number of attacks, which says more about thin monitoring than about looping itself. The lab's conclusion is measured: agentic monitorability will matter more as looped models grow. The effect of looping there needs continued study [1].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Running it yourself",
+      "paragraphs": [
+        {
+          "text": "Trying the model takes less setup than its size suggests. The weights are on Hugging Face. Thinking Machines Lab offers inference and fine-tuning on Tinker with chat in the Tinker Playground [1][2][3]. On a Mac the lab supports Ollama on any system with at least 32 gigabytes of RAM [1][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "The local routes are well covered. Hugging Face ships support for transformers, the Llama App, llama.cpp and MLX, with 4-bit IQ4_NL and 8-bit Q8_0 GGUF quantisations for both the fixed model and the research twin [2]. SGLang and vLLM both added day-zero support, with vLLM also serving the variable-loop checkpoint with a choice of pass count and a shared-cache option [2][5]. A DSpark draft model ships with the release for speculative decoding, which speeds up generation at a small memory cost [2][5].",
+          "sourceIds": [
+            2,
+            5
+          ]
+        },
+        {
+          "text": "Using the research twin takes one setting. In the transformers example the loop count is set through loop_num_passes inside text_config. The same code path loads either checkpoint by model id [2]. The model also accepts image and text inputs together, so a photo of a hand-drawn wireframe can become a working app, as the Hugging Face team's napkin-to-app demo showed [2]. Students should note the research twin's warning before they experiment: it was post-trained at three passes and may behave unpredictably elsewhere [2][4]. Our guide to free AI tools for students lists more no-cost starting points in the same spirit: https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/.",
+          "sourceIds": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why this release matters",
+      "paragraphs": [
+        {
+          "text": "Inkling 2 Mini matters for two different audiences at once. For users it is a capable coding model that runs on a laptop, costs nothing to download and keeps its work offline [1][2][3]. For researchers it is the first widely available looped model built to answer a safety question: how much reasoning can happen inside a network before the written record goes quiet [1][3]. Most releases serve one of those groups. This one serves both, thanks to the open weights.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "The efficiency case has independent support. Stanford researchers who measure intelligence per watt, task accuracy per unit of power, put Inkling 2 Mini at 0.703 on an NVIDIA DGX Spark against 0.430 for Qwen3.6-35B-A3B, 0.159 for Gemma-4-26B-A4B and 0.036 for Qwen3.5-27B [1][7]. Their paper concludes that local models can already handle a large share of everyday queries away from centralised cloud infrastructure [7].",
+          "sourceIds": [
+            1,
+            7
+          ]
+        },
+        {
+          "text": "What to watch next is clear. Independent testers need to repeat the benchmark table on hardware and prompts they control. The monitorability results need repeating at larger scales with reinforcement learning at higher pass counts, which the lab itself flags as unfinished work [1][3]. Until then Mini is best read as a strong, checkable claim with a mechanism anyone can inspect. The same local-versus-cloud question sits behind Google's fast Gemini 4 Hydrogen, covered here: https://technogalaxy.tech/blogposts/gemini-4-hydrogen-googles-fast-model-for-everyday-agents/.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I run Inkling 2 Mini on my laptop?",
+      "answer": "Yes, if it has enough memory. The model needs about 20 gigabytes. The lab supports Ollama on Mac systems with at least 32 gigabytes of RAM. Quantised GGUF versions in 4-bit and 8-bit run through llama.cpp and the Llama App. MLX support covers Apple silicon as well [1][2][3].",
+      "sourceIds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "question": "What is a looped transformer?",
+      "answer": "A transformer that reuses some of its layers, running them more than once per token. Inkling 2 Mini runs its middle 12 layers three times, giving 48 layer visits from 24 stored layers and more reasoning depth without more parameters [1][2][5].",
+      "sourceIds": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "question": "What is the variable-loop research model for?",
+      "answer": "It lets researchers set the loop count from one to five passes on one set of weights, so they can study how looping changes capability and monitorability. It is a research artifact, not a production model. It may behave unpredictably away from three passes [1][2][4].",
+      "sourceIds": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "question": "Is Inkling 2 Mini better than Qwen3.8-27B?",
+      "answer": "On many tests, yes: it leads on DeepSWE v1.1 and SWE-bench Pro v2 Hard and tops the Artificial Analysis Intelligence Index in its class. Qwen stays ahead on AutomationBench-AA and on multi-turn chat tests such as MultiChallenge [1][2][3].",
+      "sourceIds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "question": "Does looping make AI harder to monitor?",
+      "answer": "The lab's early findings say not meaningfully at this scale: reasoning traces got shorter but stayed legible. Monitors still caught side-task attempts. The open question is whether that holds for larger looped models [1][3].",
+      "sourceIds": [
+        1,
+        3
+      ]
+    }
+  ]
+}
