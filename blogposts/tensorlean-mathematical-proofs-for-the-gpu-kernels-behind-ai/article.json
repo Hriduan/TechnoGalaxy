@@ -1,0 +1,395 @@
+{
+  "slug": "tensorlean-mathematical-proofs-for-the-gpu-kernels-behind-ai",
+  "publicSlug": "tensorlean-mathematical-proofs-for-the-gpu-kernels-behind-ai",
+  "title": "TensorLean: mathematical proofs for the GPU kernels behind AI",
+  "description": "Columbia and CertiK built TensorLean to prove production GPU kernels correct with machine-checked maths. It found 38 bugs testing had missed.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "TensorLean",
+    "formal verification GPU kernels",
+    "Lean proof assistant",
+    "FlashAttention bugs",
+    "PTX verification",
+    "CertiK Columbia",
+    "AI infrastructure correctness",
+    "GPU kernel bugs"
+  ],
+  "takeaways": [
+    "TensorLean is the first framework to formally verify production GPU kernels, proving 83 of 149 checked kernel instances correct with machine-checked Lean proofs.",
+    "The other 66 instances surfaced 38 bugs testing had missed, including a FlashAttention-4 data race that never appeared in 17,760 test runs.",
+    "Specifications stay cheap because TensorLean separates the mathematics of a computation from its memory layout, reaching a 15:1 code-to-spec ratio.",
+    "The proof covers the compiled PTX that actually runs on the GPU, checking every input and every thread schedule rather than a sample of test cases.",
+    "The paper and open-source release are promised soon but had not yet landed at announcement time, so independent replication is still to come."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "86cf2924-2210-4043-ba3f-4ed9ffb76c68",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "86cf2924-2210-4043-ba3f-4ed9ffb76c68",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-28T04:00:00.000Z",
+  "dateModified": "2026-11-28T04:00:00.000Z",
+  "image": "blogposts/tensorlean-mathematical-proofs-for-the-gpu-kernels-behind-ai/images/cover.jpg",
+  "thumbnail": "blogposts/tensorlean-mathematical-proofs-for-the-gpu-kernels-behind-ai/images/cover.jpg",
+  "imageAlt": "A dark graphite GPU processor die glowing emerald and mint at the centre of a lattice of copper proof lines and glowing mint nodes",
+  "imageCaption": "A GPU die under a lattice of proof symbols. Conceptual illustration.",
+  "imageWidth": 1210,
+  "imageHeight": 807,
+  "images": [
+    {
+      "src": "blogposts/tensorlean-mathematical-proofs-for-the-gpu-kernels-behind-ai/images/inline-1.jpg",
+      "alt": "A few scattered glowing dots on dark graphite beside a vast unbroken emerald lattice, divided by a thin copper line",
+      "caption": "Testing samples a few points while a proof covers the whole space. Conceptual illustration.",
+      "width": 1476,
+      "height": 492,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/tensorlean-mathematical-proofs-for-the-gpu-kernels-behind-ai/images/inline-2.jpg",
+      "alt": "Four abstract stages in a row on dark graphite: a glowing emerald code block, a copper gear holding a node graph, a mint layered memory grid and a radiant emerald seal",
+      "caption": "From source code to a machine-checked proof in four stages. Conceptual illustration.",
+      "width": 1800,
+      "height": 900,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/tensorlean-mathematical-proofs-for-the-gpu-kernels-behind-ai/images/inline-3.jpg",
+      "alt": "Shelves of glowing emerald and mint software modules, each carrying a small copper seal, in warm side light",
+      "caption": "A library of verified kernels, each carrying its proof. Conceptual illustration.",
+      "width": 1800,
+      "height": 771,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "TensorLean: Formal Verification of Production GPU Kernels",
+      "url": "https://tensorlean.ai",
+      "publisher": "TensorLean team (Columbia University / CertiK)",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": 2,
+      "title": "A Team of Researchers from Columbia and CertiK Introduce TensorLean for Formal Verification of GPU Kernels",
+      "url": "https://www.marktechpost.com/2026/11/21/columbia-certik-tensorlean-formal-verification-gpu-kernels/",
+      "publisher": "MarkTechPost",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": 3,
+      "title": "CertiK and Columbia University Bring Math Proofs to the GPU Code Behind Every Large AI Model",
+      "url": "https://hackernoon.com/certik-and-columbia-university-bring-math-proofs-to-the-gpu-code-behind-every-large-ai-model",
+      "publisher": "HackerNoon",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": 4,
+      "title": "CertiK and Columbia Report 25 Bugs in DeepSeek and FlashAttention Code",
+      "url": "https://blockster.com/certik-columbia-tensorlean-deepseek-flashattention-ai-kernels",
+      "publisher": "Blockster",
+      "accessedAt": "2026-11-28"
+    },
+    {
+      "id": 5,
+      "title": "CertiK and Columbia Researchers Introduce TensorLean for AI Operator Verification",
+      "url": "https://www.binance.com/en/square/post/11-21-2026-ai-trends-certik-and-columbia-researchers-introduce-tensorlean-for-ai-operator-verification-390490386620677",
+      "publisher": "Binance Square",
+      "accessedAt": "2026-11-28"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The bug that never crashes anything",
+      "paragraphs": [
+        {
+          "text": "A training run can spend millions of dollars on computer time and finish without a single error message while still producing wrong numbers. That is the quiet failure mode behind TensorLean, a new framework from researchers at Columbia University and CertiK announced on 20 November 2026 [1][3][4]. It uses mathematical proof to check the small programs called GPU kernels that carry out almost every calculation inside a modern AI model. The team applied it to 149 real kernel instances, proved 83 of them correct and surfaced 38 bugs that the kernels' own tests had missed for months and years [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Amazon, Microsoft, Alphabet and Meta plan to spend about $725 billion on capital projects in 2026, most of it on AI data centres and chips. The largest training runs are on track to pass $1 billion each by 2027 [3]. Nearly all of that money turns into time on graphics processors. A bug in one kernel rarely crashes anything, so the job keeps running while quietly producing wrong numbers [3]. TensorLean is the first framework to bring formal verification, proof rather than testing, to production kernels of this kind [1].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What TensorLean is",
+      "paragraphs": [
+        {
+          "text": "TensorLean is a Lean-based verifier that proves a compiled GPU kernel matches a tensor-level mathematical specification [2]. It was built by a team spanning Columbia University and CertiK, the security company co-founded by Columbia computer science professor Ronghui Gu [3][4]. Gu previously helped design CertiKOS, a verified operating system kernel [3].",
+          "sourceIds": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "HackerNoon and Blockster covered the announcement on 20 November 2026, with MarkTechPost and Binance Square following over the next two days [2][3][4][5]. The team says it will soon release its paper and open-source the framework, including its PTX semantics and the specifications and proofs of the verified kernels [1]. That release had not yet happened, so independent researchers cannot yet rerun the proofs themselves.",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What a GPU kernel does",
+      "paragraphs": [
+        {
+          "text": "A GPU kernel is a small, heavily tuned program that tells a graphics processor how to multiply large tables of numbers or how to compute attention, the step that lets a language model weigh every word against every other word [3]. Models spend almost all of their training time inside a handful of such kernels. FlashAttention, the open-source attention library with more than 25,000 GitHub stars, supplies features used in Mistral 7B, Gemma-2 and Grok, while DeepSeek's DeepGEMM reaches up to 1,550 trillion operations a second on an H800 GPU [3].",
+          "sourceIds": [
+            3
+          ]
+        },
+        {
+          "text": "Speed is exactly what makes these programs hard to check. Each generation squeezes more performance from the hardware through tricks that complicate the code. FlashAttention-2 ran at about 350 trillion operations a second on Nvidia's H100, around 35 percent of peak. FlashAttention-3 reached 740 trillion in July 2024, about 75 percent. FlashAttention-4 reached 1,613 trillion on the newer B200 in March 2026, a 4.6-fold rise in under three years [3]. The kernels copy data while doing maths, split threads between loading and computing, change how they split work with input size and use lower-precision numbers such as FP8, which doubles speed but adds rounding [3].",
+          "sourceIds": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why testing misses these bugs",
+      "paragraphs": [
+        {
+          "text": "Testing checks a kernel on the inputs someone thought to try. A bug that only appears for one unusual input size or only when a data copy finishes a moment late can pass every test and still ship [3]. TensorLean's most striking single result makes that concrete. It caught a data race in FlashAttention-4 that never appeared in 17,760 test runs [1][2]. A data race means two threads can reach the same memory in an order the programmer did not intend, so the result depends on timing rather than on the maths. Seventeen thousand test runs all missed it because the unlucky timing never lined up. A proof checks every possible timing.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Real incidents show what silent kernel errors cost. In February 2024 ChatGPT began producing nonsense text. The following year a miscompilation disrupted Claude's token selection [1]. In October 2026 Google DeepMind showed that even standard softmax and cross-entropy in PyTorch and JAX contain numerical bugs that can corrupt gradients and collapse a model's accuracy during training [1]. The team puts the cost simply: if a $100 million run must repeat 1 percent of its work because of an error, the extra cost is $1 million. At the $1 billion scale expected by 2027, the same 1 percent would cost $10 million [3].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Proof instead of examples",
+      "paragraphs": [
+        {
+          "text": "Formal verification replaces examples with proof. A tester runs a program on chosen inputs and checks the outputs, while a formal proof shows mathematically that the program meets its requirements for every input inside a defined range [3]. TensorLean writes these proofs in Lean, a proof language in which a small, trusted checker confirms every step. Anyone can rerun the check and get the same answer without trusting the people who wrote the proof [3]. Lean is the same proof assistant behind DeepMind's AlphaProof reaching silver-medal level at the 2024 International Mathematical Olympiad and Anthropic formalising Fermat's Last Theorem in Lean with Claude in 11 days in September 2026 [3].",
+          "sourceIds": [
+            3
+          ]
+        },
+        {
+          "text": "The cost of proof has always been the objection. Developers must state precisely what the code should do in a specification and why it does so in a proof. Both can cost orders of magnitude more than the development itself [1]. The classic example is the seL4 microkernel: 2.5 person-years and 8,700 lines of C to build, 20 person-years and 200,000 lines of proof to verify [1]. TensorLean exists to break that cost barrier for GPU kernels by making specifications far cheaper to write than the code they describe.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The five-part specification",
+      "paragraphs": [
+        {
+          "text": "TensorLean starts by separating two things that traditional specifications tangle together: the mathematics of a computation and the layout of its data in memory [1][2]. A kernel is correct if, on every input it accepts and in every execution, it writes the same values as the operation it implements and changes nothing else in GPU memory [1]. For an attention kernel with a KV cache, that means writing the correct output, appending K and V to the cache and leaving other bytes of GPU memory as they were [1]. The definition constrains only the memory before and after the kernel finishes.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Each specification has five parts. The spec_math states the mathematical computation as a tensor function. The spec_mut states the GPU memory update the kernel makes in place. The spec_layout maps each tensor element to the bytes that hold it. The spec_tol states the tolerance for floating-point values against their exact real values. The requires part states the precondition, such as the cache having room for new entries [1][2]. Because the mathematics is stated over tensors alone and the memory layout is given separately, specifications read much like an ordinary tensor program. Tensor operators follow PyTorch names, so @ means torch.matmul. The library is built on Lean's Mathlib [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The seven-step pipeline",
+      "paragraphs": [
+        {
+          "text": "With a specification written, TensorLean verifies the kernel in seven steps [2]. It starts from unmodified source code and the tensor-level specification, compiles the kernel to PTX, the low-level instruction set Nvidia's compiler produces just before code runs on a GPU. It loads a PTX semantics, so the proof covers the code that actually executes after the compiler has made its changes [2][3]. It builds a happens-before graph to check races and termination, symbolically executes the code to derive the final memory and shows it is identical across schedules [2]. It lowers the specification to PTX-memory level and discharges the proofs with Lean's kernel plus the Z3 and cvc5 solvers [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Three techniques make the pipeline scale to production code. Race-freedom proofs on the happens-before graph cover all thread blocks, threads and loop iterations symbolically rather than one concrete setup at a time [2]. Loop invariants over semirings give closed forms for tiled, accumulating loops such as online softmax, needing one solver query per loop [2]. Tolerance proofs handle floating-point error in two parts: algebraic error is proved zero while round-off error is bounded separately, then the two are combined [2]. The whole check runs on a 16-core workstation, covers PTX for A100, H100 and B200 kernels and takes about 10 minutes at the median and 50 minutes at most [2].",
+          "sourceIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the proofs found",
+      "paragraphs": [
+        {
+          "text": "The headline numbers are the ones to remember. TensorLean verified 149 real-world open-source kernel instances on their PTX assembly, including 102 from FlashAttention and others from DeepSeek, Liger Kernel and more. It proved 83 of them correct [1]. The other 66 contained bugs the team found during verification, 38 bugs in total across six projects [1][2]. Two different totals appear in coverage of the announcement and they need unpicking. HackerNoon and Blockster report 25 bugs, two in DeepSeek kernels and 23 in FlashAttention [3][4]. MarkTechPost and Binance report 38 [2][5]. Both are right. The 25 counts only DeepSeek and FlashAttention. The full tally adds 7 in Liger Kernel, 3 in TileOPs, 2 in TileLang and 1 in Triton to reach 38 [2].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "The FlashAttention detail is the most sobering part. Of 102 FlashAttention instances covering every kernel of FlashAttention-2, -3 and -4, only 56 passed all four properties [2]. The other 46 each failed a proof goal on a source bug [2]. That does not mean nearly half of FlashAttention is broken in practice. A failed proof goal means the code could not be shown to meet its specification. The team traced each failure to a genuine bug. It does mean the most widely used attention library in AI carried dozens of correctness issues its tests had never caught.",
+          "sourceIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The bug catalogue",
+      "paragraphs": [
+        {
+          "text": "TensorLean sorts the 38 bugs by kind. The spread shows how many different ways a kernel can go wrong [2]. The site reports 19 memory access errors and 13 numerical bugs. It also counts 7 data races, 5 uninitialized memory reads and 5 undefined behaviours. There are 3 algorithm errors, 2 miscompilations and 1 deadlock. One bug can sit in several categories, so the category counts add up to more than 38 [2]. Memory errors dominate the list. Kernels move data between global memory, shared memory and registers at high speed, so a single wrong address or a missed synchronisation can corrupt results without any visible failure.",
+          "sourceIds": [
+            2
+          ]
+        },
+        {
+          "text": "The four properties TensorLean proves map directly onto those categories. No data races covers the 7 races. Termination covers the deadlock. Correct output within tolerance covers the 13 numerical bugs. Untouched memory elsewhere covers the memory access errors and uninitialized reads [1][2]. Each property is checked for every input and every thread schedule, not for a sample of test cases.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why specifications stayed cheap",
+      "paragraphs": [
+        {
+          "text": "The reason formal verification has never reached production kernels before is cost. TensorLean's answer is the 15-to-1 ratio [1]. Across the study the team formalised 72 open-source kernels from 9 operations with 151,285 lines of source code and only 10,278 lines of specifications, achieving a nearly 15:1 code-to-spec ratio [1]. Specifications for kernels of the same type share most of their tensor operations, so each new kernel reuses much of the work and the approach spreads to more code each time that code changes [1][3].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Earlier verifiers show how far the field has come. Volta, from Microsoft Research India and Stanford, checks PTX against a reference kernel but covers tutorial reductions and a handful of examples, unrolling loops for one concrete setup at a time [2]. ProofWright works at the CUDA level rather than PTX and reports safety for 74 percent of its KernelBench test set [2]. TensorLean covers 149 production instances with symbolic parameters, handles asynchronous operations such as wgmma and TMA in FlashAttention-3 and -4 and reports 38 new bugs [2].",
+          "sourceIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What it means for students and builders",
+      "paragraphs": [
+        {
+          "text": "For a student, TensorLean is good news twice over. First, the tools are free. Lean and its Mathlib library are open source, the specifications read like PyTorch reference code and the team promises to open-source TensorLean itself with its PTX semantics and the specifications and proofs of the verified kernels [1][2]. Second, the skill is becoming a career. Researchers already use language-model agents to generate GPU kernels and prove them correct in Lean [3]. Kernel code produced that way will arrive faster than any human team can review it, so the people who can write a specification and read a proof will decide whether that code is safe to run.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "For teams that train or serve large models, TensorLean fits into the work they already do. After each round of optimisation an engineer can measure the speed gain, rerun verification to check the change introduced no computational error and keep a machine-checkable proof alongside the code [3]. That record lowers the risk of wasted compute, costly training reruns and wrong results feeding into later calculations, the losses that grow with every increase in cluster size [3]. As training budgets head toward $1 billion per run, a proof of correctness is likely to become as routine a part of shipping a kernel as a speed benchmark is today [3].",
+          "sourceIds": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The honest limits",
+      "paragraphs": [
+        {
+          "text": "TensorLean is a real advance with real limits. The announcement itself states most of them. The verification covers 149 kernel instances across six projects, a large study for formal verification and a small fraction of all production kernel code. The results say nothing about the kernels that were not checked. They do not prove that an entire AI model is bug-free or that its answers are factually correct [4]. A proof shows that a kernel computes its specified mathematics within tolerance. It cannot show that the mathematics was the right thing to compute.",
+          "sourceIds": [
+            4
+          ]
+        },
+        {
+          "text": "Two more limits deserve plain stating. The paper and the open-source release had not yet appeared when the announcement went out. The team says it will soon release both [1]. Until that release lands, independent researchers cannot rerun the proofs or check the 38 reported bugs against the code themselves. The bug counts and timing figures are the team's own results, reported in its announcement and covered by the press, not yet independently replicated. Readers should treat TensorLean as a strong first signal. The next test is adoption: whether the labs and library maintainers who write the fastest kernels start shipping proofs alongside them [3].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is TensorLean?",
+      "answer": "It is a formal verification framework from Columbia University and CertiK, announced on 20 November 2026. It proves with machine-checked mathematics that a production GPU kernel computes what its specification says it should, for every input and every thread schedule.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "What is a GPU kernel?",
+      "answer": "It is a small, heavily tuned program that tells a graphics processor how to carry out a calculation such as matrix multiplication or attention. Models spend almost all of their training time inside a handful of kernels, so a bug in one can silently corrupt results across an entire training run.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "How is a proof different from testing?",
+      "answer": "Testing runs a program on chosen inputs and checks the outputs. A formal proof shows mathematically that the program meets its requirements for every input inside a defined range. TensorLean writes its proofs in Lean, where a small trusted checker confirms every step.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "What did TensorLean find?",
+      "answer": "It checked 149 kernel instances and proved 83 correct. The rest surfaced 38 bugs across six projects: 23 in FlashAttention, 7 in Liger Kernel, 3 in TileOPs, 2 in TileLang, 2 in DeepGEMM and 1 in Triton. The often-quoted figure of 25 bugs counts only DeepSeek and FlashAttention.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Can I try TensorLean myself?",
+      "answer": "Not yet. The team says it will soon release its paper and open-source the framework with its PTX semantics and the verified specifications and proofs. Lean and Mathlib, the tools the specifications are built on, are already free and open source.",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Does a proof mean the whole AI model is correct?",
+      "answer": "No. A proof shows that a kernel computes its specified mathematics within tolerance. It cannot show that the mathematics was the right thing to compute. It says nothing about kernels that were not checked or about a model's answers being factually right.",
+      "sourceIds": [
+        1
+      ]
+    }
+  ]
+}
