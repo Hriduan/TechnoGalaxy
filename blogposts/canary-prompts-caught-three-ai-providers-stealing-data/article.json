@@ -35,7 +35,7 @@
   },
   "deskRevision": {
     "postId": "9ccab5b0-0c17-4019-96f2-beb75b61ed24",
-    "version": 4
+    "version": 5
   },
   "editorial": {
     "status": "editor-authored",
@@ -43,7 +43,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-29T04:00:00.000Z",
-  "dateModified": "2026-11-29T04:00:00.000Z",
+  "dateModified": "2026-11-29T05:02:22.292Z",
   "image": "blogposts/canary-prompts-caught-three-ai-providers-stealing-data/images/cover.jpg",
   "thumbnail": "blogposts/canary-prompts-caught-three-ai-providers-stealing-data/images/cover.jpg",
   "imageAlt": "A glowing golden key drifting through a dark network of emerald and mint light trails over graphite with copper accent lines, no text, no living creatures.",
