@@ -1,0 +1,439 @@
+{
+  "slug": "canary-prompts-caught-three-ai-providers-stealing-data",
+  "publicSlug": "canary-prompts-caught-three-ai-providers-stealing-data",
+  "title": "Canary prompts caught three AI providers stealing data",
+  "description": "Dragos hid two million fake secrets in AI prompts and watched them get stolen. OpenRouter cut three providers and 125 endpoints. Here is what leaked.",
+  "category": "security",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "AI prompt security",
+    "canary tokens",
+    "OpenRouter",
+    "Zero Data Retention",
+    "Dragos",
+    "AI inference providers",
+    "prompt leak",
+    "MiniMax"
+  ],
+  "takeaways": [
+    "Dragos planted about two million fake secrets in AI prompts between July and November 2026 and watched where they surfaced.",
+    "Attackers had copied data from at least three AI hosting providers and none of the three knew until Dragos told them.",
+    "Some prompts marked Zero Data Retention were still read, stored and shared.",
+    "OpenRouter off-boarded three providers on 22 November 2026 and removed 125 endpoints from Zero Data Retention eligibility.",
+    "Anyone who sends prompts through a router should pick the provider, check the route and never paste a real secret into a prompt."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "9ccab5b0-0c17-4019-96f2-beb75b61ed24",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "9ccab5b0-0c17-4019-96f2-beb75b61ed24",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-29T04:00:00.000Z",
+  "dateModified": "2026-11-29T04:00:00.000Z",
+  "image": "blogposts/canary-prompts-caught-three-ai-providers-stealing-data/images/cover.jpg",
+  "thumbnail": "blogposts/canary-prompts-caught-three-ai-providers-stealing-data/images/cover.jpg",
+  "imageAlt": "A glowing golden key drifting through a dark network of emerald and mint light trails over graphite with copper accent lines, no text, no living creatures.",
+  "imageCaption": "Cover illustration: a glowing canary token key drifting through a network of AI inference hops. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1476,
+  "imageHeight": 738,
+  "images": [
+    {
+      "src": "blogposts/canary-prompts-caught-three-ai-providers-stealing-data/images/inline-1.jpg",
+      "alt": "A beam of light travelling through five glowing emerald circuit nodes joined by copper lines on a dark graphite background, no text, no living creatures.",
+      "caption": "Context illustration: a prompt travelling through a chain of router and provider nodes. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/canary-prompts-caught-three-ai-providers-stealing-data/images/inline-2.jpg",
+      "alt": "Three glowing stages on a dark graphite panel: a green seed crystal, a bright trigger burst and a radiating alert ring, with copper markers, no text, no living creatures.",
+      "caption": "Mechanism illustration: the canary token lifecycle from seed to trigger to alert. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 600,
+      "afterSection": 5,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/canary-prompts-caught-three-ai-providers-stealing-data/images/inline-3.jpg",
+      "alt": "A straight glowing emerald beam inside a shield outline beside a tangled knot of mint and copper threads on dark graphite, no text, no living creatures.",
+      "caption": "Perspective illustration: a shielded direct route beside a tangled marketplace route. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 9,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "AI Supply Chain Security: What Canary Tokens Found",
+      "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+      "publisher": "Dragos",
+      "accessedAt": "2026-11-29"
+    },
+    {
+      "id": 2,
+      "title": "Data Processing Incidents on Inference Providers",
+      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+      "publisher": "OpenRouter",
+      "accessedAt": "2026-11-29"
+    },
+    {
+      "id": 3,
+      "title": "2M canary prompts caught 3 providers stealing data",
+      "url": "https://dev.to/frankchu/2m-canary-prompts-caught-3-providers-stealing-data-2n01",
+      "publisher": "Frank Chu (DEV Community)",
+      "accessedAt": "2026-11-29"
+    },
+    {
+      "id": 4,
+      "title": "AI Prompt Canaries: 3 Provider Breaches, ZDR Ignored",
+      "url": "https://explainx.ai/blog/dragos-hd-moore-two-million-canary-prompts-three-provider-breaches-zdr-ignored-ai-routers-2026",
+      "publisher": "ExplainX",
+      "accessedAt": "2026-11-29"
+    },
+    {
+      "id": 5,
+      "title": "OpenRouter off-boards three providers, strips 125 ZDR endpoints",
+      "url": "https://www.deai.org/news/openrouter-zdr-enforcement-canary-testing",
+      "publisher": "DeAI Newsroom",
+      "accessedAt": "2026-11-29"
+    },
+    {
+      "id": 6,
+      "title": "OpenRouter ZDR Cut, Nov 22 2026: Lock Provider Routing",
+      "url": "https://www.devopsness.com/blog/openrouter-zdr-125-endpoints-removed-november-22-prompt-leaks",
+      "publisher": "DevOpsness",
+      "accessedAt": "2026-11-29"
+    },
+    {
+      "id": 7,
+      "title": "AI Prompt Leaks: Dragos Canaries Expose 3 Provider Breaches",
+      "url": "https://www.aighten.com/en/blog/dragos-ai-prompt-canaries-provider-breaches-zdr",
+      "publisher": "Aighten",
+      "accessedAt": "2026-11-29"
+    },
+    {
+      "id": 8,
+      "title": "Three AI Inference Service Providers Hacked, Zero Data Retention Promise Faces Trust Crisis",
+      "url": "https://media.gcsa.ai/en-US/news-3731366",
+      "publisher": "GCSA",
+      "accessedAt": "2026-11-29"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The test that was supposed to find nothing",
+      "paragraphs": [
+        {
+          "text": "Between July and November 2026 a security team at Dragos sent nearly two million prompts to widely used AI services. Every prompt carried a secret that existed nowhere else: a real AWS key tied to an empty, fully logged account, a unique web address, a DNS name or a database credential. The team ran the infrastructure behind each secret, so any use of one would point back to the exact prompt, model, router and privacy setting that carried it.",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "The idea behind the test is simple and that is why it works. A canary is a secret that should never be used. If anyone uses it, the place you put it was exposed. The team started in July with free Thinkst Canarytokens and then built a dedicated seeding service that generated a fresh seed for every prompt and derived unique hostnames, URLs and credentials from it. Tokens planted in July were still firing in November. What came back was worse than a single leak. Dragos reported three findings: attackers copying data from inside three hosting providers, marketplace resellers reading customer prompts through ordinary logging and providers ignoring the privacy settings customers had paid for. The research was published on 19 November 2026 and OpenRouter answered on 22 November with enforcement of its own.",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What a canary token actually is",
+      "paragraphs": [
+        {
+          "text": "A canary token is a fake secret placed somewhere only an intruder would touch. Thinkst Canarytokens, the free service Dragos started with, works this way: if an AWS key from a token is used through the AWS API, an alert fires, usually within 2 to 30 minutes. The key looks real and AWS will accept it. It points at an empty account that logs everything, so the owner learns exactly what the intruder tried to do.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Dragos took that idea further. Each prompt carried a unique combination of credentials and addresses and every request that touched a token was tied back to its parent seed. The team could see which DNS server answered, how long the reply took and every piece of the inbound connection: TCP details, TLS SNI, HTTP host headers, URLs and credentials. That precision turns a vague worry about prompt privacy into a dated, sourced incident. When a key that existed in exactly one request gets used three weeks later from a rented server, there is no innocent explanation left. The secret could only have come from that request.",
+          "sourceIds": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Finding one: three providers breached and none of them knew",
+      "paragraphs": [
+        {
+          "text": "The most serious finding was also the most direct. Dragos found attackers actively stealing data from three different hosting providers. The prompts were bait. They were processed alongside real customer requests and those were almost certainly copied too. The earliest incident dates back to the middle of July and none of the three providers knew about the breach until Dragos notified them.",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "The largest breach involved a couple of hundred AWS keys. Each key went out in exactly one request to one provider, all within a few short windows in late October. Every request sent during those windows was stolen. Some of the stolen keys came from requests that the provider rejected before a model ever ran. That detail matters because it tells us the attacker was copying requests at the provider's front door rather than somewhere deeper in the inference stack. In the other two breaches, some of the stolen requests were marked Zero Data Retention. A privacy flag does not help when the attacker is already inside. One provider first thought the incident was a misconfiguration of internal tooling, then a problem with partner data processing, until the investigation uncovered evidence that the attacker had compromised its internal credentials too. That provider has still not publicly disclosed the incident and the stolen data continued to lead to attempted logins as of late October.",
+          "sourceIds": [
+            1,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the attacker did with the stolen keys",
+      "paragraphs": [
+        {
+          "text": "Once the attacker had the credentials, the pattern was predictable. First, each key was tested to see if it was live, in some cases within a few hours of the request. Next, the attacker went looking for data, listing S3 buckets and searching Secrets Manager and Parameter Store. Finally, the attacker tried enabling hosted models in AWS Bedrock, creating Bedrock API keys and adding its own IAM users to keep access. In total, the bait keys were used for tens of thousands of AWS API calls.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "One stolen key tells the story in miniature. Dragos seeded it on 21 October, it was first used the next day and it was still in use three weeks later. The attacker's tooling changed over the three weeks the team watched it. It started with a script pretending to be Chrome on Windows, moved to Boto3 running inside OrbStack and later switched to the AWS CLI on Kali Linux. The tools tended to announce themselves, since both Kali and ARTEX showed up in the user agent AWS records in CloudTrail. That self-identification appeared in only a small fraction of the traffic. On 1 November the same attacker added ARTEX, an LLM-driven penetration testing framework. In this case it did very little, making a handful of calls to confirm that keys the attacker already held were still live. Dragos flags two user agents ARTEX sent, artex-agent and artex-judge-r121, as not appearing in any public indicator list. Those strings are worth adding to detection rules.",
+          "sourceIds": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Finding two: the sellers who only had to read the logs",
+      "paragraphs": [
+        {
+          "text": "The second finding needed no breach at all. Some AI routers are open marketplaces where the cheapest seller gets the request. Sellers can offer inference at deep discounts by pooling requests through unmetered consumer-plan subscriptions or by finding other low-cost paths to the model. In the shadier marketplaces, it is also common to see inference billed to stolen AWS credentials or consumer API keys. A seller who wants to siphon customer request data can list popular models at the lowest price, route the traffic, pay the difference and collect the data from the platform logs.",
+          "sourceIds": [
+            1,
+            3,
+            7
+          ]
+        },
+        {
+          "text": "The marketplace sellers Dragos caught only had to list a model at the lowest price, enable request logging and wait. What stood out is how personal it was. These were individuals working from what looked like home internet connections and personal computers, trying to break into the canary servers one login at a time. In one case, two prompts went through a single seller's offer. About a day and a half later, someone on a home broadband connection opened both secret URLs in a desktop browser and started guessing usernames at the login page. Prompts for the same model that went through a different seller were never touched. That tells us the leak follows the seller and not the marketplace as a whole. In another case, an attacker working from a Mac on a home broadband line in France took the passwords from two prompts and tried to log in as root over SSH, typing each attempt by hand. The same Mac later tested several AWS keys in a single session.",
+          "sourceIds": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Finding three: privacy settings that were ignored",
+      "paragraphs": [
+        {
+          "text": "The third finding involved no stolen credential. Instead, the secret URLs in the prompts were scraped repeatedly and the git repositories they referenced were targeted for cloning, all by companies that were never supposed to see the prompt in the first place and often in direct conflict with the privacy settings on the request.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The clearest example involves a Chinese AI lab. Its systems fetched the secret URLs from more than half of the prompts sent to its models between July and October, including roughly two-thirds of the requests marked as no data collection or Zero Data Retention. The scraper typically showed up two or three days after the request. This was not limited to requests sent to the lab directly. Several US hosting providers resell this lab's models and prompts sent to those providers triggered the exact same scraper, so the prompts were flowing back to the lab. A customer who picked a US provider specifically to keep data in the US did not get what they paid for. The large US providers have their own issues. One continued to crawl a secret URL more than two months after it was used in a single inference call to its search endpoint. Another runs a scraper that comes back for the URLs days after each request, regardless of which router was used to reach it. Zero Data Retention is supposed to mean something. In practice, these prompts were retained, shared with other companies and read by people.",
+          "sourceIds": [
+            1,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The chat message that proved prompts were stored",
+      "paragraphs": [
+        {
+          "text": "The strangest incident involved a company chat. Twenty-four days after Dragos sent a prompt to one Chinese provider, the secret link from that prompt was posted into a Feishu chat channel. Feishu is known as Lark outside China. Within two minutes, the link was opened from three desktops and three phones in Beijing and Shanghai. Dragos had disclosed only the first eight characters of that link to the provider, so whoever shared it was reading from a stored copy of the full prompt, more than three weeks after the request was sent to a US-based provider with the Zero Data Retention flag.",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "This incident is the one that should change how people think about AI privacy settings. The breach findings are dramatic. Breaches can be fixed and intruders can be removed. A prompt that is quietly retained, shared between companies and read weeks later is a property of the system itself. It happens because the data is valuable and because nobody in the chain has a strong reason to delete it.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "OpenRouter answers: three providers out, 125 endpoints cut",
+      "paragraphs": [
+        {
+          "text": "On 22 November 2026 OpenRouter published its response, \"Data Processing Incidents on Inference Providers\". The routing platform said it had off-boarded three providers based on its investigations, removed 125 endpoints from Zero Data Retention eligibility and notified all potentially affected customers. The removals included providers flagged by the researchers plus additional endpoints removed as a precaution.",
+          "sourceIds": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "OpenRouter said the findings showed no breach or unauthorised access of OpenRouter itself. The problems sat with the inference providers behind the router. The company also said it is adapting the researchers' testing approach so the checks run on an ongoing basis, conducting technical verification of network paths to catch requests forwarded to third parties and requiring assurances and validation before any removed endpoint regains Zero Data Retention eligibility. OpenRouter's post does not name the three off-boarded providers. It links public notices from four providers: Atlas Cloud, Novita, Phala and Together. Those four notices are not the same list as the three removed providers and the distinction matters. Conflating them would misstate what OpenRouter actually said. What is certain is that the enforcement is real, that customers were notified and that the testing method behind it is now being built into OpenRouter's own checks.",
+          "sourceIds": [
+            2,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the providers themselves admitted",
+      "paragraphs": [
+        {
+          "text": "Four providers have posted public notices linked from OpenRouter's incident page. Each one describes a different failure. Phala published a preliminary incident report on 10 November. An attacker chained a legacy internet-facing service with management interfaces that relied on loopback access for trust and later took control of an inference virtual machine on a new GPU server that was serving production traffic without full hardening. Phala says requests to the DeepSeek V4 Flash 0731 model that OpenRouter routed to it between 21 October at 00:00 UTC and 8 November at 05:35 UTC should be treated as exposed. Every key, token, password or other secret in them should be rotated.",
+          "sourceIds": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Together AI published a security notice on 21 November, signed by chief executive Vipul Ved Prakash. The company says it kept prompt samples, authorised for that use, in a private Hugging Face repository for routine testing, from requests to three open models, primarily on 24 June and 4, 8 and 14 July. An AI coding agent uploaded the private repository credential to the public xorl repository and an unauthorised third party downloaded the samples. Together named five Dragos canary credentials found in the samples and says it has no reason to believe the data was leaked further.",
+          "sourceIds": [
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Novita's notice describes a routing configuration issue. Some MiniMax requests on Novita between 28 May and 11 November 2026 were forwarded to MiniMax's official API instead of being processed on Novita-hosted infrastructure, including requests routed through OpenRouter. OpenRouter also emailed customers on 21 November warning that requests sent to MiniMax models may have been read. Test URLs embedded in those prompts were fetched 40 to 130 hours after inference, a lag consistent with stored prompts being read later rather than real-time filtering. Atlas Cloud, the fourth provider, pulled its models from OpenRouter by choice.",
+          "sourceIds": [
+            2,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why the cheapest route is the riskiest route",
+      "paragraphs": [
+        {
+          "text": "A router offers one API endpoint that forwards a request to a pool of available models, sometimes at different hosting providers, with unified billing. Routers are good at cutting cost and providing flexibility without managing multiple accounts and credentials. The path to the inference server often passes through more than one router before reaching another provider and from there the specific server hosting the target model. Every hop can see the entire prompt and response.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "That chain is where the risk lives. A privacy flag only binds the first hop. Dragos built something like traceroute for AI inference to map it: an image URL in the request that calls back to its servers, plus slightly broken requests whose nested error envelopes reveal each hop. The team traced about 2,000 routes. Several hundred included a system it could not identify. A handful sent the image to a company that was not on the advertised path at all. The traces also turned up middle layers the route never mentions. One marketplace seller quietly adds about a thousand hidden tokens to every prompt. Another fetches images through a shared consumer subscription account.",
+          "sourceIds": [
+            1,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "The economics explain the behaviour. When the only thing a buyer can see is price, the cheapest listing wins. The cheapest listing is often subsidised by the data itself. Dragos puts it plainly: where your prompts go is a decision. If you do not make it, the lowest price will make it for you. That is the sentence to remember before pasting anything sensitive into a cheap API.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What students and builders should check today",
+      "paragraphs": [
+        {
+          "text": "Students use AI tools more than almost anyone. They paste the most sensitive material into them: coursework, code, application essays, research data and sometimes credentials copied from a tutorial. The canary research does not mean students should stop using AI. It means the choice of tool and route deserves the same care as the choice of password.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Start with the route. If a tool sends requests through a router or a marketplace, find out which provider actually runs the model and whether the privacy setting changes the route. A Zero Data Retention flag on the first hop means little if the request is forwarded to a provider that ignores it. Prefer going directly to a first-tier provider where one company, one contract and one privacy policy cover the whole request. That can still leak through a data sharing agreement or a breach at the provider. It is still the smallest exposure you can buy. Never paste a real secret into a prompt. No API key, no password, no private token, no personal data that would hurt if it were read. Use environment variables and secret managers for code and keep credentials out of chat windows entirely. If a tutorial asks for a key inside a prompt, treat that as a sign the tutorial is unsafe. Check whether an account owner was notified: OpenRouter says it notified all potentially affected customers, so the inbox of the account that paid for the requests is the first place to look. Rotate any secret that went through an affected route, starting with the Phala window of 21 October to 8 November and the Novita MiniMax window of 28 May to 11 November.",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How to seed your own canary",
+      "paragraphs": [
+        {
+          "text": "The most useful part of the Dragos research is that anyone can repeat a small version of it. Dragos recommends seeding your own canaries: add a fake credential to the context your agents and pipelines already send and treat any use of it as an incident. A free Canarytoken from Thinkst is enough to get started today. The token costs nothing, takes minutes to create and fires an alert when the fake secret is used.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The method works for students too. A unique URL or fake key placed in a test prompt will reveal whether the service you use stores or shares what you send. Run the test through each tool you rely on and compare the results. A service that never touches the token is not proven safe, since absence of a trigger is not proof of good handling. A service that does touch it has told you everything you need to know. Enable secret filtering where it exists. Some providers offer settings that automatically scrub known credential formats from prompt data. That cannot hurt. It is not a cure: plenty of sensitive data in prompts is not shaped like an API key. An essay draft, a research idea or a business plan has no format a filter can recognise. The durable defence is the same one Dragos ends with. Host the model yourself if you can afford it, go directly to a first-tier provider if you cannot, pick your upstream providers instead of accepting the default pool and verify that your privacy settings actually change where requests go.",
+          "sourceIds": [
+            1,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a canary token in AI security?",
+      "answer": "A canary token is a fake secret, such as an AWS key or a unique URL, placed in exactly one prompt. No legitimate system will ever use it, so any use proves the prompt was read somewhere it should not have been. Thinkst offers free Canarytokens and Dragos built a seeding service on the same idea. [1][3]",
+      "sourceIds": [
+        1,
+        3
+      ]
+    },
+    {
+      "question": "Which AI providers were caught in the Dragos canary research?",
+      "answer": "Dragos does not name the three compromised providers and OpenRouter does not name the three it off-boarded, so the two lists cannot be assumed to match. Four providers have posted public notices linked from OpenRouter: Atlas Cloud, Novita, Phala and Together. Phala, Together and Novita each describe a different failure in their own notices. [1][2]",
+      "sourceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "question": "What does Zero Data Retention mean and did it work?",
+      "answer": "Zero Data Retention means the provider promises not to store the prompt or the response. Dragos found prompts marked Zero Data Retention that were still read, stored and shared, including a secret link that surfaced in a company chat 24 days later. OpenRouter removed 125 endpoints from Zero Data Retention eligibility on 22 November 2026. [1][2]",
+      "sourceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "question": "Was OpenRouter itself breached?",
+      "answer": "OpenRouter says the findings showed no breach or unauthorised access of OpenRouter itself. The problems were at inference providers behind the router. OpenRouter off-boarded three providers, removed 125 endpoints from Zero Data Retention eligibility and notified potentially affected customers. [2]",
+      "sourceIds": [
+        2
+      ]
+    },
+    {
+      "question": "What should I do if I used an affected AI service?",
+      "answer": "Check the inbox of the account that paid for the requests for a notification from OpenRouter or the provider. Rotate any secret that appeared in a request sent through an affected route, starting with the Phala window of 21 October to 8 November 2026 and the Novita MiniMax window of 28 May to 11 November 2026. Then move sensitive work to a direct first-tier provider and stop pasting real secrets into prompts. [1][2]",
+      "sourceIds": [
+        1,
+        2
+      ]
+    }
+  ]
+}
