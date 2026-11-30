@@ -1,0 +1,439 @@
+{
+  "slug": "shirudo-the-ai-built-shield-that-guards-linux-before-patches-land",
+  "publicSlug": "shirudo-the-ai-built-shield-that-guards-linux-before-patches-land",
+  "title": "Shirudo: the AI-built shield that guards Linux before patches land",
+  "description": "OpenAI and Cisco built Shirudo, a free open-source runtime that lets AI agents block Linux exploits with signed eBPF shields while the patch is on its way.",
+  "category": "security",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Shirudo",
+    "eBPF security",
+    "Linux patching",
+    "AI security agents",
+    "OpenAI Cisco",
+    "Tetragon",
+    "Java4Shell",
+    "TPM attestation"
+  ],
+  "takeaways": [
+    "OpenAI and Cisco released Shirudo on 23 November 2026, a free open-source runtime that defends Linux systems while patches are prepared.",
+    "Shields are small signed eBPF programs that block one exploit path without restarting the service.",
+    "A guardian agent drafts and tests each shield and a human operator approves it before it goes live.",
+    "A Codex-generated shield blocked a Java4Shell attack on a running Elasticsearch service in a controlled test.",
+    "Shirudo is pre-release and built on Tetragon, so it is a tool to learn and test now rather than a finished production defence.",
+    "The VM quickstart and the Isovalent lab are free, so students can run the same workflow on their own machine."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "6b6146c4-69e5-4f46-81e2-d3af4565e7de",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "6b6146c4-69e5-4f46-81e2-d3af4565e7de",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-11-30T04:00:00.000Z",
+  "dateModified": "2026-11-30T04:00:00.000Z",
+  "image": "blogposts/shirudo-the-ai-built-shield-that-guards-linux-before-patches-land/images/cover.jpg",
+  "thumbnail": "blogposts/shirudo-the-ai-built-shield-that-guards-linux-before-patches-land/images/cover.jpg",
+  "imageAlt": "A glowing hexagonal emerald shield wall with copper circuit lines standing guard in front of dark graphite server racks, no text, no living creatures",
+  "imageCaption": "Cover illustration: a hexagonal shield wall guarding server racks. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1476,
+  "imageHeight": 633,
+  "images": [
+    {
+      "src": "blogposts/shirudo-the-ai-built-shield-that-guards-linux-before-patches-land/images/inline-1.jpg",
+      "alt": "A dark graphite server node with a red exploit thread approaching from the left and a small glowing shield package on a copper line to the right, no text, no living creatures",
+      "caption": "Context illustration: an exploit thread approaches a server node while a shield package arrives. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/shirudo-the-ai-built-shield-that-guards-linux-before-patches-land/images/inline-2.jpg",
+      "alt": "A glowing ring of mint and copper circuit traces with small emerald hook points around a copper shield emblem at the centre on dark graphite, no text, no living creatures",
+      "caption": "Mechanism illustration: eBPF hook points around a kernel ring with a shield at the centre. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/shirudo-the-ai-built-shield-that-guards-linux-before-patches-land/images/inline-3.jpg",
+      "alt": "Two dark server towers on graphite, one inside a glowing emerald shield dome and one exposed with a faint red thread touching it, no text, no living creatures",
+      "caption": "Perspective illustration: a shielded server beside an exposed one. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 9,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "OpenAI and Cisco introduce Shirudo",
+      "url": "https://openai.com/index/introducing-shirudo/",
+      "publisher": "OpenAI",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": 2,
+      "title": "OpenAI and Cisco Unveil AI-Assisted Linux Security Tool to Block Exploits Before Patching",
+      "url": "https://thehackernews.com/2026/11/openai-and-cisco-unveil-ai-assisted.html",
+      "publisher": "The Hacker News",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": 3,
+      "title": "Cisco and OpenAI dispatch AI agents to shield vulnerable systems before permanent patches arrive",
+      "url": "https://www.infoworld.com/article/4252807/cisco-and-openai-dispatch-ai-agents-to-shield-vulnerable-systems-before-permanent-patches-arrive.html",
+      "publisher": "InfoWorld",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": 4,
+      "title": "OpenAI and Cisco team up to stop AI-generated security threats before they get too big",
+      "url": "https://www.techradar.com/pro/security/openai-and-cisco-team-up-to-stop-ai-generated-security-threats-before-they-get-too-big",
+      "publisher": "TechRadar",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": 5,
+      "title": "OpenAI, Cisco debut tool that lets AI agents safely block vulnerability exploitation",
+      "url": "https://www.ciodive.com/news/ai-vulnerability-openai-cisco-shirudo-linux/875774/",
+      "publisher": "CIO Dive",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": 6,
+      "title": "Cisco and OpenAI Release Shirudo: Tetragon for Agents Defending Linux",
+      "url": "https://securityboulevard.com/2026/11/cisco-and-openai-release-shirudo-tetragon-for-agents-defending-linux/",
+      "publisher": "Security Boulevard",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": 7,
+      "title": "Shirudo: OpenAI + Cisco eBPF Shields Without Reboot",
+      "url": "https://explainx.ai/blog/openai-cisco-shirudo-ebpf-linux-runtime-ai-shields-november-2026",
+      "publisher": "ExplainX",
+      "accessedAt": "2026-11-30"
+    },
+    {
+      "id": 8,
+      "title": "Cisco and OpenAI Launch Shirudo to Shield AI Agents",
+      "url": "https://jagoamerica.com/technology/cisco-openai-shirudo-agentic-ai-security",
+      "publisher": "Jago America",
+      "accessedAt": "2026-11-30"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The gap between a bug and a fix",
+      "paragraphs": [
+        {
+          "text": "A flaw is found in software that runs on millions of machines. The vendor writes a fix. Then the fix has to be tested, packaged, approved and rolled out to every system that needs it. That work takes days. In large organisations it can take weeks. The machines stay exposed the whole time and every hour of delay is an hour an attacker can use. [1][2][4]",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "AI has made that gap more dangerous. Models now find flaws in foundational software faster than teams can patch them. Cisco's Isovalent team says exploitation can begin before a flaw is publicly disclosed in some cases. OpenAI and Cisco argue that the old answer, patch faster, is no longer enough on its own. Their answer is a new open-source runtime called Shirudo, announced on 23 November 2026. It defends a running system while the patch is still on its way. [1][2][6]",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What Shirudo is",
+      "paragraphs": [
+        {
+          "text": "Shirudo is Japanese for shield. OpenAI and Cisco launched it as an open-source Linux runtime that helps teams protect systems while they roll out patches. The two companies built it together, combining OpenAI's frontier AI with Cisco's infrastructure and security work through its Isovalent team. The code is public and free to inspect, test and improve. [1][2][3]",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "The idea is deliberately narrow. Shirudo does not replace patching and it does not claim to find every flaw. It covers one specific window: the time between a vulnerability becoming known and a permanent patch reaching every affected machine. In that window a team can test a temporary safeguard called a shield and check whether it blocks the behaviour that exposes the flaw while letting legitimate requests through. Once an operator approves the shield, it can be deployed while the service keeps running. [1][2][5]",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "eBPF, the quiet technology inside",
+      "paragraphs": [
+        {
+          "text": "Shirudo is built on eBPF, short for extended Berkeley Packet Filter. The name sounds forbidding. The idea is simple. eBPF is built into Linux and lets small, carefully checked programs run at specific points inside the operating system kernel. Those programs can observe what is happening on a machine and take action on it. They run without changing the kernel and without restarting anything. [1][2][3]",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "That property is what makes Shirudo possible. A shield is a small eBPF program attached where a vulnerability can be exploited. It watches the traffic or the function call that carries the attack and blocks the malicious input. Legitimate work passes through the same point untouched. The service never stops. The machine never reboots. Security teams can also run a shield in observation mode first, watching how it would affect the application before they enforce it. [1][2][4]",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The four capabilities",
+      "paragraphs": [
+        {
+          "text": "OpenAI and Cisco describe Shirudo around four core capabilities. The first is live protection. eBPF shields can block vulnerable code paths without restarting the system and teams can monitor how a proposed shield would affect applications before enforcing it. Nothing about the design asks a team to choose between safety and uptime. [1][3][7]",
+          "sourceIds": [
+            1,
+            3,
+            7
+          ]
+        },
+        {
+          "text": "The second is defence at machine speed. Shirudo gives agents programmable controls to investigate vulnerabilities, develop targeted shields and validate their effectiveness against exploits and real workloads. Security teams control what gets deployed. The third is trusted deployment. Shields are cryptographically signed and verified before loading. The Linux eBPF verifier checks each program against its safety rules and kernel security controls restrict unauthorised changes. The fourth is hardware-backed verification. Shirudo uses a Trusted Platform Module, a TPM, to support a verifiable record of protections being loaded or removed. Operators can use that evidence to check whether systems meet their security requirements. [1][3][7]",
+          "sourceIds": [
+            1,
+            3,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The guardian agent",
+      "paragraphs": [
+        {
+          "text": "At the centre of Shirudo sits a guardian agent. It is the part that does the work a human team would do, only faster. The agent scans open-source code and takes in vendor disclosures. It traces each vulnerability to the affected assets and attack paths. Then it writes a small, targeted shield and checks that the shield covers the exploit and that the service still runs. [2][3][6]",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "The workflow runs as a loop with a human holding the final decision. An agent is tasked with finding new vulnerabilities in an application or works from external sources of new disclosures. Shirudo on the operator machine builds a shield of eBPF or application bytecode after reproducing and validating the exploit. The shield only graduates to active blocking when the evidence says it is safe. It retires when the real patch lands. No shield reaches a live system without an operator approving it first. [2][5][7]",
+          "sourceIds": [
+            2,
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The Java4Shell test",
+      "paragraphs": [
+        {
+          "text": "The announcement rests on one controlled demonstration. Using OpenAI's Codex, the team generated a shield against Java4Shell, a recently discovered flaw in OpenJDK, the open-source version of Java. The shield added an input check to Java's Base64 decoder and attached it directly to a running Elasticsearch process. [1][2][5]",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "text": "When the team attempted to exploit the vulnerability, the shield rejected the malicious input and blocked the attack while Elasticsearch continued running. There was no restart and no interruption to the service. The same approach has also written code that detected and blocked attempts to exploit a recent PHP flaw, according to Cisco. Both tests were controlled demonstrations rather than real-world attacks and few technical details have been published so far. A deeper walkthrough and a public webinar are promised for 15 December. [1][4][8]",
+          "sourceIds": [
+            1,
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "From Tetragon to Shirudo",
+      "paragraphs": [
+        {
+          "text": "Shirudo did not appear from nowhere. It is built on Tetragon, an eBPF-based security platform that Isovalent developed and open-sourced in May 2022. Isovalent, the company behind the Cilium networking project, was acquired by Cisco in 2024. Tetragon watches what happens inside a Linux system and enforces security rules in real time. It is already incorporated into Cisco's Live Protect capability. [2][3][5]",
+          "sourceIds": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "Shirudo is a rewrite of Tetragon for the agentic era. The key difference is who drives the tool. Tetragon pointed AI at human-oriented consoles, configuration files and policy languages. In that workflow the agent thought in machine code, which was then decoded for humans and processed, then translated back again into machine code. With Shirudo, agents interact in their natural language, which is code. As Isovalent co-founder Thomas Graf and chief open source officer Liz Rice put it, agents are very good at generating code, can absorb huge amounts of context quickly and do not mind reverse engineering several million lines of assembly code. [2][3][6]",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Signed shields and the TPM paper trail",
+      "paragraphs": [
+        {
+          "text": "A shield that can change what a kernel does is powerful, so Shirudo treats trust as part of the design rather than an afterthought. Shields are delivered as signed .bee packages through a standard OCI-compliant container registry. The Shirudo layer on each target machine pulls those packages and validates each signature before anything loads. The Linux eBPF verifier then checks the program against its safety rules. [2][4][7]",
+          "sourceIds": [
+            2,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "The TPM adds a hardware-backed record. It supports a verifiable account of which protections were loaded and which were removed, so operators can audit the posture of a fleet after the fact and check whether systems meet their security requirements. That evidence matters for forensics too. If a machine is later investigated, the record shows exactly what was shielding it and when. There is also no permanently running daemon to attack: Shirudo uses a one-shot command-line tool and shields arrive as signed packages through a registry. [1][7][8]",
+          "sourceIds": [
+            1,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What Shirudo is not",
+      "paragraphs": [
+        {
+          "text": "Honest limits matter as much as the demo. Shirudo is pre-release software. Its own documentation describes it as a first step toward infrastructure that can adapt to emerging threats while remaining reliable. Running it on a production target needs kernel patches, a TPM 2.0 chip and a signed-loader setup. Those are real requirements that will keep it out of many environments for now. [1][6][7]",
+          "sourceIds": [
+            1,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "The Java4Shell test was also a company-reported controlled test, not proof that an agent can reliably defend arbitrary production workloads. Security Boulevard makes the same point: the demonstration shows true potential rather than a finished product. The rollout stage can be configured for different degrees of autonomy, according to Isovalent, so teams can choose how much they let agents do on their own. The right way to read the announcement is as a working prototype of a new idea with public code, not as a product to deploy on Friday and forget. [2][6][8]",
+          "sourceIds": [
+            2,
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why this matters now",
+      "paragraphs": [
+        {
+          "text": "The timing is the story. AI models have become remarkably good at finding and exploiting software vulnerabilities and they get better with every generation. They can also chain flaws together and discover creative new attack vectors that nobody has thought about before. That is the assessment of Thomas Graf and Liz Rice. Meanwhile a critical fix in widely used software, from the Linux kernel to the libraries every application depends on, still takes days, weeks or even months to reach most systems. [2][3][6]",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "That mismatch is the gap Shirudo is built for. Defenders must protect every part of their infrastructure all the time. Attackers only need one machine that has not been patched. A temporary shield does not fix the underlying flaw, yet it changes the arithmetic of the waiting period: the vulnerable behaviour is blocked while the permanent fix makes its way through testing and rollout. OpenAI president Greg Brockman put it plainly in the announcement: finding a bug today does not mean you can patch every system tomorrow. [5][6][8]",
+          "sourceIds": [
+            5,
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What students can do with it this week",
+      "paragraphs": [
+        {
+          "text": "Shirudo is unusually friendly to students because the whole project is open and free. The code lives on GitHub under the BSD 2-Clause licence, with its BPF programs dual-licensed under BSD and GPL. OpenAI points newcomers to a VM quickstart that walks through signing, loading and verifying a test protection. Isovalent offers a self-guided lab for the same workflow. Neither costs anything and both run on an ordinary virtual machine. [1][2][7]",
+          "sourceIds": [
+            1,
+            2,
+            7
+          ]
+        },
+        {
+          "text": "That makes Shirudo a practical way to learn three skills employers value: Linux internals, eBPF and security operations. A student who runs the quickstart will touch the eBPF verifier, signed packages, TPM attestation and the agent workflow in one afternoon. The deeper walkthrough arrives with the 15 December webinar, which is a good date to note. The project is also open to contributions, so a student who finds a rough edge in the docs or a small bug can fix it in public and point to that work later. Readers who want the wider security picture can start with our Florida student aid breach guide (https://technogalaxy.tech/blogposts/florida-student-aid-breach-puts-4-9-million-records-at-risk-what-students-should-do-now/) and our canary prompts investigation (https://technogalaxy.tech/blogposts/canary-prompts-caught-three-ai-providers-stealing-data/), which show the same lesson from the other side: detection and disclosure only help when the response is fast. [1][2][7]",
+          "sourceIds": [
+            1,
+            2,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The road to self-defending infrastructure",
+      "paragraphs": [
+        {
+          "text": "OpenAI and Cisco describe Shirudo as the first step toward self-defending infrastructure: systems hardened from the moment they are built, which keep getting harder to attack and can be restored to a known-good state. The long-term goal is to let defenders and AI agents quickly identify affected systems, validate protections and deploy eBPF shields that block exploits without disrupting workloads. Applications should run with only the permissions they need, governed by policies that are automatically generated and maintained. [1][3][5]",
+          "sourceIds": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "The nearer goal is more concrete. The two companies want tested shields to be available alongside vulnerability disclosures, giving operators a way to evaluate and deploy temporary protections while preparing permanent patches. That would turn disclosure day from a scramble into a routine: a flaw is published, a shield ships with it, systems are covered within hours and the patch follows at its own pace. Whether that future arrives depends on the open-source community adopting the runtime, hardening the kernel foundations and proving the guardian agent on real fleets. The code is public now. The test is what the community does with it. [1][5][6]",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is Shirudo?",
+      "answer": "Shirudo is a free open-source Linux runtime from OpenAI and Cisco, announced on 23 November 2026. It lets AI agents write small signed eBPF shields that block a known exploit path on a running system while the permanent patch is still being prepared. The name is Japanese for shield. [1][2]",
+      "sourceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "question": "Does Shirudo replace patching?",
+      "answer": "No. A shield is a temporary safeguard that blocks one vulnerable behaviour. The permanent patch is still required and the shield retires when the patch lands. Shirudo covers the waiting period between disclosure and patch rollout, which can last days or weeks. [1][2]",
+      "sourceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "question": "What is eBPF and why does Shirudo use it?",
+      "answer": "eBPF, short for extended Berkeley Packet Filter, is a Linux technology that lets small sandboxed programs run at specific points inside the operating system kernel. Shirudo uses it because eBPF programs can observe activity and block a vulnerable code path without changing the kernel or restarting the service. [1][2][4]",
+      "sourceIds": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "question": "Can students try Shirudo for free?",
+      "answer": "Yes. The code is on GitHub under the BSD 2-Clause licence. OpenAI points newcomers to a free VM quickstart that covers signing, loading and verifying a test protection. Isovalent offers a free self-guided lab. A public technical webinar is scheduled for 15 December. [1][7]",
+      "sourceIds": [
+        1,
+        7
+      ]
+    },
+    {
+      "question": "Is Shirudo ready for production?",
+      "answer": "Not yet. It is pre-release software and production targets need kernel patches, a TPM 2.0 chip and a signed-loader setup. The Java4Shell demonstration was a controlled test rather than proof on arbitrary production workloads. It is a tool to learn and test now while the project matures. [1][6][7]",
+      "sourceIds": [
+        1,
+        6,
+        7
+      ]
+    }
+  ]
+}
