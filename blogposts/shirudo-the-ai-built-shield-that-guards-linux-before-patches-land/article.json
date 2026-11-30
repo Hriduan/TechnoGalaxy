@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "6b6146c4-69e5-4f46-81e2-d3af4565e7de",
-    "version": 4
+    "version": 5
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-11-30T04:00:00.000Z",
-  "dateModified": "2026-11-30T04:00:00.000Z",
+  "dateModified": "2026-11-30T05:00:18.507Z",
   "image": "blogposts/shirudo-the-ai-built-shield-that-guards-linux-before-patches-land/images/cover.jpg",
   "thumbnail": "blogposts/shirudo-the-ai-built-shield-that-guards-linux-before-patches-land/images/cover.jpg",
   "imageAlt": "A glowing hexagonal emerald shield wall with copper circuit lines standing guard in front of dark graphite server racks, no text, no living creatures",
