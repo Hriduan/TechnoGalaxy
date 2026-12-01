@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "e4cae6ec-24f6-47ef-af8c-c161fe786574",
-    "version": 4
+    "version": 5
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-01T04:00:00.000Z",
-  "dateModified": "2026-12-01T04:00:00.000Z",
+  "dateModified": "2026-12-01T05:02:07.480Z",
   "image": "blogposts/mellum-2-1-instruct-the-coding-model-that-skips-the-thinking/images/cover.jpg",
   "thumbnail": "blogposts/mellum-2-1-instruct-the-coding-model-that-skips-the-thinking/images/cover.jpg",
   "imageAlt": "A laptop on a dark graphite desk with glowing circuit patterns on its screen and a short bright emerald path shooting from it, copper accent lines, no text, no living creatures",
