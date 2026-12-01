@@ -1,0 +1,498 @@
+{
+  "slug": "mellum-2-1-instruct-the-coding-model-that-skips-the-thinking",
+  "publicSlug": "mellum-2-1-instruct-the-coding-model-that-skips-the-thinking",
+  "title": "Mellum 2.1 Instruct: the coding model that skips the thinking",
+  "description": "JetBrains' Mellum 2.1 Instruct answers coding questions directly with no chain of thought, uses 45% fewer tokens and runs free on a laptop-class GPU.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Mellum 2.1 Instruct",
+    "JetBrains Mellum",
+    "open weights coding model",
+    "local coding AI",
+    "SWE-bench Verified",
+    "coding agent model",
+    "free AI coding tools",
+    "GGUF local LLM"
+  ],
+  "takeaways": [
+    "Released 25 November 2026: a 12B mixture-of-experts model with 2.5B active parameters, Apache 2.0, free on Hugging Face.",
+    "It answers directly with no chain of thought and scores 40.4 percent on SWE-bench Verified, double its predecessor.",
+    "Qwen3.5 9B still leads on Verified at 49.8 percent; Instruct leads on SWE-bench Pro, HumanEval+ and MultiPL-E.",
+    "It uses about 45 percent fewer tokens than Thinking and generates up to 1.8 times faster than Qwen under load.",
+    "GGUF builds run from 7.0 GB; the recommended Q4_K_M at 8.1 GB runs on a 12 GB GPU or a 16 GB Mac.",
+    "Best for small fixes, tool loops and sub-agent work; Thinking stays the pick for hard algorithmic problems."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "e4cae6ec-24f6-47ef-af8c-c161fe786574",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "e4cae6ec-24f6-47ef-af8c-c161fe786574",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-01T04:00:00.000Z",
+  "dateModified": "2026-12-01T04:00:00.000Z",
+  "image": "blogposts/mellum-2-1-instruct-the-coding-model-that-skips-the-thinking/images/cover.jpg",
+  "thumbnail": "blogposts/mellum-2-1-instruct-the-coding-model-that-skips-the-thinking/images/cover.jpg",
+  "imageAlt": "A laptop on a dark graphite desk with glowing circuit patterns on its screen and a short bright emerald path shooting from it, copper accent lines, no text, no living creatures",
+  "imageCaption": "Cover illustration: a laptop running a direct-answer coding model. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1800,
+  "imageHeight": 1200,
+  "images": [
+    {
+      "src": "blogposts/mellum-2-1-instruct-the-coding-model-that-skips-the-thinking/images/inline-1.jpg",
+      "alt": "Two glowing paths on graphite, one long winding mint reasoning path and one short direct emerald path, copper markers, no text, no living creatures",
+      "caption": "Context illustration: the long reasoning path beside the short direct path. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 600,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/mellum-2-1-instruct-the-coding-model-that-skips-the-thinking/images/inline-2.jpg",
+      "alt": "Abstract diagram of a glowing token routed by copper lines to bright emerald expert blocks among a grid of dim graphite blocks, no text, no living creatures",
+      "caption": "Mechanism illustration: one token routed to a few of sixty-four experts. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 4,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/mellum-2-1-instruct-the-coding-model-that-skips-the-thinking/images/inline-3.jpg",
+      "alt": "A laptop and a small dark local compute device on a graphite desk with mint glow and copper accents, no cloud symbols, no text, no living creatures",
+      "caption": "Perspective illustration: a laptop working offline beside a small local device. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 9,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Mellum2.1 Instruct Is Out, Bringing Faster Answers for Coding Agents",
+      "url": "https://blog.jetbrains.com/ai/2026/11/mellum2-1-instruct-is-out-bringing-faster-answers-for-coding-agents/",
+      "publisher": "JetBrains",
+      "accessedAt": "2026-12-01"
+    },
+    {
+      "id": 2,
+      "title": "JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+      "url": "https://huggingface.co/JetBrains/Mellum2.1-12B-A2.5B-Instruct",
+      "publisher": "Hugging Face",
+      "accessedAt": "2026-12-01"
+    },
+    {
+      "id": 3,
+      "title": "Mellum2.1 Instruct: open weights, access and benchmarks",
+      "url": "https://promptszone.com/jetbrains-mellum-2-1-instruct-weights-benchmarks",
+      "publisher": "PromptsZone",
+      "accessedAt": "2026-12-01"
+    },
+    {
+      "id": 4,
+      "title": "JetBrains Mellum 2.1 Instruct Scores 40.4% on SWE-bench",
+      "url": "https://emergent.sh/news/jetbrains-mellum-2-1-instruct-scores-40-4-swe",
+      "publisher": "Emergent",
+      "accessedAt": "2026-12-01"
+    },
+    {
+      "id": 5,
+      "title": "JetBrains releases Mellum2.1 Instruct, a 12B coding model that answers without a chain of thought",
+      "url": "https://ai.info/news/jetbrains-mellum2-1-instruct-coding-agents",
+      "publisher": "AI.info",
+      "accessedAt": "2026-12-01"
+    },
+    {
+      "id": 6,
+      "title": "Run Mellum 2.1 Locally: Ollama and llama.cpp Setup Guide",
+      "url": "https://www.bodegaone.ai/blog/run-mellum-2-1-locally",
+      "publisher": "BodegaOne",
+      "accessedAt": "2026-12-01"
+    },
+    {
+      "id": 7,
+      "title": "JetBrains Mellum2.1: Specs, Benchmarks and How to Run the Open 12B Coding-Agent Model Locally",
+      "url": "https://thefocusdigital.com/posts/mellum21-25b-active-swe-self-reported-2026/",
+      "publisher": "The Focus Digital",
+      "accessedAt": "2026-12-01"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A coding model that skips the thinking",
+      "paragraphs": [
+        {
+          "text": "On 25 November 2026 JetBrains released Mellum 2.1 Instruct, a coding model that gives straight answers without showing its working. It is the direct-answer sibling of Mellum 2.1 Thinking, released in October. Both share the same architecture and the same training. The difference is what comes out: Instruct answers while Thinking reasons out loud first [1][2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "The release is aimed at a specific frustration. Reasoning models spend tokens thinking through every request, even the easy ones. A small bug fix or a question about a codebase does not need a page of deliberation. It needs a correct answer quickly. Instruct is built for that middle ground [1][5].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "Everything about the release is open. The weights are free to download from Hugging Face under the Apache 2.0 licence, with GGUF builds for running it on your own machine and a multi-token prediction head that makes generation faster [1][2][3]. For students that combination matters: a capable coding model with no API bill and no account needed to start.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Two siblings, one architecture",
+      "paragraphs": [
+        {
+          "text": "Mellum 2.1 comes in two variants that share a single design. Thinking writes its reasoning inside tags before the answer while Instruct gives the answer directly. JetBrains describes Instruct as the faster sibling, built for sub-agents, tool loops and chat [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "The shared architecture is a 12B mixture-of-experts model with 2.5B active parameters per token. The two variants were trained identically through the same reinforcement learning stages. Only the answer style differs, plus two small adjustments for the direct-answer variant: a tuned length penalty that keeps answers concise and a closer match between generation and training that makes training more stable [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "That pairing is the point of the release. Thinking stays the choice for hard problems where a wrong answer costs real rework. Instruct is the fast worker next to it, either on its own for small jobs or as a sub-agent inside a larger system where a stronger model handles the planning [1][5].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the model is made of",
+      "paragraphs": [
+        {
+          "text": "The numbers on the model card are modest by frontier standards and that is deliberate. Mellum 2.1 Instruct has 12 billion total parameters with 2.5 billion active for each token. It routes every token to 8 of 64 experts across 28 layers. The hidden size is 2,304 and the vocabulary holds 98,304 tokens. Weights are stored in bfloat16 precision [2][6][7].",
+          "sourceIds": [
+            2,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "Context is generous for a model this size. The window holds 131,072 tokens, enough for a large codebase or a long debugging session. Three of every four layers use a 1,024-token sliding window, a design that keeps long contexts affordable. The attention setup uses grouped-query attention with 32 query heads and 4 key-value heads [2][6].",
+          "sourceIds": [
+            2,
+            6
+          ]
+        },
+        {
+          "text": "The licence is Apache 2.0, the most permissive of the common open licences. Anyone can download the weights, run them, fine-tune them and build products on them, including commercial ones, with no fee and no approval step. For students the only cost is hardware you already own [1][2][3]. Support arrived in transformers 5.11.0 and later, with vLLM examples on the model card [2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The benchmark table, read honestly",
+      "paragraphs": [
+        {
+          "text": "JetBrains compared Instruct against its predecessor Mellum 2 Instruct and two open models in the same class, Qwen3.5 9B and Gemma 4 E4B, with thinking turned off for both rivals. The headline number is SWE-bench Verified, the agentic coding benchmark that asks a model to fix real issues in real repositories. Instruct resolved 40.4 percent of tasks, exactly double the 20.2 percent of Mellum 2 Instruct [1][2][3][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "That doubling is the largest single gain in the comparison. A jump from 20 to 40 percent on the same benchmark with the same architecture means the post-training did real work rather than the model simply getting bigger [1][7].",
+          "sourceIds": [
+            1,
+            7
+          ]
+        },
+        {
+          "text": "The table also shows where Instruct does not lead. Qwen3.5 9B scored higher on SWE-bench Verified at 49.8 percent. JetBrains publishes that loss in the same table as its wins, which is the honest way to present a benchmark. On the other rows the order flips: Instruct leads the four-model group on SWE-bench Pro at 20.0 percent, on HumanEval+ at 89.1 percent and on the seven-language MultiPL-E test at 73.7 percent [3]. It also improved code generation across the board and matched Qwen on multi-step tool use [1].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where thinking still wins",
+      "paragraphs": [
+        {
+          "text": "The gap between the two siblings is widest exactly where reasoning matters most. On LiveCodeBench v6, a hard algorithmic coding test, Instruct scored 53.7 percent against 82.0 percent for Thinking. On AIME 25/26, a mathematics benchmark, Instruct scored 61.1 against 83.3 for Thinking. Both numbers come from the same model card, measured with the same pipeline [2][3].",
+          "sourceIds": [
+            2,
+            3
+          ]
+        },
+        {
+          "text": "JetBrains says this plainly in its announcement: on hard algorithmic and math problems, thinking is crucial and Thinking remains the better choice. The company positions Instruct for tasks where the answer is short and mistakes are easy to check. A difficult fix or an algorithmic task where a wrong answer means substantial rework belongs with Thinking [1][3][5].",
+          "sourceIds": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "The same pattern shows up against Qwen. On the tool-use benchmark BFCL v4, Instruct scored 46.5 against 62.3 for Thinking. Qwen also leads on LiveCodeBench v6 at 65.2 percent and on AIME at 69.2 percent. Instruct is a specialist that trades reasoning depth for speed [3][5].",
+          "sourceIds": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Speed is the real story",
+      "paragraphs": [
+        {
+          "text": "Speed decides whether a model gets used. On agentic coding tasks Instruct generated about 5,600 tokens per task against roughly 10,100 for Thinking, a reduction of about 45 percent. The saving comes entirely from skipping the chain of thought: no reasoning trace means no tokens spent writing one [1][2][4].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "That token saving turns into time saving. JetBrains reports that Instruct generates tokens about 1.4 times faster than Qwen3.5 9B for a single request and about 1.8 times faster under load, referring to measurements in its October post. The comparison matters because Qwen is the stronger model on SWE-bench Verified, so the choice is a genuine trade between score and speed [1][5].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "The multi-token prediction head adds another gear. Both variants ship with an MTP head that predicts the token after the one just sampled, acting as a draft for speculative decoding. JetBrains says the head makes generation up to 1.8 times faster. The MTP version lives in its own repository with weights byte-identical to the plain release. It needs vLLM 0.33 or newer with transformers 5.20 or newer [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Small enough to run at home",
+      "paragraphs": [
+        {
+          "text": "A 12B model with 2.5B active parameters is small enough to run on hardware many students already own. JetBrains publishes five GGUF builds for llama.cpp, Ollama and LM Studio, from a 7.0 GB MXFP4 build to a 24.3 GB unquantised BF16 file, with Q6_K at 10.9 GB and Q8_0 at 12.9 GB in between. The recommended Q4_K_M build is 8.1 GB. It runs on a 12 GB GPU or a 16 GB Mac [2][3][6].",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "Running it takes one command. With Ollama the model pulls straight from Hugging Face with the hf.co prefix. With llama.cpp a single llama-server command downloads the GGUF and starts an OpenAI-compatible server on your own machine. The model card gives vLLM commands too, with a hermes tool-call parser for tool use [2][6].",
+          "sourceIds": [
+            2,
+            6
+          ]
+        },
+        {
+          "text": "That local route is the student story in one line: download an 8 GB file, run one command and get a coding agent that answers questions about your own code without sending anything to a server. No subscription, no API key and no usage meter [2][3][6]. Our guide to free AI tools for students lists more no-cost starting points in the same spirit: https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How the training worked",
+      "paragraphs": [
+        {
+          "text": "The improvement came from post-training rather than scale. Both variants went through the same two reinforcement learning stages. First the model learned to solve standalone tasks in code, math, tool use and instruction following. Then it learned to work as an agent in real repositories, using shell and file tools inside a sandbox and being rewarded only when the hidden tests passed [1][7].",
+          "sourceIds": [
+            1,
+            7
+          ]
+        },
+        {
+          "text": "The training ran on NVIDIA's open-source NeMo libraries. NeMo RL handled the post-training with generation and training running asynchronously, while NeMo Megatron-Bridge handled weight updates across distributed clusters of H200 and B300 GPUs. Together they let a single run collect about half a million agent trajectories from 10,000 concurrent sandboxes [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Two details of that setup deserve attention. Rewarding the model only when hidden tests pass is a strict teacher: a plausible-looking fix that fails the tests earns nothing. And the two adjustments for Instruct show the team thinking about the variant as its own product rather than a stripped-down Thinking: a tuned length penalty for a model that answers without thinking, plus closer agreement between generation and training for stability [1].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Built for agent work",
+      "paragraphs": [
+        {
+          "text": "Instruct is designed for the unglamorous middle of agent work: the small fixes, the commands to run, the questions about code and the tool calls that a larger agent delegates. JetBrains evaluated the agentic benchmarks with the Pi coding agent v0.73.1, giving every model the same shell and file tools, a 114K-token context and up to 16K generated tokens per turn [1][3][7].",
+          "sourceIds": [
+            1,
+            3,
+            7
+          ]
+        },
+        {
+          "text": "On tool-use benchmarks the model holds its own. It scored 51.4 on ToolHop against 51.6 for Qwen3.5 9B, effectively level, with 38.0 on WorkBench against 41.3 for Qwen. On IFEval, a test of following instructions precisely, it scored 87.2 against 87.1 for Qwen and 89.1 for Gemma 4 E4B. These are the numbers that decide whether a model works as a sub-agent: it must call the right tool, follow the instruction and stop when the job is done [3]. An agent loop that calls a model dozens of times per task pays the thinking tax on every call, so cutting tokens per call by nearly half is what makes Instruct useful as the fast worker next to a stronger model [1][5].",
+          "sourceIds": [
+            1,
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What students should try first",
+      "paragraphs": [
+        {
+          "text": "Start with the Q4_K_M GGUF at 8.1 GB, the recommended balance of quality and size. It runs on a 12 GB GPU or a 16 GB Mac. Pull it with Ollama or llama.cpp and point it at a small project you know well, so you can judge its answers instead of trusting them blindly [2][3][6].",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "Try the jobs Instruct is built for first: explain a function, fix a small bug, write a test for a single module or answer a question about a file. Check every answer by running the code. Keep the difficult problems for the Thinking variant [1][3].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Treat the setup as a free skill, not just a free tool. Running a local model teaches mixture-of-experts routing, quantisation trade-offs, context windows and tool calling: the concepts that show up in interviews and internships for AI engineering roles [2].",
+          "sourceIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The honest limits",
+      "paragraphs": [
+        {
+          "text": "Every number in this article comes from JetBrains itself. The model card states plainly that all values are self-reported by JetBrains. The benchmark table is the company's own measurement rather than a neutral audit. Independent testers need to repeat the scores on hardware and prompts they control before the numbers settle into facts [2][3][5][7].",
+          "sourceIds": [
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "text": "The limits are visible in the same table as the wins. Qwen3.5 9B leads on SWE-bench Verified at 49.8 percent against 40.4 for Instruct. Instruct trails badly on hard algorithmic and math tests, scoring 53.7 on LiveCodeBench v6 and 61.1 on AIME against 82.0 and 83.3 for Thinking. A student picking a daily driver should know this: Instruct is a fast coding companion and a fine local sub-agent, not the best small model for long reasoning chains [2][3].",
+          "sourceIds": [
+            2,
+            3
+          ]
+        },
+        {
+          "text": "There is also a quiet caveat in the evaluation setup. The agentic benchmarks ran with a 114K-token context while the model supports 131,072 tokens. Those are reasonable choices and JetBrains documents them, yet they mean the numbers describe one specific harness rather than the model in every possible setup [3][7].",
+          "sourceIds": [
+            3,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What to watch next",
+      "paragraphs": [
+        {
+          "text": "The first thing to watch is independent replication. The weights are open and the Pi harness is public, so testers can already rerun SWE-bench Verified on their own hardware and see whether 40.4 percent holds outside JetBrains' setup [1][2][5].",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "text": "The second is adoption of the two speed features. GGUF builds and the MTP head only help if runtimes keep up, so watch whether the local-inference community settles on Instruct as the default fast coding model or treats it as a niche variant [2][6].",
+          "sourceIds": [
+            2,
+            6
+          ]
+        },
+        {
+          "text": "The third is what JetBrains does next. The company asked users for feedback in Hugging Face discussions and said it will shape the next version [1]. The Mellum line has moved fast: open-sourced in June, a thinking variant in October, then a direct-answer sibling in November [6].",
+          "sourceIds": [
+            1,
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I run Mellum 2.1 Instruct on my laptop?",
+      "answer": "Yes, if it has enough memory. The recommended Q4_K_M GGUF build is 8.1 GB and fits a 12 GB GPU with the full 131K context or a 16 GB Mac with a shorter one. The smallest MXFP4 build is 7.0 GB. Pull it with Ollama or llama.cpp and run it locally with no account and no API key [2][3][6].",
+      "sourceIds": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "question": "What is the difference between Instruct and Thinking?",
+      "answer": "Both share the same 12B mixture-of-experts architecture and the same reinforcement learning training. Thinking writes its reasoning out before the answer, which helps on hard algorithmic and math problems. Instruct answers directly with no chain of thought, which makes it faster and cheaper per task [1][2].",
+      "sourceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "question": "Is Mellum 2.1 Instruct really free?",
+      "answer": "Yes. The weights are published on Hugging Face under the Apache 2.0 licence, which allows free download, local use, fine-tuning and commercial products. The only cost is the hardware you run it on [1][2][3].",
+      "sourceIds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "question": "How fast is it compared with Qwen3.5 9B?",
+      "answer": "JetBrains reports about 1.4 times faster token generation for a single request and about 1.8 times faster under load. Instruct also uses about 45 percent fewer tokens per agentic task than its Thinking sibling, roughly 5,600 against 10,100 [1][5].",
+      "sourceIds": [
+        1,
+        5
+      ]
+    },
+    {
+      "question": "Should students pick Instruct or Thinking?",
+      "answer": "Pick Instruct first for small fixes, questions about code and tool-loop work, where short answers are easy to check. Pick Thinking for difficult fixes and algorithmic tasks, where its higher scores on LiveCodeBench and AIME justify the extra thinking time [1][3].",
+      "sourceIds": [
+        1,
+        3
+      ]
+    }
+  ]
+}
