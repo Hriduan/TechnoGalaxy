@@ -35,7 +35,7 @@
   },
   "deskRevision": {
     "postId": "3501f26c-80fb-4ce2-818d-ff4918d93819",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -43,7 +43,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-02T04:00:00.000Z",
-  "dateModified": "2026-12-02T04:00:00.000Z",
+  "dateModified": "2026-12-02T04:58:58.173Z",
   "image": "blogposts/gpt-6-astra-solved-49-of-50-unpublished-physics-problems/images/cover.jpg",
   "thumbnail": "blogposts/gpt-6-astra-solved-49-of-50-unpublished-physics-problems/images/cover.jpg",
   "imageAlt": "An emerald and copper neural network lattice flowing over a curved spacetime grid on a dark graphite background.",
