@@ -1,0 +1,476 @@
+{
+  "slug": "gpt-6-astra-solved-49-of-50-unpublished-physics-problems",
+  "publicSlug": "gpt-6-astra-solved-49-of-50-unpublished-physics-problems",
+  "title": "GPT-6 Astra solved 49 of 50 unpublished physics problems",
+  "description": "A benchmark built from unpublished physics problems shows GPT-6 Astra solving 49 of 50 for under $3 each — and catching errors in the experts' own answers.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "GPT-6 Astra",
+    "TheoPhysEval",
+    "theoretical physics benchmark",
+    "AI physics research",
+    "OpenAI Codex",
+    "Claude Opus 5.5",
+    "quantum gravity AI",
+    "Hadwiger conjecture"
+  ],
+  "takeaways": [
+    "TheoPhysEval gave frontier AI models 50 unpublished research-level physics problems. GPT-6 Astra solved 49 and Claude Opus 5.5 solved 46.",
+    "Each correct answer cost under $3 of compute on average and followed a single human prompt.",
+    "Asked to explain its mistakes, the model found subtle errors in the physicists' own reference answers.",
+    "The same week brought an AI-assisted quantum gravity preprint and a Gemini 4 proof of a 70-year-old geometry puzzle.",
+    "The benchmark was saturated before release and there will be no second version. The field must now rethink how young physicists learn."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "3501f26c-80fb-4ce2-818d-ff4918d93819",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "3501f26c-80fb-4ce2-818d-ff4918d93819",
+    "version": 3
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-02T04:00:00.000Z",
+  "dateModified": "2026-12-02T04:00:00.000Z",
+  "image": "blogposts/gpt-6-astra-solved-49-of-50-unpublished-physics-problems/images/cover.jpg",
+  "thumbnail": "blogposts/gpt-6-astra-solved-49-of-50-unpublished-physics-problems/images/cover.jpg",
+  "imageAlt": "An emerald and copper neural network lattice flowing over a curved spacetime grid on a dark graphite background.",
+  "imageCaption": "Conceptual illustration: an AI model working through the geometry of theoretical physics. Credit: TechnoGalaxy original illustration.",
+  "imageWidth": 1210,
+  "imageHeight": 807,
+  "images": [
+    {
+      "src": "blogposts/gpt-6-astra-solved-49-of-50-unpublished-physics-problems/images/inline-1.jpg",
+      "alt": "Five sealed envelopes in white, mint and graphite, each closed with a copper wax seal.",
+      "caption": "The benchmark's problems were never published, so no model could have memorised the answers. Credit: TechnoGalaxy original illustration.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/gpt-6-astra-solved-49-of-50-unpublished-physics-problems/images/inline-2.jpg",
+      "alt": "A circular diagram of four glowing nodes showing literature search, computation, verification and a repeat loop.",
+      "caption": "The agents worked like researchers: search the literature, run the calculation, check the answer, repeat. Credit: TechnoGalaxy original illustration.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/gpt-6-astra-solved-49-of-50-unpublished-physics-problems/images/inline-3.jpg",
+      "alt": "A dark sphere with a copper glow bending a green grid of spacetime around it.",
+      "caption": "The quantum gravity preprint recovers the black hole entropy formula from a new framework. The paper is unreviewed. Credit: TechnoGalaxy original illustration.",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 8,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "TheoPhysEval: Assessing AI agents at autonomous theoretical physics problem solving",
+      "url": "https://arxiv.org/abs/2610.16733",
+      "publisher": "arXiv",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": 2,
+      "title": "I spoke to seven physics experts grappling with the AI revolution",
+      "url": "https://www.understandingai.org/p/i-spoke-to-seven-physics-experts",
+      "publisher": "Understanding AI",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": 3,
+      "title": "GPT-6-Astra Scores 98% On Unpublished Physics Benchmark",
+      "url": "https://dataconomy.com/2026/11/26/gpt-6-astra-scores-98-on-unpublished-physics-benchmark/",
+      "publisher": "Dataconomy",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": 4,
+      "title": "AI Solves 49 of 50 Unseen Physics Problems at Under $3…",
+      "url": "https://asiadaily.org/news/20618/",
+      "publisher": "Asia Daily",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": 5,
+      "title": "Indian physicists built an AI test from unpublished problems, and top models aced it",
+      "url": "https://cryptobriefing.com/icts-theophyseval-ai-physics-benchmark/",
+      "publisher": "CryptoBriefing",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": 6,
+      "title": "Physicist uses 400M GPT-6 Astra tokens to derive black hole entropy",
+      "url": "https://interestingengineering.com/ai-robotics/quantum-gravity-theory-black-hole-gpt-6-astra",
+      "publisher": "Interesting Engineering",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": 7,
+      "title": "Stanford Physicist Used OpenAI's GPT-6 Astra in Quantum Gravity Research",
+      "url": "https://theaiinsider.tech/2026/11/26/stanford-physicist-used-openais-gpt-6-astra-in-quantum-gravity-research/",
+      "publisher": "The AI Insider",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": 8,
+      "title": "Covering a body with eight smaller copies of itself",
+      "url": "https://www.johndcook.com/blog/2026/11/25/hadwiger-covering/",
+      "publisher": "John D. Cook",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": 9,
+      "title": "Preprint proves Hadwiger's 3D covering conjecture",
+      "url": "https://www.brocker.org/google-researchers-prove-hadwiger-covering-conjecture-three-dimensions",
+      "publisher": "Brocker.org",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": 10,
+      "title": "AI-assisted quantum gravity approach sparks debate",
+      "url": "https://forklog.com/en/ai-assisted-quantum-gravity-approach-sparks-debate/",
+      "publisher": "ForkLog",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": 11,
+      "title": "Gemini 4 Carbon Lights Up 8 Suns, 70-Year Geometry Mystery Solved with Just a 6-Page Masterpiece Proof",
+      "url": "https://www.htx.com/news/gemini-4-carbon-lights-up-8-suns-70-year-geometry-mystery-so-CnzmIY0z/",
+      "publisher": "HTX",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": 12,
+      "title": "AI may soon change what it means to be a theoretical physicist — verified facts",
+      "url": "https://news.convey.us/article/science/5f071a5fc3a63b13",
+      "publisher": "Convey",
+      "accessedAt": "2026-12-02"
+    },
+    {
+      "id": 13,
+      "title": "AI Theoretical Physics: Models Ace Hard Problems",
+      "url": "https://alteroid.com/ai-theoretical-physics-benchmark-saturated/",
+      "publisher": "Alteroid",
+      "accessedAt": "2026-12-02"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A test built to stump AI",
+      "paragraphs": [
+        {
+          "text": "About six months ago Suvrat Raju, a professor of theoretical physics at the International Centre for Theoretical Sciences in Bengaluru, handed a frontier AI model a problem he had already solved but never published. He did not want the answer. He wanted to know whether the model could reason its way there without having seen it before. The model got the answer wrong. It also got far closer than Raju expected, close enough that the experiment deserved a proper rerun[2].",
+          "sourceIds": [
+            2
+          ]
+        },
+        {
+          "text": "That single test grew into TheoPhysEval, a benchmark of 50 unpublished research-level problems in theoretical physics, built with the help of 35 researchers and coordinated by Raju with Praneeth Netrapalli of Google DeepMind. Its purpose was simple to state and hard to achieve: find out what frontier AI can really do in physics once memorisation is taken off the table[1][4].",
+          "sourceIds": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Fifty problems nobody had ever seen",
+      "paragraphs": [
+        {
+          "text": "Every problem in TheoPhysEval comes from active research and none of it was ever published. Each one has an answer that can be checked objectively, which keeps the grading honest instead of vibes-based. The contributors gave up small but genuine findings they had never cleaned up for publication, problems that take a world expert about a day to solve and much longer for experts in neighbouring fields[1][4][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "The set spans holography, black hole physics, scattering amplitudes, quantum phases of matter and fluid dynamics. One problem asks for the Page time of a black string background with two branes in four-dimensional anti-de Sitter space, a holography calculation that requires adapting a five-dimensional result, then solving a singular boundary value problem while handling singularities at the endpoints. These are not textbook exercises. They are the daily work of theoretical physics[1][4].",
+          "sourceIds": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The headline number: 49 of 50",
+      "paragraphs": [
+        {
+          "text": "On the benchmark's realistic track, where models could use the web and other tools, OpenAI's GPT-6-Astra running inside the Codex harness answered 49 of the 50 problems. That is a 98 percent score on work that takes top human physicists about a day per problem. The preprint behind the benchmark records the result plainly: the best-performing agent obtains the final answers with near-perfect accuracy at an average cost under three dollars per problem[1][3][4].",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "The realistic track matters because it mirrors a working researcher's desk. The agents could search the literature, read background papers supplied by the team and write scripts for numerical and symbolic work. They received no human hints. What they did with those tools is the story: search, calculate, check, repeat, until an answer emerged that could be verified[1][4].",
+          "sourceIds": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The runner-up and the tie that tells a story",
+      "paragraphs": [
+        {
+          "text": "Anthropic's Claude Opus 5.5 finished second on the realistic track with 46 of 50, a 92 percent score and a six-point gap behind Astra. That gap looks clear until the second track is considered. On the isolated track, where web search and the supplied background papers were removed, Astra and Opus finished level at 46 of 50 each[3][4][5].",
+          "sourceIds": [
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "The isolated track exists to test a suspicion. Models train on much of the internet, so a good score might reflect memory rather than reasoning. The preprint reports that agents showed only small changes in accuracy when denied web search and background papers, which suggests significant memorisation of the literature. The tie does not erase Astra's lead on the realistic track. It does warn against reading 98 percent as pure reasoning power[1][4].",
+          "sourceIds": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What an answer costs",
+      "paragraphs": [
+        {
+          "text": "Each correct answer cost under three dollars of compute on average. Across all 50 problems the realistic track spent roughly 37 million tokens for a total of about 116 dollars. Raju put it in human terms in a talk: less than the price of coffee in Paris. That framing matters because it turns an abstract capability into a practical one. A calculation that once consumed a day of an expert's time now costs less than a coffee[1][4][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Every answer followed a single human prompt. Nobody coached the model through the hard steps or corrected it mid-calculation. One prompt went in and a worked answer came back, with the literature search and the scripting handled by the agent itself. Cheap, fast and unsupervised is a combination that changes who can attempt this kind of work and how often[2][12].",
+          "sourceIds": [
+            2,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The model that corrected the experts",
+      "paragraphs": [
+        {
+          "text": "The most startling episode came after the scoring. Curious about where Astra was failing, the team handed it the human-written reference solutions and asked it to find its own errors. Astra argued that it had not made mistakes. The experts had. Going back to the contributors, the team found small errors buried deep inside their own calculations. As those reference solutions were corrected Astra's score rose from the late eighties to 49 of 50[2][4].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "The arc of the whole project is just as striking. Preliminary results shared at a colloquium in September showed leading models solving roughly 60 percent of the problems on their own. By the time the full set was finished Astra was near 90 percent, before the corrections took it to 49 of 50. The benchmark was saturated before it was ever released. Raju has said he did not sleep well for a couple of nights after learning the result, from a mix of astonishment, excitement and fear[2][4][5].",
+          "sourceIds": [
+            2,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The one problem nobody solved",
+      "paragraphs": [
+        {
+          "text": "Only one problem defeated every model on the realistic track. It is an inverse problem: given a curve, find the autonomous differential equation that produced it. Inverse problems are genuinely hard because many different equations can produce similar-looking curves. The search space resists the kind of step-by-step grinding that agents do well[1][4].",
+          "sourceIds": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "Raju's team describes the missed problem as something of a trick question, which is worth pausing over. A benchmark with a single failure tells us less about that failure than about the 49 successes. The miss marks a boundary, not a refutation. It shows where current agents still stumble: problems that demand a clever reframing rather than a long calculation[2][12].",
+          "sourceIds": [
+            2,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why unpublished is the whole point",
+      "paragraphs": [
+        {
+          "text": "Modern language models have read much of the internet. If a physics problem has been discussed online, the model may already know the answer or something close enough to reconstruct it. A fair test therefore needs questions that never appeared online. That single design choice is what makes TheoPhysEval different from most AI evaluations, which quietly reward memorisation[2][4].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "The benchmark's other design choice is equally deliberate. Every problem has an objectively checkable answer, so grading does not depend on a judge's taste. Fifty problems is a focused sample rather than a full survey of physics. The authors say so themselves. A small, clean test beats a large, contaminated one when the question is whether a model can reason rather than recall[1][5].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The same week, a quantum gravity preprint",
+      "paragraphs": [
+        {
+          "text": "TheoPhysEval was not the only physics story that week. Venkatesa Chandrasekaran, a physicist at Stanford who also works with OpenAI, posted a 54-page preprint proposing a new approach to quantum gravity, built with about 400 million tokens of GPT-6 Astra over months of back-and-forth work. The framework describes gravity in empty space without matter, recovers the famous formula for black hole entropy and returns Einstein's equations at everyday scales, including the first quantum correction[6][7].",
+          "sourceIds": [
+            6,
+            7
+          ]
+        },
+        {
+          "text": "The paper is a preprint and it has not been peer reviewed, so its claims should be read as a proposal rather than a result. Other physicists have already pushed back. Theoretical physicist Nirmalya Kajuri welcomed some of the results while stressing that the work does not solve the problem of quantum gravity. One analysis concluded that the paper does not come close to solving the known problems of canonical quantisation. The model helped with calculations and proofs. The physics still needs independent scrutiny and eventually experiments[7][10].",
+          "sourceIds": [
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A 70-year geometry puzzle falls too",
+      "paragraphs": [
+        {
+          "text": "The same week also settled a geometry problem that had resisted proof for nearly seven decades. Hadwiger's covering conjecture, posed in 1957, asks whether any three-dimensional convex body can be covered by eight smaller copies of itself. A cube needs eight, so eight is the smallest number that could possibly work for every shape. Google researchers Dror Aiger and Goran Žužić, with Sariel Har-Peled of the University of Illinois, posted a proof on arXiv on 24 November 2026[8][9].",
+          "sourceIds": [
+            8,
+            9
+          ]
+        },
+        {
+          "text": "The proof was discovered using an experimental harness built on Google's Gemini 4 Carbon with minimal human steering. It was formally verified in Lean 4 across 34 files and about 13,700 lines of machine-checked code. The human-readable argument runs to six pages and turns on a \"2 + 6 = 8\" strategy: two lights cover the north and south regions, leaving a shadow-boundary curve at the equator that splits into six arcs, each covered by one smaller copy. The four-dimensional case remains open. The proof itself still awaits peer review[9][11].",
+          "sourceIds": [
+            9,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Physicists are already working differently",
+      "paragraphs": [
+        {
+          "text": "TheoPhysEval landed in a field that had already started changing. Andreas Karch at the University of Texas at Austin keeps AI agents running around the clock and uses them to check his old papers for missed errors, finding feedback on almost every paper he sends. Ed Witten has credited Claude Opus in recent papers and Juan Maldacena acknowledged OpenAI models on two papers this year for calculations and literature searches[2][13].",
+          "sourceIds": [
+            2,
+            13
+          ]
+        },
+        {
+          "text": "The pace of output is rising with the capability. Submissions to arXiv's hep-th category rose about 30 percent from January to October compared with the same period last year. One Turkish physicist reported that Claude Opus 5.5 reproduced the core of his PhD thesis, a year of hand calculations across 500 pages, in 10 hours. The bigger problem now is reading it all. As one physicist put it, the field faces an endless buffet and nobody can digest all of it[2][13].",
+          "sourceIds": [
+            2,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What this means for students",
+      "paragraphs": [
+        {
+          "text": "Young physicists face the sharpest change. Grinding through calculations has long been how students prove talent and build intuition. It is how the field judges them. If AI handles routine calculation, it is unclear how students get that practice. There is also a growing fear of being scooped: share a big idea and someone else can ask an agent to solve it. Raju has said he is not taking new PhD students until the career picture is clearer[2][13].",
+          "sourceIds": [
+            2,
+            13
+          ]
+        },
+        {
+          "text": "The honest response is not to avoid these tools but to learn with them properly. Use an agent to check your working, then redo the hard steps by hand until you understand them. Read the TheoPhysEval preprint itself on arXiv, where the full paper is free. Study how the problems are built rather than just the scores. Our guides to free AI tools every student should actually use and free developer tools every student should claim before graduating cover the free tiers worth claiming first: https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/ and https://technogalaxy.tech/blogposts/free-developer-tools-every-student-should-claim-before-graduating/. The skill that will matter most is the one the models cannot yet replace: deciding what is worth computing [1][2][13].",
+          "sourceIds": [
+            1,
+            2,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the benchmark cannot tell us",
+      "paragraphs": [
+        {
+          "text": "Raju will not build a second version of TheoPhysEval. As he told the interviewer, the team has hit the ceiling of well-defined calculations that people can pose. What remains is open research. Open research cannot be turned into an evaluation with a known answer in advance. The benchmark did its job by showing that the easy-to-grade part of theoretical physics is now largely automatable[2][12].",
+          "sourceIds": [
+            2,
+            12
+          ]
+        },
+        {
+          "text": "Physics has one defence that mathematics does not: experiment. Its open questions are hard precisely because they must survive contact with the real world. No benchmark can grade a theory that nature has not yet judged. The models can now calculate faster and cheaper than any human. Choosing the right calculation, asking the right question and knowing when an answer is wrong remain human work. That is where the field is heading[1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is TheoPhysEval?",
+      "answer": "A benchmark of 50 unpublished research-level theoretical physics problems with verifiable answers, built by 35 researchers led by Suvrat Raju of ICTS-TIFR. It tests whether AI agents can solve real physics problems without memorised answers. [1][4]",
+      "sourceIds": [
+        1,
+        4
+      ]
+    },
+    {
+      "question": "What is GPT-6 Astra?",
+      "answer": "OpenAI's frontier model GPT-6 Astra, tested inside the Codex agent harness. On TheoPhysEval's realistic track it solved 49 of 50 problems for under $3 of compute per correct answer. [1][3][4]",
+      "sourceIds": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "Can AI do theoretical physics research now?",
+      "answer": "It can perform the concrete calculations that research requires, fast and cheaply. It cannot yet choose open research questions, judge new ideas or replace experiments. Its most ambitious claims still need peer review. [1][2][6][7][10]",
+      "sourceIds": [
+        1,
+        2,
+        6,
+        7,
+        10
+      ]
+    },
+    {
+      "question": "What is the Hadwiger conjecture?",
+      "answer": "A 1957 geometry problem asking whether any three-dimensional convex body can be covered by eight smaller copies of itself. A preprint posted on 24 November 2026 claims a proof discovered with Gemini 4 Carbon and verified in Lean 4. [8][9][11]",
+      "sourceIds": [
+        8,
+        9,
+        11
+      ]
+    },
+    {
+      "question": "How should physics students use AI without harming their learning?",
+      "answer": "Use it to check working and explore ideas, then redo the hard steps by hand until the method is yours. The calculation is practice. If the model does all of it, the learning never happens. [2][13]",
+      "sourceIds": [
+        2,
+        13
+      ]
+    }
+  ]
+}
