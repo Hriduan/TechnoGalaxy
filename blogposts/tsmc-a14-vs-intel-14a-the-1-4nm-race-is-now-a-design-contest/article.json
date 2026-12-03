@@ -1,0 +1,496 @@
+{
+  "slug": "tsmc-a14-vs-intel-14a-the-1-4nm-race-is-now-a-design-contest",
+  "publicSlug": "tsmc-a14-vs-intel-14a-the-1-4nm-race-is-now-a-design-contest",
+  "title": "TSMC A14 vs Intel 14A: the 1.4nm race is now a design contest",
+  "description": "TSMC and Intel both opened their 1.4nm processes to designers in November. The race is no longer about transistors. It is about whose design kit wins trust.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "TSMC A14",
+    "Intel 14A",
+    "PDK 0.9",
+    "1.4nm process",
+    "NanoFlex Pro",
+    "chip design kit",
+    "semiconductor foundry race",
+    "TSMC vs Intel"
+  ],
+  "takeaways": [
+    "TSMC opened A14, its 1.4-nanometre-class process, to chip designers with PDK 0.9 at its Munich OIP forum on 24 November 2026, quoting up to 14 percent more speed or 23 percent less power than N2P.",
+    "Intel reached the same milestone weeks earlier with 14A PDK 0.9, promising 15 to 20 percent more performance per watt than 18A and a PDK 1.0 in the first quarter of 2027.",
+    "Both foundries target risk production in the second half of 2027 and volume production in 2028, so the first 1.4-nanometre-class chips are likely to arrive within months of each other.",
+    "A PDK 0.9 is a promise about how silicon will behave, not proof. Model accuracy, yield and signed customers are the numbers that will decide the race.",
+    "Students can learn the same skills today with free open-source PDKs and tools. The chip workforce shortage makes those skills valuable."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "3a847498-ffd5-45ea-998d-02c4404edecf",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "3a847498-ffd5-45ea-998d-02c4404edecf",
+    "version": 3
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-03T04:00:00.000Z",
+  "dateModified": "2026-12-03T04:00:00.000Z",
+  "image": "blogposts/tsmc-a14-vs-intel-14a-the-1-4nm-race-is-now-a-design-contest/images/cover.jpg",
+  "thumbnail": "blogposts/tsmc-a14-vs-intel-14a-the-1-4nm-race-is-now-a-design-contest/images/cover.jpg",
+  "imageAlt": "A silicon wafer seen at a low angle, its surface patterned with a grid of glowing emerald transistor structures and copper traces on dark graphite.",
+  "imageCaption": "A silicon wafer patterned with glowing transistor structures. Conceptual illustration.",
+  "imageWidth": 1210,
+  "imageHeight": 807,
+  "images": [
+    {
+      "src": "blogposts/tsmc-a14-vs-intel-14a-the-1-4nm-race-is-now-a-design-contest/images/inline-1.jpg",
+      "alt": "Two parallel semiconductor fabrication lines receding into the distance, one lit emerald and one lit mint, divided by a thin copper line.",
+      "caption": "Two foundries racing down parallel lines. Conceptual illustration.",
+      "width": 1476,
+      "height": 492,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/tsmc-a14-vs-intel-14a-the-1-4nm-race-is-now-a-design-contest/images/inline-2.jpg",
+      "alt": "Three translucent stacked layers: mint standard-cell blocks above, a copper interconnect lattice in the middle and an emerald transistor grid below.",
+      "caption": "A process design kit as three stacked layers. Conceptual illustration.",
+      "width": 1800,
+      "height": 600,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/tsmc-a14-vs-intel-14a-the-1-4nm-race-is-now-a-design-contest/images/inline-3.jpg",
+      "alt": "A processor chip glowing emerald on a dark circuit board, with a fab skyline and copper light trails stretching behind it.",
+      "caption": "A finished chip before the fabs that will build its successors. Conceptual illustration.",
+      "width": 1476,
+      "height": 492,
+      "afterSection": 9,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "TSMC A14 1.4nm Node Hits Design Milestone Ahead Of Intel 14A Showdown",
+      "url": "https://hothardware.com/news/tsmc-a14-node-hits-design-milestone",
+      "publisher": "HotHardware",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": 2,
+      "title": "TSMC NanoFlex Pro Wiki",
+      "url": "https://semiwiki.com/wikis/industry-wikis/tsmc-nanoflex-pro-wiki/",
+      "publisher": "SemiWiki",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": 3,
+      "title": "TSMC Opens A14 1.4nm Node for Chip Design",
+      "url": "https://chipdispatch.com/articles/tsmc-opens-a14-1-4nm-class-node-for-chip-design-with-pdk-v0-9",
+      "publisher": "Chip Dispatch",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": 4,
+      "title": "TSMC A14 PDK 0.9 Opens the 1.4nm Node for Design, With Mass Production Set for 2028",
+      "url": "https://hwbusters.com/news/tsmc-a14-pdk-0-9-opens-the-1-4nm-node-for-design-with-mass-production-set-for-2028/",
+      "publisher": "HWBusters",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": 5,
+      "title": "Intel 14A moves closer to production with PDK 0.9",
+      "url": "https://overclock3d.net/news/misc/intel-14a-moves-closer-to-production-with-pdk-0-9/",
+      "publisher": "Overclock3D",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": 6,
+      "title": "Intel Releases 14A Process Design Kit 0.9",
+      "url": "https://wisevoter.com/world/2026/11/03/intel-14a-process-design-kit-0-9-released",
+      "publisher": "Wisevoter",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": 7,
+      "title": "Foundry industry news, week of 2 November 2026",
+      "url": "https://siliconfeeds.com/briefs/foundry/2026-11-02",
+      "publisher": "Silicon Feeds",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": 8,
+      "title": "TSMC's A14 Opens to Chip Designers as the Race With Intel 14A Heats Up",
+      "url": "https://tai-semicon.medium.com/tsmcs-a14-opens-to-chip-designers-as-the-race-with-intel-14a-heats-up-semiconductor-news-nov-28-e0011c3b2bce",
+      "publisher": "Tai Semicon",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": 9,
+      "title": "Synopsys Partners with TSMC to Power Next-Generation AI Systems with Silicon-Proven IP and Certified EDA Flows",
+      "url": "https://news.synopsys.com/2026-04-22-Synopsys-Partners-with-TSMC-to-Power-Next-Generation-AI-Systems-with-Silicon-Proven-IP-and-Certified-EDA-Flows",
+      "publisher": "Synopsys",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": 10,
+      "title": "Intel 14A: Eight Chip Firms Examine It, None Has Signed",
+      "url": "https://tech-insider.org/intel-14a-node-apple-nvidia-evaluation-2026/",
+      "publisher": "tech-insider.org",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": 11,
+      "title": "TSMC Opens Design on 1.4nm A14: «Up to 14%» Faster, and Mass Production Only in 2028",
+      "url": "https://abit.ee/en/processors/tsmc-a14-14nm-process-node-pdk-09-nanoflex-pro-a13-n2p-cadence-synopsys-siemens-eda-en",
+      "publisher": "abit.ee",
+      "accessedAt": "2026-12-03"
+    },
+    {
+      "id": 12,
+      "title": "The chip workforce gap: how students can enter a 127,000-worker shortage",
+      "url": "https://technogalaxy.tech/blogposts/the-chip-workforce-gap-how-students-can-enter-a-127-000-worker-shortage/",
+      "publisher": "TechnoGalaxy",
+      "accessedAt": "2026-12-03"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The week the 1.4nm race became real",
+      "paragraphs": [
+        {
+          "text": "In one week in late November 2026 the contest to build the next generation of chips stopped being a laboratory story and became a design story. TSMC told customers at its 2026 Europe OIP Ecosystem Forum in Munich that version 0.9 of the process design kit for A14, its 1.4-nanometre-class process, is ready for design work [1][3][8]. The announcement was made on 24 November and reached the wider press on 26 and 27 November [1][3]. A few weeks earlier Intel had done the same for 14A, its own 1.4-nanometre-class process, delivering PDK 0.9 in late October and announcing it in early November [5][6][7].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            6,
+            7,
+            8
+          ]
+        },
+        {
+          "text": "The two announcements matter because they mark the point where a new chip process stops being a promise about transistors and starts being a tool designers can use. A foundry can announce a process node years before any product ships. Customers can only start real design work once the design kit is stable enough to trust [1][8]. Both foundries have now reached that point within weeks of each other. Both aim for risk production in the second half of 2027 with volume production in 2028 [1][3][5].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What a process design kit actually is",
+      "paragraphs": [
+        {
+          "text": "A process design kit (PDK) is the package a foundry hands to chip designers so they can build products on its process. It contains the physical design rules, the SPICE models that describe how each transistor behaves electrically, the resistance and capacitance of the interconnect and the rules that layout verification tools check [8]. Without it a designer guesses at how the silicon will behave. With it a designer can draw circuits, simulate them and check timing before a single wafer is made.",
+          "sourceIds": [
+            8
+          ]
+        },
+        {
+          "text": "Version 0.9 is the stage the industry treats as mature enough for serious design work [1][8]. The number does not mean the kit is 90 percent complete. There is no common standard across foundries for what 0.9 contains [8]. What it signals is that the basic transistor structures and interconnect pitches are largely fixed, so standard cells, memory blocks and interface circuits built against it should not need a redesign [8]. That stability lets a customer commit engineering time and money to a design years before volume production.",
+          "sourceIds": [
+            1,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What TSMC announced",
+      "paragraphs": [
+        {
+          "text": "TSMC's headline numbers compare A14 with N2P, its previous 2-nanometre-class process. With the NanoFlex Pro cell architecture, A14 delivers up to 14 percent higher performance at the same power or a 23 percent reduction in power at the same performance [1][2][3][4][11]. Against baseline N2P without NanoFlex optimisations, TSMC quotes about 50 percent better energy efficiency, about 22 percent higher drawn transistor density and about 23 percent higher logic density [2][3][4][11].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            11
+          ]
+        },
+        {
+          "text": "The comparison has two baselines and both matter. The 14 and 23 percent figures measure A14 with NanoFlex Pro against N2P with NanoFlex, so they show what the new node plus the new cell architecture buy together [1][3]. The 50 percent figure measures against plain baseline N2P, so it folds in the gains NanoFlex already delivered on the older node [2][3]. Neither figure guarantees anything for a single chip. They are the foundry's own projections, describing what the process can deliver when a design uses the new cells well.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "TSMC's chief executive C.C. Wei has told investors the company has seen more A14 customer activity than N2 saw at the same stage of development. He expects A14 to become a bigger node than N2 [1][8]. Customer activity is not the same as signed orders. TSMC has not named the customers, yet the remark matters because a foundry node lives or dies on how many designs commit to it early.",
+          "sourceIds": [
+            1,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "NanoFlex Pro and second-generation nanosheets",
+      "paragraphs": [
+        {
+          "text": "A14 is built on TSMC's second generation of gate-all-around nanosheet transistors, the successor to the FinFET structures that carried chipmaking through the last decade [2][3][8][11]. In a nanosheet transistor the channel is a thin sheet of silicon wrapped on all sides by the gate, which gives the gate tighter control over current flow than a fin standing on edge.",
+          "sourceIds": [
+            2,
+            3,
+            8,
+            11
+          ]
+        },
+        {
+          "text": "The bigger change for designers is NanoFlex Pro, the standard-cell architecture that ships with A14 [1][2]. A standard cell is a pre-designed block of logic, a NAND gate or a flip-flop, that designers place by the millions to build a chip. NanoFlex Pro offers two cell flavours for different jobs. Boost Cells use wider nanosheets to push maximum performance on timing-critical paths, while Low-Power Cells use narrower nanosheets to cut power where speed matters less [1][8][11]. The choice lets a designer spend performance where it counts and save power everywhere else, though it also makes cell characterisation and variation modelling more complex [8].",
+          "sourceIds": [
+            1,
+            2,
+            8,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What Intel announced",
+      "paragraphs": [
+        {
+          "text": "Intel's 14A PDK 0.9 arrived first. Intel Foundry delivered it to potential customers in late October 2026 and announced it in early November, with version 1.0 planned for the first quarter of 2027 [5][6][7]. Intel says 14A will deliver 15 to 20 percent more performance per watt than 18A, its current leading node. One report puts the power-reduction figure at 25 to 35 percent at the same performance [5][7].",
+          "sourceIds": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "Intel stresses one difference in how its kit was built. The company says each 14A PDK release is grounded in validation on real silicon, with each update representing the actual process more accurately as measurements accumulate [6][8]. Final yield figures have not been disclosed. Intel's own statements are the source for the silicon-validation claim [6]. The distinction matters because an early PDK built only from simulation can drift from real silicon as the process matures, while a kit anchored in measured wafers gives designers firmer ground.",
+          "sourceIds": [
+            6,
+            8
+          ]
+        },
+        {
+          "text": "Like TSMC's node, 14A builds on second-generation gate-all-around transistors and adds its own cell innovation, Turbo Cells, on top of the architectural foundations introduced with 18A [6][11]. The parallel is hard to miss: both foundries now sell designers a choice between fast cells for critical paths and leaner cells for the rest of the chip. The marketing names rhyme. The engineering idea underneath them is the same [11].",
+          "sourceIds": [
+            6,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Two timelines running side by side",
+      "paragraphs": [
+        {
+          "text": "Put the two roadmaps together and they are almost the same. Intel began providing PDK 0.9 for 14A in late October and announced it in early November. TSMC announced PDK 0.9 for A14 at its Munich forum on 24 November [1][5][8]. Both companies plan risk production in the second half of 2027 and high-volume manufacturing in 2028 [1][3][5][6]. Intel has said PDK 1.0 will follow in the first quarter of 2027, while TSMC has not yet confirmed when its 1.0 will arrive [5][8].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            6,
+            8,
+            11
+          ]
+        },
+        {
+          "text": "Risk production is the stage where a foundry starts making real customer chips in small volumes to shake out defects before committing to full production. Both foundries reaching it in the same half-year means the first 1.4-nanometre-class products from either camp are likely to appear within months of each other, probably in high-end computing first, where the performance and power gains pay for the cost of the new node.",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            6,
+            8,
+            11
+          ]
+        },
+        {
+          "text": "TSMC is already looking past A14. The company says A13, the follow-on node, will arrive in the second half of 2029 and will be a more significant node than the 2-nanometre-class N2 [3][11]. A13 with NanoFlex Pro is projected at about 58 percent better energy efficiency than baseline N2P [3].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            6,
+            8,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why PDK 0.9 is not the finish line",
+      "paragraphs": [
+        {
+          "text": "A design kit at version 0.9 is a promise, not a finished product. The SPICE models inside it are predictions of how transistors will behave, built from test structures and early silicon. As development continues the foundry refines those models against measurements from real wafers. The design rules tighten [8]. Intel describes the PDK as an implicit contract about how the process will behave, a framing that captures the stakes: designers are building products against characteristics that have not yet been proven in volume [8].",
+          "sourceIds": [
+            8
+          ]
+        },
+        {
+          "text": "What matters most from here is how much the models change. Digital designers work with process corners, the combinations of fast, slow and typical transistor behaviour that bound manufacturing variation. If the slow corner turns out slower than the model predicted, timing that closed in simulation can fail on real silicon [8]. A small change in a library can move a critical path by a few picoseconds. At a 3 gigahertz clock the whole period is only about 333 picoseconds [8]. That is why designers watch model accuracy more closely than they watch the headline performance figures.",
+          "sourceIds": [
+            8
+          ]
+        },
+        {
+          "text": "The other open question is yield. Neither company has disclosed yield figures for its 1.4-nanometre-class process. A PDK release says nothing about how many good chips come off a wafer [1][8]. Volume production in 2028 depends on yields reaching economic levels during risk production in 2027. Until then the race is judged on design kits and roadmaps rather than shipped silicon.",
+          "sourceIds": [
+            1,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The toolchains that have to be ready",
+      "paragraphs": [
+        {
+          "text": "A PDK is only useful if the electronic design automation tools can use it. TSMC says Cadence and Synopsys have both completed certification of full design flows for A14 using an Arm Cortex-A725 processor core, giving customers two validated toolchains [1][8][11]. Siemens EDA is also working on certification, though parts of its toolchain were still in development [1][8].",
+          "sourceIds": [
+            1,
+            8,
+            11
+          ]
+        },
+        {
+          "text": "Certification means the tool vendor has run its flow against the PDK and confirmed that designs can be taken from logic to layout and checked for manufacturing rules. It is the step that turns a kit into a working environment. The picture is uneven across vendors: as of 1 October, Synopsys had certified tools across all 13 tracked categories, Cadence across 12 and Siemens EDA across 5 [8][11]. Two vendors certified and a third still working shows how much of the ecosystem has to move together [1][8].",
+          "sourceIds": [
+            1,
+            8,
+            11
+          ]
+        },
+        {
+          "text": "Intel has taken a similar path with its own partners. Cadence has established a design-technology co-optimisation collaboration with Intel Foundry. Keysight, Siemens and Synopsys have announced design-tool certifications for 14A [6]. The pattern is the same on both sides: no foundry ships a node alone. The ecosystem around the node is part of the product.",
+          "sourceIds": [
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "AI is already inside the design flow",
+      "paragraphs": [
+        {
+          "text": "The same AI techniques that run on the chips are now helping to design them. Synopsys announced in April 2026 that it is collaborating with TSMC on agentic run assistance in its Fusion Compiler tool, an AI agent that identifies timing improvement opportunities at different stages of the design flow for A14 designs using NanoFlex Pro [9][8]. The agent works through the same steps a designer would, checking timing after each stage and suggesting fixes.",
+          "sourceIds": [
+            8,
+            9
+          ]
+        },
+        {
+          "text": "Machine learning is also used in extracting SPICE model parameters and in statistical variation analysis, searching large parameter spaces for the conditions that matter and evaluating rare failures with far fewer simulations than brute force would need [8]. The work still depends on the underlying models being right. An AI optimiser working from wrong silicon data will produce a design that is optimal for a chip that does not exist [8].",
+          "sourceIds": [
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What it means for students and builders",
+      "paragraphs": [
+        {
+          "text": "A PDK release is also a signal about where chip-design careers are heading. The 1.4-nanometre race is creating demand for engineers who understand process technology, standard-cell design, timing closure and physical verification. The chip workforce gap is already wide: TechnoGalaxy's earlier reporting found a 127,000-worker shortage in the semiconductor workforce [12]. Students who learn these skills now will enter the industry just as the first A14 and 14A products reach volume.",
+          "sourceIds": [
+            12
+          ]
+        },
+        {
+          "text": "The tools for learning are free. Open-source PDKs such as the SkyWater 130-nanometre kit let students run a real design flow, from logic to layout, on their own machines with open tools such as OpenROAD and KLayout. The concepts transfer directly: design rules, SPICE models, standard cells and timing corners work the same way at 130 nanometres as at 1.4. Reading a PDK and checking a design against it are exactly the habits foundry customers pay for. TechnoGalaxy's guide to free circuit simulators is a practical starting point for electronics students.",
+          "sourceIds": [
+            12
+          ]
+        },
+        {
+          "text": "Students should also watch the ecosystem rather than only the foundries. The companies that certify EDA flows, the IP suppliers and the packaging specialists are all hiring. Their work is visible in public announcements such as the ones behind this article. Reading a PDK announcement and understanding what 0.9 means, what a Boost Cell does and why a SPICE model matters is a skill a hiring manager will notice.",
+          "sourceIds": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The honest limits",
+      "paragraphs": [
+        {
+          "text": "Everything in this article rests on company statements and trade-press reporting, not on independent measurement. No independent lab has tested A14 or 14A silicon. Neither foundry has disclosed yields [1][8]. The performance figures are the foundries' own projections against their own previous nodes, measured under conditions they chose. They are useful for comparing roadmaps and misleading if read as guarantees about real products.",
+          "sourceIds": [
+            1,
+            8
+          ]
+        },
+        {
+          "text": "The customer picture is also thinner than the headlines suggest. TSMC has not named the customers designing on A14. Its chief executive's remarks about customer activity describe interest rather than signed orders [1][8]. On Intel's side, a Piper Sandler research note reported by The News International and TechSpot named eight large chip firms examining 14A, Amazon, Apple, AMD, Google, Tesla, Microsoft, Nvidia and Qualcomm, while also reporting that none had signed a deal [10]. Evaluating a process is a long way from committing a product line to it.",
+          "sourceIds": [
+            1,
+            8,
+            10
+          ]
+        },
+        {
+          "text": "Intel's own language is careful. Its third-quarter 2026 results describe progress with multiple potential customers. The company says PDK 1.0 in early 2027 will certify the node as ready for high-volume manufacturing [5][10]. Until that certification lands and risk production begins, both nodes remain plans with design kits attached. The race has moved from the laboratory to the design office. The next two years will show whether the promises hold.",
+          "sourceIds": [
+            5,
+            10
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is a PDK and why does version 0.9 matter?",
+      "answer": "A process design kit is the package of design rules, transistor models and verification data a foundry gives designers. Version 0.9 is the stage where the kit is stable enough for customers to start real chip designs, even though the process is not yet in volume production.",
+      "sourceIds": [
+        1,
+        8
+      ]
+    },
+    {
+      "question": "When will chips made on TSMC A14 or Intel 14A reach the market?",
+      "answer": "Both foundries plan risk production in the second half of 2027 and high-volume manufacturing in 2028. The first products are likely to appear in high-end computing, where the performance and power gains justify the cost of the new node.",
+      "sourceIds": [
+        1,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "question": "Is A14 faster than Intel 14A?",
+      "answer": "Nobody outside the two companies can say yet. TSMC quotes up to 14 percent more speed or 23 percent less power than its own N2P, while Intel quotes 15 to 20 percent more performance per watt than its own 18A. The figures use different baselines. Neither node has shipped silicon for independent testing.",
+      "sourceIds": [
+        1,
+        5,
+        7
+      ]
+    },
+    {
+      "question": "What is NanoFlex Pro?",
+      "answer": "NanoFlex Pro is TSMC's standard-cell architecture for A14. It offers Boost Cells for maximum performance on timing-critical paths and Low-Power Cells that use narrower nanosheets to cut power where speed matters less.",
+      "sourceIds": [
+        1,
+        2,
+        8,
+        11
+      ]
+    },
+    {
+      "question": "How can a student learn chip design for free?",
+      "answer": "Open-source PDKs such as the SkyWater 130-nanometre kit work with free tools such as OpenROAD and KLayout. The concepts, design rules, SPICE models, standard cells and timing corners, are the same ones used in commercial foundry design.",
+      "sourceIds": [
+        1
+      ]
+    }
+  ]
+}
