@@ -35,7 +35,7 @@
   },
   "deskRevision": {
     "postId": "3a847498-ffd5-45ea-998d-02c4404edecf",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -43,7 +43,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-03T04:00:00.000Z",
-  "dateModified": "2026-12-03T04:00:00.000Z",
+  "dateModified": "2026-12-03T04:57:52.396Z",
   "image": "blogposts/tsmc-a14-vs-intel-14a-the-1-4nm-race-is-now-a-design-contest/images/cover.jpg",
   "thumbnail": "blogposts/tsmc-a14-vs-intel-14a-the-1-4nm-race-is-now-a-design-contest/images/cover.jpg",
   "imageAlt": "A silicon wafer seen at a low angle, its surface patterned with a grid of glowing emerald transistor structures and copper traces on dark graphite.",
