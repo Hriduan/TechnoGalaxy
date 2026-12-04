@@ -35,7 +35,7 @@
   },
   "deskRevision": {
     "postId": "7a297379-3f1b-4533-8099-4c6b3afca268",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -43,7 +43,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-04T04:00:00.000Z",
-  "dateModified": "2026-12-04T04:00:00.000Z",
+  "dateModified": "2026-12-04T04:59:29.196Z",
   "image": "blogposts/raon-1-mini-kraftons-free-28-8b-model-runs-on-one-gpu/images/cover.jpg",
   "thumbnail": "blogposts/raon-1-mini-kraftons-free-28-8b-model-runs-on-one-gpu/images/cover.jpg",
   "imageAlt": "A single graphics card glowing emerald on a dark desk, copper light tracing a small circuit of thought above it.",
