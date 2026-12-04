@@ -1,0 +1,492 @@
+{
+  "slug": "raon-1-mini-kraftons-free-28-8b-model-runs-on-one-gpu",
+  "publicSlug": "raon-1-mini-kraftons-free-28-8b-model-runs-on-one-gpu",
+  "title": "Raon-1 Mini: KRAFTON's free 28.8B model runs on one GPU",
+  "description": "KRAFTON's Raon-1 Mini is a free Apache 2.0 reasoning model that runs on one consumer GPU and scored 401.3 out of 450 on Korea's national university exam.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Raon-1 Mini",
+    "KRAFTON Raon",
+    "open-weight AI model",
+    "Apache 2.0 model",
+    "Mixture of Experts",
+    "reasoning model",
+    "run LLM on one GPU",
+    "Korean CSAT AI"
+  ],
+  "takeaways": [
+    "KRAFTON released Raon-1 Mini, a 28.8-billion-parameter open model with 4.3 billion active per token, under Apache 2.0 on 24 to 25 November 2026.",
+    "A six-level reasoning dial lets users choose how hard the model thinks, from instant answers to long unsteered reasoning.",
+    "KRAFTON reports 401.3 out of 450 on Korea's national university exam when questions are asked one by one and 371.8 when they are grouped by section.",
+    "The model runs on one consumer graphics card with NVFP4 weights and a 256,000-token window, with a free playground for a limited time.",
+    "All benchmark scores are KRAFTON's own runs with an OpenAI judge. Independent replication has not yet appeared, so read the numbers as claims to test."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "7a297379-3f1b-4533-8099-4c6b3afca268",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "7a297379-3f1b-4533-8099-4c6b3afca268",
+    "version": 3
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-04T04:00:00.000Z",
+  "dateModified": "2026-12-04T04:00:00.000Z",
+  "image": "blogposts/raon-1-mini-kraftons-free-28-8b-model-runs-on-one-gpu/images/cover.jpg",
+  "thumbnail": "blogposts/raon-1-mini-kraftons-free-28-8b-model-runs-on-one-gpu/images/cover.jpg",
+  "imageAlt": "A single graphics card glowing emerald on a dark desk, copper light tracing a small circuit of thought above it.",
+  "imageCaption": "One consumer graphics card is enough to run Raon-1 Mini. Conceptual illustration.",
+  "imageWidth": 1800,
+  "imageHeight": 1200,
+  "images": [
+    {
+      "src": "blogposts/raon-1-mini-kraftons-free-28-8b-model-runs-on-one-gpu/images/inline-1.jpg",
+      "alt": "A dark examination hall rendered as empty desks in rows under soft emerald light, a single copper beam marking one desk",
+      "caption": "A model taking a national exam, one question at a time. Conceptual illustration.",
+      "width": 1800,
+      "height": 600,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/raon-1-mini-kraftons-free-28-8b-model-runs-on-one-gpu/images/inline-2.jpg",
+      "alt": "A copper router node splitting an emerald stream into six glowing paths among a field of 128 small graphite blocks",
+      "caption": "Each token reaches six of 128 experts plus one shared expert. Conceptual illustration.",
+      "width": 1800,
+      "height": 600,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/raon-1-mini-kraftons-free-28-8b-model-runs-on-one-gpu/images/inline-3.jpg",
+      "alt": "A quiet desk at night, a single graphics card glowing emerald beside a monitor showing a long scroll of abstract blocks",
+      "caption": "A reasoning model running locally on student hardware. Conceptual illustration.",
+      "width": 1800,
+      "height": 600,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "KRAFTON/Raon-1-mini model card",
+      "url": "https://huggingface.co/KRAFTON/Raon-1-mini",
+      "publisher": "Hugging Face",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": 2,
+      "title": "Krafton releases Raon-1 mini, a 28.8B open-weight MoE model trained from scratch for Korean and agentic tasks",
+      "url": "https://dailyaibrief.com/news/krafton-releases-raon-1-mini-six-reasoning-levels-a5HemUqS",
+      "publisher": "Daily AI Brief",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": 3,
+      "title": "Krafton Releases Open-Source AI Model Raon-1 Mini Under Apache 2.0 License",
+      "url": "https://af.net/realtime/krafton-releases-open-source-ai-model-raon-1-mini-under-apache-2-0-license/",
+      "publisher": "The Elec",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": 4,
+      "title": "KRAFTON Releases Raon-1 Mini, a Free 28.8B MoE Model",
+      "url": "https://techfastforward.com/articles/krafton-releases-raon-1-mini-a-free-288b-moe-model",
+      "publisher": "TechFastForward",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": 5,
+      "title": "Raon-1 mini explained: KRAFTON's 4B-active open MoE for Korean",
+      "url": "https://llmtest.io/blog/raon-1-mini-explained",
+      "publisher": "llmtest.io",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": 6,
+      "title": "KRAFTON releases open-weight Raon-1 mini language model",
+      "url": "https://applycoding.com/news/2026-11-27-krafton-releases-open-weight-raon-1-mini-language-model",
+      "publisher": "Apply Coding",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": 7,
+      "title": "KRAFTON Raon-1 Mini: Open 28.8B Model Under Apache 2.0",
+      "url": "https://kivorent.news/stories/krafton-raon-1-mini-open-weights",
+      "publisher": "Kivorent",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": 8,
+      "title": "Krafton Ships Raon-1 Mini, a 28.8B MoE Model Under Apache 2.0",
+      "url": "https://wpnews.pro/news/krafton-ships-raon-1-mini-a-28-8b-moe-model-under-apache-2-0",
+      "publisher": "WPNews",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": 9,
+      "title": "Raon-1 mini",
+      "url": "https://open-llm-radar.com/models/raon-1-mini-2",
+      "publisher": "Open LLM Radar",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": 10,
+      "title": "Krafton Releases Raon-1-mini 28.8B MoE Model with Hybrid RDA/MLA Layers and Steering Vectors",
+      "url": "https://betabriefing.ai/channels/the-bandwidth-bound/briefings/2026-11-28/",
+      "publisher": "BetaBriefing",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": 11,
+      "title": "Raon-1-mini Text Generation Model: 24GB+ VRAM, GGUF Builds",
+      "url": "https://localmodelwatch.tsuchitsuchi.com/en/2026/11/25/krafton-ai-releases-raon-1-mini/",
+      "publisher": "Local Model Watch",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": 12,
+      "title": "KRAFTON/Raon-1-mini-dflash2",
+      "url": "https://huggingface.co/KRAFTON/Raon-1-mini-dflash2",
+      "publisher": "Hugging Face",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": 13,
+      "title": "Raon-1 mini: KRAFTON 29B Open Model, Apache 2.0",
+      "url": "https://explainx.ai/blog/krafton-raon-1-mini-preview-open-weight-korean-moe-apache-2-benchmarks-how-to-run-2026",
+      "publisher": "explainx.ai",
+      "accessedAt": "2026-12-04"
+    },
+    {
+      "id": 14,
+      "title": "Raon-1 mini: release date and context",
+      "url": "https://www.llm-releases.com/models/raon-1-mini",
+      "publisher": "LLM Releases",
+      "accessedAt": "2026-12-04"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A game company just gave away a reasoning model",
+      "paragraphs": [
+        {
+          "text": "KRAFTON is the South Korean company behind PUBG: Battlegrounds. On 24 November its artificial intelligence unit published Raon-1 Mini to Hugging Face and announced the release the next day [3][4][7][10]. It is a language model trained from scratch, released under the Apache 2.0 licence, free for research and commercial use [1][2][3]. The release matters because of what the model can do on ordinary hardware and because its scores put it close to the best small open models of the year [1][5].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            10
+          ]
+        },
+        {
+          "text": "The name is new to most readers outside Korea. The model is not a demo or a research preview with weights held back. The full weights are on Hugging Face, in several formats, alongside a draft model for faster generation and a free playground that runs for a limited time [1][6]. That openness is the story. A team that could have kept the model behind an API chose to hand it to anyone with a graphics card and a download link [1][4]. It is the first open model in KRAFTON AI's Raon family [1][14].",
+          "sourceIds": [
+            1,
+            4,
+            6,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What Raon-1 Mini is",
+      "paragraphs": [
+        {
+          "text": "Raon-1 Mini is a mixture-of-experts language model with 28.8 billion parameters in total. Only about 4.3 billion of those parameters are active for any single token [1][2][5]. The model routes each token through 6 of 128 specialist experts plus one shared expert, so most of the model sits idle on any given word while a small slice does the work [1][5][10]. That sparsity is what keeps the model cheap to run. A dense model of the same size would fire every parameter on every token.",
+          "sourceIds": [
+            1,
+            2,
+            5,
+            10
+          ]
+        },
+        {
+          "text": "The model was trained from scratch by KRAFTON AI, the artificial intelligence unit of the game publisher [1][2][3]. It was trained on seven languages: Korean, English, Japanese, Chinese, Spanish, French and Thai [1][2][5]. Korean is its strongest language by design. The model card describes strong Korean conversation and solid English ability, a balance that reflects where the training data came from and who the model was built for [1][5].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A dial for thinking: six reasoning levels",
+      "paragraphs": [
+        {
+          "text": "The most unusual feature is a dial for thinking. Raon-1 Mini offers six reasoning effort levels named none, low, medium, high, xhigh and max [1][2][5]. The default is high. Low thinks the least and max thinks the most. None turns thinking off and the model answers directly [1][5][7]. The idea is simple: a quick factual question does not deserve the same compute as a hard maths problem, so the user chooses how much effort each request gets.",
+          "sourceIds": [
+            1,
+            2,
+            5,
+            7
+          ]
+        },
+        {
+          "text": "The mechanism is unusual too. All levels except max are applied with steering vectors that ship with the checkpoint, so the prompt stays the same while the model's internal behaviour shifts [1]. Max runs unsteered and thinks longest. The levels work through the Raon vLLM and llama.cpp forks, the included Transformers code and the MLX repository, so a local user can set the level in a single request field [1][6]. It is a small design choice with a large effect: the same weights behave like a fast chatbot at one setting and a careful problem solver at another.",
+          "sourceIds": [
+            1,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The exam score that turned heads",
+      "paragraphs": [
+        {
+          "text": "The headline number from the release is an exam score. KRAFTON ran Raon-1 Mini through the 2027 Korean CSAT, the national university entrance exam. It reports 401.3 out of 450 when each of the 507 questions is asked on its own [4][5][8]. That was the highest score among the five domestic models KRAFTON compared, ahead of Upstage Solar Open 2 at 400.1 and SK Telecom's A.X K2 at 399.7 [4]. The A.X K2 comparison is striking because that model has 688 billion parameters, more than 23 times the total parameter count of Raon-1 Mini [4].",
+          "sourceIds": [
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "text": "The same exam gives a different answer under a different method. When the questions are grouped by subject area instead of asked one by one, Raon-1 Mini scores 371.8 out of 450 [4][5][9]. The gap between the two numbers is a warning about how much evaluation methods matter. KRAFTON followed an independent implementation of the CSAT benchmark as closely as possible and published both figures [1][5]. A reader who quotes only the higher number is telling half the story. Both numbers are KRAFTON's own runs and neither has been independently reproduced [5][7][8].",
+          "sourceIds": [
+            1,
+            4,
+            5,
+            7,
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The benchmark table, read honestly",
+      "paragraphs": [
+        {
+          "text": "The model card lists scores across 18 benchmarks, all produced by KRAFTON with an OpenAI model named gpt-5.6-luna acting as judge and simulated user [1][5][7]. The strongest results are in reasoning. Raon-1 Mini scores 96.7 on AIME 2026, a set of American maths olympiad problems, 87.1 on HMMT February 2026 and 86.0 on GPQA Diamond, a set of graduate-level science questions [1][2][4][5]. On multi-turn conversation it leads the compared open mixture-of-experts models with 64.9 on MultiChallenge. On search it leads with 55.9 on BrowseComp Plus [1][2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "text": "The same table shows where the model trails. General knowledge is its weakest area, with 82.7 on MMLU Pro against 85.9 for Qwen3.6-35B-A3B [5][9][11]. Tool use is weaker still, with 52.0 on Terminal-Bench Lite and 59.8 on BFCL v4, both behind its rivals [5][7][11]. The internal Korean chatbot score of 92.7 looks strong yet the benchmark is not public, so outsiders cannot check it [1][5]. Every figure here comes from the vendor. Independent evaluators have not yet published their own runs, so treat the table as a claim to test rather than a verdict [5][7][8].",
+          "sourceIds": [
+            1,
+            5,
+            7,
+            8,
+            9,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Raon-1 Mini against Inkling 2 Mini",
+      "paragraphs": [
+        {
+          "text": "The closest comparison is a model TechnoGalaxy covered days earlier. Inkling 2 Mini, the laptop model from Thinking Machines, scores 97.5 on AIME 2026 and 86.6 on GPQA Diamond, a fraction ahead of Raon-1 Mini on both [5][9][11]. On HMMT February 2026 Inkling 2 Mini reaches 88.6 against 87.1 for Raon-1 Mini [9][11]. The two models are near-twins on pure reasoning, which makes the differences elsewhere more interesting than the similarities.",
+          "sourceIds": [
+            5,
+            9,
+            11
+          ]
+        },
+        {
+          "text": "Raon-1 Mini pulls ahead where the task is a conversation rather than a single question. It leads Inkling 2 Mini on MultiChallenge, the multi-turn test. It also leads on BrowseComp Plus, the search test. Inkling 2 Mini leads clearly on Terminal-Bench Lite at 77.0 against 52.0 [5][7][9]. The split suggests two different design bets. Inkling 2 Mini was tuned for long autonomous coding work on a laptop. Raon-1 Mini was tuned for Korean conversation and agent tasks that involve searching and following a thread [1][5]. A student choosing between them should ask what the work looks like: long code sessions favour one and long conversations favour the other.",
+          "sourceIds": [
+            1,
+            5,
+            7,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The hybrid engine underneath",
+      "paragraphs": [
+        {
+          "text": "The architecture explains how a 28.8-billion-parameter model stays cheap to run. Raon-1 Mini has 25 layers. Only 7 of them are full attention layers [1][5][10]. The other 18 use Raon Delta Attention, a linear attention design with a fixed-size state that decouples the erase and write gates of an earlier design called Kimi Delta Attention [1][10]. Linear attention layers do not keep a growing cache of past tokens, so they use far less memory on long documents than standard attention.",
+          "sourceIds": [
+            1,
+            5,
+            10
+          ]
+        },
+        {
+          "text": "The 7 full attention layers use gated multi-head latent attention, a compressed form of attention that keeps only about 8 KiB of key-value cache per token in BF16 [1]. The model also drops positional encoding entirely in favour of a scheme called NoPE. It connects its layers with a cheaper version of DeepSeek's manifold-constrained hyper-connections that KRAFTON calls Raon-mHC [1]. None of these ideas is new on its own. The combination is what matters: most layers stay cheap and a minority keeps the precise memory that long reasoning needs.",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "One graphics card is enough",
+      "paragraphs": [
+        {
+          "text": "The practical question for students is whether the model runs on hardware they can reach. KRAFTON says the NVFP4 build lets a full 256,000-token request run in 20 GiB of VRAM. The card's own memory table puts a full 256K request at 24 GB of VRAM with NVFP4 weights and a BF16 key-value cache [1][6]. The two figures describe different setups. The gap between them is a reminder to read memory claims with the configuration attached. Either way the headline holds: this is a model for one consumer graphics card, not a rack of servers.",
+          "sourceIds": [
+            1,
+            6
+          ]
+        },
+        {
+          "text": "The release ships in the formats a local user needs. There is an MXFP8 build, an NVFP4 build for a single RTX 5090, a GGUF build for llama.cpp and a build for MLX on Apple silicon [1][6][11]. The documented RTX 5090 setup serves the NVFP4 checkpoint through vLLM with the DFlash2 draft model switched on [1]. A free playground is also open on Hugging Face for a limited time, so anyone can try the model before downloading the weights [1][2]. Access runs through a click-through licence agreement on Hugging Face [1][13].",
+          "sourceIds": [
+            1,
+            2,
+            6,
+            11,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "DFlash2: the speed trick in the box",
+      "paragraphs": [
+        {
+          "text": "Speed is the other half of the release. KRAFTON ships a small draft model called DFlash2 alongside Raon-1 Mini to accelerate generation through speculative decoding [1][12]. The draft model guesses several tokens ahead and the main model checks them in one pass, accepting the guesses that match. When the draft guesses well, output arrives much faster than generating one token at a time.",
+          "sourceIds": [
+            1,
+            12
+          ]
+        },
+        {
+          "text": "KRAFTON's own benchmarks put the gain at up to 2.18 times higher output throughput on a single NVIDIA B300, with the largest gains on maths benchmarks such as GSM8K and MATH-500 [12]. The card warns that speedups vary by hardware and workload. The B300 is a datacentre card rather than a consumer one [1][12]. Even so the direction is clear. Speculative decoding is becoming a standard part of open model releases. A student running the model locally gets the draft model free with the download rather than paying for a faster API tier.",
+          "sourceIds": [
+            1,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "From preview to final: what changed in a month",
+      "paragraphs": [
+        {
+          "text": "Raon-1 Mini is not quite a debut. A preview version went up on Hugging Face in October. The final release replaces it [7][13]. The preview was already strong, yet the final version is stronger on KRAFTON's numbers. AIME 2026 rose from 93.3 in the preview to 96.7 in the final release. GPQA Diamond rose from 84.3 to 86.0 [7][13]. The CSAT score on the per-section method rose from 361.4 to 371.8 [5][13].",
+          "sourceIds": [
+            5,
+            7,
+            13
+          ]
+        },
+        {
+          "text": "The comparison also shows how much of a model release is packaging. The final version adds the six-level reasoning dial with steering vectors, the DFlash2 draft model, the NVFP4 and GGUF builds and the CSAT evaluation [1][7]. The preview's benchmark table already listed the same rivals, Qwen3.6-35B-A3B and Gemma 4 26B-A4B, so the improvement is measurable rather than a change of opponent [13]. One caution survives the upgrade: the preview warned that specs and results might change before the final version. The final version is the one to cite now [13].",
+          "sourceIds": [
+            1,
+            7,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What students can actually do with it",
+      "paragraphs": [
+        {
+          "text": "The release is useful to students in three concrete ways. First, the model is free to download and free to use commercially under Apache 2.0, so a student project can ship with it inside [1][2][3]. Second, it runs on one graphics card, which means a university lab or a shared gaming PC is enough to experiment with a real reasoning model rather than reading about one [1][6]. Third, the tool-calling support for Hermes Agent, Pi and OpenCode turns the model into the brain of a coding agent that can run commands and use tools [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "The exam result points to the honest use. A model that scores 401.3 out of 450 on a national entrance exam is a strong study partner: it can explain a solution step by step, generate practice questions and check working [4][5]. It is not a substitute for sitting the exam yourself. Using it to cheat would break the rules of any honest institution. The value for a student is in the practice loop, not the shortcut. TechnoGalaxy's guides to free AI tools and to the open-source programs that pay students are the natural next step for anyone who wants to put the model to work.",
+          "sourceIds": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What to watch next",
+      "paragraphs": [
+        {
+          "text": "Three questions will decide how much this release matters. The first is independent replication. All the headline numbers come from KRAFTON's own evaluations with an OpenAI judge. No outside lab has published a rerun yet [1][5][7]. The second is the terminal and tool-use gap. A model that leads on conversation yet trails on Terminal-Bench Lite may need a different training mix before it becomes a reliable coding agent [5][7].",
+          "sourceIds": [
+            1,
+            5,
+            7
+          ]
+        },
+        {
+          "text": "The third is what KRAFTON does next. The company has not said whether a larger Raon model is coming. The commercial Raon Service API runs under different licence terms from the free weights [4][7]. The open-model race is moving fast. Inkling 2 Mini, Qwen and Gemma all released comparable models within weeks of each other. Each new release raises the bar for the next [5][9]. Raon-1 Mini's contribution is a clear one. It shows that a free model with a thinking dial and a 256,000-token window can now live on a single graphics card. That is a result students can test for themselves tonight.",
+          "sourceIds": [
+            4,
+            5,
+            7,
+            9
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Raon-1 Mini really free to use?",
+      "answer": "Yes for the weights. Apache 2.0 allows research and commercial use. The Hugging Face repositories approve access automatically after a click-through agreement. The separate commercial Raon Service API runs under different terms.",
+      "sourceIds": [
+        1,
+        4
+      ]
+    },
+    {
+      "question": "Can I run Raon-1 Mini on my own computer?",
+      "answer": "Yes on a single graphics card. The NVFP4 build is documented for a 32 GB RTX 5090, a GGUF build runs under llama.cpp and an MLX build runs on Apple silicon. Full features need KRAFTON's vLLM or llama.cpp forks.",
+      "sourceIds": [
+        1,
+        6
+      ]
+    },
+    {
+      "question": "What does the reasoning effort setting do?",
+      "answer": "It sets how long the model thinks before answering. Six levels run from none, which answers directly, to max, which thinks longest without steering. High is the default.",
+      "sourceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "question": "Did Raon-1 Mini really beat Korea's national exam?",
+      "answer": "KRAFTON reports 401.3 out of 450 on the 2027 CSAT when each question is asked alone and 371.8 when questions are grouped by section. Both figures are the company's own runs, so the method matters as much as the score.",
+      "sourceIds": [
+        4,
+        5
+      ]
+    },
+    {
+      "question": "How does Raon-1 Mini compare with Inkling 2 Mini?",
+      "answer": "The two are close on maths and science, with Inkling 2 Mini slightly ahead on AIME 2026 and GPQA Diamond. Raon-1 Mini leads on multi-turn conversation, search and Korean chat, while Inkling 2 Mini leads clearly on terminal tasks.",
+      "sourceIds": [
+        5,
+        9
+      ]
+    }
+  ]
+}
