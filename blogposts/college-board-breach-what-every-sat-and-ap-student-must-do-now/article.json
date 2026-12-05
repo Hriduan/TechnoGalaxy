@@ -1,0 +1,526 @@
+{
+  "slug": "college-board-breach-what-every-sat-and-ap-student-must-do-now",
+  "publicSlug": "college-board-breach-what-every-sat-and-ap-student-must-do-now",
+  "title": "College Board breach: what every SAT and AP student must do now",
+  "description": "Hackers hit College Board account and aid systems over Thanksgiving, exposing student names and emails. Here is what happened and what to do now.",
+  "category": "security",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "College Board breach",
+    "SAT data breach",
+    "CSS Profile outage",
+    "ARTEX AI hacking",
+    "student data breach",
+    "College Board password reset",
+    "financial aid cybersecurity",
+    "SAT December 2026"
+  ],
+  "takeaways": [
+    "Confirmed 27 November 2026: hackers reached College Board account creation and CSS Profile systems, exposing names and emails for a subset of users and starting password resets in some cases.",
+    "Test scores and exam content show no evidence of improper access, according to the College Board and three publishers.",
+    "The AI link is the College Board's own preliminary assessment: a spokesperson named ARTEX but no independent investigator has confirmed it.",
+    "The CSS Profile is offline with financial aid deadlines from 1 December; colleges are being asked to show flexibility.",
+    "Reset your password only through CollegeBoard.org, treat unexpected reset emails as phishing bait and ask each college about its deadline."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "9f6a9d4a-4c12-4767-8866-7688b08831a5",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "9f6a9d4a-4c12-4767-8866-7688b08831a5",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-05T04:00:00.000Z",
+  "dateModified": "2026-12-05T04:00:00.000Z",
+  "image": "blogposts/college-board-breach-what-every-sat-and-ap-student-must-do-now/images/cover.jpg",
+  "thumbnail": "blogposts/college-board-breach-what-every-sat-and-ap-student-must-do-now/images/cover.jpg",
+  "imageAlt": "A glowing emerald digital shield guarding blank exam and financial aid forms on a dark graphite background with copper circuit lines, no text, no living creatures.",
+  "imageCaption": "Cover illustration: a shield guarding exam and financial aid forms. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/college-board-breach-what-every-sat-and-ap-student-must-do-now/images/inline-1.jpg",
+      "alt": "A laptop on a dark graphite desk with a glowing emerald padlock on its screen and copper accent lines, no text, no living creatures",
+      "caption": "Context illustration: a locked College Board account on a laptop screen. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/college-board-breach-what-every-sat-and-ap-student-must-do-now/images/inline-2.jpg",
+      "alt": "A network of glowing emerald nodes joined by thin copper lines on graphite, with one bright mint node as the side-door entry point, no text, no living creatures",
+      "caption": "Mechanism illustration: one overlooked entry point in a network of account systems. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 600,
+      "afterSection": 4,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/college-board-breach-what-every-sat-and-ap-student-must-do-now/images/inline-3.jpg",
+      "alt": "A dark calendar grid on a pale mint background with one glowing emerald tile and a small copper shield beside it, no text, no living creatures",
+      "caption": "Perspective illustration: a deadline under protection while services stay offline. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 600,
+      "afterSection": 9,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Security Incident Updates",
+      "url": "https://newsroom.collegeboard.org/securityupdate",
+      "publisher": "College Board",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": 2,
+      "title": "College Board confirms data breach after unauthorized password changes",
+      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "publisher": "BleepingComputer",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": 3,
+      "title": "College Board says hackers likely used AI to access student accounts",
+      "url": "https://www.northcountrypublicradio.org/news/npr/nx-s1-6057155/college-board-says-hackers-likely-used-ai-to-access-student-accounts",
+      "publisher": "NPR",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": 4,
+      "title": "Cyberattack on SAT administrator College Board exposed user data, organization says",
+      "url": "https://www.reuters.com/world/us/cyberattack-sat-administrator-college-board-exposed-user-data-organization-says-2026-11-28/",
+      "publisher": "Reuters",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": 5,
+      "title": "Hackers may have used AI to access student information, College Board says",
+      "url": "https://edsource.org/updates/hackers-may-have-used-ai-to-access-student-information-college-board-says",
+      "publisher": "EdSource",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": 6,
+      "title": "College Board probes suspected AI cyberattack that exposed some user data",
+      "url": "https://wutv29.com/news/nation-world/college-board-probes-suspected-ai-artificial-intelligence-cyberattack-that-exposed-some-user-data-sat-advanced-placement-ap-exams-css-profile-applications-financial-aid-password-resets-artex-fbi-warning",
+      "publisher": "ABC News",
+      "accessedAt": "2026-12-05"
+    },
+    {
+      "id": 7,
+      "title": "College Board Breach: Account Takeover Lessons for CISOs",
+      "url": "https://kurums.com/college-board-breach-ai-assisted-account-takeover-lessons/",
+      "publisher": "kurums",
+      "accessedAt": "2026-12-05"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A breach on Thanksgiving weekend",
+      "paragraphs": [
+        {
+          "text": "On Friday 27 November 2026 the College Board confirmed that hackers had broken into its systems. The organisation runs the SAT and Advanced Placement exams and serves millions of students each year. Its statement described unauthorised activity affecting certain user accounts and College Board products [1][2][3][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "The timing could hardly have been worse. American high school seniors were in the final weeks of college application season. Many were submitting financial aid forms that carry family income details and tax documents. The breach hit the systems students use to open accounts and to file those forms [1][2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "What makes this breach different from a routine password leak is the claim attached to it. The College Board says its early assessment points to sophisticated AI tools. A spokesperson went further and named ARTEX, an open-source AI framework, as the likely tool. That claim is preliminary and no outside investigator has confirmed it yet [1][3][4][6].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How students found out first",
+      "paragraphs": [
+        {
+          "text": "The first public signal came from students rather than from the organisation. On Thanksgiving Day, Thursday 26 November, students began receiving emails saying their College Board passwords had been changed. One parent told BleepingComputer that his son received such an email showing a device in North Bergen, New Jersey. The student had not requested any change [2].",
+          "sourceIds": [
+            2
+          ]
+        },
+        {
+          "text": "More students reported the same experience on Reddit. The password change notices showed the same New Jersey location again and again. Some students could no longer log in with their old passwords. Others found that a manual password reset would not work either [2].",
+          "sourceIds": [
+            2
+          ]
+        },
+        {
+          "text": "Help was hard to reach at that moment. College Board customer support was closed for the Thanksgiving holiday. Families who spotted the strange emails had no official channel to turn to until the organisation published its statement on Friday. That gap between discovery and disclosure is part of the story [2].",
+          "sourceIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the attackers reached",
+      "paragraphs": [
+        {
+          "text": "The College Board has been specific about which systems were involved. The attackers reached the systems students and professionals use to create new College Board accounts and to submit CSS Profile applications for financial aid. Those are the front doors of the whole operation rather than a side database [1][2][3][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Through that access the attackers could view basic account information for a subset of users. The organisation names that information as names and email addresses. The same access let the attackers start password resets for some accounts. That explains the flood of unexpected reset emails on Thanksgiving [1][2][3][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "The scale remains unknown. The College Board describes the affected group only as a small subset of its millions of accounts. Its spokesperson repeated that wording to reporters. No number of affected accounts has been published and the investigation is still working out the full scope with outside cybersecurity experts [2][3][4].",
+          "sourceIds": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What stayed safe and what is still unknown",
+      "paragraphs": [
+        {
+          "text": "One boundary held. The College Board says it has no evidence of improper access to its repository of test scores and content. Reuters, NPR and BleepingComputer all carry the same statement. For students worried about SAT scores or exam papers, that is the most reassuring fact in the whole incident [1][2][3][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "A second boundary is less clear. The College Board told BleepingComputer that a third-party vendor storing submitted financial aid information suffered a separate security breach at the same time. The organisation believes the two breaches are linked. An investigation is under way to determine what was accessed there [2][7].",
+          "sourceIds": [
+            2,
+            7
+          ]
+        },
+        {
+          "text": "That vendor detail matters because of what financial aid files contain. Students submit CSS Profile forms and upload tax returns through the Institutional Documentation Service, known as IDOC. Those files can include Social Security numbers, household income, assets and tax documents. Whether any of that material was taken has not been established [2][7].",
+          "sourceIds": [
+            2,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The AI question: what ARTEX is",
+      "paragraphs": [
+        {
+          "text": "ARTEX is an open-source penetration testing framework. It connects large language models to an attack workflow so that a tester can automate the steps of an intrusion, from first reconnaissance through to taking data. Security teams use tools like this to test their own defences. The same automation can be turned against a target [3][7].",
+          "sourceIds": [
+            3,
+            7
+          ]
+        },
+        {
+          "text": "The College Board has not claimed that ARTEX definitely did this. Its security notice says only that its preliminary assessment points to sophisticated AI tools recently used against other major institutions. A spokesperson told NPR that the incident has the markings of being facilitated by ARTEX. The same spokesperson told ABC News that it bore the markings of ARTEX or some other agentic AI attack framework [1][3][6].",
+          "sourceIds": [
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "That careful wording deserves attention. The AI link rests on the victim organisation's own early reading. No independent investigator has published a forensic confirmation. No group has claimed responsibility for the attack and the College Board says it has not been contacted by any threat actors [2][6][7]. Students should treat the AI angle as a working hypothesis rather than a proven fact.",
+          "sourceIds": [
+            2,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The FBI warning that came first",
+      "paragraphs": [
+        {
+          "text": "The ARTEX claim did not arrive out of nowhere. The FBI issued a flash alert about the tool on 13 November, two weeks before the College Board disclosure. NPR and Reuters both report that the FBI warned ARTEX had been used since August in attacks on several companies and government agencies [3][4][7].",
+          "sourceIds": [
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "The alert described a tool that can automate multiple phases of a cyber intrusion at machine speed, from reconnaissance through data exfiltration. The FBI view, reported by The Record, is that the tool works best against overlooked systems such as partner portals, employee applications, legacy services and third-party integrations. A signup page for professional accounts fits that description [7].",
+          "sourceIds": [
+            7
+          ]
+        },
+        {
+          "text": "Speed is the point that should worry every security team. Reporting on the FBI alert said some ARTEX intrusions went from first targeting to privileged access in under three hours. A weekly review of login logs does not match that tempo. Defenders now need to spot unusual account activity in minutes rather than days [7].",
+          "sourceIds": [
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why the timing hurts",
+      "paragraphs": [
+        {
+          "text": "A breach in August would have been bad. A breach on Thanksgiving weekend is worse. The attack landed at the seasonal peak for college applications, when seniors are filing forms and paying fees and colleges are setting aid deadlines. Containing it meant switching off a service at the exact moment families needed it most [2][7].",
+          "sourceIds": [
+            2,
+            7
+          ]
+        },
+        {
+          "text": "Some financial aid deadlines fall as early as 1 December. The College Board told BleepingComputer that it knows the disruption may cause families difficulty and that it is working on solutions to help them finish applications or extend deadlines. No confirmed deadline extensions had been announced by 30 November [2][7].",
+          "sourceIds": [
+            2,
+            7
+          ]
+        },
+        {
+          "text": "The next SAT sitting follows on 5 December. The College Board plans to communicate information about the incident to the professionals who administer the tests. It will also issue password resets for affected students as well as for proctors and other professionals who use the platform. No effect on the test date itself has been confirmed [2].",
+          "sourceIds": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The CSS Profile shutdown, explained",
+      "paragraphs": [
+        {
+          "text": "The CSS Profile is the College Board's financial aid form. Many private colleges use it alongside the federal FAFSA form to award their own aid. The records often include details about family income and taxes. Families pay to use it: NPR notes the fee is 25 dollars for the first school and 16 dollars for each additional one [3].",
+          "sourceIds": [
+            3
+          ]
+        },
+        {
+          "text": "That form is now temporarily unavailable. New College Board accounts cannot be created either. Existing account holders can still sign in, though with reduced functionality. The organisation says it will let users know when the services can be safely restored. It has given no date [1][2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "For a student with a deadline this week, that shutdown is a practical problem rather than an abstract one. The College Board says it is communicating directly with every institution that uses the CSS Profile, including those with upcoming deadlines. It is encouraging those institutions to give applicants flexibility [1][2]. Students waiting on a deadline should contact each college directly rather than assuming an extension exists.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What every student should do right now",
+      "paragraphs": [
+        {
+          "text": "Start with your own account. If your usual password no longer works, use the Forgot Password function on CollegeBoard.org to reset it. Do not follow a password link from an email. Go to the site yourself and start from there. The College Board says it is resetting passwords proactively and signing users out of active sessions [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Expect a new step at sign-in. The College Board has added a one-time security code sent by email or text message. You will now be asked for that code in addition to your password every time you sign in. That code is a genuine protection and it is safe to enter on the real College Board site [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "Next, check what the attackers could have learned about you. The exposed data is basic account information: names and email addresses. That is enough for convincing phishing emails. Treat any message about your College Board account, your financial aid or a password reset as suspicious until you have checked it by visiting the site directly [1][2][7].",
+          "sourceIds": [
+            1,
+            2,
+            7
+          ]
+        },
+        {
+          "text": "Then protect the deadline. If a financial aid deadline falls in the next two weeks, email the financial aid office of each college on your list. Explain that the CSS Profile is unavailable and ask whether the deadline has moved. Keep a copy of every reply. Do not wait for the form to return before asking [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Real reset emails versus phishing",
+      "paragraphs": [
+        {
+          "text": "The password reset emails are where this breach gets dangerous for a second time. The College Board will soon issue password resets for affected students. Fraudsters know this too. An email that says your password must be reset now looks exactly like the real thing because the real thing is also happening [2][7].",
+          "sourceIds": [
+            2,
+            7
+          ]
+        },
+        {
+          "text": "The College Board has published a simple test. Its emails will direct you to visit its website, where you can use the Forgot Password function to reset your password safely. The organisation will never ask for sensitive data such as your previous password or your Social Security number in this process. Any message that asks for those details is fake [1].",
+          "sourceIds": [
+            1
+          ]
+        },
+        {
+          "text": "A second test is the sender. Real account notices come through the College Board's own systems. A message from a lookalike domain or a free email address is not real. When in doubt, delete the email and sign in by typing the address yourself. That one habit defeats almost every phishing attempt that follows a breach [1][7].",
+          "sourceIds": [
+            1,
+            7
+          ]
+        },
+        {
+          "text": "Students who already received a reset they did not request should act now. Reset the password from the site, check that the email address on the account is still yours and look for any other change you did not make. Our guide to the Florida student aid breach explains the free credit freeze and fraud alert options that protect you if more of your data ever leaks: https://technogalaxy.tech/blogposts/florida-student-aid-breach-puts-4-9-million-records-at-risk-what-students-should-do-now/. The same notice is the authority for that first step [1].",
+          "sourceIds": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The lesson for every login system",
+      "paragraphs": [
+        {
+          "text": "The technical detail that matters most is the entry point. The College Board told BleepingComputer that the attackers used AI-powered tools to discover a vulnerability in the signup page for professional accounts. The main student login was not the reported way in. A lower-traffic signup route for professionals was [2][7].",
+          "sourceIds": [
+            2,
+            7
+          ]
+        },
+        {
+          "text": "That pattern repeats across the industry. Partner portals, staff signup pages, legacy registration forms and third-party integrations often sit outside the testing and bot controls that guard the main login. Attackers know this and probe the quiet doors first. Every organisation with customer logins should list every route by which an account can be created or recovered and test each one as an attacker would [7].",
+          "sourceIds": [
+            7
+          ]
+        },
+        {
+          "text": "Password reset deserves the same attention. A reset is a privileged action. If a weakness lets someone trigger or complete resets, the notification email becomes the only control left. Here it worked as an alarm: students saw the emails and raised the alert. But the alarm rang on a public holiday when support was closed. Incident teams need cover on holidays because attackers choose those hours deliberately [2][7].",
+          "sourceIds": [
+            2,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What to watch next",
+      "paragraphs": [
+        {
+          "text": "Four questions remain open and each one has a clear test. First, when will new account creation and the CSS Profile return? The College Board has given no restoration date. Watch its security update page for the next dated entry [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Second, what did the linked vendor breach touch? The investigation into the vendor that stores submitted financial aid information is still under way. Any finding that tax documents or Social Security numbers were accessed would change the advice for affected families. A free credit freeze would then move from optional to essential [2][7].",
+          "sourceIds": [
+            2,
+            7
+          ]
+        },
+        {
+          "text": "Third, how many accounts were affected? A small subset of millions is not a number. The final count will show whether this was a narrow intrusion or a wide one. It will also show whether the password resets caught every compromised account [2][3][4].",
+          "sourceIds": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Fourth, will the AI claim hold up? Independent forensic work may confirm ARTEX or point somewhere else entirely. Either answer teaches something useful. If AI tools found the flaw, it proves that automated attack frameworks can now find weaknesses faster than human testers. If the claim fades, it proves that early attribution in a breach is often wrong. Students who follow this story will learn how real incident reporting works: first reports are partial, corrections follow and the honest sources say what they do not know yet [1][6][7].",
+          "sourceIds": [
+            1,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "For now the practical message is simple. Reset your password through the site, turn on every sign-in check offered, treat reset emails with suspicion and talk to your colleges about deadlines. The breach is real [1][2]. The response is free. And the students who act this week are the ones best protected when the next detail lands. Our guide to free AI tools for students lists more no-cost starting points for building security skills of your own: https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Was my SAT score stolen in the College Board breach?",
+      "answer": "There is no evidence of that. The College Board says it has no evidence of improper access to its repository of test scores and content, a statement carried by NPR, Reuters and BleepingComputer [1][2][3][4].",
+      "sourceIds": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "Was financial aid or tax data stolen?",
+      "answer": "That has not been established. The College Board says only names and email addresses were exposed. It also told BleepingComputer that a vendor storing submitted financial aid information suffered a separate breach believed to be linked. The investigation is still under way [2].",
+      "sourceIds": [
+        2
+      ]
+    },
+    {
+      "question": "Did AI really carry out the College Board hack?",
+      "answer": "That is the College Board's preliminary assessment rather than a proven fact. A spokesperson said the incident has the markings of being facilitated by ARTEX, an open-source AI framework. No independent investigator has confirmed the link and no group has claimed the attack [1][3][6].",
+      "sourceIds": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "question": "I got a password reset email I did not request. What should I do?",
+      "answer": "Do not click any link in the email. Go to CollegeBoard.org yourself and use the Forgot Password function to reset your password. Check that the email address on your account is still yours. The College Board will never ask for your previous password or your Social Security number in this process [1].",
+      "sourceIds": [
+        1
+      ]
+    },
+    {
+      "question": "Can I still submit the CSS Profile?",
+      "answer": "Not right now. The CSS Profile is temporarily unavailable and new accounts cannot be created. Contact the financial aid office of each college on your list and ask whether its deadline has moved. The College Board says it is asking institutions to show flexibility [1][2].",
+      "sourceIds": [
+        1,
+        2
+      ]
+    }
+  ]
+}
