@@ -1,0 +1,611 @@
+{
+  "slug": "anthropic-ipo-comeback-ant-at-110-76-after-a-50-rebound",
+  "publicSlug": "anthropic-ipo-comeback-ant-at-110-76-after-a-50-rebound",
+  "title": "Anthropic IPO comeback: ANT at $110.76 after a 50% rebound",
+  "description": "ANT closed at $110.76 on 1 December, 50% above its post-IPO low. Here is what the rebound proves about Anthropic revenue and its compute bill.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Anthropic IPO",
+    "ANT stock price",
+    "Anthropic revenue 2026",
+    "Anthropic compute commitments",
+    "Claude Opus 5.5 pricing",
+    "Anthropic IPO price 83",
+    "Nasdaq ANT",
+    "AI IPO comeback"
+  ],
+  "takeaways": [
+    "ANT closed at $110.76 on 1 December 2026. That close sat 50% above the $73.85 low on 25 November and about 33% above the $83 offer price.",
+    "Anthropic raised about $81.3 billion in the public sale. A $26 billion private placement lifted gross proceeds to about $107.3 billion.",
+    "Revenue reached $33.24 billion in the first nine months of 2026. The third quarter alone produced $16.96 billion.",
+    "Compute commitments total about $900.9 billion. About $70.7 billion falls due within twelve months and $451.6 billion falls due before 2031.",
+    "Anthropic delayed pretraining of its next model from November to January. The company called the move proactive and moved more than 100 staff toward safety work.",
+    "Students should read revenue and commitments before price targets. Cost per accepted result matters more than price per token."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "ac00e0c1-3f25-4bf8-8df4-d5dbe29cca90",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "ac00e0c1-3f25-4bf8-8df4-d5dbe29cca90",
+    "version": 3
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-06T04:00:00.000Z",
+  "dateModified": "2026-12-06T04:00:00.000Z",
+  "image": "blogposts/anthropic-ipo-comeback-ant-at-110-76-after-a-50-rebound/images/cover.jpg",
+  "thumbnail": "blogposts/anthropic-ipo-comeback-ant-at-110-76-after-a-50-rebound/images/cover.jpg",
+  "imageAlt": "An emerald light path dipping through a dark graphite valley of server blocks then rising toward a bright mint horizon with copper accent lines, no text, no living creatures",
+  "imageCaption": "Cover illustration: a recovery path through a server valley toward a bright horizon. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/anthropic-ipo-comeback-ant-at-110-76-after-a-50-rebound/images/inline-1.jpg",
+      "alt": "A tall glass data centre tower with glowing emerald bands and copper circuit lines on dark graphite ground, no text, no living creatures",
+      "caption": "Context illustration: a data centre tower lit in emerald and copper. Credit: Original illustration for TechnoGalaxy.",
+      "width": 900,
+      "height": 1800,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/anthropic-ipo-comeback-ant-at-110-76-after-a-50-rebound/images/inline-2.jpg",
+      "alt": "Rows of dark graphite GPU server racks with thick copper power cables feeding a glowing emerald core, no text, no living creatures",
+      "caption": "Mechanism illustration: server racks and copper power cables feeding a compute core. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/anthropic-ipo-comeback-ant-at-110-76-after-a-50-rebound/images/inline-3.jpg",
+      "alt": "A laptop on a graphite desk showing glowing emerald lattice geometry beside a small copper shield, no text, no living creatures",
+      "caption": "Perspective illustration: lattice geometry on a laptop beside a copper shield. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 9,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Anthropic shakes off post-IPO slump to surpass debut opening price",
+      "url": "https://www.reuters.com/legal/transactional/anthropic-shakes-off-post-ipo-slump-briefly-reclaim-debut-opening-price-2026-12-01/",
+      "publisher": "Reuters",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 2,
+      "title": "Anthropic, PBC (ANT): Financial Market Data",
+      "url": "https://finnhub.io/?q=%22ANT%22",
+      "publisher": "Finnhub",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 3,
+      "title": "Anthropic advances 50% from its pre-Thanksgiving low",
+      "url": "https://seekingalpha.com/news/4678364-anthropic-advanced-50-percent-from-its-pre-thanksgiving-low",
+      "publisher": "Seeking Alpha",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 4,
+      "title": "Anthropic's 7 founders cashed out nearly $2B in record-breaking IPO",
+      "url": "https://techcrunch.com/2026/11/19/anthropics-7-founders-cashed-out-nearly-2b-in-record-breaking-ipo/",
+      "publisher": "TechCrunch",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 5,
+      "title": "Anthropic's $81.3B haul makes it the largest tech IPO ever",
+      "url": "https://pitchbook.com/news/articles/anthropics-81-3b-haul-makes-it-the-largest-tech-ipo-ever",
+      "publisher": "PitchBook",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 6,
+      "title": "Anthropic Tops SpaceX's Initial IPO With $81 Billion Deal: Where the Money Went",
+      "url": "https://rhino.decrypt.co/383623/anthropic-tops-spacex-initial-ipo-81-billion-deal-where-the-money-went",
+      "publisher": "Decrypt",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 7,
+      "title": "Anthropic IPO: Here's What a $5,000 Investment Could Look Like in 5 Years",
+      "url": "https://www.fool.com/investing/2026/11/24/anthropic-ipo-here-s-what-a-usd5-000-investment-could-look-like-in-5-years/",
+      "publisher": "Motley Fool",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 8,
+      "title": "Why Is Anthropic Stock Up? ANT Rally and Outlook",
+      "url": "https://www.bitrue.com/blog/why-is-anthropic-stock-up",
+      "publisher": "Bitrue",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 9,
+      "title": "Anthropic Statistics 2026-2027: Revenue, IPO, Market Cap, Compute",
+      "url": "https://axis-intelligence.com/anthropic-statistics/",
+      "publisher": "Axis Intelligence",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 10,
+      "title": "Anthropic Just Cut Prices. Here's Why That's Good News.",
+      "url": "https://www.fool.com/investing/2026/12/01/anthropic-just-cut-prices-here-s-why-that-s-good-news/",
+      "publisher": "Motley Fool",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 11,
+      "title": "Claude Opus 5.5: price, plans and fast mode",
+      "url": "https://www.ssdnodes.com/learn/claude-opus-5-5-price-and-plans",
+      "publisher": "SSD Nodes",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 12,
+      "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "publisher": "TechCrunch",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 13,
+      "title": "Anthropic is pausing the release of advanced AI models to improve safety",
+      "url": "https://www.cnn.com/2026/11/30/tech/anthropic-pause-ai-models-safety-concerns?cid=external-feeds_iluminar_meta",
+      "publisher": "CNN",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 14,
+      "title": "Claude models find theoretical attack on lattice encryption",
+      "url": "https://betanews.com/article/anthropic-claude-lattice-cryptography-papers/",
+      "publisher": "BetaNews",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 15,
+      "title": "Anthropic's lattice findings: What they mean for your online banking",
+      "url": "https://www.notebookcheck.net/Anthropic-s-lattice-findings-What-they-mean-for-your-online-banking.1464208.0.html",
+      "publisher": "Notebookcheck",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 16,
+      "title": "Why Anthropic shares are up over 4% on Tuesday?",
+      "url": "https://invezz.com/uk/news/2026/12/01/why-anthropic-shares-are-up-over-4percent-on-tuesday/",
+      "publisher": "Invezz",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 17,
+      "title": "ANT: Anthropic Stock Extends Gains After 11% Friday Pop Lifts Price Above IPO Level",
+      "url": "https://www.tradingview.com/news/tradingview:8465eb0ee094b:0-ant-anthropic-stock-extends-gains-after-11-friday-pop-lifts-price-above-ipo-level/",
+      "publisher": "TradingView",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 18,
+      "title": "Anthropic's S-1 Outlines Company's Strong Financials, Methods, Potential Risks After IPO",
+      "url": "https://www.deeplearning.ai/the-batch/anthropic-opens-its-books",
+      "publisher": "DeepLearning.AI",
+      "accessedAt": "2026-12-06"
+    },
+    {
+      "id": 19,
+      "title": "Anthropic PBC (NASDAQ:ANT) Given Outperform Rating at Wedbush",
+      "url": "https://www.marketbeat.com/instant-alerts/analyst-anthropic-pbc-nasdaq-ant-given-outperform-rating-at-wedbush-2026-12-01/",
+      "publisher": "MarketBeat",
+      "accessedAt": "2026-12-06"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The number that matters: $110.76",
+      "paragraphs": [
+        {
+          "text": "Anthropic shares closed at $110.76 on Tuesday 1 December 2026. That close was up 4.05% on the day. It also sat exactly 50% above the $73.85 intraday low reached on 25 November [2][3]. Reuters reported during the session that the stock gained 5.3% to $112 and passed the $111.50 price at which it opened on debut day [1].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "That single close tells a clean story. A stock that had fallen below its offer price within a week had recovered almost all of its debut strength within two weeks. The recovery does not prove that the valuation is right [1][2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Readers should keep one caution in view from the start. A share price is a vote about the future. It is not a measurement of profit. Anthropic still carries a compute bill that dwarfs the cash it raised. This article separates the price signal from the business evidence [6][9].",
+          "sourceIds": [
+            6,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A record debut that broke within a week",
+      "paragraphs": [
+        {
+          "text": "Anthropic priced its initial public offering at $83 per share on 18 November. Trading began on Nasdaq on 19 November under the ticker ANT [4][5][6]. PitchBook reported that the price sat above the initial $70 to $78 range. That gap signalled strong demand before trading even opened [5].",
+          "sourceIds": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "The first session looked like a triumph. Shares opened at $111.50 and reached $115.10 during the day. They closed at $97.17. That close was still 17% above the offer price [7][8]. For a few hours Anthropic briefly carried a valuation near $2 trillion in intraday trading [1][17].",
+          "sourceIds": [
+            1,
+            7,
+            8,
+            17
+          ]
+        },
+        {
+          "text": "Then the mood turned. Shares closed at $81.91 on 24 November. That close sat below the $83 offer price [8]. The intraday low followed on 25 November at $73.85. The close that day was $82.79 [2]. A record debut had become a broken IPO in less than a week. That label matters because broken IPOs often stay broken for months.",
+          "sourceIds": [
+            2,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Dated price timeline: read the rebound in order",
+      "paragraphs": [
+        {
+          "text": "A dated timeline helps more than a single percentage. The offer price was $83 on 18 November [4][5]. The first close was $97.17 on 19 November [7][8]. The low close below the offer was $81.91 on 24 November [8]. The intraday low was $73.85 on 25 November [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "text": "The turn came in three sessions. Shares closed at $91.88 on Friday 27 November. That close reclaimed the offer price [2][17]. Monday 30 November brought a jump to $106.45. That close was up 15.86% on the day and passed the first-day close [8][10]. Tuesday 1 December added a further rise to $110.76 [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            8,
+            10,
+            17
+          ]
+        },
+        {
+          "text": "Compare the two ends of that timeline with care. From $73.85 to $110.76 is a rise of about 50% [3]. From the $83 offer price to $110.76 is a rise of about 33%. Both statements are true. They answer different questions [2][8].",
+          "sourceIds": [
+            2,
+            3,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The money raised and where it must go",
+      "paragraphs": [
+        {
+          "text": "The public offering sold 980 million shares at $83. Gross proceeds from that sale were about $81.34 billion [6]. TechCrunch reported a total of $81.3 billion including $1.95 billion for the seven founders [4]. PitchBook called the deal the largest tech IPO ever at that size [5].",
+          "sourceIds": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "A separate private placement added $26 billion. Google and Nvidia were among the buyers named by PitchBook [5]. Decrypt listed seven companies in that placement. The combined gross total reached about $107.34 billion. Net proceeds for Anthropic were put at about $104.8 billion after fees [6]. Reuters used a $93.5 billion figure for the historic IPO in its 1 December report [1]. Different totals reflect different boundaries. Readers should ask whether a figure covers the public sale alone or the placement as well.",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Founders sold shares worth about $1.95 billion in total. That sum works out at about $280 million each before fees and taxes. TechCrunch reported that each founder pledged 80% of personal equity to philanthropy [4]. Decrypt put the founder portion at $1.96 billion within the gross total [6].",
+          "sourceIds": [
+            4,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Revenue growth that still looks unreal",
+      "paragraphs": [
+        {
+          "text": "Revenue is the strongest evidence behind the rebound. Anthropic generated $33.24 billion in the first nine months of 2026 [6][9]. The third quarter alone produced $16.96 billion [6][9]. One quarter therefore brought in more than half of the nine-month total. That pace explains why investors paid a trillion-dollar price for a young company.",
+          "sourceIds": [
+            6,
+            9
+          ]
+        },
+        {
+          "text": "The run rate tells the same story in a different form. Anthropic put its annualised run rate at about $81 billion at the end of October [6][9]. A run rate annualises recent spending by customers. It is not revenue already earned [6]. Students reading any IPO story should learn that distinction early. A run rate is a projection method. Revenue is money booked in a period.",
+          "sourceIds": [
+            6,
+            9
+          ]
+        },
+        {
+          "text": "Growth rates need the same care. Revenue in the first half of 2026 reached $16.29 billion. That figure was about fourteen times the level a year earlier [18]. Third-quarter revenue then matched the whole first half in a single quarter [6][18]. Growth that fast can slow sharply. The honest claim is narrower. Demand for Claude grew at an exceptional pace through October [9][18].",
+          "sourceIds": [
+            6,
+            9,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The loss figure that misleads most readers",
+      "paragraphs": [
+        {
+          "text": "Headline losses look alarming until the accounting is unpacked. Anthropic posted a $567 million operating loss in the third quarter of 2026 [6][10]. That followed a $974 million operating profit in the second quarter [6][18]. The business therefore hovered near operating break-even while revenue surged.",
+          "sourceIds": [
+            6,
+            10,
+            18
+          ]
+        },
+        {
+          "text": "Net loss tells a different story for a technical reason. The nine-month net loss topped $104 billion [10]. Most of that loss came from fair value changes on convertible notes and similar instruments. Those charges rise when the value of the company rises. They are paper losses rather than cash spent on servers or staff [18]. DeepLearning.AI summarised the first-half pattern in the same way. Operating loss was $693 million while the accounting adjustment drove the far larger net figure [18].",
+          "sourceIds": [
+            10,
+            18
+          ]
+        },
+        {
+          "text": "Adjusted figures add one more layer. Adjusted operating income for the nine months was positive at $4.1 billion [10]. Adjusted measures remove selected costs. They can help comparison across periods. They can also flatter a business if readers forget what was removed. The safe reading uses all three lenses together. Cash operations improved. Operating profit remained fragile. Paper losses reflected a rising valuation [6][10][18].",
+          "sourceIds": [
+            6,
+            10,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The compute bill behind every Claude answer",
+      "paragraphs": [
+        {
+          "text": "Compute commitments are the central risk in the prospectus. Anthropic disclosed about $900.9 billion in commitments. Most of that total covers computing and infrastructure access [6][9]. TechCrunch put the wider ballpark at $1.05 trillion to $1.08 trillion once arrangements without fixed amounts are included [4]. Decrypt gave a similar range for those extra arrangements at $150 billion to $175 billion [6].",
+          "sourceIds": [
+            4,
+            6,
+            9
+          ]
+        },
+        {
+          "text": "Timing matters more than the headline total. About $70.7 billion falls due in the twelve months after September 2026 [6][9]. About $451.6 billion falls due before the end of 2030 [9]. The rest stretches as far as 2045 [6]. This is not a bill due today. Some contracts are conditional. Some can be terminated [6]. Those qualifiers matter and honest reporting must keep them.",
+          "sourceIds": [
+            6,
+            9
+          ]
+        },
+        {
+          "text": "Cash coverage looks strong for the near term and thin for the long term. The September balance sheet showed $95.6 billion in cash plus $36.3 billion in short-term investments [6][9]. IPO proceeds then added roughly $104.8 billion in net terms [6]. Axis Intelligence calculated that post-IPO liquidity covers the next twelve months of commitments about 3.52 times. The same calculation covers only about 55% of commitments due before 2031 [9]. That gap is the investment question in one line. Revenue must keep growing fast enough to fund capacity already promised.",
+          "sourceIds": [
+            6,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Cheaper tasks: the Opus 5.5 price story",
+      "paragraphs": [
+        {
+          "text": "Price cuts can support growth when cheaper tasks create more usage. Anthropic says Opus 5.5 cut customer cost per task by about 40% against Opus 5 [10][11]. That is a company claim about completed tasks. It is not the same as a 40% cut in list prices. List prices fell 20% to $4 per million input tokens and $20 per million output tokens [11].",
+          "sourceIds": [
+            10,
+            11
+          ]
+        },
+        {
+          "text": "Cache pricing explains much of the gap. Cache reads fell from $0.50 to $0.20 per million tokens. That drop equals 60% [11]. Long coding sessions resend large context again and again. Cache reads therefore dominate many real bills. A student builder who learns caching early can cut a project bill sharply without changing models. Our guide to free AI tools for students lists no-cost starting points for that kind of experiment: https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/ [11].",
+          "sourceIds": [
+            11
+          ]
+        },
+        {
+          "text": "Plan access also matters for students. SSD Nodes reported on 1 December that Opus 5.5 sits in paid plans. The free plan offers Sonnet and Haiku rather than Opus [11]. That boundary is worth stating plainly. Free tiers remain useful for learning. Frontier coding work still sits behind payment for most users. Readers should check the live pricing page before planning a budget [11].",
+          "sourceIds": [
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Slowing down on purpose: the January delay",
+      "paragraphs": [
+        {
+          "text": "On 30 November Anthropic delayed pretraining of its next model by at least six weeks. The start moved from November to January [12][13]. Chief executive Dario Amodei said the delay was proactive. He said no specific safety or security incident caused it [12][13]. CNN reported the same proactive framing [13].",
+          "sourceIds": [
+            12,
+            13
+          ]
+        },
+        {
+          "text": "Staff moves gave the announcement weight. Anthropic moved more than 100 additional technical employees toward alignment and security work [12]. Those staff came from reinforcement learning and pretraining and inference teams [12][13]. A delay without staff movement would read as a press release. A delay with senior capability staff reassigned reads as a cost the company chose to pay.",
+          "sourceIds": [
+            12,
+            13
+          ]
+        },
+        {
+          "text": "Amodei also proposed a waiting period for recursive self-improvement. Anthropic will wait two weeks after training a new frontier model before using it to improve future models [12][13]. His legislative proposal asks for 60 to 90 days [12]. The gap between the trial and the proposal is the honest tension in the essay. Anthropic asks law to require more than it currently does itself. Readers can respect the direction while still noticing that gap [12].",
+          "sourceIds": [
+            12,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Lattice papers: a research signal not a breach",
+      "paragraphs": [
+        {
+          "text": "The same Monday brought four theoretical papers on lattice cryptography [14][15]. Unreleased Claude models produced the central result [14]. The work concerns a quantum algorithm for maths problems behind ML-KEM and ML-DSA. Those schemes are post-quantum standards finalised by NIST [14][15].",
+          "sourceIds": [
+            14,
+            15
+          ]
+        },
+        {
+          "text": "Practical danger is absent at real key sizes. BetaNews reported that the algorithm beats earlier quantum methods only once keys grow far larger than anything deployed [14]. Notebookcheck reported the same limit. At real-world sizes the method runs far slower than existing attacks [15]. An outside panel of cryptographers also saw no danger to systems in use today [14].",
+          "sourceIds": [
+            14,
+            15
+          ]
+        },
+        {
+          "text": "For students the useful part is access. Papers and Lean formalisations appeared on GitHub [14][15]. That makes the result checkable rather than a rumour. A physics or maths student can read the abstract and the independent assessment side by side. Our explainer on transformer attention shows the same study habit applied to model internals: https://technogalaxy.tech/blogposts/how-transformer-attention-works-the-idea-behind-every-modern-ai-model/ [14][15]. Research that invites checking deserves more trust than research that asks for applause.",
+          "sourceIds": [
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Index buying and analyst targets: demand meets opinion",
+      "paragraphs": [
+        {
+          "text": "Index inclusion created mechanical demand. MSCI added Anthropic to its Global Standard Indexes at the 30 November close with effect from 1 December [16][17]. Russell entry was scheduled after the close on 11 December with effect on 14 December [17]. Nasdaq-100 changes were due for announcement on 11 December with effect on 18 December [16]. Index funds must buy to track their benchmarks. That demand is real. It is also temporary as a price driver.",
+          "sourceIds": [
+            16,
+            17
+          ]
+        },
+        {
+          "text": "JPMorgan estimated that Nasdaq-100 inclusion could require about $12.7 billion of buying by index funds [16]. That figure is an estimate tied to an expected inclusion. Nasdaq had not yet announced the final list when the estimate circulated [16]. Treat it as a forecast with a date attached. The 11 December announcement will confirm or refute it.",
+          "sourceIds": [
+            16
+          ]
+        },
+        {
+          "text": "Analyst targets spread widely. Wedbush and Yorkville Ives set $120 targets [16][19]. Baird set $125 [16]. Canaccord Genuity set $135 [16][17]. Oppenheimer set $150 [16]. HSBC set a Hold rating with a $90 target [16]. That spread from $90 to $150 shows genuine disagreement about valuation. A target is an opinion with a model behind it. It is not a promise. Students should read the reasoning and the date on every target they meet [16].",
+          "sourceIds": [
+            16,
+            17,
+            19
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What to do and what to wait on",
+      "paragraphs": [
+        {
+          "text": "For a student reader the useful actions cost nothing. Read the prospectus summary for revenue and commitments before reading any price target [6][9]. Learn the difference between revenue and run rate [6]. Learn why a net loss can rise when a company becomes more valuable [18]. Those three habits transfer to every future IPO story.",
+          "sourceIds": [
+            6,
+            9,
+            18
+          ]
+        },
+        {
+          "text": "For a student builder the lesson is cost per task. Measure tokens and cache hits on your own project [11]. Compare a cheaper model on a fixed test set before paying for a frontier tier. Our Mellum 2.1 explainer shows a free coding model built for local runs on student hardware: https://technogalaxy.tech/blogposts/mellum-2-1-instruct-the-coding-model-that-skips-the-thinking/ [11]. Price per token alone will mislead you. Cost per accepted result is the number that matters.",
+          "sourceIds": [
+            11
+          ]
+        },
+        {
+          "text": "What to wait on is equally clear. Wait for the 11 December index announcement before treating Nasdaq-100 demand as fact [16]. Wait for the January pretraining decision before judging the safety delay [12][13]. Wait for the next quarterly report before deciding whether revenue growth can fund the compute bill [6][9]. The rebound to $110.76 proves that buyers returned [2][3]. The harder proof still lies ahead. Anthropic must turn exceptional revenue growth into durable profit while paying for capacity on a scale no software company has attempted before [6][9].",
+          "sourceIds": [
+            2,
+            3,
+            6,
+            9,
+            12,
+            13,
+            16
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Anthropic stock above its IPO price now?",
+      "answer": "Yes at the 1 December close. ANT closed at $110.76 against an $83 offer price [2][4]. That close also sat 50% above the $73.85 intraday low on 25 November [3].",
+      "sourceIds": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "Why did Anthropic shares fall below the IPO price?",
+      "answer": "Shares closed at $81.91 on 24 November after a $97.17 first-day close [7][8]. Selling after a record debut and founder share sales added pressure [1][4]. The rebound began on 27 November [2][17].",
+      "sourceIds": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        17
+      ]
+    },
+    {
+      "question": "Is Anthropic profitable?",
+      "answer": "Not on a steady basis yet. Anthropic posted a $567 million operating loss in the third quarter after a $974 million operating profit in the second quarter [6][18]. Adjusted operating income for nine months was positive at $4.1 billion [10].",
+      "sourceIds": [
+        6,
+        10,
+        18
+      ]
+    },
+    {
+      "question": "How much has Anthropic committed to spend on compute?",
+      "answer": "Disclosed commitments total about $900.9 billion [6][9]. About $70.7 billion falls due in the twelve months after September 2026. About $451.6 billion falls due before the end of 2030 [9].",
+      "sourceIds": [
+        6,
+        9
+      ]
+    },
+    {
+      "question": "Did Anthropic break post-quantum encryption?",
+      "answer": "No practical break was reported. The lattice algorithm beats earlier methods only at key sizes far larger than deployed systems [14][15]. Independent cryptographers saw no danger to systems in use today [14].",
+      "sourceIds": [
+        14,
+        15
+      ]
+    },
+    {
+      "question": "What should a student learn from the Anthropic IPO?",
+      "answer": "Learn three habits. Separate revenue from run rate [6]. Separate operating loss from paper net loss [18]. Measure cost per accepted result rather than price per token [11].",
+      "sourceIds": [
+        6,
+        11,
+        18
+      ]
+    }
+  ]
+}
