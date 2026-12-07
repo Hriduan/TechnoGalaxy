@@ -1,0 +1,689 @@
+{
+  "slug": "gpu-prices-december-2026-should-students-buy-now-or-wait",
+  "publicSlug": "gpu-prices-december-2026-should-students-buy-now-or-wait",
+  "title": "GPU prices December 2026: should students buy now or wait?",
+  "description": "The cheapest RTX 5090 costs $6,499 in December 2026. Here is what students should buy, rent or skip while memory prices keep rising.",
+  "category": "computing",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "GPU prices December 2026",
+    "RTX 5090 price",
+    "RTX 5080 price",
+    "best student GPU 2026",
+    "DDR5 price 2026",
+    "GPU buy now or wait",
+    "used RTX 3090 price",
+    "rent GPU per hour"
+  ],
+  "takeaways": [
+    "Dated 1 December 2026 readings put the cheapest RTX 5090 at $6,499 against a $1,999 launch price and the RTX 5080 at $2,149 against $999 [1][2].",
+    "Memory drives the gap. Three Nvidia kit-price rises compounded to roughly 32% to 49% during 2026 while launch prices stayed fixed [2].",
+    "TrendForce forecast PC DRAM contract prices rising 13% to 18% in late 2026. Micron said on 2 December that 2027 and 2028 look tighter than 2026 [6][8].",
+    "Budget escapes narrowed fast. Intel Arc B580 read $329 on 17 November and $599.99 in a 28 November listing as stock dwindled [3][9].",
+    "Used RTX 3090 cards changed hands near $1,200 to $1,550 in November 2026. Older $600 to $800 guides predate the price move [12].",
+    "Students with a working card should wait and rent heavy hours. RTX 5090 rental read near $0.68 to $1.39 per hour on 1 December [4][5]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "39a49c59-fe9d-482e-80c9-4c7bdf95d24a",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "39a49c59-fe9d-482e-80c9-4c7bdf95d24a",
+    "version": 5
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-07T04:00:00.000Z",
+  "dateModified": "2026-12-07T04:00:00.000Z",
+  "image": "blogposts/gpu-prices-december-2026-should-students-buy-now-or-wait/images/cover.jpg",
+  "thumbnail": "blogposts/gpu-prices-december-2026-should-students-buy-now-or-wait/images/cover.jpg",
+  "imageAlt": "A modern graphics card with copper heat pipes and emerald accent lighting resting on dark graphite, memory chips visible on the board, no text, no living creatures",
+  "imageCaption": "Cover illustration: a graphics card lit in emerald and copper. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/gpu-prices-december-2026-should-students-buy-now-or-wait/images/inline-1.jpg",
+      "alt": "Stacked memory dies beside a square GPU package on a round silicon wafer with mint reflections and copper traces, no text, no living creatures",
+      "caption": "Context illustration: memory stacks competing for wafer space beside a GPU package. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/gpu-prices-december-2026-should-students-buy-now-or-wait/images/inline-2.jpg",
+      "alt": "Small GDDR memory chips arranged around a central GPU die on a dark circuit board with emerald traces and copper vias, no text, no living creatures",
+      "caption": "Mechanism illustration: board memory chips surrounding a GPU die. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 7,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/gpu-prices-december-2026-should-students-buy-now-or-wait/images/inline-3.jpg",
+      "alt": "A laptop on a clean desk with a glowing emerald line rising toward rows of server racks, copper accents, no people, no text, no living creatures",
+      "caption": "Perspective illustration: local study work linked to rented server power. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 600,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "GPU price tracking 2026: Lowest price on every graphics card from Nvidia, AMD, and Intel today",
+      "url": "https://www.tomshardware.com/pc-components/gpus/lowest-gpu-prices-tracking",
+      "publisher": "Tom's Hardware",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 2,
+      "title": "GPU Price Tracker 2026: MSRP vs. Street, and Whether to Buy",
+      "url": "https://capitalandcompute.net/gpu-prices/",
+      "publisher": "Capital & Compute",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 3,
+      "title": "Will GPU Prices Go Down? Buy Now or Wait (December 2026 Prices)",
+      "url": "https://aliteq.com/gpu-price-surge",
+      "publisher": "Aliteq",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 4,
+      "title": "RTX 5090 Price Today, $1,999 MSRP vs $6,499.99 at Newegg",
+      "url": "https://aliteq.com/rtx-5090-price",
+      "publisher": "Aliteq",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 5,
+      "title": "RTX 5090 Price for AI: Rent vs Buy (December 2026)",
+      "url": "https://www.thundercompute.com/blog/nvidia-rtx-5090-pricing",
+      "publisher": "ThunderCompute",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 6,
+      "title": "Memory Makers Reportedly Plan New Price Hikes While AI Demand Widens Enterprise-Consumer Divide",
+      "url": "https://www.trendforce.com/news/2026/11/12/news-memory-makers-reportedly-plan-new-price-hikes-while-ai-demand-widens-enterprise-consumer-divide/",
+      "publisher": "TrendForce",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 7,
+      "title": "DRAM and NAND Contract Prices Forecast to Rise as Much as 20% in Q4 2026",
+      "url": "https://www.guru3d.com/story/dram-and-nand-contract-prices-forecast-to-rise-as-much-as-in-q4-2026/?print",
+      "publisher": "Guru3D",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 8,
+      "title": "Micron CEO Still Sees Memory Crunch Lasting Through 2028",
+      "url": "https://www.wsj.com/tech/micron-ceo-still-sees-memory-crunch-lasting-through-2028-01c52749",
+      "publisher": "The Wall Street Journal",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 9,
+      "title": "The Intel Arc B580 was a great budget GPU, but now it costs $600",
+      "url": "https://www.tweaktown.com/news/114951/the-intel-arc-b580-was-a-great-budget-gpu-but-now-it-costs-dollars600/index.html",
+      "publisher": "TweakTown",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 10,
+      "title": "Should I Buy RAM Now? 32GB of DDR5 Is $475 at Best Buy",
+      "url": "https://ranthis.com/guides/should-i-buy-ram-now",
+      "publisher": "RanThis",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 11,
+      "title": "Why are RAM prices so high in 2026?",
+      "url": "https://ramcharts.com/guides/why-ram-prices-are-so-high-2026/",
+      "publisher": "RAM Charts",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 12,
+      "title": "Used RTX 3090 for local LLMs in 2026: price, speed and what to check before you buy",
+      "url": "https://kextcache.com/used-rtx-3090-for-local-llms-2026/",
+      "publisher": "KextCache",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 13,
+      "title": "RTX 50 Super Release Date (5080 and 5070 Ti Super), Wait or Buy?",
+      "url": "https://aliteq.com/rtx-50-super-delayed-2027-gddr7-memory-price-crisis",
+      "publisher": "Aliteq",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 14,
+      "title": "RTX 50 Super and the 24GB RTX 5080: status, November 2026",
+      "url": "https://gpuwerk.com/blog/rtx-50-super-for-ai/",
+      "publisher": "GPUWerk",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 15,
+      "title": "GPU prices, December 2026: 121% above MSRP on Amazon",
+      "url": "https://www.basketprice.com/gpu",
+      "publisher": "BasketPrice",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 16,
+      "title": "GPU Prices Right Now: Black Friday 2026 Targets for Every Card",
+      "url": "https://computingforgeeks.com/gpu-prices/",
+      "publisher": "ComputingForGeeks",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 17,
+      "title": "GPU market RTX 50 & RX 9000: prices, trends & crisis",
+      "url": "https://dropreference.com/en/benchmarks/gpu-crisis/us",
+      "publisher": "DropReference",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 18,
+      "title": "Down 50%, is Micron stock a bargain buy or a value trap?",
+      "url": "https://www.thestreet.com/investing/stocks/micron-stock-down-50-bargain-or-value-trap",
+      "publisher": "TheStreet",
+      "accessedAt": "2026-12-07"
+    },
+    {
+      "id": 19,
+      "title": "Best 24GB VRAM GPU for Local LLMs (2026 Guide)",
+      "url": "https://www.compute-market.com/blog/best-24gb-vram-gpu-local-llm-2026",
+      "publisher": "Compute Market",
+      "accessedAt": "2026-12-07"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "The December reading: no card sits at launch price",
+      "paragraphs": [
+        {
+          "text": "Start with the dated reading. Tom's Hardware tracked the cheapest new RTX 5090 in the United States at $6,499 on 1 December 2026 [1][2]. Nvidia still lists that card at $1,999 [2][4]. The gap equals about 225% above launch price. A student budget built around launch prices will fail at checkout [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "The pattern reaches every tier. The RTX 5080 read $2,149 against a $999 launch price on the same date [1][2]. The RTX 5070 Ti read $1,479 against $749 [2]. The RTX 5070 read $799 against $549 [1][2]. AMD cards moved less in percentage terms. The RX 9070 XT read $999 in the same table against a $599 launch price [2][17].",
+          "sourceIds": [
+            1,
+            2,
+            17
+          ]
+        },
+        {
+          "text": "Other trackers read the same week with different methods. One Amazon-based index put the cheapest RTX 5090 at $7,477.90 on 2 December [15]. A retailer sweep on 3 December found no RTX 5090 in stock at Amazon itself [16]. Methods differ. Direction does not [15][16].",
+          "sourceIds": [
+            15,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A dated comparison students can actually use",
+      "paragraphs": [
+        {
+          "text": "Read the numbers as a dated snapshot from 1 December 2026. RTX 5090: launch $1,999, cheapest reading $6,499 [1][2]. RTX 5080: launch $999, cheapest reading $2,149 [1][2]. RTX 5070 Ti: launch $749, cheapest reading $1,479 [2]. RTX 5070: launch $549, cheapest reading $799 [1][2]. RX 9070 XT: launch $599, reading $999 in one table [2][17].",
+          "sourceIds": [
+            1,
+            2,
+            17
+          ]
+        },
+        {
+          "text": "Two more readings keep the snapshot honest. A separate tracker put the RX 9070 XT minimum at $821 on 2 December [17]. That tracker used a different listing method. Treat $821 to $999 as a range across methods rather than a single shelf price [2][17]. Entry cards sat closest to launch price in November readings. The RTX 5060 Ti 8GB read about $519 on 1 December against a $379 launch price [2].",
+          "sourceIds": [
+            2,
+            17
+          ]
+        },
+        {
+          "text": "The lesson hides in the shape of the table. Premiums grow toward the flagship end [2][3]. Premiums also grow with memory capacity [2][3]. A student choosing by launch price alone will rank these cards wrongly. Rank them by December street price and by memory size instead [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why memory decides the price of every card",
+      "paragraphs": [
+        {
+          "text": "Graphics cards carry two kinds of memory pressure at once. Cards use GDDR memory on the board itself [2][6]. Data centres use high-bandwidth memory stacked beside AI accelerators [6][11]. Both kinds compete for wafer capacity in the same factories [6][11]. Capacity given to AI memory cannot become consumer memory in the same week [6][11].",
+          "sourceIds": [
+            2,
+            6,
+            11
+          ]
+        },
+        {
+          "text": "Industry estimates put high-bandwidth memory at roughly three times the wafer use per gigabyte of ordinary DRAM [11]. That ratio explains the squeeze better than any single price chart. Each AI accelerator therefore displaces several ordinary memory dies [11]. TrendForce described the same competition for limited advanced capacity in September 2026 [3][6].",
+          "sourceIds": [
+            3,
+            6,
+            11
+          ]
+        },
+        {
+          "text": "Graphics memory has its own shortage on top of that shift. TrendForce expected graphics DRAM prices to stay on an upward path through the final quarter of 2026 [3][6]. Suppliers were winding down GDDR6 output while GDDR7 output stayed limited [3][6]. A card maker needs one memory type or the other. Neither type offers relief this winter [3][6].",
+          "sourceIds": [
+            3,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The kit price behind the sticker price",
+      "paragraphs": [
+        {
+          "text": "Nvidia does not set the shelf price of partner cards. Nvidia sells partners a bundle of GPU die plus memory [2]. Trade reporting counted three increases to that bundle price during 2026 [2]. Compounded together the increases reach roughly 32% to 49% against January levels [2]. Official launch prices stayed unchanged through those increases [2][4].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "Memory spot prices show why partners passed costs onward. GDDR6 spot readings moved from about $2.50 per gigabyte in autumn 2025 to about $12.56 per gigabyte by late November 2026 [2]. That move equals roughly five times the earlier level [2]. Partner price rises followed in September and again in November in channel reporting [2]. Treat channel figures as direction rather than a quote [2][6].",
+          "sourceIds": [
+            2,
+            6
+          ]
+        },
+        {
+          "text": "AMD took a different route to the same shelf. AMD raised its own listed prices by $10 to $20 per card [2]. The RX 9070 XT list moved from $599 to $619 [2]. The RX 9070 list moved from $549 to $569 [2]. Small list moves cannot explain street prices near $999. Scarcity and partner pricing carry the rest [2][17].",
+          "sourceIds": [
+            2,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The flagship trap: speed students rarely need",
+      "paragraphs": [
+        {
+          "text": "The RTX 5090 remains a specialised tool at December prices. It carries 32GB of GDDR7 memory [4][5]. That capacity suits large local models and heavy rendering [4][5]. Most coursework needs far less memory than 32GB [12]. Paying $6,499 for capacity a course never touches wastes a student budget [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            5,
+            12
+          ]
+        },
+        {
+          "text": "The RTX 5080 presents a subtler trap. It carries the same 16GB of memory as the RTX 5070 Ti [3]. December readings priced it about $670 higher than the 5070 Ti [2][3]. Extra speed helps games and rendering. Extra speed does not let a larger model fit [3]. Students running local models should price memory first and speed second [3][12].",
+          "sourceIds": [
+            2,
+            3,
+            12
+          ]
+        },
+        {
+          "text": "Scarcity explains part of the flagship premium. TechSpot tracking found the cheapest in-stock RTX 5090 at $9,400 in October [3]. Stock returned in November at prices still above $6,500 [3]. Returning stock eased the extreme reading without restoring launch pricing [3][4].",
+          "sourceIds": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The middle tier is no longer a safe harbour",
+      "paragraphs": [
+        {
+          "text": "Mid-range cards once protected buyers from flagship inflation. That protection has thinned. The RTX 5070 sat about 46% above launch price on 1 December [2]. The RTX 5070 Ti sat near double its launch price [2]. TechSpot measured United States prices at 58% above launch price on average in October [3]. The same survey measured a 35% rise across three months [3].",
+          "sourceIds": [
+            2,
+            3
+          ]
+        },
+        {
+          "text": "AMD offers the closest middle-tier alternative in December readings. The RX 9070 XT carries 16GB of memory [2][17]. Readings placed it between $821 and $999 depending on method [2][17]. TechSpot benchmark reporting found the RX 9070 XT about 25% faster than the RTX 5070 across 52 games [3]. That result came with more memory than the RTX 5070 offers [3]. Gamers should weigh driver features and upscaling support alongside raw speed [3].",
+          "sourceIds": [
+            2,
+            3,
+            17
+          ]
+        },
+        {
+          "text": "Coursework changes the ranking again. CUDA coursework favours Nvidia cards for software compatibility [12]. General gaming and open-source graphics work can suit AMD cards well [3][17]. A student should list required software before comparing frame rates [12]. The cheapest card that cannot run required coursework is not cheap [12].",
+          "sourceIds": [
+            3,
+            12,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Budget cards and the closing escape routes",
+      "paragraphs": [
+        {
+          "text": "November readings crowned two budget escapes. Intel Arc B580 read $329 on 17 November against a $249 launch price [3]. Intel Arc B570 read $289 against $219 [3]. Both cards carried more memory than rival 8GB cards [3]. Both sat about 32% above launch price [3].",
+          "sourceIds": [
+            3
+          ]
+        },
+        {
+          "text": "Late November listings weakened that escape. TweakTown found an ASRock Arc B580 listed at $599.99 on 28 November [9]. The same model had sold near $290 in July [9]. Intel reference listings reached $799 in the same report [9]. Intel had not confirmed a production halt at publication time [9]. Treat the halt story as reported rather than confirmed [9].",
+          "sourceIds": [
+            9
+          ]
+        },
+        {
+          "text": "The budget lesson is about stock rather than loyalty. A dated tracker reading can expire within two weeks [3][9]. Students should verify live stock before building a budget around any single listing [9]. Nvidia RTX 5060 listings near $500 offered an alternative in the same late-November report [9]. That alternative carries only 8GB of memory [9]. Memory size matters more than brand at this tier [3][9].",
+          "sourceIds": [
+            3,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "RAM for the same build: the second bill",
+      "paragraphs": [
+        {
+          "text": "A graphics card rarely travels alone. System memory prices rose through the same shortage [6][10]. A Corsair 32GB DDR5-6000 kit cost $474.99 at Best Buy on 27 November [10]. Comparable DDR5 kits ranged from $475 to $600 for 32GB in that sweep [10]. DDR5 cost about 2.5 times the cheapest DDR4 per gigabyte [10].",
+          "sourceIds": [
+            6,
+            10
+          ]
+        },
+        {
+          "text": "Contract forecasts point upward into 2027. TrendForce forecast PC DRAM contract prices rising 13% to 18% in the final quarter of 2026 [6][7]. Conventional DRAM contract prices were forecast to rise 10% to 15% in the same quarter [6][7]. Contract prices feed store prices with a delay [10]. Rising contracts give stores little reason to cut shelf prices [10].",
+          "sourceIds": [
+            6,
+            7,
+            10
+          ]
+        },
+        {
+          "text": "Storage offers the one calmer line in a build budget. TrendForce expected client SSD contract prices to rise less than 5% in the final quarter [6][10]. NAND spot prices had already corrected by more than 20% in November reporting [10]. Forecasts placed broader NAND declines from the second quarter of 2027 [10]. Students can defer a larger SSD with less risk than deferring RAM [10].",
+          "sourceIds": [
+            6,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Memory size first: what coursework and local AI need",
+      "paragraphs": [
+        {
+          "text": "Video memory sets a hard ceiling for local models. A model plus its context must fit inside card memory for full GPU speed [12]. Models near 7B to 14B parameters suit 12GB to 16GB cards at common quantisation levels [12]. Models near 27B to 32B parameters need the 24GB tier at Q4 settings [12]. Those thresholds come from November 2026 model-fit reporting [12].",
+          "sourceIds": [
+            12
+          ]
+        },
+        {
+          "text": "Gaming needs follow resolution more than model size. Eight gigabytes suits many 1080p titles at moderated settings [3][9]. Sixteen gigabytes protects texture quality at 1440p for longer [3]. Students should match memory to monitor resolution and course software together [3][12]. Buying speed without memory shortens the useful life of a card [3].",
+          "sourceIds": [
+            3,
+            9,
+            12
+          ]
+        },
+        {
+          "text": "Free software can shrink the hardware bill. Quantised open models run on modest cards through tools such as llama.cpp [12]. Our guide to free AI tools for students lists no-cost starting points for coursework experiments: https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/ [12]. Small models teach prompting and evaluation habits well [12]. Large models can wait for rented hours or campus machines [5][12].",
+          "sourceIds": [
+            5,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The used market in November 2026: cheaper no longer means cheap",
+      "paragraphs": [
+        {
+          "text": "Used cards once offered the clearest escape from new-card pricing. November 2026 readings narrowed that escape. Trackers put paid prices for used RTX 3090 cards between $1,200 and $1,550 [12]. Asking prices ran higher than paid prices in the same readings [12]. The card launched at $1,499 in 2020 [12]. A six-year-old card now changes hands near its launch price [12].",
+          "sourceIds": [
+            12
+          ]
+        },
+        {
+          "text": "Older guides still quote $600 to $800 for the same card [12]. A 22 November catalog guide still listed $699 to $999 [19]. Those ranges predate the late-November paid-price readings [12][19]. Students should distrust any used-price guide without a late-November or December date [12]. The 24GB capacity explains the stubborn used price [12].",
+          "sourceIds": [
+            12,
+            19
+          ]
+        },
+        {
+          "text": "Used buying demands checks that new buying avoids. Verify reported memory size in GPU-Z before the return window closes [12]. Test sustained loads for memory errors and thermal throttling [12]. Prefer sellers offering returns of at least 14 days [12]. Budget for a power supply that can feed a 350W card safely [12]. A cheap used card without returns can become the most expensive option [12].",
+          "sourceIds": [
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Rent the GPU: hourly maths against a $6,499 card",
+      "paragraphs": [
+        {
+          "text": "Renting suits short projects better than buying at peak prices. December readings put RTX 5090 rental near $0.68 per hour at a typical marketplace median [4]. Another tracker put on-demand rental between $0.76 and $1.39 per hour [5]. Runpod readings sat at $1.39 per hour in both accounts [4][5]. Hourly rental turns a capital problem into a timetable problem [4][5].",
+          "sourceIds": [
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Simple arithmetic shows the scale. At $0.68 per hour a $6,499 card equals roughly 9,600 rented hours [4]. Eight hours of use per day stretches that sum beyond three years [4]. Renting wins for a dissertation sprint or a single training run [4][5]. Owning wins only when daily use stays high for years [4].",
+          "sourceIds": [
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Rental carries trade-offs students must price honestly. Marketplace machines vary in speed and reliability [4][5]. Data upload time counts against deadlines [5]. Sensitive coursework may belong on campus hardware instead [5]. Local small models plus rented large models form a sensible split [5][12].",
+          "sourceIds": [
+            4,
+            5,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Buy now or wait: decision rules by situation",
+      "paragraphs": [
+        {
+          "text": "Buy now when a card has failed and coursework or work depends on it [2][3]. No published forecast expects graphics memory relief before 2027 at the earliest [2][6]. Waiting through a term without a working machine costs more than the premium [3]. Choose the tier closest to launch price that meets memory needs [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "Wait when a working card still meets course needs [2][3]. An optional upgrade at peak pricing buys speed rather than capability [2]. Used cards deserve a look only with returns and testing time [12]. Renting covers short bursts of heavy work during the wait [4][5].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            5,
+            12
+          ]
+        },
+        {
+          "text": "Buy memory with care in either path. DDR4 systems can add 32GB for roughly $230 to $250 in November readings [10]. DDR5 systems paid $475 to $600 for the same capacity [10]. A platform switch to DDR5 needs a new motherboard as well [10]. Students on DDR4 should price the whole platform rather than the kit alone [10].",
+          "sourceIds": [
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What would make prices fall",
+      "paragraphs": [
+        {
+          "text": "Three changes could break the pattern. Memory contract prices could fall rather than rise more slowly [6][10]. Graphics card stock could rebuild faster than demand absorbs it [3]. AI memory demand could cool enough to free wafer capacity [6][11]. None of those changes appeared in December readings [2][6]. A refreshed card line offers no rescue either. Nvidia had announced no RTX 50 Super card by 18 November [13][14]. Reporting pointed to a cancelled January 2027 launch for a 24GB RTX 5080 variant [13][14]. Treat that cancellation as reported rather than confirmed [13].",
+          "sourceIds": [
+            2,
+            3,
+            6,
+            10,
+            11,
+            13,
+            14
+          ]
+        },
+        {
+          "text": "Company outlooks point the other way for now. Micron chief executive Sanjay Mehrotra said on 2 December that 2027 and 2028 look tighter than 2026 [8]. Micron had disclosed 26 long-term supply agreements by its September earnings call [8][18]. About 75% of fiscal 2027 shipments were already locked in [18]. Locked supply leaves less memory for spot buyers [8][18].",
+          "sourceIds": [
+            8,
+            18
+          ]
+        },
+        {
+          "text": "New factory capacity takes years rather than months [2][11]. Memory makers prioritise high-bandwidth memory and server products [6]. PC memory supply could shrink further during 2027 under that allocation [6][10]. Relief forecasts cluster around late 2027 or 2028 [2][11]. Students should treat those years as forecasts rather than promises [2][11].",
+          "sourceIds": [
+            2,
+            6,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A student checklist for December 2026",
+      "paragraphs": [
+        {
+          "text": "Write the requirement before opening any store page. Note required software, target resolution and model sizes [3][12]. Set a memory floor from those needs [12]. Set a total budget that includes RAM and power supply costs [10][12]. A card alone rarely completes a build [10].",
+          "sourceIds": [
+            3,
+            10,
+            12
+          ]
+        },
+        {
+          "text": "Check every price against a dated reading. Compare launch price with the 1 December street readings in this guide [1][2]. Verify the seller and the stock status on the live listing [9][16]. Marketplace listings can switch sellers without changing the headline price [3]. Screenshot the listing details before paying [9].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            9,
+            16
+          ]
+        },
+        {
+          "text": "Protect the purchase after payment. Keep packaging until stress tests pass [12]. Register warranty details where the maker allows it [12]. Track temperatures during the first week of heavy use [12]. Our chip workforce guide maps how students can enter the semiconductor field behind these shortages: https://technogalaxy.tech/blogposts/the-chip-workforce-gap-how-students-can-enter-a-127-000-worker-shortage/ [11]. Understanding the supply chain turns a painful price into a readable signal [6][11].",
+          "sourceIds": [
+            6,
+            11,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The honest verdict for students",
+      "paragraphs": [
+        {
+          "text": "December 2026 rewards need-based buying and punishes impulse upgrades [2][3]. A failed card justifies a careful purchase at the lowest premium tier [2]. A working card justifies patience plus rented hours for heavy tasks [4][5]. Memory size deserves priority over flagship speed in both paths [3][12].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            5,
+            12
+          ]
+        },
+        {
+          "text": "Prices will stay painful while AI demand absorbs memory supply [6][8]. Forecasts offer no relief before 2027 and cluster relief around 2028 [2][11]. Students cannot control that cycle [8]. Students can control requirement lists, dated comparisons and return protection [9][12]. Those habits cost nothing and save real money this winter [2][12].",
+          "sourceIds": [
+            2,
+            6,
+            8,
+            9,
+            11,
+            12
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will GPU prices go down in 2027?",
+      "answer": "No published forecast in this guide expects a fall during 2026. TrendForce expected graphics memory prices to keep rising in late 2026 [3][6]. Micron said on 2 December 2026 that 2027 and 2028 look tighter than 2026 [8]. Relief forecasts cluster around late 2027 or 2028 [2][11].",
+      "sourceIds": [
+        2,
+        3,
+        6,
+        8,
+        11
+      ]
+    },
+    {
+      "question": "How much VRAM does a student need in 2026?",
+      "answer": "Match memory to coursework first. Eight gigabytes suits many 1080p gaming needs at moderated settings [3][9]. Sixteen gigabytes protects 1440p texture quality for longer [3]. Local models near 27B to 32B parameters need the 24GB tier at Q4 settings [12].",
+      "sourceIds": [
+        3,
+        9,
+        12
+      ]
+    },
+    {
+      "question": "Is the RTX 5080 worth buying in December 2026?",
+      "answer": "Rarely for students at December readings. The RTX 5080 read $2,149 on 1 December against a $999 launch price [1][2]. It carries the same 16GB of memory as the RTX 5070 Ti [3]. Extra speed does not let a larger local model fit [3][12].",
+      "sourceIds": [
+        1,
+        2,
+        3,
+        12
+      ]
+    },
+    {
+      "question": "Should students buy a used RTX 3090 for local AI?",
+      "answer": "Only with returns and testing time. November 2026 trackers put paid prices near $1,200 to $1,550 [12]. Verify reported memory size and run sustained load tests inside the return window [12]. Budget for a power supply suited to a 350W card [12].",
+      "sourceIds": [
+        12
+      ]
+    },
+    {
+      "question": "Is renting a GPU cheaper than buying one?",
+      "answer": "For short projects the hourly maths favours renting. RTX 5090 rental read near $0.68 per hour at a marketplace median on 1 December [4]. Another tracker put on-demand rental between $0.76 and $1.39 per hour [5]. Owning wins only under heavy daily use sustained for years [4].",
+      "sourceIds": [
+        4,
+        5
+      ]
+    },
+    {
+      "question": "How much does 32GB of DDR5 cost now?",
+      "answer": "A Corsair 32GB DDR5-6000 kit cost $474.99 at Best Buy on 27 November 2026 [10]. Comparable 32GB DDR5 kits ranged from $475 to $600 in that sweep [10]. DDR4 systems paid roughly $230 to $250 for 32GB in the same readings [10].",
+      "sourceIds": [
+        10
+      ]
+    }
+  ]
+}
