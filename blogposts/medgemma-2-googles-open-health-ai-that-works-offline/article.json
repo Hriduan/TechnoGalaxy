@@ -1,0 +1,534 @@
+{
+  "slug": "medgemma-2-googles-open-health-ai-that-works-offline",
+  "publicSlug": "medgemma-2-googles-open-health-ai-that-works-offline",
+  "title": "MedGemma 2: Google's open health AI that works offline",
+  "description": "MedGemma 2 is Google's open health AI that queries records, computes clinical scores and cites guidelines on hospital servers or offline phones.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "MedGemma 2",
+    "open health AI model",
+    "offline medical AI",
+    "FHIR AI agent",
+    "MedGemma 2 E4B GPU requirements",
+    "Google health AI developers",
+    "clinical tool calling",
+    "MedAgentBench"
+  ],
+  "takeaways": [
+    "Google released MedGemma 2 on 3 December 2026 as an open health model built on Gemma 4 for developers building clinical tools under clinician oversight [1][2][3].",
+    "The family pairs a 26B mixture-of-experts server model that activates 4B parameters per token with an E4B model built for phones, tablets and laptops that can run fully offline [1][2][4].",
+    "Native tool calling lets applications fetch record data through FHIR or SQL queries, compute clinical scores in sandboxed code and cite guideline passages for checking [1][5][6].",
+    "Google reports 86.3% on MedAgentBench for the 26B model against 81.3% for base Gemma 4. No independent measurements exist yet, so treat every score as a claim to test [1][4][5].",
+    "Hardware stays plain: about 58 GB of memory and one 80 GB class GPU for the server model, about 18 GB and a 24 GB GPU for E4B at full precision, near 4 to 5 GB at 4-bit on phones [1][5].",
+    "HAI-DEF terms bar direct diagnosis use and demand local validation. Students can still learn safely with the free cookbook, synthetic records and offline E4B builds [1][4][5]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "0197916e-f268-4e17-ae40-3d83f310f56c",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "0197916e-f268-4e17-ae40-3d83f310f56c",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-08T04:00:00.000Z",
+  "dateModified": "2026-12-08T04:00:00.000Z",
+  "image": "blogposts/medgemma-2-googles-open-health-ai-that-works-offline/images/cover.jpg",
+  "thumbnail": "blogposts/medgemma-2-googles-open-health-ai-that-works-offline/images/cover.jpg",
+  "imageAlt": "A server graphics card with copper heat pipes and emerald internal glow beside a slim smartphone with a mint edge light on dark graphite, no text, no living creatures",
+  "imageCaption": "Cover illustration: one health model at server scale and phone scale. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/medgemma-2-googles-open-health-ai-that-works-offline/images/inline-1.jpg",
+      "alt": "Three translucent glass panels holding stacked record layers and a circular scan ring, joined by thin emerald threads with copper nodes, no text, no living creatures",
+      "caption": "Context illustration: fragmented clinical systems beginning to connect. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 1,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/medgemma-2-googles-open-health-ai-that-works-offline/images/inline-2.jpg",
+      "alt": "A glowing emerald core sphere ringed by a database cylinder, a gear, a document slab and a blank keypad block, joined by copper arcs in a loop, no text, no living creatures",
+      "caption": "Mechanism illustration: the tool-calling loop behind record queries and score calculations. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 4,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/medgemma-2-googles-open-health-ai-that-works-offline/images/inline-3.jpg",
+      "alt": "A laptop and smartphone glowing emerald on a clinic desk beside a copper lamp, frosted dusk window and medical cabinet behind, no people, no text, no living creatures",
+      "caption": "Perspective illustration: offline clinical tools at the point of care. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 8,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "publisher": "Google Research",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "id": 2,
+      "title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "publisher": "Google",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "id": 3,
+      "title": "Google deepens clinical AI push with new open model for developers",
+      "url": "https://www.healthcaredive.com/news/google-deepens-clinical-ai-push-with-new-open-model-for-developers/876272/",
+      "publisher": "Healthcare Dive",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "id": 4,
+      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+      "publisher": "The Decoder",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "id": 5,
+      "title": "MedGemma 2: Benchmarks, Hardware and License Limits",
+      "url": "https://neurohive.io/en/news/medgemma-2-google-open-medical-model-gemma-4/",
+      "publisher": "NeuroHive",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "id": 6,
+      "title": "Google unveils open model to help clinicians access medical records",
+      "url": "https://interestingengineering.com/ai-robotics/google-medgemma-2-clinical-healthcare-tools",
+      "publisher": "Interesting Engineering",
+      "accessedAt": "2026-12-08"
+    },
+    {
+      "id": 7,
+      "title": "Google Introduces MedGemma 2 as Its Healthcare AI Models Surpass 10 Million Downloads",
+      "url": "https://www.tipranks.com/news/google-introduces-medgemma-2-as-its-healthcare-ai-models-surpass-10-million-downloads",
+      "publisher": "TipRanks",
+      "accessedAt": "2026-12-08"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A health model that reaches for its tools",
+      "paragraphs": [
+        {
+          "text": "What should a medical AI do when the answer sits inside a record it cannot see? Google released MedGemma 2 on 3 December 2026 as an open model built on Gemma 4 for developers building clinical tools [1][2][3]. The release moves past simple question answering toward systems that fetch facts, run calculations and show their sources [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Google describes tools designed for clinician oversight rather than unsupervised answers [2][6]. Applications built on the model can flag missing information, pull from authorised medical records, evaluate clinical scores and answer questions with grounding in clinical guidelines [2][6]. Healthcare Dive summarises the same shift as a model trained to parse electronic health records and medical literature for clinical software [3].",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "The problem underneath is fragmentation. Clinical work draws on electronic health records, imaging archives, terminology servers, drug interaction databases, biomedical literature and institutional guidelines that rarely sit in one place [1][6]. MedGemma 2 answers that spread with open weights that developers can run where patient data already lives [1][3]. Openness is the deployment strategy here [1][3].",
+          "sourceIds": [
+            1,
+            3,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Two sizes for two very different rooms",
+      "paragraphs": [
+        {
+          "text": "MedGemma 2 ships in two configurations aimed at opposite ends of the hardware range [1][2][4]. The larger MedGemma 2 26B model uses a mixture-of-experts design that activates only 4 billion parameters during inference [1][2][4]. Google positions that model for server and local hosting with advanced reasoning, summarisation, imaging and tool-use capabilities [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "The smaller MedGemma 2 E4B model targets phones, tablets and laptops [2][4][6]. Its low memory footprint supports mobile applications that run entirely offline at the point of care [2][4]. A mixture-of-experts model keeps a large pool of specialist sub-networks and routes each token through only a few of them, so capacity grows faster than running cost [1][5]. Routing keeps running cost low while capacity stays high [1][5].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Deployment targets therefore span on-premises hospital servers, private cloud environments, mobile devices and offline clinic workstations [1][3]. Google Cloud customers can also evaluate the model inside their own virtual private cloud through Model Garden on the Gemini platform [1][2]. One family now covers the server room and the pocket with the same tool skills [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Tool calling is the real headline",
+      "paragraphs": [
+        {
+          "text": "Native tool calling separates MedGemma 2 from earlier releases that mainly answered questions about text and images [1][5]. The model combines chain-of-thought reasoning with structured function calling, so an application can notice missing information, invoke the right tool and reason over the result across several turns [1][5]. Google calls that pattern the reasoning and orchestration backbone for clinical agents [1][5].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "Earlier MedGemma versions centred on medical question answering [1][2]. The new release keeps that foundation and adds agency around it [1][2]. Developers retain full control to adapt and validate each tool for a specific clinical setting, a boundary Google repeats across both launch posts [2][6]. The model proposes and retrieves while the surrounding application decides what may run [1][6].",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "text": "The inputs stay broad. Google frames HAI-DEF models around medical text, images, audio, video and tool-calling workflows [1]. Post-training used a mix of public and private de-identified datasets, with reporting that lists health records, medical images, ECGs, surgical video, genomic data and tool-use examples among the ingredients [1][5]. Architecture alone does not make the model medical; the clinical post-training does that work [1][5].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Reading the record without moving the record",
+      "paragraphs": [
+        {
+          "text": "Record access runs through FHIR and SQL queries that retrieve and reason over a patient's longitudinal history [1][5]. FHIR, short for Fast Healthcare Interoperability Resources, serves as the standard language for exchanging electronic health information [2][6]. Applications can surface the right slice of history to a clinician at the right moment instead of dumping a whole chart on screen [2][6].",
+          "sourceIds": [
+            1,
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Privacy follows from placement. Open weights let a hospital host the model on its own hardware and adapt it to local needs while retaining its own data and infrastructure [3][5]. Patient data never needs to leave the clinic network for the model to be useful [3][5]. Authorised access still matters, since the model can only query records that the surrounding system permits it to reach [2][6].",
+          "sourceIds": [
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Google tested record work inside a virtual FHIR health record covering multi-step retrieval, calculation and ordering tasks [1][5]. Real clinical questions rarely end at retrieval [1][5]. A useful agent must find the fact, compute with it and sometimes prepare an order for human review [1][5]. The benchmark numbers for that behaviour appear later in this article [4][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Scores computed in code, checked in a sandbox",
+      "paragraphs": [
+        {
+          "text": "Clinical scores punish mental arithmetic. MedGemma 2 can write Python code that developers run in a sandbox and validate before deployment [1][5][6]. The model supplies the formula logic while the developer's secure environment executes it [5][6]. Code turns a fragile guess into a repeatable calculation that engineers can test [1][5].",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "One reported example uses the Cockcroft-Gault formula for creatinine clearance [5]. The model writes the calculation code, an isolated sandbox runs it and the result lands inside the reference range [5]. Google presents the same capability as generating code to evaluate clinical scores from established guidelines [1][6]. Healthcare Dive likewise lists determining clinical risk and severity scores among the new developer capabilities [3].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Responsibility stays with the builder. The sandbox belongs to the developer, who must run generated code safely and check outputs before any clinician sees them [5][6]. That split is deliberate: the model drafts the computation while the application owns execution, logging and refusal rules [1][5]. Students should copy that split in every practice project [1][5].",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Answers that show their sources",
+      "paragraphs": [
+        {
+          "text": "Grounding gives clinicians a way to check the machine. MedGemma 2 was trained to anchor answers in supplied references such as institutional guidelines or biomedical literature and to cite passages behind each response [1][2][6]. Applications can search literature such as PubMed alongside a hospital's own care protocols [2][6]. A citation turns trust into inspection [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "text": "Google measured that skill on an internal grounded clinical question-answering benchmark [1][5]. The 26B model reached 95.6% against 90.8% for base Gemma 4, while E4B reached 94.8% against 85.2% [5]. Google reports the same gaps as relative improvements of 5% and 11% [1]. Internal benchmarks deserve a discount, yet the direction matches the training goal [1][5].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "Citations matter because medical knowledge keeps changing [5]. A grounded answer can point at the exact guideline passage a clinician should read next [1][2]. Grounding still depends on the quality of the supplied sources, so a weak document set produces well-cited weak answers [1][5]. The feature helps verification without removing the need for it [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the benchmarks actually say",
+      "paragraphs": [
+        {
+          "text": "MedAgentBench tests multi-step work inside a virtual health record [1][5]. MedGemma 2 26B completed 86.3% of tasks against 81.3% for base Gemma 4 26B [4][5]. The smaller E4B model scored 53.3% against 48.7% [4][5]. Google expresses those gaps as relative accuracy gains of 6% and 9% [1]. The large model suits complex record work while the small model solves about half of such tasks [4][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Two further tests sharpen the picture. On AgentEHR, an SQL-based record benchmark, F1 scores reached 30.7 against 23.5 for the 26B model and 27.7 against 10.2 for E4B [4][5]. On MedCalc-Bench Verified, clinical calculation accuracy reached 72.8% against 66.2% for the 26B model and 59.1% against 37.9% for E4B [4][5]. Post-training helped the smaller model most, lifting its calculation accuracy by 56% in relative terms [1][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "The Decoder also reports ClinSeek-Bench F1 scores of 49.1 against 47.2 for the 26B model and 44.0 against 33.5 for E4B from Google's comparison chart [4]. Both MedGemma 2 sizes beat their Gemma 4 counterparts on all four reported benchmarks [4][5]. No independent measurements exist yet, so every number here remains a Google-run result awaiting outside replication [1][5]. Read the table as a strong claim rather than a settled fact [4][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The hardware bill, stated plainly",
+      "paragraphs": [
+        {
+          "text": "The server model needs serious memory. At 16-bit precision MedGemma 2 26B uses about 58 GB for inference and runs on a single GPU with 80 GB or more, such as an NVIDIA RTX PRO 6000, H100 or A100 [1][5]. An 80 GB card keeps roughly 22 GB free after loading weights, leaving room for long context and concurrent requests [5]. Headroom decides whether deployment feels smooth or cramped [1][5].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "E4B lowers the bill sharply. At 16-bit precision it uses about 18 GB and runs on a single 24 GB GPU such as an NVIDIA L4 or RTX 4090 or a MacBook Pro with 24 GB or more [1][5]. A 4-bit build needs about 4 to 5 GB and runs on phones such as the Pixel 11 Pro and Galaxy S26 [1][5]. LiteRT-LM carries that build across CPU, GPU and Pixel TPU targets [1].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "Students should read the 24 GB line with December prices in mind. Our dated GPU buyer guide explains why that memory tier now dominates student build decisions: https://technogalaxy.tech/blogposts/gpu-prices-december-2026-should-students-buy-now-or-wait/ [1][5]. Software access stays wide, with Hugging Face, Ollama, llama.cpp, Unsloth, MLX, Transformers and vLLM all supported at launch [1][2][5]. Hardware remains the gate while software stays open [2][5].",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why open weights matter more in medicine",
+      "paragraphs": [
+        {
+          "text": "Adoption gives the open strategy weight. MedGemma passed 10 million downloads with more than 60,000 unique users and more than 1,000 derivative models [1][2][6][7]. The underlying research reached more than 2,000 publications and appeared in Nature Medicine [1][6]. Eighteen months of downloads turned a research release into an ecosystem that Google now extends rather than replaces [2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "Health organisations already build on the family in demanding settings [2][3]. Google lists rural clinics in Uganda, maternal health networks in Kenya and major public hospitals in India among the deployment contexts [2]. In Tanzania, Jacaranda Health fine-tuned MedGemma for PROMPTS, a maternal platform where mothers report symptoms by two-way SMS and receive nurse-approved guidance in local languages [2][6]. AIIMS New Delhi adapts MedGemma for outpatient triage and dermatology screening evaluation [2][6].",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "Local fit explains the appeal. Every health system runs its own guidelines, languages, hardware limits and privacy rules [2][3]. Open models let developers keep sensitive data in-house and shape capabilities around specific patient populations, while proprietary models stay more rigid [3][5]. Our AlphaGenome 2 explainer covers the same openness question from the genomics side: https://technogalaxy.tech/blogposts/alphagenome-2-the-ai-that-reads-dna-cell-by-cell/ [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The licence has teeth",
+      "paragraphs": [
+        {
+          "text": "Open does not mean unrestricted. MedGemma 2 weights sit under Google's Health AI Developer Foundations terms while the accompanying source code carries an Apache 2.0 licence [4][5]. Developers may modify and redistribute the models yet must obtain regulatory approvals themselves [4][5]. The terms also require passing use restrictions to derivative models [5].",
+          "sourceIds": [
+            4,
+            5
+          ]
+        },
+        {
+          "text": "The sharpest line concerns direct care. Google states that HAI-DEF outputs are not intended to directly inform clinical diagnosis, patient management decisions or treatment recommendations [1][5]. Benchmarks highlight baseline capabilities and do not imply that the model is safe for any given medical application [1][5]. The licence further prohibits use that could lead a regulator to treat Google as the manufacturer of a medical device [4][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Builders therefore carry the validation burden. Models require appropriate validation, adaptation and meaningful modification for each specific use case before deployment [1][6]. Google notes that training and evaluation used rigorously anonymised or de-identified datasets to protect participants and patient privacy [1]. That practice sets a floor for student projects too: synthetic records for learning, real records only inside governed clinical systems [1][3].",
+          "sourceIds": [
+            1,
+            3,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where MedGemma 2 still falls short",
+      "paragraphs": [
+        {
+          "text": "Frontier models still lead on raw accuracy. Google's comparison chart, reported by The Decoder, puts GPT-5.6 Sol near 94.7% on MedAgentBench and Claude Opus 4.6 at 85.24% on MedCalc-Bench Verified [4]. ClinSeek-Bench shows a similar gap, with Claude Opus 5 at 63.9 against 49.1 for MedGemma 2 26B [4]. MedGemma 2 wins on locality and control rather than on leaderboard supremacy [4][5].",
+          "sourceIds": [
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Size gaps inside the family matter as well. E4B solves only about half of multi-step MedAgentBench tasks at 53.3%, so Google recommends the 26B model for such scenarios [4][5]. The small model shines at offline access, document work and simpler flows [1][5]. Choosing E4B for complex agent work trades reliability for reach, a trade each deployment must price honestly [4][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Evidence gaps remain the deepest limit. Independent measurements have not yet appeared. Google itself warns that inaccurate outputs beyond the shown results are possible [1][5]. All outputs require independent verification, clinical correlation and further investigation through established research methods [1][5]. Replication on local data by independent teams is the convincing next step [4][5]. Until then, MedGemma 2 is a promising foundation with proof still owed [4][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A free study path for students",
+      "paragraphs": [
+        {
+          "text": "Students can start without spending anything. Google published the HAI-DEF Cookbook with coding examples for common development tasks [1][6]. A getting-started page helps builders pick a model and deployment setup, while the model card documents intended use, limitations, data provenance and benchmarks [1][2]. Ollama and llama.cpp support makes local E4B experiments practical on student hardware [2][5].",
+          "sourceIds": [
+            1,
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Three safe projects teach the core skills. First, build a synthetic FHIR sandbox that answers record questions over invented patients, mirroring the query pattern Google benchmarks [1][5]. Second, build a clinical-score calculator where unit tests verify every formula before display [1][5]. Third, ground answers in your own course notes and force a citation for every claim [1][2]. Our free AI tools guide lists more no-cost starting points for coursework: https://technogalaxy.tech/blogposts/free-ai-tools-every-student-should-actually-use/ [2][5].",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "text": "The career signal is real. Health AI now rewards FHIR fluency, sandbox engineering, evaluation design and edge deployment alongside modelling skill [1][3]. MedGemma 2 gives students a free, inspectable system for practising each one [1][5]. Keep the boundary bright: coursework and synthetic data for learning, governed clinical validation before anything touches care [1][3]. That discipline is exactly what hospitals will hire for [3][5].",
+          "sourceIds": [
+            1,
+            3,
+            5
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is MedGemma 2 free to download?",
+      "answer": "The weights are open for download through Hugging Face, Ollama and llama.cpp under Google's Health AI Developer Foundations terms [2][4]. The accompanying source code carries an Apache 2.0 licence [4][5]. Google Cloud customers can also deploy the model inside their own cloud account through Model Garden [1][2].",
+      "sourceIds": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "question": "Can MedGemma 2 run offline?",
+      "answer": "Yes. The E4B model was built for phones, tablets and laptops that run entirely offline at the point of care [2][4]. At 4-bit precision it needs about 4 to 5 GB of memory on phones such as the Pixel 11 Pro and Galaxy S26 [1][5]. The larger 26B model runs on local servers instead [1][2].",
+      "sourceIds": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "question": "What GPU do I need for MedGemma 2 E4B?",
+      "answer": "At full 16-bit precision E4B needs a single 24 GB GPU such as an NVIDIA L4 or RTX 4090 or a MacBook Pro with 24 GB or more [1][5]. The 4-bit build drops the requirement to phone class hardware [1][5]. Our December GPU guide explains the 24 GB tier for students: https://technogalaxy.tech/blogposts/gpu-prices-december-2026-should-students-buy-now-or-wait/ [1][5].",
+      "sourceIds": [
+        1,
+        5
+      ]
+    },
+    {
+      "question": "Can MedGemma 2 diagnose patients?",
+      "answer": "No. Google states that the outputs are not intended to directly inform clinical diagnosis, patient management decisions or treatment recommendations [1][5]. Applications require clinician oversight plus local validation before any clinical use [1][6]. Students should treat the model as a learning system for synthetic data and coursework [1][3].",
+      "sourceIds": [
+        1,
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "question": "How is MedGemma 2 different from Gemma 4?",
+      "answer": "MedGemma 2 builds on Gemma 4 with medical post-training, native tool calling and grounded citation behaviour [1][5]. Google reports gains over base Gemma 4 on all four agentic benchmarks at both sizes [4][5]. MedAgentBench reached 86.3% for the 26B model against 81.3% for Gemma 4 26B [4][5].",
+      "sourceIds": [
+        1,
+        4,
+        5
+      ]
+    }
+  ]
+}
