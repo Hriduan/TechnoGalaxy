@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "d365ffdb-bc2d-4db0-af0e-ca9f0789c424",
-    "version": 4
+    "version": 5
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-09T04:00:00.000Z",
-  "dateModified": "2026-12-09T04:00:00.000Z",
+  "dateModified": "2026-12-09T04:56:29.489Z",
   "image": "blogposts/amazon-ergo-a-free-1-1t-model-that-needs-626-gb-to-run/images/cover.jpg",
   "thumbnail": "blogposts/amazon-ergo-a-free-1-1t-model-that-needs-626-gb-to-run/images/cover.jpg",
   "imageAlt": "A graphite server rack holding a glowing emerald core sphere ringed by small expert nodes, copper light streams flowing outward, mint edge lighting, no text, no living creatures",
