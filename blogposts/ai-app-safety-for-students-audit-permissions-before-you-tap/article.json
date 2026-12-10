@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "3ec6b233-6325-4ee5-9131-ece4c59c46e8",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-10T04:00:00.000Z",
-  "dateModified": "2026-12-10T04:00:00.000Z",
+  "dateModified": "2026-12-10T04:57:34.355Z",
   "image": "blogposts/ai-app-safety-for-students-audit-permissions-before-you-tap/images/cover.jpg",
   "thumbnail": "blogposts/ai-app-safety-for-students-audit-permissions-before-you-tap/images/cover.jpg",
   "imageAlt": "A graphite smartphone showing glowing emerald permission toggles behind a faceted emerald shield, copper keys approaching from the left and mint light threads flowing to the right, no text, no living creatures",
