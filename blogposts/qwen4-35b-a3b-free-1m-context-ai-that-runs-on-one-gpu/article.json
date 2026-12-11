@@ -1,0 +1,525 @@
+{
+  "slug": "qwen4-35b-a3b-free-1m-context-ai-that-runs-on-one-gpu",
+  "publicSlug": "qwen4-35b-a3b-free-1m-context-ai-that-runs-on-one-gpu",
+  "title": "Qwen4-35B-A3B: free 1M-context AI that runs on one GPU",
+  "description": "Qwen4-35B-A3B pairs a free 1M-token window with 3B active parameters. Here is the honest hardware math and the two settings that decide local speed.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Qwen4-35B-A3B",
+    "Qwen4 open weights",
+    "1M context model",
+    "run LLM locally",
+    "GGUF Q4_K_M",
+    "mixture of experts",
+    "Apache 2.0 AI model",
+    "student AI tools"
+  ],
+  "takeaways": [
+    "Qwen4-35B-A3B launched on Hugging Face on 4 December 2026 with native text, image and video input plus a 1,048,576-token context window under Apache-2.0 [1][3].",
+    "Only about 3 to 3.8 billion of its roughly 56 billion stored parameters work per token, since 256 routed experts wake eight at a time [1][3].",
+    "The Q4_K_M build needs 21.9 GB resident memory and fits a 32 GB Mac or one 24 GB GPU at 32K context in published measurements [4][7].",
+    "Ollama defaults can drop the same weights to about 21 tokens per second, while draft depth two at 8K context reached about 177 on one RTX 4090 [4][1].",
+    "QwenCloud hosts the model at 0.06 dollars per million input tokens and 0.36 dollars per million output tokens, so a hosted trial costs cents [3][9].",
+    "Benchmark figures remain vendor-reported from a chart, so students should test ten real tasks before trusting any ranking [3][5]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "f9c66dbd-da55-41b3-9b0f-efdb4e4c2b0f",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "f9c66dbd-da55-41b3-9b0f-efdb4e4c2b0f",
+    "version": 3
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-11T04:00:00.000Z",
+  "dateModified": "2026-12-11T04:00:00.000Z",
+  "image": "blogposts/qwen4-35b-a3b-free-1m-context-ai-that-runs-on-one-gpu/images/cover.jpg",
+  "thumbnail": "blogposts/qwen4-35b-a3b-free-1m-context-ai-that-runs-on-one-gpu/images/cover.jpg",
+  "imageAlt": "A graphite circuit board with a central emerald routing core sending light along eight mint pathways toward copper-edged expert blocks, no text, no living creatures.",
+  "imageCaption": "Cover illustration: sparse expert routing lights a few pathways at a time. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1210,
+  "imageHeight": 807,
+  "images": [
+    {
+      "src": "blogposts/qwen4-35b-a3b-free-1m-context-ai-that-runs-on-one-gpu/images/inline-1.jpg",
+      "alt": "A long emerald document ribbon folding in layered waves into one bright mint stream above a graphite desk surface, copper clips marking selected pages, no text, no living creatures",
+      "caption": "Context illustration: a million-token window folds long documents into one stream. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/qwen4-35b-a3b-free-1m-context-ai-that-runs-on-one-gpu/images/inline-2.jpg",
+      "alt": "Four stacked graphite layers with three calm emerald memory bands and one copper-ringed sparse attention layer selecting bright token blocks, no text, no living creatures",
+      "caption": "Mechanism illustration: three fixed-memory layers support one selective look-back layer. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 5,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/qwen4-35b-a3b-free-1m-context-ai-that-runs-on-one-gpu/images/inline-3.jpg",
+      "alt": "A graphite desktop graphics card with copper heatsink fins carrying a compact glowing emerald model core, mint light threads rising from its ports, no text, no living creatures",
+      "caption": "Perspective illustration: one desktop GPU can carry the quantised model. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 8,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "publisher": "Hugging Face",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "id": 2,
+      "title": "Qwen/Qwen4-35B-A3B model card",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "publisher": "Qwen Team",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "id": 3,
+      "title": "Qwen4-35B-A3B: Apache Weights, 1M Context, Local Use",
+      "url": "https://www.digitalapplied.com/blog/qwen4-35b-a3b-open-weights-local-hardware",
+      "publisher": "Digital Applied",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "id": 4,
+      "title": "Run Qwen4-35B-A3B Locally: Ollama, llama.cpp, vLLM",
+      "url": "https://computingforgeeks.com/run-qwen4-35b-a3b-locally/",
+      "publisher": "ComputingForGeeks",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "id": 5,
+      "title": "Qwen4-35B-A3B-FP8: Open Weights, 1M Context, Apache 2.0",
+      "url": "https://explainx.ai/blog/qwen4-35b-a3b-fp8-open-weights-apache-1m-context-december-2026",
+      "publisher": "explainx.ai",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "id": 6,
+      "title": "Qwen Opened Qwen 4 for Local Machines, a 35B Model With Native Video and a Million-Token Window",
+      "url": "https://techpresso.co/blog/qwen-4-35b-a3b-on-device-1m-context",
+      "publisher": "Techpresso",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "id": 7,
+      "title": "ggml-org/Qwen4-35B-A3B-GGUF-old model card",
+      "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF-old",
+      "publisher": "ggml-org",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "id": 8,
+      "title": "Qwen Releases Qwen4-35B-A3B",
+      "url": "https://appdevelopermagazine.com/qwen-releases-qwen4-35b-a3b/",
+      "publisher": "App Developer Magazine",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "id": 9,
+      "title": "Qwen4 35B A3B: Alibaba's open-weight Qwen4 you can run on a laptop",
+      "url": "https://dev.to/programmer_arnab_96fb057e/qwen4-35b-a3b-alibabas-open-weight-qwen4-you-can-run-on-a-laptop-4l9f",
+      "publisher": "DEV Community",
+      "accessedAt": "2026-12-11"
+    },
+    {
+      "id": 10,
+      "title": "Qwen 4 Brings Sparse Multimodal Reasoning Closer to Local Hardware",
+      "url": "https://huggingface.blog/blog/qwen4/",
+      "publisher": "Hugging Face Blog",
+      "accessedAt": "2026-12-11"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A free model that reads a whole codebase at once",
+      "paragraphs": [
+        {
+          "text": "What changes when a model you can download for free can hold a million tokens in one prompt? Qwen4-35B-A3B arrived on Hugging Face in early December 2026 with a native context window of 1,048,576 tokens under the Apache-2.0 licence [1][3]. It reads text, images and video and writes text back [1][6].",
+          "sourceIds": [
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "The size label needs unpacking before it misleads you. The model stores about 35 billion main parameters yet only about 3 to 3.8 billion of them work on each token [1][3]. A further 20.5 billion parameters sit in a per-layer n-gram embedding table, which lifts the stored total to roughly 56 billion [1][5].",
+          "sourceIds": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "For students the appeal is plain. The weights cost nothing to download, the licence allows commercial use with its standard terms and the same model runs through hosted APIs for cents per million tokens [3][9]. This guide explains the design in plain words and shows how to size a machine for it honestly.",
+          "sourceIds": [
+            3,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why the release date has two answers",
+      "paragraphs": [
+        {
+          "text": "Careful readers will find two dates attached to this launch. Hugging Face repository history shows the repo created on 3 December 2026 with the first model commit that day and the licence file added on 4 December [3][8]. The public announcement post written with the Qwen team followed on 4 December [1][6].",
+          "sourceIds": [
+            3,
+            8
+          ]
+        },
+        {
+          "text": "That small gap matters for citations and for trust. Treat 4 December 2026 as the announcement date and 3 December as the first public file date [3][8]. QwenCloud listed the hosted version on 4 December as well, so the download and the API landed together [3][9].",
+          "sourceIds": [
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "The release also closes a promise from November. Alibaba had described the closed Qwen4-Max flagship at 2.4 trillion parameters and said smaller open Qwen4 models would follow soon [5][6]. Qwen4-35B-A3B is the first open member of that family that anyone can download [5][8].",
+          "sourceIds": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Experts do the heavy lifting in small teams",
+      "paragraphs": [
+        {
+          "text": "A mixture-of-experts model keeps many specialist blocks in storage and wakes only a few for each token. Qwen4-35B-A3B routes every token to eight of its 256 routed experts plus one shared expert that always runs [3][7]. The rest stay idle, which is why generation cost tracks the small active count rather than the full stored size [3][4].",
+          "sourceIds": [
+            3,
+            7
+          ]
+        },
+        {
+          "text": "Think of a large library with a fast front desk. The shelves hold deep knowledge across many subjects while each question visits only the desks that match it [5][10]. Routing quality decides whether that visit finds the right desks, so runtime support for the architecture matters as much as the parameter count [10][4].",
+          "sourceIds": [
+            5,
+            10
+          ]
+        },
+        {
+          "text": "Students often misread the A3B suffix as the whole story. The name signals about 3 billion active parameters, yet your disk and memory must still hold roughly 56 billion stored parameters in some form [3][7]. Speed follows the active set while fit follows the stored set and confusing the two leads to failed first runs [4][10].",
+          "sourceIds": [
+            3,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Three quiet layers for every one that looks back",
+      "paragraphs": [
+        {
+          "text": "Long prompts punish standard attention because every new token checks a growing record of earlier tokens. Qwen4 answers with a repeating pattern across 40 layers: three Gated DeltaNet layers then one Qwen Sparse Attention layer, with an expert block after each [3][5]. Gated DeltaNet keeps a fixed-size running summary instead of a cache that grows with the prompt [1][10].",
+          "sourceIds": [
+            3,
+            5
+          ]
+        },
+        {
+          "text": "The sparse layer does the careful looking back. A small indexer groups tokens in fours and selects up to 512 groups, which gives the layer at most 2,048 chosen tokens to read in detail [1][5]. Three quarters of the network therefore stay cheap while one quarter can still find a decisive clause far behind [3][10].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "Qwen credits this hybrid with faster inference and a much smaller cache footprint at long lengths [3][8]. The public pages stop short of a cache size in gigabytes and stay silent on how well the full million tokens get used in practice [3][10]. Treat the window as a ceiling to test with your own documents rather than a promise of perfect recall [10][5].",
+          "sourceIds": [
+            3,
+            8,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The giant table that reads only sixteen rows",
+      "paragraphs": [
+        {
+          "text": "The second decoder layer hides the strangest part of the design. A per-layer n-gram embedding table holds about 20.5 billion parameters covering two-token and three-token patterns [1][5]. Each token reads just sixteen rows: eight keyed on the last two tokens and eight on the last three [1][7].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "Sixteen small reads sound trivial until you ask where the table lives. The table still occupies disk space and some runtimes move it between storage and memory during generation [10][4]. llama.cpp can leave it on disk under lazy mode and read rows on demand, which keeps resident memory far below the file size [7][4].",
+          "sourceIds": [
+            4,
+            10
+          ]
+        },
+        {
+          "text": "That trick explains the friendliest hardware numbers in this story. With the table left on disk the 4-bit build needs 21.9 GB of resident memory and fits a 32 GB Mac according to the ggml-org card [7][4]. Keep the file on fast NVMe storage since every token touches the table [4][7].",
+          "sourceIds": [
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Eyes built in from the start",
+      "paragraphs": [
+        {
+          "text": "Qwen4-35B-A3B is natively multimodal rather than a text model with a camera bolted on later. A vision transformer reads images in 16 by 16 patches and merges each 2 by 2 patch group into one visual token for the text decoder [1][6]. Video gets sampled at two frames per second with consecutive frames paired for visual attention [1][5].",
+          "sourceIds": [
+            1,
+            6
+          ]
+        },
+        {
+          "text": "Native vision opens study uses that text-only models cannot touch. Students can feed screenshots of circuit diagrams, dense chart legends or lecture slides and ask for a literal inventory before any interpretation [10][6]. That two-step habit separates perception errors from reasoning errors when an answer looks wrong [10][1].",
+          "sourceIds": [
+            6,
+            10
+          ]
+        },
+        {
+          "text": "The same design sets clear limits to probe. Brief events between sampled video frames can slip past a two-frame-per-second sampler [10][5]. Small text in screenshots and rapid scene changes deserve dedicated test cases before anyone trusts the model with graded coursework support [10][3].",
+          "sourceIds": [
+            5,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Four gears for thinking time",
+      "paragraphs": [
+        {
+          "text": "The model exposes a reasoning effort control with four settings: xhigh, high, low and off, with high as the default [1][5]. Higher settings spend more output tokens on multi-step work while lower settings suit extraction and classification tasks [10][3]. Sampling guidance differs by mode as well, with temperature 1.0 and top-p 0.95 for thinking mode [5][7].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "A lower gear does not always finish sooner in real life. The model card warns that faster replies can fail more often and trigger retries, so the honest metric is time to an accepted result [3][5]. Students should benchmark each gear on their own hardest prompts before picking a daily default [10][3].",
+          "sourceIds": [
+            3,
+            5
+          ]
+        },
+        {
+          "text": "One more control helps when answers start looping. Non-thinking mode recommends a presence penalty of 1.5, which can reduce repetition while risking language mixing in some outputs [5][7]. Change one setting at a time and keep notes, since small knobs interact in ways that surprise even experienced users [10][4].",
+          "sourceIds": [
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the benchmark chart does and does not prove",
+      "paragraphs": [
+        {
+          "text": "Qwen published its scores as a chart rather than a text table, so every number here carries a vendor-reported label. Digital Applied read the chart values directly: DeepSWE v1.1 at 61.8, NL2Repo at 51.7 and GPQA at 86.9 for Qwen4-35B-A3B [3][5]. Some rows come from Artificial Analysis while others mix third-party tests with in-house benchmarks [3][5].",
+          "sourceIds": [
+            3,
+            5
+          ]
+        },
+        {
+          "text": "The comparisons cut both ways, which is exactly why they deserve a careful read. Against the earlier Qwen3.8-Flash-Next preview the new model trails on Terminal Bench 4.1 and FrontierCode-AA 2.0 while leading on DeepSWE and AutomationBench-AA [3][1]. Against Inkling 2 Mini it leads on nearly every row shown [3][6].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Independent replication still lags the announcement. explainx.ai notes that the card text lists no benchmark numbers and declines to quote figures it cannot tie to a table [5][10]. Run ten tasks from your own coursework on two candidate models and compare cost per solved task, since that trial beats any leaderboard row [5][10].",
+          "sourceIds": [
+            5,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Sizing a student machine without wishful thinking",
+      "paragraphs": [
+        {
+          "text": "Start with stored size, since fit decides everything else. The BF16 repository holds about 56.8 billion parameters across 33 files, which works out near 114 GB before cache and runtime overhead [3][7]. Quantised GGUF builds shrink that sharply: Q4_K_M at 36.0 GB on disk, Q6_K at 51.0 GB and Q8_0 at 59.4 GB [7][4].",
+          "sourceIds": [
+            3,
+            7
+          ]
+        },
+        {
+          "text": "Resident memory tells the friendlier half of the story. ggml-org lists Q4_K_M at 21.9 GB resident with a 32 GB Mac fit, Q6_K at 29.2 GB with a 48 GB Mac fit and Q8_0 at 37.6 GB with a 64 GB Mac fit [7][4]. ComputingForGeeks measured Q4_K_M at 21.9 GB of VRAM on one RTX 4090 at 32K context with no CPU offload [4][7].",
+          "sourceIds": [
+            4,
+            7
+          ]
+        },
+        {
+          "text": "Smaller cards still have a path with honest expectations. The same measurements ran Q4_K_M on a 16 GB GPU with twenty expert layers on the CPU at about 32 tokens per second [4][3]. Our GPU buyer guide for December explains how VRAM sizing interacts with coursework needs, so read it before buying hardware for this model [3][4].",
+          "sourceIds": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Two defaults that can halve your speed",
+      "paragraphs": [
+        {
+          "text": "Measured speed depends on settings far more than launch posts suggest. ComputingForGeeks recorded llama.cpp decoding at 157 to 160 tokens per second on one RTX 4090 with Q4_K_M at 32K context [4][7]. The same weights in Ollama with shipped defaults managed only about 21 tokens per second because the draft setting pushed expert layers into system RAM [4][3].",
+          "sourceIds": [
+            4,
+            7
+          ]
+        },
+        {
+          "text": "Two one-line fixes recovered the loss. Setting the draft depth to two with an 8K context reached about 177 tokens per second fully on the GPU, while turning drafting off at 32K context reached about 146 [4][1]. A second GPU bought longer context rather than speed in these tests, since layer splitting adds a transfer per token [4][10].",
+          "sourceIds": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "Multi-token prediction explains the gains when it is tuned well. Hugging Face measured a 22 percent generation speed-up on an Apple Silicon M5 with three draft tokens and the 4-bit build [1][5]. Draft depth four ran slower than no drafting at all in the Ollama tests, so more drafting is not automatically better [4][1].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Try it hosted before you download anything",
+      "paragraphs": [
+        {
+          "text": "The cheapest first test costs almost nothing. QwenCloud serves the model as qwen4-35b-a3b at 0.06 dollars per million input tokens and 0.36 dollars per million output tokens in its Singapore region listing [3][9]. A job with 100 million input tokens and 20 million output tokens therefore costs about 13.20 dollars before caching discounts [3][8].",
+          "sourceIds": [
+            3,
+            9
+          ]
+        },
+        {
+          "text": "Hosted access also adds features the open files lack. The QwenCloud page lists web search support plus cache pricing that drops repeat input costs to 0.003 dollars per million tokens on cache hits [3][9]. OpenRouter routes the same model through several providers from 0.03 dollars input and 0.18 dollars output per million tokens [9][3].",
+          "sourceIds": [
+            3,
+            9
+          ]
+        },
+        {
+          "text": "Send fifty real prompts to a hosted endpoint before committing disk space. Include one long document, one screenshot and one video clip so every modality gets exercised [3][10]. If the results hold and privacy or offline use matters, download one quantised build and measure it on the machine you actually own [3][4].",
+          "sourceIds": [
+            3,
+            4,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Study projects that teach real skills",
+      "paragraphs": [
+        {
+          "text": "This model rewards students who treat it as lab equipment. Build a small evaluation set from your own subjects: a repository-sized code prompt with similarly named functions, a chart with a dense legend and a document with one decisive clause buried among near-duplicates [10][1]. Score the answer and its supporting citation at several context sizes [10][3].",
+          "sourceIds": [
+            1,
+            10
+          ]
+        },
+        {
+          "text": "Fine-tuning offers a second project with a built-in cautionary tale. Hugging Face trained a small adapter for security alert triage and watched held-out passes move from 4 of 12 tasks to 6 after fifty updates, then fall to 3 after one hundred updates while training reward kept rising [1][5]. More training is not more learning and that lesson generalises far beyond this model [5][10].",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "Keep the legal lines bright while you experiment. Apache-2.0 permits commercial use, modification and redistribution with a patent grant, yet the licence covers the weights rather than the training data [5][8]. Use the model to learn and to check your own work, never to submit generated answers as your own coursework [5][10].",
+          "sourceIds": [
+            5,
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Qwen4-35B-A3B really free to use?",
+      "answer": "Yes. The weights carry the Apache-2.0 licence, which permits commercial use, modification and redistribution under its standard terms [1][5]. Hosted API use still costs money per token [3][9].",
+      "sourceIds": [
+        1,
+        3,
+        5,
+        9
+      ]
+    },
+    {
+      "question": "Can Qwen4-35B-A3B run on a student laptop?",
+      "answer": "The Q4_K_M build needs 21.9 GB of resident memory with the n-gram table left on disk, which fits a 32 GB Mac according to ggml-org [7][4]. Smaller machines should try the hosted API first [3][9].",
+      "sourceIds": [
+        3,
+        4,
+        7,
+        9
+      ]
+    },
+    {
+      "question": "What does the 1M context window actually hold?",
+      "answer": "The native window accepts 1,048,576 tokens in one prompt [1][3]. A ceiling is not a guarantee of perfect recall, so test decisive details at several context sizes before relying on it [10][3].",
+      "sourceIds": [
+        1,
+        3,
+        10
+      ]
+    },
+    {
+      "question": "Why is Ollama so slow with this model?",
+      "answer": "Measured tests found the shipped draft setting pushed expert layers into system RAM and cut speed to about 21 tokens per second on one RTX 4090 [4][3]. Draft depth two with an 8K context reached about 177 tokens per second fully on the GPU [4][1].",
+      "sourceIds": [
+        1,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "Are the Qwen4-35B-A3B benchmark scores independent?",
+      "answer": "Not yet. The scores come from a vendor chart mixing Qwen runs with rows cited from Artificial Analysis [3][5]. Independent replication still lags the announcement, so treat rankings as claims to verify [5][10].",
+      "sourceIds": [
+        3,
+        5,
+        10
+      ]
+    }
+  ]
+}
