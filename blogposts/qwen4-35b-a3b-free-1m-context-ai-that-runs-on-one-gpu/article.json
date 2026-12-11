@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "f9c66dbd-da55-41b3-9b0f-efdb4e4c2b0f",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-11T04:00:00.000Z",
-  "dateModified": "2026-12-11T04:00:00.000Z",
+  "dateModified": "2026-12-11T04:56:39.167Z",
   "image": "blogposts/qwen4-35b-a3b-free-1m-context-ai-that-runs-on-one-gpu/images/cover.jpg",
   "thumbnail": "blogposts/qwen4-35b-a3b-free-1m-context-ai-that-runs-on-one-gpu/images/cover.jpg",
   "imageAlt": "A graphite circuit board with a central emerald routing core sending light along eight mint pathways toward copper-edged expert blocks, no text, no living creatures.",
