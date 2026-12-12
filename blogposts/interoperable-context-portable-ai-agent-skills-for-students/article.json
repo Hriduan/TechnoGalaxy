@@ -1,0 +1,549 @@
+{
+  "slug": "interoperable-context-portable-ai-agent-skills-for-students",
+  "publicSlug": "interoperable-context-portable-ai-agent-skills-for-students",
+  "title": "Interoperable Context: portable AI agent skills for students",
+  "description": "OpenAI, Microsoft, Nvidia and Notion want agent skills to travel between tools. See what moves, what stays locked and how students can build a portable setup.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Interoperable Context",
+    "AI agent portability",
+    "Model Context Protocol",
+    "AGENTS.md",
+    "Agent Skills",
+    "Agent Plugins",
+    "AI agent standards",
+    "student AI tools"
+  ],
+  "takeaways": [
+    "OpenAI, Microsoft, Nvidia and Notion launched the Interoperable Context working group with a joint letter on 7 December 2026 [1][2].",
+    "The pledge covers knowledge bases, skills, plugins, instructions and agent-created documents shared through common formats and protocols [1][2].",
+    "Conversation histories, memories, personalization and proprietary model information may stay private inside one platform under the letter [1][2].",
+    "The effort builds on MCP, AGENTS.md, Agent Skills and Agent Plugins rather than starting from an empty page [1][5].",
+    "No new specification, timeline or governing body exists yet, so the letter is a direction rather than a downloadable product [4][12].",
+    "Students can act now by keeping rules in AGENTS.md, procedures in Agent Skills and tool access on MCP [10][11]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "1e1e2ddc-62c6-4845-a0a1-8e58a49ebf45",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "1e1e2ddc-62c6-4845-a0a1-8e58a49ebf45",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-12T04:00:00.000Z",
+  "dateModified": "2026-12-12T04:00:00.000Z",
+  "image": "blogposts/interoperable-context-portable-ai-agent-skills-for-students/images/cover.jpg",
+  "thumbnail": "blogposts/interoperable-context-portable-ai-agent-skills-for-students/images/cover.jpg",
+  "imageAlt": "A graphite docking hub with one emerald context core sliding toward four distinct mint ports linked by copper rails, no text, no living creatures.",
+  "imageCaption": "Cover illustration: one context core built to dock with many agents. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1800,
+  "imageHeight": 1200,
+  "images": [
+    {
+      "src": "blogposts/interoperable-context-portable-ai-agent-skills-for-students/images/inline-1.jpg",
+      "alt": "Loose emerald instruction cards and document tiles gathering into one ordered graphite knowledge shelf with copper dividers, no text, no living creatures.",
+      "caption": "Context illustration: scattered know-how gathered into one shared shelf. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/interoperable-context-portable-ai-agent-skills-for-students/images/inline-2.jpg",
+      "alt": "A graphite agent core connected through one mint standard plug to separate tool and database blocks with copper contact pins, no text, no living creatures.",
+      "caption": "Mechanism illustration: one standard plug links an agent to its tools. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 5,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/interoperable-context-portable-ai-agent-skills-for-students/images/inline-3.jpg",
+      "alt": "A compact emerald case with a copper clasp resting between two graphite docking stations, mint light threads rising toward both docks, no text, no living creatures.",
+      "caption": "Perspective illustration: a portable plugin case ready for either workstation. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 8,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Interoperable Context: Promoting greater choice across the AI ecosystem",
+      "url": "https://interoperable-context.org/letter",
+      "publisher": "Interoperable Context working group",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": 2,
+      "title": "Tech Giants Team Up to Make AI Data Portable",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/tech-giants-team-up-to-make-ai-data-portable/",
+      "publisher": "PYMNTS",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": 3,
+      "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+      "url": "https://siliconangle.com/2026/12/07/nvidia-microsoft-openai-and-notion-form-ai-data-interoperability-consortium/",
+      "publisher": "SiliconANGLE",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": 4,
+      "title": "Interoperable Context: What Moves Between AI Agents",
+      "url": "https://i10x.ai/news/interoperable-context-openai-microsoft-nvidia-notion-agent-memories",
+      "publisher": "i10X News",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": 5,
+      "title": "Nvidia, OpenAI and Microsoft Launch AI Agent Interoperability Initiative",
+      "url": "https://techstrong.ai/articles/nvidia-openai-and-microsoft-launch-ai-agent-interoperability-initiative/",
+      "publisher": "Techstrong.ai",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": 6,
+      "title": "Linux Foundation Announces the Formation of the Agentic AI Foundation (AAIF), Anchored by New Project Contributions Including Model Context Protocol (MCP), goose and AGENTS.md",
+      "url": "https://www.linuxfoundation.org/press/linux-foundation-announces-the-formation-of-the-agentic-ai-foundation?hs_amp=true",
+      "publisher": "Linux Foundation",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": 7,
+      "title": "Introducing Agent Plugins",
+      "url": "https://vercel.com/blog/introducing-agent-plugins",
+      "publisher": "Vercel",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": 8,
+      "title": "Agent Plugins Standard: What It Means for QA Teams",
+      "url": "https://katalon.com/resources-center/blog/agent-plugins-standard",
+      "publisher": "Katalon",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": 9,
+      "title": "Agent Skills API",
+      "url": "https://developers.notion.com/guides/agent-skills/overview",
+      "publisher": "Notion Developers",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": 10,
+      "title": "Agent Skills, SKILL.md, AGENTS.md and CLAUDE.md Explained",
+      "url": "https://kxdevelopers.com/blogs/what-are-agent-skills-agents-md",
+      "publisher": "KX Developers",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": 11,
+      "title": "What Is AGENTS.md? How to Write One Your Coding Agent Follows",
+      "url": "https://binarydecimal.com/blogs/what-is-agents-md",
+      "publisher": "BinaryDecimal",
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": 12,
+      "title": "Nvidia, Microsoft and OpenAI push for AI agent interoperability",
+      "url": "https://techwireasia.com/2026/12/nvidia-microsoft-openai-ai-agent-interoperability/",
+      "publisher": "Tech Wire Asia",
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Your agent setup should survive a switch",
+      "paragraphs": [
+        {
+          "text": "What happens to everything your AI agent has learned about your work when you try a different agent? On 7 December 2026 OpenAI, Microsoft, Nvidia and Notion published a joint letter launching a working group called Interoperable Context [1][2]. The letter argues that people should choose new tools without losing the context they have built [1][3].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "That context is the quiet layer that makes an agent useful. It covers your habits and preferences, the sources you trust, the way your team works and what a good email looks like in your world [1][4]. Without it even a capable model starts every job as a stranger [1][5].",
+          "sourceIds": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "For students the stakes are easy to picture. A study agent tuned over a whole term holds your citation rules, your subject notes and your preferred explanation style [4][5]. This guide explains what the new pledge covers, what it leaves out and how to build a study setup that can move with you.",
+          "sourceIds": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The lock-in problem nobody notices at first",
+      "paragraphs": [
+        {
+          "text": "Agent lock-in rarely announces itself on day one. It grows each time you paste the same instructions into a new tool, rebuild a knowledge base by hand or teach a second agent rules the first one already knows [3][5]. SiliconANGLE describes the manual fix as slow work that needs specialist skill [3][12].",
+          "sourceIds": [
+            3,
+            5
+          ]
+        },
+        {
+          "text": "The automated fix carries its own price. Delegating a format conversion to another AI tool can cost real money when files are large and it adds a risk of invented details slipping into the result [3][5]. Techstrong frames the same trap as fragmentation at the agentic layer, where procedural knowledge ends up scattered across competing platforms [5][12].",
+          "sourceIds": [
+            3,
+            5
+          ]
+        },
+        {
+          "text": "Notion founder Ivan Zhao told Bloomberg that agents at his company began generating more data than human users last month [4][12]. Microsoft executive Charles Lamanna put the ownership point plainly: customers should own and control the data that powers their agents [2][4]. The longer an agent works for you, the more of your know-how sits inside one product [4][5].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the letter actually promises",
+      "paragraphs": [
+        {
+          "text": "The letter defines interoperable context as information customers can share across the AI tools they choose through common formats and protocols [1][2]. Its examples are concrete: a knowledge base shared across many agents, plugins, skills and instructions reused from a single source in any agent, plus documents and artifacts that one agent creates and another can use [1][2].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "The pledge itself has two halves. Where standards already exist the four companies commit to adopt and extend them and where none exist they commit to develop them together as AI evolves [1][3]. The letter invites partners across the industry to join the working group by email [1][4].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Honest reading matters here. The letter names no new specification, no timeline and no governing body and joining means sending an email to the working group [4][12]. Treat it as a public direction with four large signatures rather than a product you can download this week [4][5].",
+          "sourceIds": [
+            4,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What travels and what stays behind",
+      "paragraphs": [
+        {
+          "text": "The scope line is the most important part of the letter. Knowledge bases, skills, plugins, instructions and agent-created documents sit inside the portability promise [1][2]. A marketing team could run several agents from one knowledge base with the same skills, while an engineering team could adopt a new coding agent that already knows the codebase [1][5].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Other material may stay private by design. The letter says users and platforms may reasonably expect conversation histories, memories, personalization and other internal states to remain inside an agent or host platform [1][2]. Providers may also protect proprietary model and system information [1][4].",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "That split shapes your switching costs in practice. Instructions and skills you write yourself should become easier to carry, while what an agent learned about you through use may not travel unless a vendor offers its own export [4][12]. Students should therefore keep the valuable parts of a study setup in files they control [4][5].",
+          "sourceIds": [
+            4,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "MCP: the shared plug for tools and data",
+      "paragraphs": [
+        {
+          "text": "The first foundation standard is the Model Context Protocol, known as MCP. Anthropic open-sourced MCP in November 2024 as a standard way for AI models to connect to tools, data and applications [6][12]. The Linux Foundation describes it as the universal standard protocol for connecting AI models to tools, data and applications [6][5].",
+          "sourceIds": [
+            5,
+            6,
+            12
+          ]
+        },
+        {
+          "text": "Adoption explains why the letter builds on it. The Linux Foundation reported more than 10,000 published MCP servers within a year of release, covering developer tools through to large enterprise deployments [6][12]. In December 2025 Anthropic donated MCP to the new Agentic AI Foundation under the Linux Foundation [6][5].",
+          "sourceIds": [
+            5,
+            6,
+            12
+          ]
+        },
+        {
+          "text": "For a student project MCP is the layer that reaches your files and services. A study agent can read a reference library or query a database through an MCP server instead of a closed connector built for one product [5][6]. Tool access built on MCP has a better chance of surviving a switch of agent [4][6].",
+          "sourceIds": [
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "AGENTS.md: project rules every agent can read",
+      "paragraphs": [
+        {
+          "text": "AGENTS.md solves a simpler problem with a plain text file. It is a Markdown file, usually at the root of a repository, that tells coding agents which commands build and test the project, which conventions to follow and what not to touch [11][6]. The format has no required fields and no special syntax [11][10].",
+          "sourceIds": [
+            6,
+            11
+          ]
+        },
+        {
+          "text": "OpenAI created the format and contributed it to the Agentic AI Foundation at its founding in December 2025 [6][11]. The project site counts more than 60,000 open-source projects using it and tools such as Codex, Cursor, Gemini CLI and GitHub Copilot read it at the start of a task [11][4].",
+          "sourceIds": [
+            4,
+            6,
+            11
+          ]
+        },
+        {
+          "text": "Coursework maps onto this pattern neatly. An AGENTS.md file in a coursework repository can state your citation style, your test commands and your rule that generated text never enters submitted work [10][11]. The file versions with your code, so every agent you try reads the same standing rules [4][11].",
+          "sourceIds": [
+            4,
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Agent Skills: procedures that load when needed",
+      "paragraphs": [
+        {
+          "text": "An Agent Skill packages one procedure so an agent can load it only when the task calls for it. A skill is a folder with a SKILL.md file holding YAML frontmatter plus Markdown instructions, with optional scripts, references and assets beside it [10][11]. The specification requires a name and a description that says what the skill does and when to use it [10][11].",
+          "sourceIds": [
+            10,
+            11
+          ]
+        },
+        {
+          "text": "Progressive loading keeps the cost low. Only the name and description sit in context at all times, while the body loads when the skill is used, so long reference material costs almost nothing until you need it [10][11]. Anthropic developed the format and released it as an open standard [11][5].",
+          "sourceIds": [
+            5,
+            10,
+            11
+          ]
+        },
+        {
+          "text": "Skills suit repeatable study procedures well. A citation-checking skill can hold your referencing rules and a worked example, while a lab-report skill can hold your structure and units checklist [10][5]. Each procedure stays a file you can read, edit and carry to another agent [10][4].",
+          "sourceIds": [
+            4,
+            5,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Agent Plugins: one folder for skills and servers",
+      "paragraphs": [
+        {
+          "text": "Agent Plugins 1.0.0 arrived on 6 August 2026 as an open, vendor-neutral standard for packaging Agent Skills and MCP servers into distributable plugins [7][8]. A plugin is a directory with a plugin.json manifest at its root, skills under a skills folder and MCP server configuration in mcp.json [7][8].",
+          "sourceIds": [
+            7,
+            8
+          ]
+        },
+        {
+          "text": "The manifest stays deliberately small. plugin.json requires a schema field that pins the specification version and a name field, with optional metadata such as version, description and licence [7][8]. Compatible clients check for plugin.json at the root, discover skills under skills and read server configuration from mcp.json [7][8].",
+          "sourceIds": [
+            7,
+            8
+          ]
+        },
+        {
+          "text": "Governance sits outside any single vendor. Vercel initiated the proposal, representatives from AWS, Anysphere, GitHub, Microsoft and OpenAI refined it and the Technical Steering Committee draws core maintainers from Amazon, Cursor, Microsoft, OpenAI and Vercel [7][8]. Vercel lists launch support across ChatGPT and Codex, Cursor, GitHub Copilot, Kiro and VS Code [7][8].",
+          "sourceIds": [
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The missing signatures tell their own story",
+      "paragraphs": [
+        {
+          "text": "Two absences stand out in the launch line-up. Anthropic created both MCP and Agent Skills yet did not sign the letter and Google behind the Agent2Agent protocol is also absent [3][4]. SiliconANGLE calls Anthropic notably absent from the consortium [3][12].",
+          "sourceIds": [
+            3,
+            4
+          ]
+        },
+        {
+          "text": "The new group also sits beside an existing neutral home. The Agentic AI Foundation already hosts three of the four standards the letter names and its platinum members include Anthropic, Google, AWS, Microsoft and OpenAI [5][6]. Monday's letter does not address how the working group will govern its work or whether it will collaborate with the foundation [5][4].",
+          "sourceIds": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "A plausible reading is focus rather than rivalry. MCP connects agents to tools and AGENTS.md with Agent Skills carry instructions, while no shared format yet covers a knowledge base or documents an agent creates [4][5]. That gap is exactly where Notion and Microsoft hold much of their customer data [4][12].",
+          "sourceIds": [
+            4,
+            5,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Notion shows the pattern already working",
+      "paragraphs": [
+        {
+          "text": "One founder already ships a working slice of this vision. Notion's Agent Skills API exposes skills stored in Notion as directories of files, downloadable either as individual Agent Skills or as groups following the Agent Plugins standard [9][5]. Techstrong reports the Skills API lets users synchronize skills stored in Notion with GitHub for use with ChatGPT, Claude and other platforms [5][9].",
+          "sourceIds": [
+            5,
+            9
+          ]
+        },
+        {
+          "text": "The workflow splits editing from distribution. A team can keep skills as ordinary Notion pages where comments and version history come built in, then sync them into a GitHub repository in the format agent tools expect [9][12]. Notion open-sourced a starter kit for setting up that sync [9][5].",
+          "sourceIds": [
+            5,
+            9,
+            12
+          ]
+        },
+        {
+          "text": "Students can borrow the shape without the company account. Keep study procedures as plain files in one folder, version them with Git and treat any single agent as a reader rather than the owner [9][10]. Our student verification playbook covers the free accounts that make this setup practical [9][10].",
+          "sourceIds": [
+            9,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Build a portable study-agent kit this week",
+      "paragraphs": [
+        {
+          "text": "Start with standing rules in one AGENTS.md file. List your subjects, your citation style, your preferred explanation depth and your hard rule that the agent explains and checks while you write every submitted word yourself [10][11]. Keep the file short enough that you will actually maintain it [10][11].",
+          "sourceIds": [
+            10,
+            11
+          ]
+        },
+        {
+          "text": "Add one skill for a procedure you repeat. A source-checking skill can require the agent to quote the exact line behind each claim, name the publisher and flag any claim with a single source [10][5]. Write the description so it states clearly when the skill should load [10][11].",
+          "sourceIds": [
+            5,
+            10,
+            11
+          ]
+        },
+        {
+          "text": "Connect tools through MCP where you can. A local MCP server for your notes folder or reference library keeps that access independent of any one agent product [6][4]. Package the skill and the server configuration as an Agent Plugin once the pieces work, so the whole kit installs as one folder [7][8].",
+          "sourceIds": [
+            4,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Safety checks and the tests that matter next",
+      "paragraphs": [
+        {
+          "text": "Portability is not the same as safety. Agent Plugins 1.0 defines a packaging contract and leaves permissions, provenance and secret handling outside the specification, so a tidy folder says nothing about whether a plugin is safe to install [8][7]. Read every skill file before an agent loads it, since instructions inside a skill can steer behaviour [8][10].",
+          "sourceIds": [
+            7,
+            8,
+            10
+          ]
+        },
+        {
+          "text": "Keep private material out of portable files. The letter itself treats memories and personalization as material that may stay inside one platform and your own files deserve the same discipline [1][2]. Store credentials in a password manager rather than in a skill, a plugin manifest or a notes file [8][10].",
+          "sourceIds": [
+            1,
+            2,
+            8,
+            10
+          ]
+        },
+        {
+          "text": "Three tests will show whether this pledge becomes real. Watch whether Anthropic and Google join, whether the group publishes a format for knowledge bases and agent-created artifacts and whether memories ever enter the scope [4][12]. Until then the portable parts of your setup are the ones you write yourself: skills, rules and tool connections [4][5].",
+          "sourceIds": [
+            4,
+            5,
+            12
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is Interoperable Context in simple words?",
+      "answer": "It is a 7 December 2026 pledge by OpenAI, Microsoft, Nvidia and Notion to make agent context shareable across AI tools through common formats and protocols [1][2]. Context here means knowledge bases, skills, plugins, instructions and documents [1][2].",
+      "sourceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "question": "Will my AI chat history move to a new agent?",
+      "answer": "Not under this letter. Conversation histories, memories, personalization and other internal states may stay private within an agent or host platform [1][2]. Instructions and skills you write yourself sit inside the portability promise [1][4].",
+      "sourceIds": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "question": "What is the difference between MCP and Agent Skills?",
+      "answer": "MCP connects an agent to tools, data and applications through a standard protocol [6][5]. An Agent Skill packages one reusable procedure as a SKILL.md folder that loads only when needed [10][11].",
+      "sourceIds": [
+        5,
+        6,
+        10,
+        11
+      ]
+    },
+    {
+      "question": "How can a student make an agent setup portable today?",
+      "answer": "Keep standing rules in an AGENTS.md file, package repeatable procedures as Agent Skills and connect files or services through MCP servers [10][11]. Agent Plugins can then bundle skills and server configuration into one installable folder [7][8].",
+      "sourceIds": [
+        7,
+        8,
+        10,
+        11
+      ]
+    },
+    {
+      "question": "Is Interoperable Context a finished standard?",
+      "answer": "No. The letter names no new specification, no timeline and no governing body and joining the working group means sending an email [4][12]. It commits the four companies to adopt and extend existing standards and to develop new ones together [1][3].",
+      "sourceIds": [
+        1,
+        3,
+        4,
+        12
+      ]
+    }
+  ]
+}
