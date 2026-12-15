@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "cc66a1b4-191c-406b-8604-aed60d7cbed5",
-    "version": 4
+    "version": 5
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-15T04:00:00.000Z",
-  "dateModified": "2026-12-15T04:00:00.000Z",
+  "dateModified": "2026-12-15T04:58:28.791Z",
   "image": "blogposts/openai-daybreak-on-bedrock-who-can-use-the-cyber-models/images/cover.jpg",
   "thumbnail": "blogposts/openai-daybreak-on-bedrock-who-can-use-the-cyber-models/images/cover.jpg",
   "imageAlt": "A graphite server vault with emerald and mint glowing gates, copper rails and a circuit shield in front, no text, no living creatures.",
