@@ -1,0 +1,595 @@
+{
+  "slug": "openai-daybreak-on-bedrock-who-can-use-the-cyber-models",
+  "publicSlug": "openai-daybreak-on-bedrock-who-can-use-the-cyber-models",
+  "title": "OpenAI Daybreak on Bedrock: who can use the cyber models",
+  "description": "OpenAI put GPT-6 Cyber on Amazon Bedrock with gated $50,000 credits. See who qualifies, what Red and Blue do and what students can learn from the model.",
+  "category": "security",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "OpenAI Daybreak",
+    "Amazon Bedrock",
+    "GPT-6 Cyber",
+    "GPT-6.2 Cyber",
+    "Daybreak Red",
+    "Daybreak Blue",
+    "AWS Continuum",
+    "AI cybersecurity"
+  ],
+  "takeaways": [
+    "Eligible AWS customers can access GPT-6 Cyber through Daybreak Red plus GPT-6 Sol and GPT-6 Luna through Daybreak Blue on Amazon Bedrock [1][3].",
+    "OpenAI funds up to $25 million in AWS credits with $50,000 per eligible essential-services customer toward qualifying Daybreak models [1][2].",
+    "Model access and credit funding are reviewed separately while selected organisations complete a joint workshop before credits are issued [4][8].",
+    "The offer and any credits issued expire on 31 March 2027, while country coverage is Not stated in the official terms checked [4][1].",
+    "AWS Continuum uses environment evidence such as network paths and access permissions to judge whether a vulnerability is exploitable [1][10].",
+    "GPT-6.2 Cyber was announced as coming soon to Bedrock on 1 December 2026 with no date, price or benchmarks in the primary posts [1][5]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "cc66a1b4-191c-406b-8604-aed60d7cbed5",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "cc66a1b4-191c-406b-8604-aed60d7cbed5",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-15T04:00:00.000Z",
+  "dateModified": "2026-12-15T04:00:00.000Z",
+  "image": "blogposts/openai-daybreak-on-bedrock-who-can-use-the-cyber-models/images/cover.jpg",
+  "thumbnail": "blogposts/openai-daybreak-on-bedrock-who-can-use-the-cyber-models/images/cover.jpg",
+  "imageAlt": "A graphite server vault with emerald and mint glowing gates, copper rails and a circuit shield in front, no text, no living creatures.",
+  "imageCaption": "Cover illustration: two governed gates into one security vault. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1210,
+  "imageHeight": 807,
+  "images": [
+    {
+      "src": "blogposts/openai-daybreak-on-bedrock-who-can-use-the-cyber-models/images/inline-1.jpg",
+      "alt": "An emerald scan beam crossing small mint checkpoint gates from a circuit board toward a graphite server rack with copper traces, no text, no living creatures.",
+      "caption": "Mechanism illustration: evidence crosses checkpoints before a fix ships. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/openai-daybreak-on-bedrock-who-can-use-the-cyber-models/images/inline-2.jpg",
+      "alt": "A laptop with a blank dark screen beside a circuit board, a copper padlock and a blank open notebook under a mint lamp, no text, no living creatures.",
+      "caption": "Perspective illustration: a student security practice desk. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/openai-daybreak-on-bedrock-who-can-use-the-cyber-models/images/inline-3.jpg",
+      "alt": "Copper probes on a circuit board on graphite blocks beside a mint scanner beam over patched tiles, no text, no living creatures.",
+      "caption": "Context illustration: probing a flaw beside checking a patch. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "publisher": "OpenAI",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": 2,
+      "title": "AWS and OpenAI partner to help enterprises scale AI securely",
+      "url": "https://www.aboutamazon.com/news/aws/aws-openai-partnership-enterprise-ai",
+      "publisher": "Amazon",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": 3,
+      "title": "Daybreak Red: GPT-6 Cyber and Daybreak Blue: GPT-6 Sol & GPT-6 Luna from OpenAI are now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-daybreak-red-6-cyber-blue-6-sol-luna-on-amazon-bedrock/",
+      "publisher": "AWS",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": 4,
+      "title": "OpenAI and AWS partnership",
+      "url": "https://openai.com/business/partners/aws/",
+      "publisher": "OpenAI",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": 5,
+      "title": "OpenAI on Amazon Bedrock: What's new at AWS re:Invent",
+      "url": "https://academy.openai.com/public/clubs/openai-on-aws/blogs/openai-on-amazon-bedrock-whats-new-at-aws-reinvent",
+      "publisher": "OpenAI Academy",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": 6,
+      "title": "Daybreak Red: GPT-6 Cyber",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-openai-gpt-6-cyber.html",
+      "publisher": "AWS Documentation",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": 7,
+      "title": "AWS and OpenAI collaborate to help customers build and scale AI apps",
+      "url": "https://siliconangle.com/2026/12/01/aws-and-openai-collaborate-to-help-customers-build-and-scale-ai-apps/",
+      "publisher": "SiliconANGLE",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": 8,
+      "title": "AWS and OpenAI Offer $50,000 in AI Cybersecurity Credits: Who Qualifies?",
+      "url": "https://www.techrepublic.com/article/news-aws-openai-cybersecurity-ai-credits/",
+      "publisher": "TechRepublic",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": 9,
+      "title": "OpenAI and AWS expand Daybreak cyber access",
+      "url": "https://casrai.org/news/openai-aws-daybreak-cyber-bedrock-credits-2026",
+      "publisher": "CASRAI",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": 10,
+      "title": "OpenAI Deepens AWS Alliance With Cybersecurity Models, $25 Million in Credits",
+      "url": "https://theaiinnovator.com/openai-deepens-aws-alliance-with-cybersecurity-models-25-million-in-credits/",
+      "publisher": "The AI Innovator",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": 11,
+      "title": "AWS OpenAI partnership adds gated Daybreak access",
+      "url": "https://www.neoteo.com/en/aws-and-openai-add-gated-daybreak-access-to-their-partnership",
+      "publisher": "NeoTeo",
+      "accessedAt": "2026-12-15"
+    },
+    {
+      "id": 12,
+      "title": "OpenAI and AWS Expand Enterprise AI Deal",
+      "url": "https://entivel.com/blog/openai-aws-expand-enterprise-ai-cybersecurity-tools-2026-12-01/",
+      "publisher": "Entivel Insights",
+      "accessedAt": "2026-12-15"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "A security model with two locked doors",
+      "paragraphs": [
+        {
+          "text": "OpenAI announced Daybreak on Amazon Bedrock on 1 December 2026 at AWS re:Invent, so this guide treats the launch as an explainer rather than breaking news [1][2]. The core change is simple to state. Eligible AWS customers can now reach GPT-6 Cyber through Daybreak Red plus GPT-6 Sol and GPT-6 Luna through Daybreak Blue [1][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "The word eligible does most of the work in that sentence. Daybreak gives vetted defenders governed access to frontier models for security work, which means approval comes before any model call [3][7]. An ordinary AWS account alone does not open the door [3][11].",
+          "sourceIds": [
+            3,
+            7,
+            11
+          ]
+        },
+        {
+          "text": "Money sits behind a second door. OpenAI is funding up to $25 million in AWS credits with $50,000 per eligible essential-services customer toward qualifying Daybreak models on Bedrock [1][2]. The offer and any issued credits expire on 31 March 2027 [4][8].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What Daybreak is trying to fix",
+      "paragraphs": [
+        {
+          "text": "Security teams face a timing problem that scanners alone rarely solve. A scanner can flag a suspicious pattern in code while leaving the harder question open: can anyone actually reach the flaw in the live system [1][10]? Daybreak aims at that gap by pairing model analysis with evidence from the customer's own AWS environment [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            10
+          ]
+        },
+        {
+          "text": "OpenAI describes the Bedrock route as a way to find exploitable flaws in applications and test whether defences hold [1][5]. AWS frames the same goal as finding weaknesses earlier so teams can focus on the risks that matter most [2][7]. Both descriptions point to validation rather than raw alert volume [1][10].",
+          "sourceIds": [
+            1,
+            2,
+            5,
+            7,
+            10
+          ]
+        },
+        {
+          "text": "That distinction matters for readers comparing tools. A long list of possible issues can bury a small team, while a shorter list ranked by reachability and impact supports faster patch decisions [1][8]. Daybreak therefore sells judgement support alongside model power [1][12].",
+          "sourceIds": [
+            1,
+            8,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Red and Blue are access levels, not colours",
+      "paragraphs": [
+        {
+          "text": "Daybreak Red carries GPT-6 Cyber, a specialised variant of GPT-6 Astra built for advanced security tasks [3][6]. AWS positions Red for vulnerability research, exploit reproduction, exploit chain analysis and mitigation development [3][11]. Those tasks sit close to real attack technique, so Red approval carries stronger checks [3][8].",
+          "sourceIds": [
+            3,
+            6,
+            8,
+            11
+          ]
+        },
+        {
+          "text": "Daybreak Blue carries GPT-6 Sol and GPT-6 Luna with safeguards tailored to authorised defensive work [3][5]. AWS calls Blue the starting point for most security teams across vulnerability discovery, detection engineering and incident response [3][8]. Blue also supports secure code review, malware analysis and patch validation [3][11].",
+          "sourceIds": [
+            3,
+            5,
+            8,
+            11
+          ]
+        },
+        {
+          "text": "The split mirrors a familiar safety pattern in security tooling. Routine defensive work gets a broad lane while exploit-grade capability stays in a narrower lane with identity verification, monitoring and access controls [3][8]. Readers should therefore ask which lane a claim refers to before judging the capability behind it [3][12].",
+          "sourceIds": [
+            3,
+            8,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Red vs Blue at a glance",
+      "paragraphs": [
+        {
+          "text": "| Question | Daybreak Red | Daybreak Blue |\n| --- | --- | --- |\n| Models on Bedrock | GPT-6 Cyber [1][3] | GPT-6 Sol and GPT-6 Luna [1][3] |\n| Main work | Vulnerability research, exploit reproduction, exploit chain analysis and mitigation development [3][11] | Vulnerability discovery, secure code review, malware analysis, patch validation, detection engineering and incident response [3][8] |\n| Who can access | Approved organisations through Daybreak enrolment plus AWS enablement [3][4] | Approved defenders through Daybreak enrolment plus AWS enablement [3][4] |\n| Cost without credits | Bedrock per-token pricing applies; the announcement posts state no Daybreak price, so check the live Bedrock pricing page before budgeting [1][6] | Bedrock per-token pricing applies; the announcement posts state no Daybreak price, so check the live Bedrock pricing page before budgeting [1][6] |\n| Status on 8 Dec 2026 | Available to eligible customers in supported AWS Regions [3][6] | Available to eligible customers in supported AWS Regions [3][6] |",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            6,
+            8,
+            11
+          ]
+        },
+        {
+          "text": "The table hides one practical point worth stating plainly. Model access and credit funding are reviewed separately, so approval for one does not grant the other [4][8]. A team can win model access yet miss the credit selection or win selection only after completing the required workshop [4][11].",
+          "sourceIds": [
+            4,
+            8,
+            11
+          ]
+        },
+        {
+          "text": "Price needs the same care. The AWS model card sends readers to the Amazon Bedrock pricing page for current rates rather than printing a Daybreak tariff inside the card [6][3]. Any budget built from a headline credit figure alone will miss staff time, testing time and the cost of fixing what the model finds [8][12].",
+          "sourceIds": [
+            3,
+            6,
+            8,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The $50,000 credits have a workshop gate",
+      "paragraphs": [
+        {
+          "text": "The credit programme targets select AWS customers in essential-services sectors. OpenAI names healthcare, financial services, transportation, food systems, water, communications and energy [4][8]. The pool totals up to $25 million with $50,000 per eligible customer toward qualifying Daybreak models on Bedrock [1][5].",
+          "sourceIds": [
+            1,
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "text": "Selection adds a human step before any credit lands. Selected organisations join a workshop with cybersecurity experts from AWS and OpenAI, choose a defensive use case and leave with a testing plan [4][9]. Credits follow workshop completion rather than registration alone [4][11].",
+          "sourceIds": [
+            4,
+            9,
+            11
+          ]
+        },
+        {
+          "text": "Registration itself guarantees nothing. OpenAI states that registering interest does not guarantee approval for model access or for credits [4][8]. After approval the customer still works with an AWS account team to enable access inside Bedrock [4][3].",
+          "sourceIds": [
+            3,
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the credits can and cannot pay for",
+      "paragraphs": [
+        {
+          "text": "Credits apply toward qualifying Daybreak models on Amazon Bedrock [1][4]. That scope matters because security work run outside Bedrock sits outside the credit design described in the programme terms [4][12]. Teams should confirm which model usage qualifies before treating the credit as a general security budget [4][8].",
+          "sourceIds": [
+            1,
+            4,
+            8,
+            12
+          ]
+        },
+        {
+          "text": "The deadline is equally firm. The offer and any credits issued expire on 31 March 2027 [4][1]. A team approved late in the window therefore gets a short runway, which favours one narrow defensive use case over a broad platform migration [4][9].",
+          "sourceIds": [
+            1,
+            4,
+            9
+          ]
+        },
+        {
+          "text": "Countries need an honest label. The primary announcement posts name sectors and AWS eligibility while leaving country coverage unstated, so the correct entry is: Not stated in the official terms checked [1][2]. Readers in Bangladesh should not assume eligibility from the sector list alone [4][8].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Continuum turns findings into patch decisions",
+      "paragraphs": [
+        {
+          "text": "AWS Continuum for code vulnerabilities is now generally available inside Daybreak [1][2]. Continuum uses evidence from the customer's AWS environment, including network paths and access permissions, to judge whether a vulnerability is exploitable before ranking it [1][10]. That evidence step separates a theoretical flaw from a reachable one [1][12].",
+          "sourceIds": [
+            1,
+            2,
+            10,
+            12
+          ]
+        },
+        {
+          "text": "The workflow continues into Codex through Daybreak. A developer can bring a finding with its evidence into Codex, adapt a proposed patch and test whether the fix closes the hole while preserving expected behaviour [1][5]. The developer sees both the reason for the fix and the test result before deciding on a merge [1][10].",
+          "sourceIds": [
+            1,
+            5,
+            10
+          ]
+        },
+        {
+          "text": "Amazon describes the same loop from the AWS side. Code written in Codex triggers on-demand vulnerability scans, findings move into Continuum for evaluation against environment context and recommendations return to Daybreak for resolution [2][7]. The loop keeps discovery, judgement and repair inside one working path [2][12].",
+          "sourceIds": [
+            2,
+            7,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Data handling is part of the product",
+      "paragraphs": [
+        {
+          "text": "Cyber models touch sensitive material by design, so data rules deserve the same attention as model scores. AWS says the Bedrock Daybreak models run on Bedrock's inference engine with zero-operator access enforced at the chip during inference [3][11]. That design limits operator visibility during the inference step itself [3][12].",
+          "sourceIds": [
+            3,
+            11,
+            12
+          ]
+        },
+        {
+          "text": "GPT-6 Cyber adds Private Safety Processing in preview. Inputs and outputs retained for automated safety review can stay in the customer's own Amazon S3 bucket encrypted with the customer's own AWS KMS key [3][6]. AWS states the review is automated and personnel from AWS and OpenAI do not read the retained inputs, outputs or responses [3][8].",
+          "sourceIds": [
+            3,
+            6,
+            8
+          ]
+        },
+        {
+          "text": "The model card gives the practical choice behind that preview. Teams can enrol in Private Safety Processing for storage in their own bucket or choose Amazon-managed storage through the aws_review retention mode [6][3]. Either route still needs internal review of permissions before sensitive source code enters the workflow [6][8].",
+          "sourceIds": [
+            3,
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The benchmark claim needs careful reading",
+      "paragraphs": [
+        {
+          "text": "AWS reports that GPT-6 Cyber scores 48.5% on ExploitGym, a measure of whether a model can exploit a specified vulnerability [3][11]. AWS presents that score as a 51% relative improvement over GPT-5.6 Cyber at 32.1% [3][12]. Both figures come from the vendor launch material rather than an independent test by TechnoGalaxy [3][10].",
+          "sourceIds": [
+            3,
+            10,
+            11,
+            12
+          ]
+        },
+        {
+          "text": "A benchmark score answers a narrow question well. ExploitGym shows success against specified vulnerabilities under test conditions, while production value depends on false positives, patch quality and reviewer time inside a real codebase [3][8]. Readers should treat the score as a capability signal rather than a guarantee of saved engineering hours [3][12].",
+          "sourceIds": [
+            3,
+            8,
+            12
+          ]
+        },
+        {
+          "text": "Named customers need the same restraint. Amazon lists AlphaSense, Amgen, Autodesk, Box and JPMorgan Chase as customers running OpenAI workloads on AWS [2][7]. OpenAI separately says JPMorgan Chase uses OpenAI Cyber models on Bedrock for red teaming and penetration testing [1][5]. Company statements show adoption claims, while independent outcome data remains outside the announcement [1][10].",
+          "sourceIds": [
+            1,
+            2,
+            5,
+            7,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "GPT-6.2 Cyber is announced, not dated",
+      "paragraphs": [
+        {
+          "text": "GPT-6.2 Cyber is the next name in the Red line. OpenAI says the model is coming soon to Bedrock with stronger performance on cyber tasks and more efficient token use [1][5]. Amazon repeats the coming-soon status and adds a plan to use GPT-6 Cyber and GPT-6.2 Cyber inside AWS Continuum [2][9].",
+          "sourceIds": [
+            1,
+            2,
+            5,
+            9
+          ]
+        },
+        {
+          "text": "TechnoGalaxy rechecked the primary posts on 8 December 2026 for this guide. Neither primary post gives a release date, a price or benchmark figures for GPT-6.2 Cyber [1][2]. The honest status line therefore reads: announced on 1 December 2026, still undated at writing time [1][5].",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "text": "That gap shapes buying decisions today. Teams can evaluate GPT-6 Cyber, GPT-6 Sol and GPT-6 Luna now through the approval route, while GPT-6.2 Cyber remains a roadmap item to watch [3][10]. Any plan that depends on the newer model needs a fallback built on the models already listed on Bedrock [3][6].",
+          "sourceIds": [
+            3,
+            6,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What students can learn without claiming credits",
+      "paragraphs": [
+        {
+          "text": "Students cannot claim the Daybreak credits as individuals. The programme serves select AWS customers in essential-services sectors, with selection, a joint workshop and a chosen defensive use case before credits are issued [4][8]. This article is therefore a Security explainer for learning, not a student-offer listing [4][11].",
+          "sourceIds": [
+            4,
+            8,
+            11
+          ]
+        },
+        {
+          "text": "The educational value sits in the workflow design. Daybreak shows how professional teams scope authorised testing, separate defensive review from exploit validation and demand evidence before interrupting planned engineering work [1][3]. Those habits transfer directly to coursework, labs and portfolio projects [1][8].",
+          "sourceIds": [
+            1,
+            3,
+            8
+          ]
+        },
+        {
+          "text": "Students can practise the same pattern on code they own. Pick one small application, write down the assets and trust boundaries, run a review for reachable flaws, patch one issue and retest the fix with a written before-and-after note [1][5]. That exercise teaches prioritisation and evidence handling without touching systems outside your permission [3][12].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A sensible evaluation plan for any team",
+      "paragraphs": [
+        {
+          "text": "Start with one defensive question tied to a system you own. OpenAI Academy suggests asking whether the model can identify a reproducible weakness and whether a proposed patch resolves the issue under defined success criteria [5][1]. A narrow test produces evidence a team can compare against its current process [5][8].",
+          "sourceIds": [
+            1,
+            5,
+            8
+          ]
+        },
+        {
+          "text": "Measure reviewer load alongside findings. TechRepublic advises tracking how many AI-generated findings developers confirm as genuine vulnerabilities and how long checking proposed fixes takes [8][12]. A model that finds more issues while doubling review time may still lose on total cost [8][10].",
+          "sourceIds": [
+            8,
+            10,
+            12
+          ]
+        },
+        {
+          "text": "Finish with the unglamorous checks. Confirm region support, retention mode, identity controls and the exact credit scope before sensitive code enters the pilot [3][6]. Then run the numbers without the $50,000 credit, since the credit expires on 31 March 2027 while the security workload continues [4][1].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "What is OpenAI Daybreak on Amazon Bedrock?",
+      "answer": "Daybreak on Bedrock gives eligible AWS customers governed access to OpenAI cyber models inside Amazon Bedrock [3][7]. GPT-6 Cyber runs through Daybreak Red while GPT-6 Sol and GPT-6 Luna run through Daybreak Blue [1][3].",
+      "sourceIds": [
+        1,
+        3,
+        7
+      ]
+    },
+    {
+      "question": "Who can get the $50,000 Daybreak credits?",
+      "answer": "Select AWS customers in essential-services sectors can receive $50,000 toward qualifying Daybreak models on Bedrock from a pool of up to $25 million [1][4]. Selected organisations must complete a joint AWS and OpenAI workshop before credits are issued [4][8].",
+      "sourceIds": [
+        1,
+        4,
+        8
+      ]
+    },
+    {
+      "question": "Can students claim the Daybreak credits?",
+      "answer": "No. The programme targets select AWS customers in essential-services sectors with separate reviews for model access and credit eligibility [4][8]. Students can still learn from the workflow by testing defences on code they own [1][5].",
+      "sourceIds": [
+        1,
+        4,
+        5,
+        8
+      ]
+    },
+    {
+      "question": "What is the difference between Daybreak Red and Daybreak Blue?",
+      "answer": "Red carries GPT-6 Cyber for advanced authorised work such as vulnerability research and exploit reproduction [3][11]. Blue carries GPT-6 Sol and GPT-6 Luna for defensive work such as code review, patch validation and incident response [3][8].",
+      "sourceIds": [
+        3,
+        8,
+        11
+      ]
+    },
+    {
+      "question": "Is GPT-6.2 Cyber available on Bedrock yet?",
+      "answer": "Not at writing time. OpenAI announced GPT-6.2 Cyber as coming soon to Bedrock on 1 December 2026 with stronger cyber performance and more efficient token use [1][5]. The primary posts give no release date, price or benchmarks [1][2].",
+      "sourceIds": [
+        1,
+        2,
+        5
+      ]
+    },
+    {
+      "question": "When do the Daybreak credits expire?",
+      "answer": "The offer and any credits issued expire on 31 March 2027 [4][1]. Teams should confirm qualifying model usage before planning spend around the credit [4][8].",
+      "sourceIds": [
+        1,
+        4,
+        8
+      ]
+    }
+  ]
+}
