@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "1a317053-caac-4c2a-9470-ed2f1e0ebd88",
-    "version": 4
+    "version": 5
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-16T04:00:00.000Z",
-  "dateModified": "2026-12-16T04:00:00.000Z",
+  "dateModified": "2026-12-16T04:57:39.776Z",
   "image": "blogposts/canary-prompts-part-two-eight-answers-and-what-to-rotate/images/cover.jpg",
   "thumbnail": "blogposts/canary-prompts-part-two-eight-answers-and-what-to-rotate/images/cover.jpg",
   "imageAlt": "A graphite server rack plus laptop linked by glowing emerald data streams, a copper coin-shaped token travelling toward an amber alert beacon, no text, no living creatures.",
