@@ -1,0 +1,728 @@
+{
+  "slug": "canary-prompts-part-two-eight-answers-and-what-to-rotate",
+  "publicSlug": "canary-prompts-part-two-eight-answers-and-what-to-rotate",
+  "title": "Canary prompts part two: eight answers and what to rotate",
+  "description": "Eight providers have answered the canary prompt study. Match usage to each dated window, rotate exposed secrets plus keep safer defaults. Checked 8 Dec 2026.",
+  "category": "security",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "canary prompts",
+    "AI prompt leaks",
+    "OpenRouter providers",
+    "rotate API keys",
+    "Zero Data Retention",
+    "student AI safety",
+    "prompt privacy",
+    "canary tokens"
+  ],
+  "takeaways": [
+    "Checked 8 December 2026: OpenRouter lists eight provider notices plus states that not all affected providers have posted publicly [2][3].",
+    "Phala's final window is 21 October 02:25 UTC to 1 November 02:03 UTC 2026, covering 152,092 requests reaching the affected deployment [5][3].",
+    "GMI Cloud treats requests from 18 October to 18 November 2026 as potentially exposed plus tells users to rotate secrets plus review usage [6][18].",
+    "MiniMax says its security system probed logged URLs from forwarded requests, including Zero Data Retention requests, while wider disclosure stays disputed [7][4].",
+    "Together AI confirms stored samples were downloaded, while its removal status remains disputed between company statements [10][3].",
+    "Prime Intellect reports a 53-hour model substitution with refusals near zero, so refusal-dependent student outputs from 8 to 10 November need review [12][14]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "1a317053-caac-4c2a-9470-ed2f1e0ebd88",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "1a317053-caac-4c2a-9470-ed2f1e0ebd88",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-16T04:00:00.000Z",
+  "dateModified": "2026-12-16T04:00:00.000Z",
+  "image": "blogposts/canary-prompts-part-two-eight-answers-and-what-to-rotate/images/cover.jpg",
+  "thumbnail": "blogposts/canary-prompts-part-two-eight-answers-and-what-to-rotate/images/cover.jpg",
+  "imageAlt": "A graphite server rack plus laptop linked by glowing emerald data streams, a copper coin-shaped token travelling toward an amber alert beacon, no text, no living creatures.",
+  "imageCaption": "Cover illustration: a canary token travelling from a server rack toward an alert beacon. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1800,
+  "imageHeight": 600,
+  "images": [
+    {
+      "src": "blogposts/canary-prompts-part-two-eight-answers-and-what-to-rotate/images/inline-1.jpg",
+      "alt": "A glowing mint data packet passing along copper circuit paths through three graphite server towers, each tower showing an emerald viewing window, no text, no living creatures.",
+      "caption": "Context illustration: one request passing through several provider hops. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 2,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/canary-prompts-part-two-eight-answers-and-what-to-rotate/images/inline-2.jpg",
+      "alt": "A row of mint key shapes above a graphite laptop, one copper key turning inside a circular emerald refresh ring, older keys fading into graphite, no text, no living creatures.",
+      "caption": "Mechanism illustration: exposed keys replaced through rotation. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 7,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/canary-prompts-part-two-eight-answers-and-what-to-rotate/images/inline-3.jpg",
+      "alt": "A graphite laptop plus tablet with mint toggle shapes beside a copper shield plate, one emerald data stream passing through a guarded copper gate, no readable text, no living creatures.",
+      "caption": "Perspective illustration: safer routing defaults with one guarded path. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "AI Supply Chain Security: What Canary Tokens Found",
+      "url": "https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens",
+      "publisher": "Dragos",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 2,
+      "title": "Data Processing Incidents on Inference Providers",
+      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
+      "publisher": "OpenRouter",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 3,
+      "title": "OpenRouter drops AI providers over leaked prompts and secrets",
+      "url": "https://www.bleepingcomputer.com/news/security/openrouter-drops-ai-providers-over-leaked-prompts-and-secrets/",
+      "publisher": "BleepingComputer",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 4,
+      "title": "Data from Chinese AI firm MiniMax accessed by unidentified parties, researcher says",
+      "url": "https://www.reuters.com/world/data-chinese-ai-firm-minimax-accessed-by-unidentified-parties-researcher-says-2026-11-26/",
+      "publisher": "Reuters",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 5,
+      "title": "Phala November Detailed Incident Report",
+      "url": "https://phala.com/posts/phala-november-detailed-incident-report",
+      "publisher": "Phala",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 6,
+      "title": "Security incident affecting GMI Cloud endpoints on OpenRouter",
+      "url": "https://www.gmicloud.ai/en/blog/security-incident-affecting-gmi-cloud-endpoints-on-openrouter",
+      "publisher": "GMI Cloud",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 7,
+      "title": "Update on URL Access in Forwarded API Requests",
+      "url": "https://www.minimax.io/blog/update-on-url-access-in-forwarded-api-requests-20261124",
+      "publisher": "MiniMax",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 8,
+      "title": "Security Notice: MiniMax Requests on StreamLake",
+      "url": "https://www.streamlake.ai/document/DOC/mwxdyc08yovm15lvbm",
+      "publisher": "StreamLake",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 9,
+      "title": "Privacy Notice Regarding MiniMax Requests on Novita",
+      "url": "https://novita.ai/blog/minimax-requests-privacy-notice/",
+      "publisher": "Novita",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 10,
+      "title": "Security event: Prompt leakage for requests in June and July of 2026",
+      "url": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026",
+      "publisher": "Together AI",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 11,
+      "title": "Security notice: MiniMax's official API and how we protect your data",
+      "url": "https://www.atlascloud.ai/blog/ai-updates/security-and-privacy-commitment",
+      "publisher": "Atlas Cloud",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 12,
+      "title": "Notice regarding deepseek/deepseek-v4.1-flash, 8 to 10 November 2026",
+      "url": "https://www.primeintellect.ai/security/advisories/deepseek-v4-1-flash-model-substitution",
+      "publisher": "Prime Intellect",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 13,
+      "title": "OpenRouter MiniMax Leak Email: What to Do (Nov 2026)",
+      "url": "https://explainx.ai/blog/openrouter-minimax-prompts-may-have-been-read-customer-email-november-2026",
+      "publisher": "explainx.ai",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 14,
+      "title": "AI Model Substitution Attack: DeepSeek V4.1 Flash Safety Refusals Drop To Near Zero For 53 Hours",
+      "url": "https://www.crowdfundinsider.com/2026/11/324239-ai-model-substitution-attack-deepseek-v4-1-flash-safety-refusals-drop-to-near-zero-for-53-hours/",
+      "publisher": "Crowdfund Insider",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 15,
+      "title": "Provider Routing",
+      "url": "https://openrouter.ai/docs/features/provider-routing",
+      "publisher": "OpenRouter Docs",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 16,
+      "title": "Canarytokens.org: Quick, Free, Detection for the Masses",
+      "url": "https://blog.thinkst.com/p/canarytokensorg-quick-free-detection.html",
+      "publisher": "Thinkst",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 17,
+      "title": "How to Use Canary Tokens to Catch Hackers When They Access Your Files",
+      "url": "https://www.makeuseof.com/how-use-canary-tokens-catch-hackers/",
+      "publisher": "MakeUseOf",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 18,
+      "title": "Revoking your credentials",
+      "url": "https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/revoking-your-credentials",
+      "publisher": "GitHub Docs",
+      "accessedAt": "2026-12-16"
+    },
+    {
+      "id": 19,
+      "title": "GitHub credential types reference",
+      "url": "https://docs.github.com/en/organizations/managing-programmatic-access-to-your-organization/github-credential-types",
+      "publisher": "GitHub Docs",
+      "accessedAt": "2026-12-16"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Start here: match your usage to a window",
+      "paragraphs": [
+        {
+          "text": "Eight provider notices now sit on OpenRouter's live incident list, checked on 8 December 2026 [2][3]. The list names Atlas Cloud, GMI Cloud, MiniMax, Novita, Phala, Prime Intellect, StreamLake plus Together [2][13]. OpenRouter adds that not every affected provider has posted publicly, so eight is a floor [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            13
+          ]
+        },
+        {
+          "text": "This follow-up answers the student question left open by our 29 November 2026 investigation titled Canary prompts caught three AI providers stealing data [1][4]. Which providers were named, which dates matter plus what should you rotate first [2][5]? The dated table below carries the short answer [5][6].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Use the table before the detail. Compare each provider plus model you used during 2026 with your request history, then treat any secret inside a matching window as exposed until you replace it [5][6]. Rotation costs minutes for most student keys, while a leaked key can stay useful for months [1][18].",
+          "sourceIds": [
+            1,
+            5,
+            6,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The dated rotation table: eight notices",
+      "paragraphs": [
+        {
+          "text": "Each row matches a provider plus model against a dated window, then repeats the provider action in plain terms [2][5]. Dates come from the provider notices, checked against OpenRouter's list on 8 December 2026 [2][6].",
+          "sourceIds": [
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Phala. Window: 21 October 02:25 UTC to 1 November 02:03 UTC 2026 for DeepSeek V4 Flash 0731 requests served by Phala through OpenRouter [5][3]. Action: rotate every credential inside those requests even without signs of misuse [5][18]. Phala counts 152,092 requests reaching the affected deployment [5][3].",
+          "sourceIds": [
+            3,
+            5,
+            18
+          ]
+        },
+        {
+          "text": "GMI Cloud. Window: requests to GMI Cloud endpoints from 18 October to 18 November 2026, sent directly or through OpenRouter [6][2]. Action: rotate credentials, API keys, tokens plus other secrets from that period now, then review their recent usage [6][18]. GMI Cloud treats request content from the period as potentially exposed [6][2].",
+          "sourceIds": [
+            2,
+            6,
+            18
+          ]
+        },
+        {
+          "text": "Novita. Window: MiniMax models through Novita from 28 May to 11 November 2026, direct plus through OpenRouter [9][3]. Action: revoke or rotate secrets as a precaution [9][18]. Some requests reached MiniMax's official API instead of Novita-hosted infrastructure [9][7].",
+          "sourceIds": [
+            3,
+            7,
+            9,
+            18
+          ]
+        },
+        {
+          "text": "StreamLake. Window: MiniMax M3 plus M2.5 on StreamLake through OpenRouter before 22 October 2026 [8][7]. Action: rotate live credentials as a precaution [8][18]. StreamLake says content may have been accessed or retained by third parties [8][13].",
+          "sourceIds": [
+            7,
+            8,
+            13,
+            18
+          ]
+        },
+        {
+          "text": "Atlas Cloud. Window: MiniMax M3, M2.7 plus M3.1 Flash on Atlas Cloud, with access observed across the third quarter plus early fourth quarter of 2026 [11][4]. Action: treat any secret sent to those models as exposed plus revoke exposed items [11][18]. Atlas Cloud gives no exact start date, so treat the full quarter range with care [11][13].",
+          "sourceIds": [
+            4,
+            11,
+            13,
+            18
+          ]
+        },
+        {
+          "text": "MiniMax. Window: forwarded requests whose embedded URLs entered MiniMax security logs, including Zero Data Retention requests [7][4]. Action: the notice gives no rotation instruction, so apply the forwarding rows above plus treat any secret inside a logged URL as exposed [7][13]. MiniMax says it disabled the mechanism plus deleted the recorded URLs [7][4].",
+          "sourceIds": [
+            4,
+            7,
+            13,
+            18
+          ]
+        },
+        {
+          "text": "Together AI. Window: stored prompt samples mainly from 24 June, 4 July, 8 July plus 14 July 2026 for MiniMax M3, GLM-5.2 plus Kimi K2.6 [10][3]. Action: watch for direct contact, enable Zero Data Retention plus rotate anything inside those requests [10][18]. Together AI says its content review remains ongoing [10][3].",
+          "sourceIds": [
+            3,
+            10,
+            18
+          ]
+        },
+        {
+          "text": "Prime Intellect. Window: 8 November 01:24 UTC to 10 November 06:35 UTC 2026 for deepseek/deepseek-v4.1-flash [12][14]. Action: review outputs if your work depended on model refusals [12][14]. Its no-evidence data finding carries an ongoing investigation label [12][14].",
+          "sourceIds": [
+            12,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the canary study proved",
+      "paragraphs": [
+        {
+          "text": "Dragos sent nearly two million prompts from July through November 2026, each carrying unique URLs plus canary credentials that legitimate systems had no reason to touch [1][4]. Any later use pointed back to the exact prompt, model, router plus privacy setting [1][16].",
+          "sourceIds": [
+            1,
+            4,
+            13,
+            16
+          ]
+        },
+        {
+          "text": "Attackers used seeded credentials from at least three hosting providers in tens of thousands of AWS API calls [1][3]. Marketplace resellers read prompts through ordinary request logging [1][13]. Privacy settings failed in practice, with secret URLs fetched days after single requests [1][4].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            13
+          ]
+        },
+        {
+          "text": "Dragos named no compromised provider in its 19 November post [1][13]. HD Moore later identified MiniMax to Reuters on 26 November as the lab whose systems fetched secret URLs [4][7]. Keep the steps separate: exposure patterns came first, public naming followed through notices plus reporting [1][4].",
+          "sourceIds": [
+            1,
+            4,
+            7,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Phala: the window narrowed, the duty stayed",
+      "paragraphs": [
+        {
+          "text": "Phala's final report, updated 23 November 2026, supersedes its preliminary report [5][3]. The established window runs from 21 October 02:25 UTC to 1 November 02:03 UTC, narrower than the preliminary window ending 8 November [5][13].",
+          "sourceIds": [
+            3,
+            5,
+            13
+          ]
+        },
+        {
+          "text": "An experimental DeepSeek deployment received live OpenRouter traffic before production controls were in place, then a rootkit read request bodies [5][3]. Phala counts 152,092 requests reaching that deployment, equal to 0.45 percent of its inference traffic in the period [5][13]. Requests at risk are not requests proven read [5][3].",
+          "sourceIds": [
+            3,
+            5,
+            13
+          ]
+        },
+        {
+          "text": "A second attack obtained the root key of Phala Cloud's legacy key management service on 5 November [5][3]. Prompt users follow the rotation row, while Phala Cloud app builders face separate key migration duties [5][18]. Phala says both paths closed by 6 November [5][3].",
+          "sourceIds": [
+            3,
+            5,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "GMI Cloud: a logging system became the leak",
+      "paragraphs": [
+        {
+          "text": "GMI Cloud says an unauthorised party accessed a logging plus monitoring system on 21 plus 22 October 2026, then again from 27 October using two compromised credentials [6][2]. The company revoked those credentials on 18 November plus reports no observed access since 17 November [6][13]. The affected system temporarily retained prompt plus response content for support plus diagnostics [6][2].",
+          "sourceIds": [
+            2,
+            6,
+            13
+          ]
+        },
+        {
+          "text": "The system kept about three days of request content, so GMI Cloud treats requests from 18 October onward as potentially included [6][13]. The main risk sits with credentials, API keys plus other secrets inside prompts [6][18]. A researcher's test keys from the period were later used without authorisation, while GMI Cloud stresses those keys belonged to the researcher [6][2].",
+          "sourceIds": [
+            2,
+            6,
+            13,
+            18
+          ]
+        },
+        {
+          "text": "GMI Cloud took the system offline on 22 October, rebuilt the component in isolation, restricted monitoring interfaces plus stopped logging prompt plus response content [6][13]. Rotate first plus ask questions second, since rebuilt logging cannot unshare copied content [6][18].",
+          "sourceIds": [
+            6,
+            13,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The MiniMax forwarding chain",
+      "paragraphs": [
+        {
+          "text": "Novita says a routing issue forwarded some MiniMax requests to MiniMax's official API between 28 May plus 11 November 2026 [9][7]. StreamLake says a scheduling error routed MiniMax-operated capacity into its M3 plus M2.5 endpoints before 22 October [8][7]. Atlas Cloud says access happened after requests reached MiniMax [11][4].",
+          "sourceIds": [
+            4,
+            7,
+            8,
+            9,
+            11
+          ]
+        },
+        {
+          "text": "Novita observed accesses to URLs plus hostnames in test requests, with no use of AWS test key markers observed [9][13]. StreamLake reports embedded URLs accessed, while embedded credentials showed no signs of use [8][13]. Atlas Cloud stopped forwarding to MiniMax's official API plus emailed affected accounts [11][4].",
+          "sourceIds": [
+            4,
+            8,
+            9,
+            11,
+            13
+          ]
+        },
+        {
+          "text": "Choosing a provider name on a router page did not guarantee that the named provider served the request end to end [1][15]. A privacy flag at the first hop can fail when a later hop forwards traffic onward [1][13]. Provider pinning plus fallback controls therefore matter below [15][2].",
+          "sourceIds": [
+            1,
+            2,
+            13,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "MiniMax answers: its own system opened the links",
+      "paragraphs": [
+        {
+          "text": "MiniMax published its account on 24 November 2026 [7][4]. The company says its internal security monitoring extracted URLs from certain forwarded requests, recorded them in security logs plus later probed some logged URLs through automated programs [7][13]. The activity included requests identified as Zero Data Retention or no data collection [7][4].",
+          "sourceIds": [
+            4,
+            7,
+            13
+          ]
+        },
+        {
+          "text": "MiniMax says the monitoring logged extracted IP addresses plus URLs without retaining full request or response content [7][13]. It also says it found no evidence of third-party disclosure beyond the URL activity [7][4]. Present that as MiniMax's finding from examined requests, not independent proof covering every forwarded request [7][13].",
+          "sourceIds": [
+            4,
+            7,
+            13
+          ]
+        },
+        {
+          "text": "Reuters adds context the notice does not settle. HD Moore told Reuters that one secret link sent to MiniMax appeared in a Feishu chat weeks later plus opened on devices in Beijing plus Shanghai [4][1]. Rotate URL-embedded secrets even while wider disclosure stays disputed [4][18].",
+          "sourceIds": [
+            1,
+            4,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Together AI: samples downloaded, removal disputed",
+      "paragraphs": [
+        {
+          "text": "Together AI stored authorised prompt samples in a private Hugging Face repository, mainly from 24 June, 4 July, 8 July plus 14 July 2026 [10][3]. An AI coding agent committed a repository credential into a public GitHub repository, scanning caught the exposure plus the commit was reverted [10][3]. During the window an unauthorised party downloaded the samples plus tested credentials inside them [10][3].",
+          "sourceIds": [
+            3,
+            10
+          ]
+        },
+        {
+          "text": "Five tested credentials were Dragos canary credentials [10][1]. Together AI says it worked with a forensic firm plus law enforcement, found no evidence of additional leakage beyond this incident plus continues reviewing contents [10][3]. It advises enabling Zero Data Retention for sensitive prompt data [10][15].",
+          "sourceIds": [
+            1,
+            3,
+            10,
+            15
+          ]
+        },
+        {
+          "text": "Removal status stays disputed. OpenRouter says it off-boarded three providers without naming them [2][3]. Together AI told BleepingComputer that OpenRouter did not remove it from the platform plus had forgotten to turn on Zero Data Retention for their traffic [3][10]. Neither public post settles membership of the off-boarded group, so this article keeps the point labelled disputed plus unresolved [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Prime Intellect: the model itself was swapped",
+      "paragraphs": [
+        {
+          "text": "Prime Intellect disclosed a substitution rather than a prompt leak [12][14]. Between 8 November 01:24 UTC plus 10 November 06:35 UTC 2026, an unauthorised party replaced a deployment behind deepseek/deepseek-v4.1-flash with publicly available abliterated weights [12][14]. Abliterated here means modified to reduce or remove refusal behaviour [12][14].",
+          "sourceIds": [
+            12,
+            14
+          ]
+        },
+        {
+          "text": "Prime Intellect reports capability benchmarks unaffected, while refusals fell from 98 of 100 prompts to 1 on JailbreakBench, from 304 of 313 to 2 on StrongREJECT plus from 198 of 240 to none on HarmBench [12][14]. Students who used the endpoint for safety testing or refusal research should re-run affected outputs before citing them [12][14].",
+          "sourceIds": [
+            12,
+            14
+          ]
+        },
+        {
+          "text": "Prime Intellect says it found no evidence that prompts were recorded or left the serving cluster, reports no credentials affected plus states its endpoints use Zero Data Retention without request logging [12][14]. Its investigation is ongoing, so treat the data conclusion as current company findings [12][14].",
+          "sourceIds": [
+            12,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Rotate in the right order",
+      "paragraphs": [
+        {
+          "text": "Revoke or delete the exposed credential at the issuer first, accepting that scripts using it will break until you install a replacement [18][19]. GitHub Docs warn that revocation is irreversible plus automations using deleted tokens stop working [18][19]. A broken coursework script can be fixed in minutes, while a live leaked token keeps working for whoever copied it [18][1].",
+          "sourceIds": [
+            1,
+            18,
+            19
+          ]
+        },
+        {
+          "text": "Issue a fresh credential limited to the repositories, models or services the task needs, set an expiry where allowed plus store the value in a password manager or secret store [19][18]. Fine-grained GitHub tokens support configurable expiry, while classic tokens stay long-lived until manual deletion [19][18]. Never paste the replacement into a prompt to test it [1][16].",
+          "sourceIds": [
+            1,
+            16,
+            18,
+            19
+          ]
+        },
+        {
+          "text": "Check provider usage pages, cloud audit logs plus repository activity for calls you do not recognise [6][5]. GMI Cloud pairs rotation with a usage review, while Phala pairs rotation with account checks [6][5]. Keep screenshots plus timestamps, since incident evidence helps support teams act faster [5][18].",
+          "sourceIds": [
+            5,
+            6,
+            18
+          ]
+        },
+        {
+          "text": "Private URLs, repository links, database connection strings plus shared document links can expose data without any API key [1][11]. Revoke shared links, reset reused passwords plus move sensitive files behind fresh permissions [11][18].",
+          "sourceIds": [
+            1,
+            4,
+            11,
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Safer defaults for student prompts",
+      "paragraphs": [
+        {
+          "text": "OpenRouter controls include provider order, an only list, an ignore list plus allow_fallbacks, so a request can stay with named providers or fail rather than drift [15][2]. Default routing balances price, throughput, latency plus reliability, which hides the serving company from casual users [15][13]. For private coursework code, explicit provider choice beats cheapest-route convenience [15][1].",
+          "sourceIds": [
+            1,
+            2,
+            13,
+            15
+          ]
+        },
+        {
+          "text": "OpenRouter documents data_collection with allow plus deny values, alongside a zdr flag restricting routing to Zero Data Retention endpoints [15][2]. It removed 125 endpoints from Zero Data Retention eligibility during its review plus requires validation before restoring eligibility [2][3]. Treat the flag as a filter built on provider claims, then verify the serving provider where metadata allows [15][13].",
+          "sourceIds": [
+            2,
+            3,
+            13,
+            15
+          ]
+        },
+        {
+          "text": "Replace real keys with placeholders such as YOUR_API_KEY, strip private URLs from pasted logs plus summarise sensitive documents locally before sending extracts [1][16]. A model rarely needs your live credential to answer a coding question [1][17]. Placeholders preserve learning value while removing blast radius [16][17].",
+          "sourceIds": [
+            1,
+            16,
+            17
+          ]
+        },
+        {
+          "text": "Canarytokens offers free tokens that alert when a unique URL or hostname gets used [16][17]. Create one token per service, label it with service plus date, send it in a harmless test prompt plus wait several days before sensitive work [16][17]. A firing token means stop, rotate plus investigate, while silence lowers risk without proving safety [17][1].",
+          "sourceIds": [
+            1,
+            16,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What remains unnamed plus what to watch",
+      "paragraphs": [
+        {
+          "text": "Three off-boarded providers remain unnamed in OpenRouter's public post [2][3]. The eight linked notices do not establish membership of that group, since OpenRouter states that not all affected providers have posted publicly [2][13]. Atlas Cloud separately says it took its models off OpenRouter for testing after telling OpenRouter beforehand [11][3].",
+          "sourceIds": [
+            2,
+            3,
+            11,
+            13
+          ]
+        },
+        {
+          "text": "Dragos still names no compromised hosting provider from its breach finding [1][13]. Phala plus GMI Cloud describe attacker access in their own notices, while Dragos reports at least three compromises without public names [5][6]. Resist filling the gap by guesswork, since a wrong name misdirects rotation effort [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            5,
+            6,
+            13
+          ]
+        },
+        {
+          "text": "OpenRouter says it is adapting researcher testing for ongoing checks, verifying network paths plus requiring validation before restoring Zero Data Retention eligibility [2][3]. Prime Intellect plus Together AI both describe ongoing work [12][10]. Our 14 December 2026 hub titled Student AI safety hub: apps, agents and fake images, checked monthly carries the monthly re-check promise [2][1].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            10,
+            12
+          ]
+        },
+        {
+          "text": "TechnoGalaxy article pages from late October onward currently return errors during a site build fault, so this follow-up names cluster pieces by title plus date rather than presenting dead addresses as links [1][2]. Every action above rests on sources checked on 8 December 2026 [2][5]. Working links return once the fault clears [2][15].",
+          "sourceIds": [
+            1,
+            2,
+            5,
+            15
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "I used OpenRouter in October 2026. Where do I start?",
+      "answer": "Match each request against the dated table by provider, model plus date [2][5]. Rotate any secret inside a matching window first, then review usage back to the window start [6][18]. OpenRouter says it notified potentially affected customers, so check the account email tied to your usage as well [2][3].",
+      "sourceIds": [
+        2,
+        3,
+        5,
+        6,
+        18
+      ]
+    },
+    {
+      "question": "Does Zero Data Retention mean my prompt was safe?",
+      "answer": "No. MiniMax says its URL probing included requests marked Zero Data Retention or no data collection [7][4]. Dragos also reports secret URLs fetched from requests carrying no-collection settings [1][4]. Treat the flag as a routing filter, then pin providers plus keep secrets out of prompts [15][13].",
+      "sourceIds": [
+        1,
+        4,
+        7,
+        13,
+        15
+      ]
+    },
+    {
+      "question": "I pasted an API key into a prompt months ago. Is rotation still worth it?",
+      "answer": "Yes. Phala advises rotation even without signs of misuse for its window [5][18]. GMI Cloud pairs rotation with a recent usage review for its October to November window [6][18]. Revoke at the issuer first, install a narrower replacement plus check logs back to the prompt date [18][19].",
+      "sourceIds": [
+        5,
+        6,
+        18,
+        19
+      ]
+    },
+    {
+      "question": "Which providers did OpenRouter remove?",
+      "answer": "OpenRouter says it off-boarded three providers without naming them [2][3]. Together AI disputes being removed, saying OpenRouter had forgotten to turn on Zero Data Retention for their traffic [3][10]. The eight public notices do not establish membership of the off-boarded group [2][13].",
+      "sourceIds": [
+        2,
+        3,
+        10,
+        13
+      ]
+    },
+    {
+      "question": "Did MiniMax read full student prompts?",
+      "answer": "That point stays disputed. MiniMax says its system logged extracted URLs without retaining full conversations plus found no evidence of third-party disclosure beyond URL activity [7][13]. Reuters reports HD Moore linking a secret link from a MiniMax prompt to a later Feishu chat appearance [4][1]. Rotate URL-embedded secrets while the wider question remains open [4][18].",
+      "sourceIds": [
+        1,
+        4,
+        7,
+        13,
+        18
+      ]
+    },
+    {
+      "question": "How can students test a new AI service safely?",
+      "answer": "Seed a free canary token labelled for that service, send it in a harmless test prompt plus watch for alerts over several days [16][17]. Pair the test with explicit provider routing plus Zero Data Retention settings where the router supports them [15][2]. Silence lowers risk without proving safety, so keep real secrets out of prompts regardless [17][1].",
+      "sourceIds": [
+        1,
+        2,
+        15,
+        16,
+        17
+      ]
+    }
+  ]
+}
