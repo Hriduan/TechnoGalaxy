@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "9ab3acf9-c603-4737-b325-4d7cd8f39123",
-    "version": 4
+    "version": 5
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-17T04:00:00.000Z",
-  "dateModified": "2026-12-17T04:00:00.000Z",
+  "dateModified": "2026-12-17T04:57:02.172Z",
   "image": "blogposts/ai-agent-permissions-compared-what-each-assistant-can-read/images/cover.jpg",
   "thumbnail": "blogposts/ai-agent-permissions-compared-what-each-assistant-can-read/images/cover.jpg",
   "imageAlt": "A graphite laptop plus smartphone on a dark desk streaming emerald data toward a copper permission gate holding seven glowing toggles, the lowest toggle dark, no text, no living creatures.",
