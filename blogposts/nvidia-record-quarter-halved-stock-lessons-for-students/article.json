@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "d9a954ec-8b39-4623-8fa3-179ba433a62e",
-    "version": 1
+    "version": 2
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-19T04:00:00.000Z",
-  "dateModified": "2026-12-19T04:00:00.000Z",
+  "dateModified": "2026-12-19T04:58:11.379Z",
   "image": "blogposts/nvidia-record-quarter-halved-stock-lessons-for-students/images/cover.jpg",
   "thumbnail": "blogposts/nvidia-record-quarter-halved-stock-lessons-for-students/images/cover.jpg",
   "imageAlt": "A large accelerator chip on a dark circuit board split between rising emerald light on one half plus descending copper light on the other, server racks behind glass, no text, no living creatures.",
