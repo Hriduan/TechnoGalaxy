@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "cbe8f6b5-9b40-4ae0-a8c6-293c507b6e86",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-20T04:00:00.000Z",
-  "dateModified": "2026-12-20T04:00:00.000Z",
+  "dateModified": "2026-12-20T05:02:18.165Z",
   "image": "blogposts/gpt-6-3-astra-triple-usage-native-video-day-long-runs/images/cover.jpg",
   "thumbnail": "blogposts/gpt-6-3-astra-triple-usage-native-video-day-long-runs/images/cover.jpg",
   "imageAlt": "A glowing emerald processor core on a dark circuit board receiving copper audio waveform ribbons plus translucent mint video frames, a copper ring looping around it, server racks behind frosted glass, no text, no living creatures.",
