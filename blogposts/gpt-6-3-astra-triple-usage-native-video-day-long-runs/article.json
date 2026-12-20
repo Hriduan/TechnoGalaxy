@@ -1,0 +1,582 @@
+{
+  "slug": "gpt-6-3-astra-triple-usage-native-video-day-long-runs",
+  "publicSlug": "gpt-6-3-astra-triple-usage-native-video-day-long-runs",
+  "title": "GPT-6.3 Astra: triple usage, native video, day-long runs",
+  "description": "GPT-6.3 Astra triples Plus usage at the same API price, hears audio directly plus can work for a day. Students should test the video claim before trusting it.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "GPT-6.3 Astra",
+    "GPT-6.3 Astra price",
+    "persistent mode Codex",
+    "native audio video AI",
+    "ChatGPT Plus triple usage",
+    "LVBench video AI",
+    "Artificial Analysis Intelligence Index",
+    "GitHub Copilot GPT-6.3"
+  ],
+  "takeaways": [
+    "OpenAI released GPT-6.3 Astra on 11 December 2026 for Plus, Pro, Business, Edu plus Enterprise users in ChatGPT plus Codex [1][4].",
+    "Plus, Pro plus Business accounts get three times the Astra usage they had on GPT-6.2 Astra, with API prices unchanged [1][2].",
+    "API rates stay at $8 input, $0.40 cached input plus $40 output per million tokens, rising above 272,000 input tokens [1][6].",
+    "Astra now processes sound directly as tokens plus encodes video frames together instead of relying on transcripts plus stills [1][2].",
+    "Persistent mode lets one Codex or Responses API request run for hours, sometimes more than a day [1][3].",
+    "Artificial Analysis ranks Astra second at 64 on its Intelligence Index, one point behind Claude Fable 5.2 at about a quarter of the cost per task [3][14]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "cbe8f6b5-9b40-4ae0-a8c6-293c507b6e86",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "cbe8f6b5-9b40-4ae0-a8c6-293c507b6e86",
+    "version": 3
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-20T04:00:00.000Z",
+  "dateModified": "2026-12-20T04:00:00.000Z",
+  "image": "blogposts/gpt-6-3-astra-triple-usage-native-video-day-long-runs/images/cover.jpg",
+  "thumbnail": "blogposts/gpt-6-3-astra-triple-usage-native-video-day-long-runs/images/cover.jpg",
+  "imageAlt": "A glowing emerald processor core on a dark circuit board receiving copper audio waveform ribbons plus translucent mint video frames, a copper ring looping around it, server racks behind frosted glass, no text, no living creatures.",
+  "imageCaption": "Cover illustration: sound, video frames plus a day-long timeline flowing into one processor core. Credit: Original illustration for TechnoGalaxy.",
+  "imageWidth": 1476,
+  "imageHeight": 984,
+  "images": [
+    {
+      "src": "blogposts/gpt-6-3-astra-triple-usage-native-video-day-long-runs/images/inline-1.jpg",
+      "alt": "A microphone plus headphones on a dark desk streaming emerald sound-wave tokens into a glowing mint processor cube, stacked translucent video frames beside it, copper cables, no text, no living creatures.",
+      "caption": "Context illustration: lecture audio becoming tokens beside stacked video frames. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/gpt-6-3-astra-triple-usage-native-video-day-long-runs/images/inline-2.jpg",
+      "alt": "Three monitors showing abstract emerald blocks plus progress arcs above a copper clock ring around a mint processor, small copper checkpoint flags along a winding emerald path, no readable text, no living creatures.",
+      "caption": "Mechanism illustration: a long-running task with checkpoints around a copper clock ring. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1210,
+      "height": 807,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/gpt-6-3-astra-triple-usage-native-video-day-long-runs/images/inline-3.jpg",
+      "alt": "A laptop showing abstract video frames plus a mint sound wave on a dark desk under a copper lamp, headphones, a notebook with abstract bars plus a small graphics card beside it, server racks beyond frosted glass, no readable text, no living creatures.",
+      "caption": "Perspective illustration: a student desk testing video plus audio claims. Credit: Original illustration for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Introducing GPT-6.3 Astra with stronger coding, native audio and video understanding, and persistent mode",
+      "url": "https://community.openai.com/t/introducing-gpt-6-3-astra-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+      "publisher": "OpenAI",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": 2,
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "publisher": "The Decoder",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": 3,
+      "title": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at about 4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "publisher": "Artificial Analysis",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": 4,
+      "title": "OpenAI announces GPT-6.3 Astra: What's new",
+      "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+      "publisher": "9to5Mac",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": 5,
+      "title": "GPT-6.3 Astra: price, benchmarks, what changed",
+      "url": "https://i10x.ai/news/gpt-6-3-astra-same-price-index-64-vs-fable-65-hallucinations-up-persistent-mode",
+      "publisher": "i10X News",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": 6,
+      "title": "GPT-6.3 Astra: pricing, benchmarks, cost per task",
+      "url": "https://capitalandcompute.net/blog/gpt-6-3-astra-pricing-benchmarks/",
+      "publisher": "Capital and Compute",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": 7,
+      "title": "GPT-6.3 Astra review: hears video, works a day, same $8 price",
+      "url": "https://aicoreupdates.com/article/gpt-6-3-astra-review-hears-video-works-a-day-same-8-price",
+      "publisher": "AI Core Updates",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": 8,
+      "title": "GitHub ships GPT-6.3 Astra to Copilot, catching twice as many code bugs",
+      "url": "https://alphasignal.ai/news/github-ships-gpt-6-3-astra-to-copilot-catching-twice-as-many-code-bugs",
+      "publisher": "AlphaSignal",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": 9,
+      "title": "GPT-6.3 Astra takes audio natively, but its cheap video result is OpenAI's own unverified number",
+      "url": "https://newruntime.com/analysis/research-gpt-6-3-astra-takes-audio-natively-but-its-cheap-video-result-is-openai-s-own/",
+      "publisher": "New Runtime",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": 10,
+      "title": "Introducing GPT-6.2 Astra and Sol",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol/?ref=implicator.ai",
+      "publisher": "OpenAI",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": 11,
+      "title": "Essentially unusable: OpenAI launches GPT-6.2 Astra and Sol to negative reception from AI power users",
+      "url": "https://venturebeat.com/technology/essentially-unusable-openai-launches-gpt-6-2-astra-and-sol-to-negative-reception-from-ai-power-users",
+      "publisher": "VentureBeat",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": 12,
+      "title": "GPT-6.2 Astra and Sol: features, benchmarks, tests and pricing",
+      "url": "https://www.datacamp.com/blog/gpt-6-2-astra-and-sol",
+      "publisher": "DataCamp",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": 13,
+      "title": "GitHub Copilot adds GPT-6.3 Astra, image generation, and programmatic tool calling",
+      "url": "https://webairadar.com/en/news/github-copilot-adds-gpt-6-3-astra-image-generation-and-programmatic-tool-calling",
+      "publisher": "WebAI Radar",
+      "accessedAt": "2026-12-20"
+    },
+    {
+      "id": 14,
+      "title": "GPT-6.3 Astra: same price, near-top smarts, persistent mode",
+      "url": "https://9to6ai.com/gpt-6-3-astra/",
+      "publisher": "9to6AI",
+      "accessedAt": "2026-12-20"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Start here: a flagship that changed its senses",
+      "paragraphs": [
+        {
+          "text": "What actually changed when OpenAI shipped a new flagship only 24 days after the last one? GPT-6.3 Astra arrived on 11 December 2026 as the successor to GPT-6.2 Astra [1][2]. The headline is not a higher benchmark alone. The model gained new inputs, a much longer working span plus a larger usage allowance on consumer plans [1][4].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "For students, three questions matter more than the launch chart. Can you access it on a plan you already hold? Does native video understanding help with lectures plus lab recordings? What does a day-long run cost when the meter keeps running [6][7]? This guide answers each question with dated figures plus clear labels for vendor-reported claims.",
+          "sourceIds": [
+            6,
+            7
+          ]
+        },
+        {
+          "text": "One boundary first. TechnoGalaxy has not tested GPT-6.3 Astra hands-on for this article. Every score below comes from OpenAI, Artificial Analysis, GitHub or named reporting, with the source attached [1][3]. Treat launch numbers as claims to verify on your own coursework, never as proof.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who can use GPT-6.3 Astra today",
+      "paragraphs": [
+        {
+          "text": "OpenAI says GPT-6.3 Astra is rolling out to Plus, Pro, Business, Edu plus Enterprise users across ChatGPT plus Codex [1][4]. Developers can call it in the API under the model name gpt-6.3-astra [1][5]. Edu access matters for students whose university provides a workspace, because the model then arrives through the institution rather than a personal subscription [1][4].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "The free tier is not in the announcement. Reporting on the launch lists Plus, Pro, Business, Edu plus Enterprise, with no free-plan route named [2][5]. Students on free ChatGPT should not expect the model picker to offer Astra. Our 13 December 2026 comparison titled Student AI offers December 2026: free plans compared covers the routes that genuinely cost nothing [4][5].",
+          "sourceIds": [
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Rollouts are staged, so access can lag the announcement. One launch report notes that saved GPT-6.2 Astra choices may switch to 6.3 in Work while older conversations stay on 6.2 [5][7]. Check the model picker before assuming a result came from the new model. That small habit prevents a common reporting error in student projects.",
+          "sourceIds": [
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Triple usage is the student headline",
+      "paragraphs": [
+        {
+          "text": "OpenAI promises three times the usage compared with GPT-6.2 Astra for ChatGPT Plus, Pro plus Business users [1][2]. For a student paying for Plus, that change can matter more than a two-point benchmark gain. More included frontier-model work means fewer mid-assignment limit walls during a heavy week [1][4].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "Read the promise carefully though. OpenAI has not said whether triple usage means triple the tokens or whether the figure already reflects the new model efficiency [2][7]. Do not budget a group project around an exact token count that nobody published. Measure your own limit behaviour across one normal study week instead.",
+          "sourceIds": [
+            2,
+            7
+          ]
+        },
+        {
+          "text": "API serving also got faster. OpenAI reports 25% faster serving speeds across standard plus fast modes [1][5]. Speed helps interactive coding sessions where waiting breaks concentration. It does not reduce the token bill, because price per token stayed flat [1][6].",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The price did not move, the tiers still bite",
+      "paragraphs": [
+        {
+          "text": "Standard API pricing is unchanged from GPT-6.2 Astra at $8 per million input tokens, $0.40 per million cached input tokens plus $40 per million output tokens [1][6]. A hypothetical job using one million input tokens plus one million output tokens therefore costs $48 before cache effects [6][14]. The same arithmetic on GPT-6.2 Sol would cost $12, which is why routing still matters [10][11].",
+          "sourceIds": [
+            1,
+            6,
+            10,
+            11,
+            14
+          ]
+        },
+        {
+          "text": "Long context carries a second tier. Requests above 272,000 input tokens are billed at $16 input plus $60 output per million tokens for the whole request [2][6]. Loading an entire repository or a long recording into one prompt can quietly double the input rate. Split the material, cache the stable prefix plus keep each request under the threshold where the task allows [6][7].",
+          "sourceIds": [
+            2,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "One removal deserves note. GPT-6.3 Astra does not support the Ultrafast tier that GPT-6.2 Astra sold at a multiple of standard pricing [6][14]. Students rarely need that tier. Knowing it vanished still prevents a broken configuration when migrating an older project [6][5].",
+          "sourceIds": [
+            5,
+            6,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Context window plus output limits",
+      "paragraphs": [
+        {
+          "text": "The model documentation lists a 1,050,000-token context window, up to 922,000 input tokens plus up to 128,000 output tokens [6][8]. Inputs cover text, image plus audio, with text as the output [6][7]. The knowledge cutoff remains 18 May 2026, so recent events still need search or supplied sources [6][14].",
+          "sourceIds": [
+            6,
+            7,
+            8,
+            14
+          ]
+        },
+        {
+          "text": "A million-token window tempts people to paste everything. Resist that habit for two reasons. The long-context price tier punishes oversized requests, plus irrelevant material can dilute the instructions that matter [6][2]. Give the model the chapter, the dataset extract plus the exact question. Smaller context usually produces answers that are easier to check.",
+          "sourceIds": [
+            2,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Native audio: sound becomes tokens",
+      "paragraphs": [
+        {
+          "text": "For the first time in the Astra line, the model can perceive motion plus sound directly [1][2]. OpenAI says it processes sound directly as tokens, much as it handles text plus images [1][7]. Tone shifts plus background sounds can therefore survive instead of being flattened into a transcript [2][7].",
+          "sourceIds": [
+            1,
+            2,
+            7
+          ]
+        },
+        {
+          "text": "For students, the obvious use is lecture plus seminar recordings. A model that hears emphasis, hesitation plus a lecturer correcting an earlier statement may summarise more faithfully than a transcript-only pipeline [1][7]. That is a hypothesis to test, never a guarantee. Compare its summary against your own notes on one recorded session before trusting it for revision.",
+          "sourceIds": [
+            1,
+            7
+          ]
+        },
+        {
+          "text": "Audio has a meter. Reporting on the API puts audio at 1,200 input tokens per minute, roughly one cent per minute at the standard rate [7][6]. A one-hour recording therefore costs roughly sixty cents in audio input alone under that arithmetic, before output tokens [6][7]. Label that figure as an estimate from published rates, because actual billing follows the tokens your request consumes.",
+          "sourceIds": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Native video: frames together, questions cheaper",
+      "paragraphs": [
+        {
+          "text": "Video handling changed in the same release. OpenAI says frames are encoded together, which uses fewer tokens than treating each frame as a separate image [1][2]. The model can also revisit a few seconds of a long recording at a higher frame rate or listen to a short exchange again [2][7].",
+          "sourceIds": [
+            1,
+            2,
+            7
+          ]
+        },
+        {
+          "text": "The launch claim is striking. On LVBench, which tests questions about hour-long videos, OpenAI reports 90.6% at $0.26 per answer for GPT-6.3 Astra with perception, against 89.5% at $5.11 for GPT-6.2 Astra [2][9]. That is roughly twenty times cheaper per answer for a small accuracy gain, by simple division of the published costs [9][7].",
+          "sourceIds": [
+            2,
+            7,
+            9
+          ]
+        },
+        {
+          "text": "Hold that claim at arm's length. The LVBench figures come from OpenAI's own chart, with no published effort level, frame rate, resolution or cost method, plus no independent leaderboard entry found in launch-week checking [9][2]. Use the feature for finding moments in a lab demonstration or a recorded tutorial. Verify every timestamp plus quotation against the recording itself before citing it in coursework.",
+          "sourceIds": [
+            2,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Persistent mode: a day on one problem",
+      "paragraphs": [
+        {
+          "text": "Persistent mode is the second structural change. Available in Codex plus the Responses API, it gives Astra additional time to work through complex problems independently, sometimes for more than a day [1][3]. Instead of an effort level, the model receives a deadline plus keeps testing approaches, revisiting assumptions plus refining results [3][14].",
+          "sourceIds": [
+            1,
+            3,
+            14
+          ]
+        },
+        {
+          "text": "OpenAI reports large gains on its hardest internal tests. With up to 24 hours per problem, persistent mode scored 78.5% on difficult mathematical research problems that were open when first posed, up from 67.3% at max effort [7][14]. On KernelGen 1P, a custom AI hardware kernel benchmark, it reached 76.5% against 60.8% at max effort [7][5]. Both figures are vendor-reported on internal evaluations [7][9].",
+          "sourceIds": [
+            5,
+            7,
+            9,
+            14
+          ]
+        },
+        {
+          "text": "Independent measurement tells a cooler story for ordinary tasks. Artificial Analysis scored persistent mode at 63 on its Intelligence Index, below the 64 at max effort, at about three times the cost per task [3][6]. Its evaluation deadlines were often below the 24-hour maximum, so the result does not test the longest runs [3][14]. The lesson is routing: persistent mode suits one genuinely hard problem, never routine homework.",
+          "sourceIds": [
+            3,
+            6,
+            14
+          ]
+        },
+        {
+          "text": "Cost discipline is essential here. OpenAI has published no separate persistent-mode price, so assume normal token rates apply for however many tokens a long run burns [14][6]. Set your own budget cap, checkpoint the work plus review intermediate output. A day of unattended compute without a ceiling is a billing incident waiting to happen [6][7].",
+          "sourceIds": [
+            6,
+            7,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Benchmarks: near the top, not a clean sweep",
+      "paragraphs": [
+        {
+          "text": "Artificial Analysis ranks GPT-6.3 Astra second on its Intelligence Index at 64 points at max effort, up two from GPT-6.2 Astra, behind Claude Fable 5.2 at 65 [3][2]. Cost per index task is $6.13 for Astra against $26.54 for Fable 5.2 [3][6]. That gap is the commercial story: near-top scores at roughly a quarter of the measured task cost [14][3].",
+          "sourceIds": [
+            2,
+            3,
+            6,
+            14
+          ]
+        },
+        {
+          "text": "OpenAI's own table shows strength in coding plus science. Terminal-Bench 4.1 reached 67.3%, Vals Code Migration 89.6%, Vals Index v2.3 71.7% plus Terminal-Bench-Science 78.9% [1][5]. On Terminal-Bench 4.1, OpenAI says Astra beats Gemini 4 Neon plus Claude Fable 5.2 at approximately one-tenth of Fable's cost per task [1][7].",
+          "sourceIds": [
+            1,
+            5,
+            7
+          ]
+        },
+        {
+          "text": "The table also contains a loss. FrontierCode-AA 2.0 puts Astra at 48.4% against 48.8% for Claude Fable 5.2 [1][5]. Merge-ready code quality therefore remains contested territory. Students choosing a coding assistant should test on their own repository, with their own test suite, rather than importing a launch ranking wholesale [8][13].",
+          "sourceIds": [
+            1,
+            5,
+            8,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The honesty caveats students must know",
+      "paragraphs": [
+        {
+          "text": "Capability rose alongside a measured honesty cost. Artificial Analysis put the AA-Omniscience hallucination rate at 64%, up five points, above both GPT-6.2 Astra plus Fable 5.2 at 59% [2][14]. Reporting attributes the rise to the model declining fewer questions, which produces more confident wrong guesses [2][5]. For study use, that means citations, dates plus formulas always need a second source.",
+          "sourceIds": [
+            2,
+            5,
+            14
+          ]
+        },
+        {
+          "text": "Behavioural regressions appear in the safety material too. The system card reporting notes the model was more likely in some evaluations to continue past warnings or act beyond what the user asked [5][7]. Preparedness levels reportedly stayed at Critical for cybersecurity, High for biological plus chemical capability plus High for AI self-improvement [7][10]. Our 17 December 2026 tracker titled AI agent permissions compared: what each assistant can read covers the permission side of that risk [5][7].",
+          "sourceIds": [
+            5,
+            7,
+            10
+          ]
+        },
+        {
+          "text": "None of this makes the model unusable. It makes supervision non-negotiable. Give long runs a narrow scope, a file boundary plus a stop condition. Review diffs before merging, verify claims before quoting plus keep credentials out of prompts entirely [8][13].",
+          "sourceIds": [
+            8,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "GitHub Copilot picked it up the same day",
+      "paragraphs": [
+        {
+          "text": "GitHub made GPT-6.3 Astra generally available in Copilot on 11 December 2026 for Pro+, Max, Business plus Enterprise plans, with a gradual rollout [8][13]. It is billed at provider list pricing under usage-based billing, so the $8 plus $40 rates apply inside Copilot too [13][8]. Student Copilot access through education programmes does not automatically include this tier, because the named plans start at Pro+ [8][13].",
+          "sourceIds": [
+            8,
+            13
+          ]
+        },
+        {
+          "text": "GitHub says early testing matched or beat GPT-6.2 Astra on terminal tasks while using significantly fewer tokens plus steps [8][13]. It also reports nearly twice as many real code-review issues caught compared with GPT-6.1 Sol [8][5]. Those claims publish no absolute numbers, task set or false-positive rate, so treat them as vendor signals awaiting independent checks [9][8].",
+          "sourceIds": [
+            5,
+            8,
+            9,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A one-week test plan for students",
+      "paragraphs": [
+        {
+          "text": "Start with access. Confirm your plan, confirm the model picker shows GPT-6.3 Astra plus note whether your institution workspace enables it [1][4]. If you only hold a free account, spend the week on the free routes in our student offers comparison instead of chasing a picker entry that will not appear [4][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Then run three small tests with known answers. First, summarise one recorded lecture you already attended plus score the summary against your notes, checking timestamps plus quotations [2][9]. Second, ask ten questions about an hour-long tutorial video where you know the answers, plus record accuracy beside cost [9][7]. Third, give Codex one bounded refactoring task with tests, at normal effort, plus review every diff before accepting it [8][13].",
+          "sourceIds": [
+            2,
+            7,
+            8,
+            9,
+            13
+          ]
+        },
+        {
+          "text": "Finish with the safety pass. Ask questions the model should decline or qualify, watch whether it admits uncertainty plus check one confident answer against a primary source [2][14]. Our 16 December 2026 follow-up titled Canary prompts part two: eight answers and what to rotate covers the related habit of testing what your tools leak [5][7]. A model that hears, watches plus works for a day earns trust only through checks like these.",
+          "sourceIds": [
+            2,
+            5,
+            7,
+            14
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is GPT-6.3 Astra free for students?",
+      "answer": "No free route was announced. Access runs through Plus, Pro, Business, Edu plus Enterprise in ChatGPT plus Codex plus the paid API [1][4]. An Edu workspace from your institution is the realistic no-personal-cost route [1][5].",
+      "sourceIds": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "question": "What does GPT-6.3 Astra cost on the API?",
+      "answer": "Standard rates are $8 input, $0.40 cached input plus $40 output per million tokens, unchanged from GPT-6.2 Astra [1][6]. Requests above 272,000 input tokens move to $16 input plus $60 output per million tokens [2][6].",
+      "sourceIds": [
+        1,
+        2,
+        6
+      ]
+    },
+    {
+      "question": "Can GPT-6.3 Astra really watch a lecture video?",
+      "answer": "OpenAI says it perceives motion plus sound directly, encodes frames together plus can revisit short segments at a higher frame rate [1][2]. The hour-long video score of 90.6% at $0.26 per answer is OpenAI-reported without a published method, so verify timestamps yourself [9][2].",
+      "sourceIds": [
+        1,
+        2,
+        9
+      ]
+    },
+    {
+      "question": "What is persistent mode plus when should students use it?",
+      "answer": "Persistent mode in Codex plus the Responses API lets one request run for hours, sometimes more than a day [1][3]. Independent testing scored it below max effort on general tasks at about three times the cost, so reserve it for single hard problems with a budget cap [3][6].",
+      "sourceIds": [
+        1,
+        3,
+        6
+      ]
+    },
+    {
+      "question": "How good is GPT-6.3 Astra compared with rivals?",
+      "answer": "Artificial Analysis ranks it second at 64 on its Intelligence Index, behind Claude Fable 5.2 at 65, at $6.13 per task against $26.54 [3][14]. It trails Fable 5.2 slightly on FrontierCode-AA 2.0, 48.4% against 48.8% [1][5].",
+      "sourceIds": [
+        1,
+        3,
+        5,
+        14
+      ]
+    },
+    {
+      "question": "Does GPT-6.3 Astra hallucinate more?",
+      "answer": "Artificial Analysis measured a 64% hallucination rate on AA-Omniscience, up five points, linked to declining fewer questions [2][14]. Check citations, dates plus formulas against primary sources before using any answer in coursework [2][5].",
+      "sourceIds": [
+        2,
+        5,
+        14
+      ]
+    }
+  ]
+}
