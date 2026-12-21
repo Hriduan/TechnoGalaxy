@@ -36,7 +36,16 @@ test('Admin-authored stories use the unchanged public template and stay out of a
     input.sections = Array.from({ length: 100 }, (_, i) => ({ heading: 'Section heading ' + (i + 1), paragraphs: ['A useful source-linked explanation for section number ' + (i + 1) + '.'], sourceIds: [i + 1] }));
     input.images = Array.from({ length: 20 }, (_, i) => ({ ...input.cover, afterSection: i * 4 }));
     const row = { slug: 'admin-template-test-12345678', id: '12345678-1234-1234-1234-123456789abc', owner_id: 'editor_one', public_slug: 'a-professional-technology-story' };
-    for (const file of articleFiles(row, validatePost(input), 'First contributor', '2026-10-10T10:30:00.000Z')) {
+    const newestPublishedAt = fs.readdirSync(path.join(source, 'blogposts'), { withFileTypes: true })
+      .filter(entry => entry.isDirectory())
+      .reduce((latest, entry) => {
+        const articlePath = path.join(source, 'blogposts', entry.name, 'article.json');
+        if (!fs.existsSync(articlePath)) return latest;
+        const publishedAt = Date.parse(JSON.parse(fs.readFileSync(articlePath, 'utf8')).datePublished);
+        return Number.isFinite(publishedAt) ? Math.max(latest, publishedAt) : latest;
+      }, Date.now());
+    const testPublishedAt = new Date(newestPublishedAt + 1).toISOString();
+    for (const file of articleFiles(row, validatePost(input), 'First contributor', testPublishedAt)) {
       const destination = path.join(dir, file.path); fs.mkdirSync(path.dirname(destination), { recursive: true }); fs.writeFileSync(destination, file.content, file.encoding === 'base64' ? 'base64' : 'utf8');
     }
     // Include another existing legacy bundle: all redirects, not only this test's first fixture, must be checked correctly.

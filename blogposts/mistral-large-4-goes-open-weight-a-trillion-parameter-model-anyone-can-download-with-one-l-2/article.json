@@ -1,6 +1,7 @@
 {
   "slug": "mistral-large-4-goes-open-weight-a-trillion-parameter-model-anyone-can-download-with-one-l-2",
   "publicSlug": "mistral-large-4-goes-open-weight-a-trillion-parameter-model-anyone-can-download-with-one-l-2",
+  "redirectTo": "mistral-large-4-goes-open-weight-a-trillion-parameter-model-anyone-can-download-with-one-l",
   "title": "Mistral Large 4 goes open weight: a trillion-parameter model anyone can download, with one licence condition",
   "description": "Mistral published the weights of Large 4 on 29 October 2026. The trillion-parameter model nicknamed Le Chonk can now be downloaded from Hugging Face and run on private infrastructure. Mistral's own scores lead open models on coding while independent testing ranks it second on coding and third on cyber defence. The licence is a modified MIT licence with one condition. Businesses that operate a mode",
   "category": "ai",

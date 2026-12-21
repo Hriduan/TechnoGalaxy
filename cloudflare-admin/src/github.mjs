@@ -26,6 +26,7 @@ export async function readArticle(env, slug, send = fetch) {
   const file = await api(`/contents/blogposts/${slug}/article.json?ref=${encodeURIComponent(branch)}`, 'GET', undefined, true);
   if (!file) fail(404, 'This article is not in the repository.');
   const article = decode(file);
+  if (article.redirectTo) fail(409, 'This article address redirects to its canonical article and cannot be edited.');
   if (article.slug !== slug || !Array.isArray(article.sections) || !Array.isArray(article.sources)) fail(400, 'This article is not in the supported article format.');
   return article;
 }
@@ -40,15 +41,20 @@ export async function catalog(env, send = fetch) {
   const tree = await api(`/git/trees/${encodeURIComponent(branch)}?recursive=1`);
   if (tree.truncated) fail(503, 'The repository catalog is too large for a complete listing. Contact the owner.');
   const items = tree.tree.filter(x => x.type === 'blob' && /^blogposts\/[a-z0-9]+(?:-[a-z0-9]+)*\/article\.json$/.test(x.path)).map(x => ({ slug: x.path.split('/')[1] }));
-  // This optional, stale-safe title index is parsed as JSON, never executed.
+  // This optional public index is parsed as JSON, never executed.
   const index = await api(`/contents/assets/js/public-data.js?ref=${encodeURIComponent(branch)}`, 'GET', undefined, true);
+  let publishedBundleSlugs;
   if (index?.content) {
     try { const text = new TextDecoder().decode(Uint8Array.from(atob(index.content.replace(/\s/g, '')), c => c.charCodeAt(0)));
       const titles = JSON.parse(text.replace(/^window\.TG_POSTS\s*=\s*/, '').replace(/;\s*$/, ''));
-      for (const item of items) item.title = titles.find(p => p.slug === item.slug)?.title || item.slug;
+      if (Array.isArray(titles)) {
+        const titleBySlug = new Map(titles.map(p => [p.bundleSlug || p.slug, p.title]));
+        for (const item of items) item.title = titleBySlug.get(item.slug) || item.slug;
+        if (titles.every(p => p && typeof p.bundleSlug === 'string')) publishedBundleSlugs = new Set(titles.map(p => p.bundleSlug));
+      }
     } catch { /* Slugs remain a complete, usable list. */ }
   }
-  return items;
+  return publishedBundleSlugs ? items.filter(item => publishedBundleSlugs.has(item.slug)) : items;
 }
 export async function publicArticleDates(env,send=fetch){
   const {api,branch}=githubClient(env,send);
@@ -90,6 +96,7 @@ export async function publishToGitHub(env, row, post, displayName, send = fetch,
   const { api, branch } = githubClient(env, send), { parent, baseTree } = await headOf(api, branch);
   const file = await api(`/contents/blogposts/${row.slug}/article.json?ref=${parent}`, 'GET', undefined, true);
   const current = file ? decode(file) : null;
+  if(current?.redirectTo)fail(409,'This article address redirects to its canonical article and cannot be edited.');
   if(current&&current.slug!==row.slug)fail(409,'Article namespace mismatch.');
   if (current && !master && !isSharedOriginal(row.slug) && (current.publicationChannel !== 'restricted-admin' || current.adminOrigin?.postId !== row.id || current.adminOrigin?.ownerId !== row.owner_id)) fail(403, 'You cannot modify this article.');
   if (!current && row.published_at) fail(409, 'The published article was moved or removed. Contact the master admin.');

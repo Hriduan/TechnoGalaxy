@@ -16,8 +16,16 @@ for(const file of walk(out).filter(f=>f.endsWith('.html'))){
  htmlCount++;
 }
 const sitemap=fs.readFileSync(path.join(out,'sitemap.xml'),'utf8'),urls=[...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(x=>x[1]);assert.equal(new Set(urls).size,urls.length);
-const published=fs.readdirSync(path.join(root,'blogposts')).filter(d=>fs.existsSync(path.join(root,'blogposts',d,'article.json'))).map(d=>JSON.parse(fs.readFileSync(path.join(root,'blogposts',d,'article.json'))));
+const bundles=fs.readdirSync(path.join(root,'blogposts')).filter(d=>fs.existsSync(path.join(root,'blogposts',d,'article.json'))).map(d=>JSON.parse(fs.readFileSync(path.join(root,'blogposts',d,'article.json'))));
+const published=bundles.filter(p=>!p.redirectTo);
 for(const p of published)assert(urls.includes(origin+'/blogposts/'+(p.publicSlug||p.slug)+'/'),p.slug+': sitemap omission');
+for(const p of bundles.filter(article=>article.redirectTo)){
+ const target=published.find(article=>article.slug===p.redirectTo);assert(target,p.slug+': redirect target missing');
+ const targetSlug=target.publicSlug||target.slug,redirect=fs.readFileSync(path.join(out,'blogposts',p.slug,'index.html'),'utf8');
+ assert(redirect.includes(`http-equiv="refresh" content="0;url=../../blogposts/${targetSlug}/"`),p.slug+': redirect destination mismatch');
+ assert(redirect.includes(`<link rel="canonical" href="${origin}/blogposts/${targetSlug}/">`),p.slug+': redirect canonical mismatch');
+ assert(!urls.includes(origin+'/blogposts/'+p.slug+'/'),p.slug+': redirect must not be in sitemap');
+}
 assert.equal(urls.filter(u=>u.startsWith(origin+'/blogposts/')).length,published.length);
 for(const route of ['/','/articles/','/updates/','/students/','/author/hriduan-omor-siam/','/about/','/editorial/','/contact/','/privacy/','/terms/'])assert(urls.includes(origin+route),route);
 console.log(`PASS: ${htmlCount} HTML documents; ${redirects} preserved redirect documents; zero missing/duplicate/conflicting canonicals or duplicate titles/descriptions; ${articles} NewsArticle + BreadcrumbList pages; intrinsic image dimensions and priority covers; ${urls.length} sitemap URLs include exactly ${published.length} published articles.`);

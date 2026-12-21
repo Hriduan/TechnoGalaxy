@@ -17,6 +17,7 @@ export function validateArticle(p, file, categories) {
     if (key === 'publicSlug' && p[key] === undefined) continue;
     if (typeof p[key] !== 'string' || !slug.test(p[key]) || (key === 'publicSlug' && p[key].length > 100)) fail(key, 'expected a lowercase hyphenated route');
   }
+  if (p.redirectTo !== undefined && (typeof p.redirectTo !== 'string' || !slug.test(p.redirectTo) || p.redirectTo === p.slug)) fail('redirectTo', 'expected a different lowercase article slug');
   if (p.slug !== path.basename(path.dirname(file))) fail('slug', 'must match the source bundle directory');
   if (!Object.hasOwn(categories, p.category)) fail('category', 'expected a configured topic key');
   for (const key of ['title', 'description', 'image', 'thumbnail']) if (typeof p[key] !== 'string' || !p[key].trim()) fail(key, 'expected a nonempty string');

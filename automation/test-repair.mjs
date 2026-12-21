@@ -36,7 +36,8 @@ test('Publisher input errors identify file and field without rejecting valid Uni
   const p=JSON.parse(fs.readFileSync(file)),cfg=JSON.parse(fs.readFileSync('src/config.json'));validateArticle(p,file,cfg.categories);
   validateArticle({...p,title:'日本語 — engineering & technology'},file,cfg.categories);
   validateArticle({...p,images:[]},file,cfg.categories); // valid cover-only article
-  for(const [field,value] of [['images',undefined],['sections',[]],['dateModified','2026-01-01'],['slug','../outside'],['category','__proto__']])assert.throws(()=>validateArticle({...p,[field]:value},file,cfg.categories),e=>e.message.includes(file)&&e.message.includes(field));
+  validateArticle({...p,redirectTo:'valid-article-target'},file,cfg.categories);
+  for(const [field,value] of [['images',undefined],['sections',[]],['dateModified','2026-01-01'],['slug','../outside'],['redirectTo',p.slug],['category','__proto__']])assert.throws(()=>validateArticle({...p,[field]:value},file,cfg.categories),e=>e.message.includes(file)&&e.message.includes(field));
 });
 test('Publishing rejects symlinks before copying source assets',()=>{
   const dir=fs.mkdtempSync(path.join(os.tmpdir(),'tg-symlink-'));
