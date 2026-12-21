@@ -27,7 +27,7 @@ dialog.agent-confirm{width:min(92vw,520px);max-height:85vh;overflow:auto;padding
 .author-preview-wrap[data-image-kind=logo] .author-image-preview{object-fit:contain;padding:24px}
 .author-badge-preview{position:absolute;left:50%;bottom:-16px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;box-sizing:border-box;width:max-content;max-width:calc(100% + 16px);padding:10px 14px;border:1px solid var(--line);border-radius:14px;background:color-mix(in srgb,var(--panel) 94%,transparent);color:var(--ink);font-size:14px;font-weight:600;line-height:1.5;overflow-wrap:anywhere;backdrop-filter:blur(8px)}
 .author-badge-preview::before{content:"";width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:var(--accent);box-shadow:0 0 10px #17634b50}
-</style></head><body>
+</style><style nonce="__NONCE__">.offer-list-row{display:flex;align-items:stretch;gap:8px}.offer-list-row>.post-item{flex:1;min-width:0}.offer-order-controls{display:flex;flex-direction:column;gap:6px}.offer-order-controls .btn{min-height:44px;padding:8px 10px}</style></head><body>
 <header class="top"><div class="bar"><div class="brand">TechnoGalaxy<small>EDITORIAL DESK</small></div><span id="private-badge" class="badge">INVITATION ONLY</span><div id="top-actions" class="top-actions" hidden><span class="account" id="account"></span><button class="btn" id="logout" type="button">Sign out</button></div></div></header>
 <main class="wrap"><div id="status" class="status" role="status" aria-live="polite"></div>
 <nav id="admin-navigation" class="admin-navigation" aria-label="Private admin pages" hidden><a class="btn" href="/muser_faw/">Editorial desk</a><button class="btn" type="button" id="author-settings-link" hidden>Author</button><a class="btn" href="/muser_faw/published">Published news</a><a class="btn" href="/muser_faw/scheduled">Scheduled news</a><a class="btn" id="offers-link" href="/muser_faw/#offers-desk">Student offers</a><a class="btn" id="reviews-link" href="/muser_faw/reviews" hidden>Approval inbox</a><a class="btn" id="admin-control-link" href="/muser_faw/admin-control" hidden>Admin control</a></nav>
@@ -322,7 +322,7 @@ async function start() {
   await configureApproval(me);applyGrantedAccess();
   try{await refreshList();}catch(e){status('Articles could not load: '+e.message,true);} const openId=new URL(location.href).searchParams.get('open');if(openId&&/^[a-f0-9-]{36}$/.test(openId)){openEditor(await api('/posts/'+openId));history.replaceState(null,'','/muser_faw/');}
   await refreshOffers();
-  $('offer-scope').textContent = role === 'master' ? 'Master: manage every admin’s student offers.' : 'Contributor: manage only offers created by your own account.';
+  $('offer-scope').textContent = (role === 'master' ? 'Owner: reorder the visible offers list; this controls the public order.' : 'Admin: reorder your own offers; other admins’ relative positions are preserved.') + ' Use Move up and Move down to set the public order. Base decisions on current provider terms and verified benefits; offer popularity is not tracked, so this is not a popularity ranking.';
   $('traffic-panel').hidden = role !== 'master'; if (role === 'master') await loadTraffic();
   if(role==='reviewer')$('scope-text').textContent='Approval admin: owner-granted abilities for your own content, plus allowed Muse reviews when approval is on. No owner controls, traffic or original-article imports.';
   if(location.hash==='#offers-desk'){$('offers-desk').scrollIntoView({block:'start'});$('offers-heading').focus();}
@@ -432,7 +432,7 @@ async function loadTraffic(){
   } catch(e){$('traffic-result').textContent=e.message}
 }
 $('refresh-traffic').addEventListener('click',()=>action(loadTraffic));
-let offerRows=[], selectedOffer=null, offerDirty=false;
+let offerRows=[], selectedOffer=null, offerDirty=false, offerOrderRevision=null;
 function offerDate(v){return v?new Date(v).toISOString().slice(0,16):''}
 function openOffer(row=null){ selectedOffer=row; const offer=row?.offer||{}; $('offer-editor').reset();
   for(const key of ['title','provider','benefit','eligibility','regions','url','sourceUrl','checkedOn']) $('offer-'+key).value=offer[key]||'';
@@ -443,13 +443,22 @@ async function refreshOffers(){
  if(grantedAccess?.manageOffers===false){applyGrantedAccess();return false;}
  $('offers-readiness').textContent='Loading student offers…';
  try{
-  const result=await api('/offers');offerRows=result.offers;$('offer-list').replaceChildren();
-  for(const row of offerRows){const b=el('button','','post-item');b.type='button';b.append(el('strong',row.offer?.title||'Listing needs owner review'),el('small',(row.published?(row.endsAt&&row.endsAt<Date.now()?'Expired':row.startsAt>Date.now()?'Scheduled':'Published'):'Private draft')+(row.offer?.isFree===true?' · Free':row.offer?.isDiscounted===true?' · Student discount':'')));b.addEventListener('click',()=>action(async()=>{if(offerDirty&&!await ask('Discard unsaved offer changes?'))return;openOffer(row)}));$('offer-list').append(b);}
+  const result=await api('/offers');offerRows=result.offers;offerOrderRevision=result.orderRevision;$('offer-list').replaceChildren();
+  offerRows.forEach((row,index)=>{const entry=el('div','','offer-list-row'),b=el('button','','post-item');b.type='button';b.append(el('strong',row.offer?.title||'Listing needs owner review'),el('small',(row.published?(row.endsAt&&row.endsAt<Date.now()?'Expired':row.startsAt>Date.now()?'Scheduled':'Published'):'Private draft')+(row.offer?.isFree===true?' · Free':row.offer?.isDiscounted===true?' · Student discount':'')));b.addEventListener('click',()=>action(async()=>{if(offerDirty&&!await ask('Discard unsaved offer changes?'))return;openOffer(row)}));entry.append(b);
+   const controls=el('div','','offer-order-controls');for(const [label,offset]of[['Move up',-1],['Move down',1]]){const move=el('button',label,'btn');move.type='button';move.disabled=index+offset<0||index+offset>=offerRows.length;move.setAttribute('aria-label',label+' '+(row.offer?.title||'offer'));move.addEventListener('click',()=>action(()=>moveOffer(index,offset)));controls.append(move);}entry.append(controls);$('offer-list').append(entry);
+  });
   if(!offerRows.length)$('offer-list').append(el('p','No offers yet. Add only genuine, checked provider offers.','hint'));
   $('offers-readiness').textContent='Student offers ready · '+offerRows.length+' saved listing'+(offerRows.length===1?'':'s')+'.';return true;
  }catch(e){$('offers-readiness').textContent='Student offers could not load: '+e.message+' Use Refresh offers after the owner resolves the problem. Existing records are not deleted.';return false;}
 }
 $('refresh-offers').addEventListener('click',()=>action(refreshOffers));
+async function moveOffer(index,offset){
+ const next=[...offerRows],target=index+offset;if(target<0||target>=next.length)return;
+ [next[index],next[target]]=[next[target],next[index]];
+ await api('/offers/order',{method:'POST',body:JSON.stringify({ids:next.map(row=>row.id),revision:offerOrderRevision})});
+ if(await refreshOffers())status('Offer order saved. This is a manual editorial order, not a popularity ranking.');
+ else status('Offer order saved, but the list could not refresh. Use Refresh offers before making another change.',true);
+}
 $('offers-link').addEventListener('click',event=>{if(!$('desk').hidden){event.preventDefault();$('offers-desk').scrollIntoView({block:'start'});$('offers-heading').focus();}});
 $('offer-isFree').addEventListener('change',()=>{if($('offer-isFree').checked)$('offer-isDiscounted').checked=false;});
 $('offer-isDiscounted').addEventListener('change',()=>{if($('offer-isDiscounted').checked)$('offer-isFree').checked=false;});

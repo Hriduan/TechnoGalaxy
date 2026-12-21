@@ -6,7 +6,7 @@ import {registry, accountView, saveAccount, permissions, can, requirePermission,
 import { contactView, saveContact } from './contact.mjs';
 import page from './admin.html';
 import { policy, isTarget, reviewer as canReview, validApproval, needsApproval, requestApproval, controlView, setPolicy, reviewRows, audit } from './approvals.mjs';
-import { cleanSlug, safeAddress, categories, addCategory, offersApi, publicOffers, offersStorage, OFFERS_RELEASE, traffic } from './features.mjs';
+import { cleanSlug, safeAddress, categories, addCategory, offersApi, reorderOffers, publicOffers, offersStorage, OFFERS_RELEASE, traffic } from './features.mjs';
 import { PREFIX, CATEGORIES, HttpError, fail, equal, random, sha256, passwordHash, validatePost, imageOptions, editableArticle, assertPublishable } from './security.mjs';
 import { publishToGitHub, readArticle, catalog, deleteFromGitHub, publicArticleDates } from './github.mjs';
 const COOKIE = '__Secure-tg_editor';
@@ -259,6 +259,11 @@ async function route(request, env, githubFetch) {
   if (pathname === PREFIX + '/api/categories' && request.method === 'POST') {requirePermission(user,'addCategories');return json(await addCategory(env, await body(request, 4096), user, githubFetch), 201);}
   if (pathname === PREFIX + '/api/traffic' && request.method === 'GET') { requireMaster(user); return json(await traffic(env)); }
   if(pathname === PREFIX + '/api/offers/health' && request.method === 'GET'){requirePermission(user,'manageOffers');return json(await offersStorage(env));}
+  if(pathname===PREFIX+'/api/offers/order'){
+    requirePermission(user,'manageOffers');
+    if(request.method!=='POST')fail(405,'Method not allowed.');
+    return json(await reorderOffers(env,user,await body(request,12000)));
+  }
   const offerMatch = pathname.match(/^\/muser_faw\/api\/offers(?:\/([a-f0-9-]{36})(?:\/(delete|unpublish))?)?$/);
   if (offerMatch) {
     requirePermission(user,'manageOffers');

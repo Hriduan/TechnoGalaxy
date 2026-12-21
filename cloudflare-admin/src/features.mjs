@@ -47,11 +47,13 @@ export function offerInput(value) {
   if(!/^\d{4}-\d{2}-\d{2}$/.test(result.checkedOn) || !Number.isFinite(Date.parse(result.checkedOn)) || new Date(result.checkedOn).toISOString().slice(0,10)!==result.checkedOn || result.checkedOn>new Date().toISOString().slice(0,10)) fail(400,'Use a real last-checked date, not a future date.');
   return result;
 }
-export const OFFERS_RELEASE = '2026-10-offers-repair-1';
+export const OFFERS_RELEASE = '2026-12-offers-order-1';
 export async function offersStorage(env) {
   try {
     if(!env.DB) throw Error('Missing DB');
-    await env.DB.prepare('SELECT id,owner_id,version,body,published_body,starts_at,ends_at,created_at,updated_at,deleted_at FROM student_offers LIMIT 0').all();
+    await env.DB.prepare('SELECT id,owner_id,version,body,published_body,starts_at,ends_at,created_at,updated_at,deleted_at,sort_order FROM student_offers LIMIT 0').all();
+    const order=await env.DB.prepare('SELECT revision FROM student_offer_order WHERE id=1').first();
+    if(!Number.isSafeInteger(order?.revision)) throw Error('Missing offer ordering revision');
   } catch {
     const error=new HttpError(503,'Student offers storage is not ready. The owner must verify the existing DB binding and apply pending D1 migrations; do not create a replacement database.');
     error.code='OFFERS_STORAGE_UNAVAILABLE';throw error;
@@ -68,7 +70,7 @@ function publishedOffer(raw) {
 }
 export async function publicOffers(env) {
   await offersStorage(env);
-  const now=Date.now(); const rows=await env.DB.prepare('SELECT id,published_body,starts_at,ends_at FROM student_offers WHERE deleted_at IS NULL AND published_body IS NOT NULL AND starts_at <= ? AND (ends_at IS NULL OR ends_at > ?) ORDER BY updated_at DESC LIMIT 1000').bind(now,now).all();
+  const now=Date.now(); const rows=await env.DB.prepare('SELECT id,published_body,starts_at,ends_at FROM student_offers WHERE deleted_at IS NULL AND published_body IS NOT NULL AND starts_at <= ? AND (ends_at IS NULL OR ends_at > ?) ORDER BY sort_order ASC, updated_at DESC, id ASC LIMIT 1000').bind(now,now).all();
   const offers=[];let unavailable=0;
   for(const r of rows.results){const offer=publishedOffer(r.published_body);if(!offer){unavailable++;continue;}offers.push({...offer,id:r.id,startsAt:r.starts_at||null,endsAt:r.ends_at});}
   return {service:'technogalaxy-student-offers',release:OFFERS_RELEASE,offers,partial:unavailable>0,updatedAt:new Date().toISOString()};
@@ -76,8 +78,8 @@ export async function publicOffers(env) {
 export async function offersApi(env,user,id,operation,input) {
   await offersStorage(env);
   if(!id && operation==='list') {
-    const rows= user.role==='master' ? await env.DB.prepare('SELECT * FROM student_offers WHERE deleted_at IS NULL ORDER BY updated_at DESC LIMIT 1000').all() : await env.DB.prepare('SELECT * FROM student_offers WHERE owner_id=? AND deleted_at IS NULL ORDER BY updated_at DESC LIMIT 200').bind(user.id).all();
-    return {offers:rows.results.map(r=>({id:r.id,ownerId:r.owner_id,version:r.version,offer:(()=>{try{return JSON.parse(r.body)}catch{return null}})(),published:!!r.published_body,startsAt:r.starts_at,endsAt:r.ends_at,updatedAt:r.updated_at}))};
+    const rows= user.role==='master' ? await env.DB.prepare('SELECT *, (SELECT revision FROM student_offer_order WHERE id=1) AS order_revision FROM student_offers WHERE deleted_at IS NULL ORDER BY sort_order ASC, updated_at DESC, id ASC LIMIT 1000').all() : await env.DB.prepare('SELECT *, (SELECT revision FROM student_offer_order WHERE id=1) AS order_revision FROM student_offers WHERE owner_id=? AND deleted_at IS NULL ORDER BY sort_order ASC, updated_at DESC, id ASC LIMIT 200').bind(user.id).all();
+    return {orderRevision:rows.results[0]?.order_revision??null,offers:rows.results.map(r=>({id:r.id,ownerId:r.owner_id,version:r.version,offer:(()=>{try{return JSON.parse(r.body)}catch{return null}})(),published:!!r.published_body,startsAt:r.starts_at,endsAt:r.ends_at,updatedAt:r.updated_at}))};
   }
   let row;
   if(id) {
@@ -110,9 +112,23 @@ export async function offersApi(env,user,id,operation,input) {
   } else {
     const count=await env.DB.prepare('SELECT COUNT(*) AS n FROM student_offers WHERE owner_id=? AND deleted_at IS NULL').bind(user.id).first();
     if(count.n>=(user.role==='master'?1000:200)) fail(400,'Your stored-offer limit has been reached.');
-    id=crypto.randomUUID();await env.DB.prepare('INSERT INTO student_offers (id,owner_id,body,published_body,starts_at,ends_at,created_at,updated_at) VALUES (?,?,?,?,?,?,?,?)').bind(id,user.id,JSON.stringify(offer),publish?JSON.stringify(offer):null,starts,ends,now,now).run();
+    id=crypto.randomUUID();const order=await env.DB.prepare('SELECT COALESCE(MIN(sort_order),0)-1 AS value FROM student_offers WHERE deleted_at IS NULL').first();await env.DB.prepare('INSERT INTO student_offers (id,owner_id,body,published_body,starts_at,ends_at,created_at,updated_at,sort_order) VALUES (?,?,?,?,?,?,?,?,?)').bind(id,user.id,JSON.stringify(offer),publish?JSON.stringify(offer):null,starts,ends,now,now,order.value).run();
   }
   return {id,version:(row?.version||0)+1,message:publish?(starts>Date.now()?'Offer scheduled. It appears automatically when its start time arrives.':'Offer published. The public listing updates immediately.'):'Offer draft saved. Any previously published version remains unchanged.'};
+}
+export async function reorderOffers(env,user,input) {
+  await offersStorage(env);
+  if(!input||typeof input!=='object'||Array.isArray(input)||!Number.isSafeInteger(input.revision)||input.revision<1||!Array.isArray(input.ids)||input.ids.length>1000||input.ids.some(id=>typeof id!=='string'||!/^[a-f0-9-]{36}$/.test(id))||new Set(input.ids).size!==input.ids.length) fail(400,'Provide the current order revision and a unique list of valid offer IDs.');
+  const all=await env.DB.prepare('SELECT id,owner_id,sort_order FROM student_offers WHERE deleted_at IS NULL ORDER BY sort_order ASC, id ASC').all();
+  const rows=all.results, visible=user.role==='master'?rows.slice(0,1000):rows.filter(row=>row.owner_id===user.id);
+  const expected=visible.map(row=>row.id),received=new Set(input.ids);
+  if(received.size!==expected.length||expected.some(id=>!received.has(id))) fail(409,'Offers changed in another tab. Refresh the offers list before rearranging.');
+  const slots=visible.map(row=>row.sort_order);
+  if(new Set(slots).size!==slots.length) fail(503,'Offer ordering needs owner review. Existing offer order was not changed.');
+  const statements=[env.DB.prepare('UPDATE student_offer_order SET revision=revision+1 WHERE id=1 AND revision=?').bind(input.revision),...input.ids.map((id,index)=>env.DB.prepare('UPDATE student_offers SET sort_order=? WHERE id=? AND deleted_at IS NULL AND EXISTS (SELECT 1 FROM student_offer_order WHERE id=1 AND revision=?)').bind(slots[index],id,input.revision+1))];
+  const results=await env.DB.batch(statements);
+  if(!results[0].meta.changes) fail(409,'Offers changed in another tab. Refresh the offers list before rearranging.');
+  return {ok:true,message:'Offer order saved.'};
 }
 export async function traffic(env,send=fetch) {
   if(!env.ANALYTICS_TOKEN || !env.ANALYTICS_ZONE_ID) return {configured:false,message:'Connect a read-only Cloudflare Analytics token and this website’s Zone ID to display traffic. No visitor tracking code is installed.'};

@@ -35,3 +35,18 @@ test('Live verification distinguishes healthy empty feed, missing backend, secur
 test('Admin retains Free, discount, refresh and unpublish controls; startup cannot depend on the articles list',()=>{
  const html=fs.readFileSync(new URL('../src/admin.html',import.meta.url),'utf8');for(const id of ['offers-link','offers-readiness','refresh-offers','offer-isFree','offer-isDiscounted','unpublish-offer'])assert(html.includes('id="'+id+'"'));assert(html.includes("try{await refreshList();}catch"));assert(html.includes('await refreshOffers();'));assert(!html.includes("if(grantedAccess.manageOffers===false)$('offers-desk').hidden=true"));
 });
+test('Offer ordering preserves editor ownership, keeps other offers in place, and publishes the owner order',async t=>{
+ const h=await createHarness();t.after(()=>h.dispose());const one=await h.login(),two=await h.login('editor_two','192.0.2.34'),owner=await h.login('master_owner','192.0.2.35');
+ const create=async user=>{const r=await h.request('/api/offers',{...user,method:'POST',body:{offer:checked,publish:true,confirmed:true}});assert.equal(r.status,200,await r.clone().text());return(await r.json()).id;};
+ const first=await create(one),second=await create(one),other=await create(two);
+ const publicIds=async()=>(await(await publicRequest(h)).json()).offers.map(row=>row.id);
+ const original=await publicIds(),own=[first,second].filter(id=>original.includes(id)).reverse(),editorList=await(await h.request('/api/offers',one)).json();
+ assert.equal((await h.request('/api/offers/order',{...one,method:'POST',body:{ids:own,revision:editorList.orderRevision}})).status,200);
+ const afterEditor=await publicIds(),expected=[...original],slots=original.map((id,index)=>id===first||id===second?index:-1).filter(index=>index!==-1);
+ slots.forEach((slot,index)=>expected[slot]=own[index]);assert.deepEqual(afterEditor,expected);assert(afterEditor.includes(other));
+ assert.equal((await h.request('/api/offers/order',{...one,method:'POST',body:{ids:own,revision:editorList.orderRevision}})).status,409);
+ const ownerList=await(await h.request('/api/offers',owner)).json(),all=ownerList.offers.map(row=>row.id).reverse();
+ assert.equal((await h.request('/api/offers/order',{...owner,method:'POST',body:{ids:all,revision:ownerList.orderRevision}})).status,200);
+ assert.deepEqual(await publicIds(),[...afterEditor].reverse());
+ assert(editorList.offers.some(row=>row.id===first));
+});

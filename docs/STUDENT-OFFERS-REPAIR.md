@@ -14,13 +14,15 @@ Confirmed source weaknesses addressed:
 
 The repair adds prominent **Student offers** navigation; visible readiness/retry/permission feedback; independent startup; explicit Free versus Paid student discount classification; retained drafts with unpublish; bounded network waits; safe error codes; tolerant record handling without deleting records; and guarded deployment/read-only verification. Existing card borders, colours, detail dialogs, responsive styling, advertisements, newsletter and article content remain unchanged.
 
+Admins with **Manage own student offers** can move their offers up or down in the admin list. This persists the public display order while preserving other admins’ relative positions; the owner can reorder the whole visible list. Ordering is manual, and no offer-level popularity or click metrics are collected. Use current provider terms and verified benefits to guide editorial placement; do not describe the order as popularity-based.
+
 No Unity or Autodesk offer is automatically published. A checked provider benefit, current eligibility/region/cost terms and source URLs must be entered by an authorized editor. Do not label a trial or paid discount as Free.
 
 ## What this does NOT do
 - It does not deploy itself, recreate the database, reset users, rotate secrets or regenerate invitation links.
 - It does not change your uploaded authentication gate or grant `manageOffers` to users the owner has restricted.
 - It does not claim that invitations are permanent, that every network request will succeed, or that every third-party offer remains available forever.
-- Your previously reported 17 offers are database-backed and their live records are not included in this ZIP. Keep the existing DB ID/binding and back it up; do not seed an empty replacement. The repair makes no destructive D1 statements or data migrations.
+- Your previously reported 17 offers are database-backed and their live records are not included in this ZIP. Keep the existing DB ID/binding and back it up; do not seed an empty replacement. The ordering migration is additive and preserves records; it does not delete or rewrite offer content.
 - It does not apply GameVerse's news-only restrictions to TechnoGalaxy.
 
 ## URLs
@@ -146,7 +148,7 @@ npm exec -- wrangler d1 migrations apply DB --remote
 npm run offers:check -- --remote
 ```
 
-Review Wrangler's prompts and target carefully. No new migration file is introduced by this repair; the existing `0003_editorial_features.sql` defines the offers table. If migration tracking conflicts with previously manually applied SQL, stop for review. Do not DROP tables, delete migration history, run first-install setup or create another database to make the command pass.
+Review Wrangler's prompts and target carefully. The new additive `0009_student_offer_order.sql` migration adds ordering metadata and a revision guard while preserving existing offer content and its current display order. If migration tracking conflicts with previously manually applied SQL, stop for review. Do not DROP tables, delete migration history, run first-install setup or create another database to make the command pass.
 
 For a non-sensitive record count, if needed:
 
@@ -200,13 +202,13 @@ Open https://github.com/Hriduan/TechnoGalaxy/actions and wait for the matching *
 
 ## F. Verify the restored workflow
 1. Refresh https://technogalaxy.tech/students/ after the Pages deployment succeeds. Try a private browser window to rule out old browser assets.
-2. Open https://technogalaxy.tech/api/student-offers. Expect JSON with `service: technogalaxy-student-offers`, `release: 2026-10-offers-repair-1`, and an `offers` array—not an HTML 404 or security challenge.
-3. Sign in using the existing private admin method and click **Student offers** in the top private navigation. The section should show a readiness message and Refresh offers / New offer controls.
+2. Open https://technogalaxy.tech/api/student-offers. Expect JSON with `service: technogalaxy-student-offers`, `release: 2026-12-offers-order-1`, and an `offers` array—not an HTML 404 or security challenge.
+3. Sign in using the existing private admin method and click **Student offers** in the top private navigation. The section should show a readiness message, Refresh offers / New offer controls, and Move up / Move down controls.
 4. If it reports permission denied, the owner should open Admin control → Accounts & access → muser_fawmin and decide whether to grant **Manage own student offers**. Do not silently broaden access. Non-owner editors still cannot manage other editors' offers.
 5. Save a private checked test draft. It must not appear publicly.
 6. For an actual offer, fill provider, exact benefit/cost/renewal terms, eligibility/verification, regions, official claim and evidence URLs, and the actual last-checked date. Choose **Free** only for genuinely no-cost benefits; choose **Paid student discount** only for a verified reduced-price benefit. Leave both unchecked for other benefits/trials whose nature is explained in the text.
 7. Confirm the review checkbox; publish, or supply future start/end dates in **UTC**. Refresh the public directory: only currently available published versions appear. Draft edits do not overwrite the live version until republished.
-8. Test search and Details, including provider URLs, on mobile/desktop. Existing card styling and dialog design are retained.
+8. Test reordering, search and Details, including provider URLs, on mobile/desktop. Existing card styling and dialog design are retained.
 9. Use **Unpublish · keep draft** to withdraw an offer without deleting its draft. Remove offer retains the existing soft-deletion behaviour.
 10. If a request times out, inspect Refresh offers and the public listing before retrying. A timeout does not prove a write failed.
 
@@ -215,4 +217,4 @@ Offers are D1-backed; publish/unpublish changes do not require a new GitHub Page
 ## G. Cleanup and rollback
 Removed only the obsolete root `update` helper; corrected its actionable references. Existing source, tests, article bundles, images, public redirects, advertising assets, docs and deployment scripts are retained unless explicitly listed in the manifest. Do not classify generated public assets or migration files as junk.
 
-For rollback, use `git revert <repair-commit>` in a clean worktree on current main and push normally. Coordinate a Cloudflare rollback to the prior **technogalaxy-restricted-admin** deployment if undoing the backend repair. No new schema needs reversing; do not undo already applied historical migrations or restore over newer D1 records without an audited recovery plan. Reverting code may bring back the original issue.
+For rollback, use `git revert <repair-commit>` in a clean worktree on current main and push normally. Coordinate a Cloudflare rollback to the prior **technogalaxy-restricted-admin** deployment if undoing the backend repair. The additive ordering schema can remain in place; do not reverse the migration, undo earlier migrations or restore over newer D1 records without an audited recovery plan. Reverting code may bring back the original issue.
