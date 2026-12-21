@@ -1,0 +1,579 @@
+{
+  "slug": "cloudflare-clef-2-free-decision-ai-students-can-build-on",
+  "publicSlug": "cloudflare-clef-2-free-decision-ai-students-can-build-on",
+  "title": "Cloudflare Clef 2: free decision AI students can build on",
+  "description": "Cloudflare Clef 2 answers typed questions with probabilities in about 100 ms. Students get a daily free allowance plus open Apache 2.0 weights to learn from.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Cloudflare Clef 2",
+    "decision model AI",
+    "Workers AI free tier",
+    "Clef 2 price",
+    "open weight classifier",
+    "AI agent routing",
+    "Qwen4-35B-A3B backbone",
+    "System One API"
+  ],
+  "takeaways": [
+    "Cloudflare released Clef 2 on Workers AI on 11 December 2026 as @cf/cloudflare/clef-2, the second generation of its decision models [1][2].",
+    "Clef 2 returns probabilities for typed questions instead of writing text, so routing code needs no output parsing [2][5].",
+    "One request can carry up to 64 questions plus up to 32 images, up from 4 images on the first Clef [1][3].",
+    "Hosted pricing stays at $0.24 per million input tokens with no output charge, while the weights are free under Apache 2.0 [1][4].",
+    "The daily free allowance of 10,000 Neurons covers roughly 458,000 Clef 2 input tokens when nothing else uses it [2][4].",
+    "Cloudflare reports large benchmark gains, with When2Call accuracy at 96.7 against 72.5 for the first Clef, though every figure is vendor-reported [1][6]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "7c6be8aa-67ee-4d02-b54d-9ca819d67e52",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "7c6be8aa-67ee-4d02-b54d-9ca819d67e52",
+    "version": 1
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-21T04:00:00.000Z",
+  "dateModified": "2026-12-21T04:00:00.000Z",
+  "image": "blogposts/cloudflare-clef-2-free-decision-ai-students-can-build-on/images/cover.jpg",
+  "thumbnail": "blogposts/cloudflare-clef-2-free-decision-ai-students-can-build-on/images/cover.jpg",
+  "imageAlt": "Conceptual illustration of an emerald processor core on a dark graphite circuit board sorting mint question cards into copper probability bars",
+  "imageCaption": "Conceptual illustration. Clef 2 answers typed questions with probabilities rather than written text. Image generated for TechnoGalaxy.",
+  "imageWidth": 1476,
+  "imageHeight": 738,
+  "images": [
+    {
+      "src": "blogposts/cloudflare-clef-2-free-decision-ai-students-can-build-on/images/inline-1.jpg",
+      "alt": "Conceptual illustration of glowing ticket cards flowing from one mint stream into three copper routing lanes on a dark board",
+      "caption": "Conceptual illustration. One decision call can route a ticket by urgency, owner plus severity together. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 738,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/cloudflare-clef-2-free-decision-ai-students-can-build-on/images/inline-2.jpg",
+      "alt": "Conceptual illustration of many small mint image frames converging into a single emerald mixture-of-experts chip with copper traces",
+      "caption": "Conceptual illustration. Clef 2 accepts up to 32 images in one request on a Qwen4 mixture-of-experts backbone. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 633,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/cloudflare-clef-2-free-decision-ai-students-can-build-on/images/inline-3.jpg",
+      "alt": "Conceptual illustration of a copper balance holding a glowing daily allowance token against an open emerald weight block",
+      "caption": "Conceptual illustration. Students can start on the free daily allowance plus keep the open weights in reserve. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Introducing Clef 2: our most accurate decision model, now on Workers AI",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+      "publisher": "Cloudflare",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "id": 2,
+      "title": "Clef 2 Review: Free Open Weights, $0.24 Decisions, 32 Images",
+      "url": "https://aicoreupdates.com/article/clef-2-review-free-open-weights-0-24-decisions-32-images",
+      "publisher": "AI Core Updates",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "id": 3,
+      "title": "Cloudflare Clef 2 Lands on Workers AI: 100ms Decisions, 32 Images, Same Price",
+      "url": "https://dev.to/paullovelace/cloudflare-clef-2-lands-on-workers-ai-100ms-decisions-32-images-same-price-4cl",
+      "publisher": "DEV Community",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "id": 4,
+      "title": "Cloudflare Clef 2: Benchmarks, Pricing and Where It Loses",
+      "url": "https://i10x.ai/news/cloudflare-clef-2-decision-model-benchmarks-pricing-workers-ai",
+      "publisher": "i10X News",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "id": 5,
+      "title": "Cloudflare Releases Clef 2, an Open-Weight Decision Model: 32 Images per Request at $0.24 per Million Input Tokens, and Where It Beats and Trails Jev 1.14, Gemini Decision 1 and GPT-6 Luna (Decisions)",
+      "url": "https://www.aitrove.ai/blog/cloudflare-clef-2-open-weight-decision-model-pricing-benchmarks-2026",
+      "publisher": "AITrove",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "id": 6,
+      "title": "Cloudflare Clef 2 reads 32 images per request at $0.24 per million tokens",
+      "url": "https://growthengineer.ai/news/cloudflare-clef-2-decision-model-reads-32-images-per-request",
+      "publisher": "Growth Engineer",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "id": 7,
+      "title": "Cloudflare Clef pricing and ticket routing on Workers AI",
+      "url": "http://dvnc.dev/blog/cloudflare-clef",
+      "publisher": "DVNC Dev",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "id": 8,
+      "title": "What is Cloudflare Clef 2, and is it free? (Dec 2026)",
+      "url": "https://aitoolsthisweek.com/what-is-cloudflare-clef-2",
+      "publisher": "AI Tools This Week",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "id": 9,
+      "title": "Cloudflare Clef 2: Cost, Benchmarks and Mac Requirements",
+      "url": "https://ai-on-mac.com/articles/cloudflare-clef-2-mac-en/",
+      "publisher": "AI on Mac",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "id": 10,
+      "title": "Cloudflare Clef 2 Brings Faster Typed AI Decisions Live",
+      "url": "https://techorcoffee.com/blog/cloudflare-clef-2-brings-faster-typed-ai-decisions-live",
+      "publisher": "TechOrCoffee",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "id": 11,
+      "title": "Cloudflare Clef 2: What It Is, Price and How to Use It",
+      "url": "https://whatisagenticai.net/blog/what-is-cloudflare-clef-2/",
+      "publisher": "What Is Agentic AI",
+      "accessedAt": "2026-12-21"
+    },
+    {
+      "id": 12,
+      "title": "Workers AI pricing, limits and changes",
+      "url": "https://fireweekly.com/products/workers-ai",
+      "publisher": "FireWeekly",
+      "accessedAt": "2026-12-21"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Start here: the model that refuses to write",
+      "paragraphs": [
+        {
+          "text": "Most AI models answer by writing. Cloudflare Clef 2 does the opposite. Released on Workers AI on 11 December 2026 as @cf/cloudflare/clef-2, it is the second generation of Cloudflare decision models [1][2]. You send a situation, such as a support ticket, an invoice or a set of product photos, plus typed questions with fixed answers. The model returns a probability for every allowed answer in one pass [2][5].",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "text": "That shape matters for students building real software. A chat model asked to route a ticket replies with text that your code must parse, hoping the format held. A decision model skips that step entirely, since there is no free-form text generation plus no output parsing [2][11]. Your program reads numbers, applies a threshold you chose, then acts.",
+          "sourceIds": [
+            2,
+            11
+          ]
+        },
+        {
+          "text": "One boundary first. TechnoGalaxy has not run Clef 2 hands-on for this article. Every score, price plus latency figure below comes from Cloudflare or named reporting checked on 14 December 2026, with the source attached [1][2]. Treat launch numbers as claims to verify on your own labelled cases, never as proof.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What a decision model actually does",
+      "paragraphs": [
+        {
+          "text": "Clef 2 reads text, JSON plus images, then answers all of your questions about them in a single pass [1][3]. Three question types cover the interface. A noul question asks yes or no plus returns the probability of true. A choice question picks between named options, such as billing, technical or sales, plus returns a probability for each. A score question rates severity on an ordered scale, such as no impact through critical [2][5].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "One request can carry up to 64 questions, so urgency, owning team plus severity for the same ticket arrive together instead of in three separate calls [2][5]. That is the whole design idea. Classification, routing plus moderation steps inside an agent stop being fragile prompts. They become typed calls with measurable answers.",
+          "sourceIds": [
+            2,
+            5
+          ]
+        },
+        {
+          "text": "Drafting still needs a generative model. Clef 2 will not explain an answer, write an essay or summarise a lecture [2][11]. Think of it as the judgment layer beside a chat model. The chat model talks. The decision model decides which queue, which tool plus which risk level applies.",
+          "sourceIds": [
+            2,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What changed from the first Clef",
+      "paragraphs": [
+        {
+          "text": "Cloudflare launched Clef plus Clef-flash in October 2026 as its first open-weight decision models [1][10]. Clef 2 keeps the same System One API plus the same price, which makes the upgrade mostly a model swap rather than a rewrite [2][3]. Migrating an existing integration takes two edits: change the model ID to @cf/cloudflare/clef-2 plus set the model selector to clef-2 [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            10
+          ]
+        },
+        {
+          "text": "Underneath, the backbone changed. Clef 2 is built on a new mixture-of-experts Qwen4 backbone, identified in model-card reporting as Qwen4-35B-A3B in BF16 with its vision encoder plus a joint head that scores every question together [1][2]. Readers of our 11 December 2026 piece titled Qwen4-35B-A3B: free 1M-context AI that runs on one GPU will recognise the family. A sparse backbone is why a large model can still answer quickly.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "The hosted limits stayed familiar. The context window on Workers AI is 65,536 tokens, the question limit stays at 64 per request plus the response format is unchanged [2][5]. Zero data retention is listed for the hosted version [2][5]. Familiar limits plus a stronger backbone is a deliberate pitch to teams already running the first Clef.",
+          "sourceIds": [
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Thirty-two images in one request",
+      "paragraphs": [
+        {
+          "text": "The image jump is the change you will feel first. Clef 2 accepts up to 32 images per request, up from 4 on the first Clef [1][3]. A full set of product photos, document pages or screenshots can now be judged together in one call. Cloudflare example code asks whether photos match a listing title plus what condition the item is in, with probabilities for each answer [1][6].",
+          "sourceIds": [
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "There is a limit inside that limit. Send up to 12 images per request if you want a separate answer for each image [1][2]. Images are tokenised the same way as for the first Clef, so image-heavy calls still consume context plus allowance [1][5]. Count your tokens before designing a photo pipeline around the headline number.",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "text": "Two input rules catch people out. Remote image URLs are not accepted, so images travel inside the request [5][2]. The hosted model also refuses audio plus video, with Cloudflare pointing those workloads to Clef-omni [1][2]. A student project that needs lecture audio must pair Clef 2 with a transcription step first.",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Speed: about 100 milliseconds, with caveats",
+      "paragraphs": [
+        {
+          "text": "Cloudflare says Clef 2 responds in about 100 ms on a typical request [1][3]. On the eight benchmarks with the longest inputs, such as tool catalogues, documents plus retrieval candidates, it runs 1.9 to 2.7 times faster than the first Clef [1][6]. Median times in the published table range from 93 ms on MMLU to 1,009 ms on BRIGHT [1][6].",
+          "sourceIds": [
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "Read those numbers like a vendor wrote them, because one did. Response times depend on input length, the number of questions plus load, so Cloudflare itself tells developers to measure on their own workload [1][2]. No p95 or p99 figures are published, which matters if your app promises a response deadline [3][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Even with the caveat, the direction is useful. A routing decision near 100 ms can sit inside an agent loop without dominating it [3][10]. Our 12 December 2026 piece titled Interoperable Context: portable AI agent skills for students covered portable agent skills. A fast typed decision step is the kind of plumbing those skills will call constantly.",
+          "sourceIds": [
+            3,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The price did not move",
+      "paragraphs": [
+        {
+          "text": "Hosted Clef 2 costs $0.24 per million input tokens, with no charge for output tokens, exactly as the first Clef cost [1][4]. Output is free because the model does not generate output tokens in the usual sense [2][8]. A hypothetical routing call with 500 input tokens therefore costs $0.00012 before allowances, by simple division from the published rate [2][7].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            8
+          ]
+        },
+        {
+          "text": "Scale that arithmetic with care. One published model puts a million tickets a month at an assumed 324 billed input tokens each near $77.76 in token charges before allowances [2][7]. Your real number depends on token counts, retries plus image inputs. Sum the usage field from representative requests before budgeting a club project or a coursework demo [2][7].",
+          "sourceIds": [
+            2,
+            7
+          ]
+        },
+        {
+          "text": "Price is also where Clef 2 is not the obvious winner. Reporting lists TypeSafe Jev 1.14 at $0.042 per million input tokens plus Baseten Bison 1 at $0.10, both well under $0.24 [2][4]. Inside Cloudflare own family, Clef-flash costs $0.038 per million input tokens with a smaller context window [2][12]. Short text decisions deserve a cheaper-model test first.",
+          "sourceIds": [
+            2,
+            4,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The free allowance students should actually use",
+      "paragraphs": [
+        {
+          "text": "The free allowance needs care, because it is measured in Neurons, not tokens. Every Workers AI account gets 10,000 free Neurons per day, resetting at 00:00 UTC [2][12]. Clef 2 is listed at 21,818 Neurons per million input tokens [2][4]. Divide one figure by the other plus the daily allowance covers roughly 458,000 Clef 2 input tokens when nothing else uses Neurons that day [2][8].",
+          "sourceIds": [
+            2,
+            4,
+            8,
+            12
+          ]
+        },
+        {
+          "text": "That is genuinely useful for learning. At a hypothetical 2,000 tokens per decision, the allowance covers about 229 decisions a day [9][2]. A student can replay a few hundred labelled tickets daily, tune thresholds plus compare question wording without paying anything. The same allowance buys about 2.9 million Clef-flash tokens, which suits high-volume practice runs [4][9].",
+          "sourceIds": [
+            2,
+            4,
+            9
+          ]
+        },
+        {
+          "text": "Know the edges before you build on it. The allowance is shared across every Workers AI model on the account, so one busy experiment can starve another [2][8]. Past the free allocation, further use needs the Workers Paid plan, with overage charged at $0.011 per 1,000 Neurons [2][12]. Our 13 December 2026 comparison titled Student AI offers December 2026: free plans compared explains how to read free-tier fine print like this.",
+          "sourceIds": [
+            2,
+            8,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Benchmarks: large leads, vendor-reported",
+      "paragraphs": [
+        {
+          "text": "Cloudflare reports Clef 2 ahead of Jev 1.14 on every benchmark in its shortlist, with the largest leads on classification plus reasoning [1][6]. When2Call accuracy reaches 96.7 against 72.5 for the first Clef plus 81.7 for Jev 1.14 [1][2]. PhishNChips phishing accuracy reaches 99.8 against 79.4 plus 83.8. MMLU-Pro reaches 91.0 against 66.0 plus 82.1 [1][6].",
+          "sourceIds": [
+            1,
+            2,
+            6
+          ]
+        },
+        {
+          "text": "Tool calling looks strong on the same table. BFCL case-exact scoring reaches 99.4, while API-Bank accuracy reaches 94.9 [1][11]. On TypeSafe open-source workflow evals, Cloudflare reports Clef 2 best in three of four workflows, including invoice processing at 72.2 plus security incidents at 71.7 [1][2]. Those workflow tests check whether answers lead a real process to the same actions as reference answers [1][6].",
+          "sourceIds": [
+            1,
+            2,
+            6,
+            11
+          ]
+        },
+        {
+          "text": "Every figure here is Cloudflare-reported. Cloudflare measured Clef 2 on each benchmark public test set, rival scores come from publicly reported results on the same sets, plus the Jev workflow numbers were run by Cloudflare with TypeSafe harness [1][2]. That method is reasonable. It is still the vendor holding the stopwatch until someone independent reruns the table [2][4].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where Clef 2 loses, printed by Cloudflare itself",
+      "paragraphs": [
+        {
+          "text": "The same tables show the losses, plus Cloudflare printed those rows too. On ToolRet tool retrieval, Baseten Bison 1 scores 72.9 while Clef 2 scores 65.3, below even the first Clef at 69.1 [1][4]. On BRIGHT retrieval, Perplexity Decider v1.3 leads at 48.9 against 47.2 [1][6]. Retrieval-heavy agent designs should test rivals before committing.",
+          "sourceIds": [
+            1,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Workflow results carry a similar warning. Jev 1.14 leads the customer service workflow at 78.3 against 74.5 for Clef 2 [1][2]. Clef-flash also leads on a home appliance simulator test at 97.7 against 87.5 [1][2]. A newer model is not automatically the best model for your exact task, which is precisely why replay testing exists.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "There is a deeper limit behind every row. A probability is not a guarantee, plus a 0.97 score on a public phishing test says little about your inbox until you measure it there [2][10]. Cloudflare own guidance warns that typed answers can be wrong plus thresholds should be checked against labelled data from your workflow [4][2]. Build that check into the project from day one.",
+          "sourceIds": [
+            2,
+            4,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Open weights: free to download, not free to run",
+      "paragraphs": [
+        {
+          "text": "The Clef 2 weights are available on Hugging Face under an Apache 2.0 licence, which allows commercial use [1][2]. That makes the model inspectable plus portable in a way closed decision models are not [4][10]. For a student, the licence also means a final-year project can ship the model without a permission letter.",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            10
+          ]
+        },
+        {
+          "text": "Running the weights is the catch. Self-hosting means supplying GPU capacity plus serving work for a 35B-class mixture-of-experts backbone, with SGLang support listed as coming soon on the model card [2][9]. The documented path runs through Python interfaces, plus no simple hardware recipe is published [2][5]. Budget engineering time before assuming the free download beats the hosted price.",
+          "sourceIds": [
+            2,
+            5,
+            9
+          ]
+        },
+        {
+          "text": "Open weights also do not mean open training data. The Apache 2.0 licence covers the weights, while the card does not describe a training set [2][10]. Hugging Face counts about 56.8 billion stored parameters in the released files, above the 35B in the backbone name, which reporting flags as unresolved [4][5]. Honest unknowns like these belong in any student write-up.",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            10
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A student project plan that teaches real skills",
+      "paragraphs": [
+        {
+          "text": "Start with a labelled replay set. Take 200 resolved examples from a domain you understand, such as club enquiry emails, lab booking requests or marketplace listings you wrote yourself. Ask one choice question for the owning team, one noul question for urgency plus one score question for severity in a single request [2][5]. Record the probabilities, then compare them with the known answers.",
+          "sourceIds": [
+            2,
+            5
+          ]
+        },
+        {
+          "text": "Give the model an explicit review option, because a choice question always returns a winner even when no label fits [2][10]. Set thresholds on your labelled cases, replaying resolved examples before connecting the router to anything live [2][4]. Then repeat the same replay against Clef-flash plus compare accuracy per Neuron, since the cheaper model may win on your data [2][12].",
+          "sourceIds": [
+            2,
+            4,
+            10,
+            12
+          ]
+        },
+        {
+          "text": "Finish by writing up the failure cases. Which inputs produced confident wrong answers? Did image questions beat text-only questions? How many Neurons did the whole experiment consume against the 10,000 daily allowance [2][8]? That write-up teaches evaluation, cost accounting plus interface design in one project. Employers value those skills far beyond a demo that merely works once.",
+          "sourceIds": [
+            2,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who should use Clef 2, plus who should wait",
+      "paragraphs": [
+        {
+          "text": "Use Clef 2 when your software needs typed judgment at speed: ticket routing, listing checks, moderation triage, tool-call gating plus invoice review [2][6]. The same-API upgrade path, 32-image requests plus daily free allowance make it easy to test this week [1][8]. Call it through the Workers AI binding or the REST API, with AI Gateway available on both routes [1][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            6,
+            8
+          ]
+        },
+        {
+          "text": "Wait before committing. Test rivals first when your workload is retrieval-heavy, audio-based or priced purely on short text calls [4][2]. ToolRet plus BRIGHT rows favour competitors, hosted audio needs Clef-omni, plus Jev 1.14 undercuts the input price several times over [1][2]. A one-afternoon replay test on your own cases settles which trade-off your project actually faces.",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "The larger lesson outlives this release. Agents are splitting into talkers plus deciders, with probabilities replacing parsed prose at every control point [5][10]. Students who learn to design questions, thresholds plus replay sets now will build calmer, cheaper systems later. Clef 2 is a free place to start that education, provided you verify every launch claim on data you labelled yourself [2][4].",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            10
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Cloudflare Clef 2 free for students?",
+      "answer": "The weights are free to download under Apache 2.0 [1][2]. Hosted use includes 10,000 free Neurons a day, roughly 458,000 Clef 2 input tokens if nothing else uses the allowance [2][4]. Past that allowance a Workers Paid plan is required [2][7].",
+      "sourceIds": [
+        1,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "question": "What is a decision model in plain words?",
+      "answer": "A decision model reads a situation plus typed questions with fixed answers, then returns a probability for every allowed answer in one pass [2][5]. It does not write free-form text, so your code reads numbers instead of parsing sentences [2][11].",
+      "sourceIds": [
+        2,
+        5,
+        11
+      ]
+    },
+    {
+      "question": "How much does Clef 2 cost on Workers AI?",
+      "answer": "Clef 2 costs $0.24 per million input tokens with no charge for output tokens [1][3]. A hypothetical 1,000-token routing call therefore costs $0.00024 before allowances, by simple division from the published rate [4][2].",
+      "sourceIds": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "Can Clef 2 read images, audio or video?",
+      "answer": "Clef 2 reads text, JSON plus up to 32 images per request [1][3]. The hosted model does not accept audio or video, so Cloudflare points those workloads to Clef-omni [1][2].",
+      "sourceIds": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "question": "How does Clef 2 compare with Jev 1.14?",
+      "answer": "Cloudflare reports Clef 2 ahead of Jev 1.14 on every benchmark in its shortlist, including When2Call at 96.7 against 81.7 [1][6]. Jev 1.14 still leads the customer service workflow test at 78.3 against 74.5 plus lists at a lower input price [2][4].",
+      "sourceIds": [
+        1,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "question": "Should a student self-host the Clef 2 weights?",
+      "answer": "Start hosted. The Apache 2.0 weights are free, though serving a 35B-class mixture-of-experts backbone needs real GPU capacity plus engineering time [2][9]. Self-hosting makes sense only when volume or privacy needs outgrow the hosted price [2][5].",
+      "sourceIds": [
+        2,
+        5,
+        9
+      ]
+    }
+  ]
+}
