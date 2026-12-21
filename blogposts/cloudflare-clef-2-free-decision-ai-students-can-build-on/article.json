@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "7c6be8aa-67ee-4d02-b54d-9ca819d67e52",
-    "version": 1
+    "version": 2
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-21T04:00:00.000Z",
-  "dateModified": "2026-12-21T04:00:00.000Z",
+  "dateModified": "2026-12-21T04:58:00.429Z",
   "image": "blogposts/cloudflare-clef-2-free-decision-ai-students-can-build-on/images/cover.jpg",
   "thumbnail": "blogposts/cloudflare-clef-2-free-decision-ai-students-can-build-on/images/cover.jpg",
   "imageAlt": "Conceptual illustration of an emerald processor core on a dark graphite circuit board sorting mint question cards into copper probability bars",
