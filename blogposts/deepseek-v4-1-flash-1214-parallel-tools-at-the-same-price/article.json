@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "e3f795ca-77e4-4cb1-8eec-6eddfe17e589",
-    "version": 2
+    "version": 3
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-22T04:00:00.000Z",
-  "dateModified": "2026-12-22T04:00:00.000Z",
+  "dateModified": "2026-12-22T04:57:27.693Z",
   "image": "blogposts/deepseek-v4-1-flash-1214-parallel-tools-at-the-same-price/images/cover.jpg",
   "thumbnail": "blogposts/deepseek-v4-1-flash-1214-parallel-tools-at-the-same-price/images/cover.jpg",
   "imageAlt": "Conceptual illustration of an emerald processor core on a dark graphite circuit board sending parallel mint beams into three copper terminal frames",
