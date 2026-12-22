@@ -1,0 +1,567 @@
+{
+  "slug": "deepseek-v4-1-flash-1214-parallel-tools-at-the-same-price",
+  "publicSlug": "deepseek-v4-1-flash-1214-parallel-tools-at-the-same-price",
+  "title": "DeepSeek V4.1 Flash 1214: parallel tools at the same price",
+  "description": "DeepSeek V4.1 Flash 1214 calls tools in parallel at the old price. Students get MIT weights plus a cheap API for agent projects.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "DeepSeek V4.1 Flash 1214",
+    "parallel tool calls",
+    "DeepSeek API price",
+    "computer use agent",
+    "open weight MIT model",
+    "deepseek-flash",
+    "Terminal Bench 4.1",
+    "student AI agent"
+  ],
+  "takeaways": [
+    "DeepSeek-V4.1-Flash-1214 went live on 14 December 2026 behind the existing deepseek-flash name at unchanged API pricing [1][2].",
+    "Parallel tool calls cut waiting time while total output length stays similar to the October build [1][2].",
+    "DeepSeek reports Terminal Bench 4.1 at 61.1 against 39.2 before, measured with the Claude Code harness [1][3].",
+    "Off-peak pricing starts at $0.15 per million input tokens plus $0.60 per million output tokens, doubling at peak [2][3].",
+    "MIT weights are free to download, though the roughly 763B checkpoint needs server-class hardware to self-host [2][10].",
+    "Computer use works through DeepSeek Harness, Codex, Claude Code plus OpenCode with permissions you grant [1][8]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "e3f795ca-77e4-4cb1-8eec-6eddfe17e589",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "e3f795ca-77e4-4cb1-8eec-6eddfe17e589",
+    "version": 2
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-22T04:00:00.000Z",
+  "dateModified": "2026-12-22T04:00:00.000Z",
+  "image": "blogposts/deepseek-v4-1-flash-1214-parallel-tools-at-the-same-price/images/cover.jpg",
+  "thumbnail": "blogposts/deepseek-v4-1-flash-1214-parallel-tools-at-the-same-price/images/cover.jpg",
+  "imageAlt": "Conceptual illustration of an emerald processor core on a dark graphite circuit board sending parallel mint beams into three copper terminal frames",
+  "imageCaption": "Conceptual illustration. The 1214 build fires tool calls in parallel instead of waiting in a queue. Image generated for TechnoGalaxy.",
+  "imageWidth": 1210,
+  "imageHeight": 807,
+  "images": [
+    {
+      "src": "blogposts/deepseek-v4-1-flash-1214-parallel-tools-at-the-same-price/images/inline-1.jpg",
+      "alt": "Conceptual illustration of glowing request cards moving from one slow queue into several parallel copper lanes",
+      "caption": "Conceptual illustration. Independent tool calls can run side by side while dependent steps still wait their turn. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/deepseek-v4-1-flash-1214-parallel-tools-at-the-same-price/images/inline-2.jpg",
+      "alt": "Conceptual illustration of a mixture-of-experts chip with a few lit mint experts beside a tall copper memory tower",
+      "caption": "Conceptual illustration. Sparse expert activation plus Engram lookup tables sit behind the budget speed. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 984,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/deepseek-v4-1-flash-1214-parallel-tools-at-the-same-price/images/inline-3.jpg",
+      "alt": "Conceptual illustration of mint desktop window panels with a copper cursor arrow driven by a small emerald agent core",
+      "caption": "Conceptual illustration. Computer use lets the model read the screen plus act through a harness you permit. Image generated for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1200,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Change Log",
+      "url": "https://api-docs.deepseek.com/updates/",
+      "publisher": "DeepSeek",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": 2,
+      "title": "DeepSeek V4.1-Flash-1214 Adds Parallel Tool Calls",
+      "url": "https://www.bitsminds.com/news/deepseek-v4-1-flash-1214-parallel-tool-calls",
+      "publisher": "BitsMinds",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": 3,
+      "title": "DeepSeek V4.1-Flash-1214 arrives as open weights under MIT License with autonomous desktop control",
+      "url": "https://venturebeat.com/technology/deepseek-v4-1-flash-1214-arrives-as-open-weights-under-mit-license-with-autonomous-desktop-control",
+      "publisher": "VentureBeat",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": 4,
+      "title": "DeepSeek V4.1 Flash 1214: Benchmarks and Price",
+      "url": "https://routerplex.com/blog/deepseek-v4-1-flash-1214-api-pricing-setup",
+      "publisher": "RouterPlex",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": 5,
+      "title": "DeepSeek Releases V4.1-Flash-1214 With Parallel Tool Calls, Faster Agent Tasks and Computer Use, Under the MIT License",
+      "url": "https://www.posixai.com/blog/deepseek-v4-1-flash-1214-parallel-tool-calls-computer-use-mit-license",
+      "publisher": "POSIX AI",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": 6,
+      "title": "DeepSeek V4.1 Flash 1214: what changed",
+      "url": "https://balazscsorba.com/blog/deepseek-v4-1-flash-1214",
+      "publisher": "Balazs Csorba",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": 7,
+      "title": "DeepSeek V4.1 Flash 1214: what changed for coding agents",
+      "url": "https://www.codebeast.ai/blog/deepseek-v4-1-flash-1214",
+      "publisher": "CodeBeast",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": 8,
+      "title": "Computer Use",
+      "url": "https://api-docs.deepseek.com/guides/computer_use/",
+      "publisher": "DeepSeek",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": 9,
+      "title": "DeepSeek Computer Use Setup in Codex and Claude Code",
+      "url": "https://codingpass.ai/blog/deepseek-computer-use-setup-claude-code-codex",
+      "publisher": "CodingPass",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": 10,
+      "title": "mlx-community/DeepSeek-V4.1-Flash-1214-oQ4e-ngram-mtp",
+      "url": "https://huggingface.co/mlx-community/DeepSeek-V4.1-Flash-1214-oQ4e-ngram-mtp",
+      "publisher": "Hugging Face",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": 11,
+      "title": "DeepSeek V4.1 Flash 1214",
+      "url": "https://www.aimodel.directory/models/deepseek-v4-1-flash-1214",
+      "publisher": "AI Model Directory",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": 12,
+      "title": "DeepSeek V4.1 Flash 1214 architecture and evals",
+      "url": "https://bugger.in/blog/deepseek-v4-1-flash-1214",
+      "publisher": "Bugger",
+      "accessedAt": "2026-12-22"
+    },
+    {
+      "id": 13,
+      "title": "DeepSeek V4.1 Flash 1214: Computer Use, Pricing and Specs",
+      "url": "https://axentia.in/blog/deepseek-v4-1-flash-1214-computer-use-pricing",
+      "publisher": "Axentia",
+      "accessedAt": "2026-12-22"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Start here: the update hiding behind an old name",
+      "paragraphs": [
+        {
+          "text": "DeepSeek changed the model behind a familiar name on 14 December 2026. The new build is DeepSeek-V4.1-Flash-1214 plus it now answers on the web, in the app plus through the API under the existing deepseek-flash identifier [1][2]. Nothing in your calling code needs a new model string. The price also stayed where it was [1][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "That quiet swap is the story. A budget model learned to fire several tool calls at once, operate desktop software for longer stretches plus build fuller projects from fewer prompts [1][5]. Students who build agents should care because waiting time is often the real cost of an agent. Token price is only part of the bill.",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "One boundary first. TechnoGalaxy has not run this build hands-on for this article. Every score, price plus setup detail below comes from DeepSeek or named reporting checked on 15 December 2026 with the source attached [1][2]. Treat launch numbers as claims to test on your own tasks.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What parallel tool calls actually change",
+      "paragraphs": [
+        {
+          "text": "An agent loop usually works in turns. The model asks for one file, waits, reads the result, asks for the next file, then waits again. DeepSeek says the 1214 build issues several tool calls in parallel while total output length stays similar to the October build [1][2]. Fewer waits mean a shorter end-to-end task time even when the model writes about as much text.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Picture a coursework agent checking three sources, listing a folder plus running a test suite. Those jobs do not depend on each other, so running them side by side is safe. A build step that needs a generated file first is different. Parallel calls help only where the work is truly independent [4][6].",
+          "sourceIds": [
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Your own code has to keep up. A harness that executes only the first tool call in a reply will throw away the gain. RouterPlex reports asking for weather in three cities plus receiving three tool calls in a single turn during its own check [4][7]. That small test is a useful first check for any student harness.",
+          "sourceIds": [
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The benchmark jump, with the harness named",
+      "paragraphs": [
+        {
+          "text": "DeepSeek reports Terminal Bench 4.1 at 61.1 for the new build against 39.2 for the October build [1][3]. Terminal Bench Science 0.1 rises from 11.3 to 46.5 on the same table [2][5]. SWE-sweep reaches 13.1 against 4.9 before [3][4]. Those are large moves for a mid-cycle update at an unchanged price.",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Read the method before quoting the scores. DeepSeek says its coding agent scores were obtained with the Claude Code harness [1][7]. A different harness brings different prompts, tools plus retry rules, so your mileage will differ. Vendor tables are a starting point for your own replay test rather than a verdict.",
+          "sourceIds": [
+            1,
+            7
+          ]
+        },
+        {
+          "text": "The wall-clock charts may matter more than the scores. Reporting on DeepSeek charts puts Terminal-Bench 4.1 near 61 percent in just under an hour at maximum effort where the October build topped out near 39 percent after almost an hour plus a half [2][6]. Time saved is what a student feels during a lab session.",
+          "sourceIds": [
+            2,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where it still trails the expensive models",
+      "paragraphs": [
+        {
+          "text": "The same table keeps the gaps visible. On Terminal Bench Science the new build scores 46.5 while reporting lists GPT-6.2 Sol at 67.1 [2][4]. On the private THU-ResearchMath set of 65 Tsinghua problems it scores 65.7 against 86.2 for Sol [1][2]. Research-level science plus mathematics remain frontier territory.",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "Terminal work looks closer. Reporting puts the 1214 build at 61.1 on Terminal-Bench 4.1 against 61.5 for Sol [2][5]. Kimi K3.1 Pro still leads that row at 68.2 in the same comparison [2][4]. A cheap model near a flagship on one row is not a cheap flagship. It is a sign to route tasks by difficulty.",
+          "sourceIds": [
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "OSWorld V2.1 needs its footnote every time. DeepSeek reports 83.3 with an asterisk for the official offline subset of 82 tasks without internet access [1][7]. Some rival rows come from their own reports rather than that subset, so the row is not like for like [2][6]. Honest footnotes are part of the result.",
+          "sourceIds": [
+            1,
+            2,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Computer use: a model that reads the screen",
+      "paragraphs": [
+        {
+          "text": "The second headline is desktop control. DeepSeek says the build can read screen information plus carry out a series of operations in the background once a harness grants permissions plus clear instructions [1][8]. Supported frameworks include DeepSeek Harness, Codex, Claude Code plus OpenCode [1][9]. Backends named by DeepSeek include DSH CUA, Trycua plus Codex CUA [8][2].",
+          "sourceIds": [
+            1,
+            2,
+            8,
+            9
+          ]
+        },
+        {
+          "text": "Setup routes differ by client. DeepSeek documents Computer Use inside DeepSeek Harness as a built-in plugin setting that is off by default [8][9]. Codex users can rerun the latest setup script, restart, select deepseek-flash plus type the computer trigger in the message box [8][9]. Claude Code needs an MCP server because it has no built-in desktop driver [8][9].",
+          "sourceIds": [
+            8,
+            9
+          ]
+        },
+        {
+          "text": "Platform limits matter for students. DeepSeek lists macOS 14 or later plus Windows 11 x64 for its Computer Use guide, with WSL not supported [8][9]. Keep consent prompts on for your main machine. A model that can click can also click the wrong thing, so a spare account or a virtual machine is the sensible classroom.",
+          "sourceIds": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Price: the same rate card, peak hours included",
+      "paragraphs": [
+        {
+          "text": "Off-peak API pricing starts at $0.15 per million input tokens on a cache miss plus $0.60 per million output tokens [2][3]. Cache hits cost $0.003 per million input tokens off-peak [4][5]. Peak hours double every rate, so the same call can cost twice as much depending on the clock [2][6].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Peak windows run 01:00 to 04:00 plus 06:00 to 10:00 UTC on weekdays in the reporting checked for this article [2][6]. Convert those windows to your own timezone before scheduling a long agent run. A student in Dhaka should do that conversion once plus pin it above the desk. Timing is a discount you control.",
+          "sourceIds": [
+            2,
+            6
+          ]
+        },
+        {
+          "text": "A labelled hypothetical shows the scale. Suppose a study agent reads 200,000 fresh input tokens plus writes 50,000 output tokens off-peak. The arithmetic gives $0.03 plus $0.03, so about six cents before retries [3][4]. Real tasks retry, reread files plus grow context, so log token use per task rather than trusting a tidy example.",
+          "sourceIds": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Context, output plus the limits around them",
+      "paragraphs": [
+        {
+          "text": "The context window is 1 million tokens in the pricing reporting [2][11]. Maximum output reaches 384,000 tokens on the API [2][13]. A concurrency limit of 2,500 is listed alongside those figures [2][3]. Long context helps an agent hold a whole coursework repository in view at once.",
+          "sourceIds": [
+            2,
+            3,
+            11,
+            13
+          ]
+        },
+        {
+          "text": "Long context is not free memory. Every reread file still enters the token bill unless the cache catches it [4][6]. Students should trim logs, summarise dead ends plus keep instructions short. The cheapest token is the one your harness never sends twice.",
+          "sourceIds": [
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Thinking effort gives another dial. DeepSeek documents low, high plus max effort levels for its thinking modes, with low for simple tasks plus max for complex scenarios [1][7]. Match effort to the job. A file rename does not need the deepest reasoning the model can offer.",
+          "sourceIds": [
+            1,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Open weights that will not fit a student laptop",
+      "paragraphs": [
+        {
+          "text": "The weights are published under the MIT licence on Hugging Face plus ModelScope [2][3]. MIT terms are permissive, so a final-year project can build on the release without a permission letter [5][13]. Free to download is not the same as free to run. That distinction decides your whole setup.",
+          "sourceIds": [
+            2,
+            3,
+            5,
+            13
+          ]
+        },
+        {
+          "text": "The checkpoint totals about 763 billion parameters, with a 552 billion parameter backbone plus 196.6 billion Engram table parameters [10][12]. Reporting describes enterprise multi-GPU infrastructure for production self-hosting rather than a single workstation card [3][12]. Most students should treat self-hosting as a reading exercise plus use the hosted API for building.",
+          "sourceIds": [
+            3,
+            10,
+            12
+          ]
+        },
+        {
+          "text": "Quantised community builds shrink the footprint, though they remain large. One MLX card lists about 476.751 GiB of tensor storage for its mixed-precision repack [10][11]. That is a server-class download on a student connection. Check storage, memory plus licence notes before starting any download you cannot finish.",
+          "sourceIds": [
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Inside the architecture, in plain words",
+      "paragraphs": [
+        {
+          "text": "The December build keeps the V4.1 architecture while refreshing post-training for agent work [3][12]. Reporting describes a mixture-of-experts core where only part of the model activates per token, with 8 billion parameters in prefill plus 16 billion in decode [3][13]. Sparse activation is how a huge checkpoint can still answer at budget speed.",
+          "sourceIds": [
+            3,
+            12,
+            13
+          ]
+        },
+        {
+          "text": "Engram tables add lookup memory beside the transformer weights. The MLX card counts 196.614 billion Engram parameters kept at FP8 precision in its repack [10][12]. Think of a vast reference shelf the model can consult quickly. The shelf still has to live somewhere, which is why storage stays enormous.",
+          "sourceIds": [
+            10,
+            12
+          ]
+        },
+        {
+          "text": "Training hardware is part of the release note. DeepSeek says V4.1 Flash was jointly trained on NVIDIA GPUs plus Ascend 950DT accelerators [1][2]. For EEE students that sentence is a lesson by itself. Modern model work now spans rival accelerator ecosystems in one training run.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Self-improvement benchmarks you cannot check",
+      "paragraphs": [
+        {
+          "text": "DeepSeek also reports two internal benchmarks about helping train successor models. Internal-RSI-Infra-Bench reaches 48.1 percent against 41.5 percent for the October build [2][3]. Internal-Ascend-Kernel-Bench reaches 65.3 percent with kernels running 3.57 times faster by geometric mean than the earlier build [2][5].",
+          "sourceIds": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "Neither benchmark is public, so outsiders cannot rerun them [2][4]. That does not make the numbers false. It makes them vendor-reported in the strongest sense, with tasks, scoring plus baselines chosen by the vendor. Quote them with that label attached or leave them out of your own write-up.",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "The skill areas still teach something useful. Distributed training, reinforcement learning infrastructure, agent harnesses plus kernel authoring are exactly the systems topics behind modern AI [2][3]. A student choosing electives could do worse than following that list. Systems knowledge compounds while model names change every season.",
+          "sourceIds": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A student project plan for this week",
+      "paragraphs": [
+        {
+          "text": "Start with a replay set from your own coursework. Pick ten small tasks with known answers, such as fixing a failing test, summarising three papers plus renaming files to a pattern. Run each task once at low effort plus once at high effort while logging time, token use plus success [4][6]. Your table will teach more than any launch chart.",
+          "sourceIds": [
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Then test parallel behaviour on purpose. Ask the agent to gather three independent facts in one turn plus confirm your harness executes every call plus returns one result per call [4][7]. Our 17 December 2026 piece titled GitHub Copilot Agentic Development: Agents for Jira, Azure Boards and Enterprise Code Review covers the wider agent-tooling wave. Harness quality decides how much of a model you actually get.",
+          "sourceIds": [
+            4,
+            7
+          ]
+        },
+        {
+          "text": "Finish with a safety pass before any desktop control. Use a spare account, keep consent prompts on plus write down which folders the agent may touch [8][9]. Our 15 December 2026 piece titled OpenAI Daybreak on Amazon Bedrock: Who Can Use the New Cyber Models and What They Cost shows how access rules shape cyber tooling. Permissions are part of the product, never an afterthought.",
+          "sourceIds": [
+            8,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who should switch, who should wait",
+      "paragraphs": [
+        {
+          "text": "Switch a side project first if you already call deepseek-flash, since the identifier plus price stayed put [1][2]. You may already be on the new build without changing a line. Check your harness handles parallel calls, then compare task time on work you know well [4][7].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "Wait before trusting it with graded or production work. Scores are vendor-reported, the science gap remains clear plus computer use can act on the wrong window [1][2]. Our 16 December 2026 piece titled OpenAI GPT-5.6: Luna, Terra and Sol — Model Tiers, Pricing and When to Use Each maps the tier choices above this budget class. Route hard reasoning upward plus keep routine agent labour cheap.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "The larger lesson outlives this checkpoint. Agent speed now comes from fewer waits, better harnesses plus honest effort settings as much as raw model size [3][6]. Students who learn to measure time, tokens plus failure modes will judge every future release calmly. That measurement habit is the real free tool in this story.",
+          "sourceIds": [
+            3,
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is DeepSeek V4.1 Flash 1214 free for students?",
+      "answer": "The MIT weights are free to download [2][3]. Hosted API use is paid per token from $0.15 per million input tokens off-peak, so budget a small test allowance first [2][4].",
+      "sourceIds": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "Do I need a new API model name for 1214?",
+      "answer": "No. DeepSeek says the calling method plus pricing remain unchanged, so deepseek-flash now reaches the new build [1][2]. Check your harness handles parallel tool calls to gain the speed [4][7].",
+      "sourceIds": [
+        1,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "question": "Can DeepSeek V4.1 Flash 1214 run on a student laptop?",
+      "answer": "Not realistically. The checkpoint totals about 763 billion parameters plus reporting describes multi-GPU servers for production self-hosting [3][10]. Use the hosted API for coursework projects.",
+      "sourceIds": [
+        3,
+        10
+      ]
+    },
+    {
+      "question": "What does parallel tool calling mean in plain words?",
+      "answer": "The model issues several independent tool calls in one turn instead of waiting for each result in sequence [1][2]. Your harness must execute every call plus return one result per call [4][6].",
+      "sourceIds": [
+        1,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "question": "How much does a typical student agent task cost?",
+      "answer": "A labelled hypothetical with 200,000 fresh input tokens plus 50,000 output tokens costs about six cents off-peak by the published rates [3][4]. Retries plus reread files raise real bills, so log usage per task.",
+      "sourceIds": [
+        3,
+        4
+      ]
+    },
+    {
+      "question": "Is computer use safe to try on my main machine?",
+      "answer": "Start safer. DeepSeek Computer Use needs permissions plus clear instructions, with consent prompts in the setup flow [8][9]. A spare account or virtual machine limits damage from a wrong click.",
+      "sourceIds": [
+        8,
+        9
+      ]
+    }
+  ]
+}
