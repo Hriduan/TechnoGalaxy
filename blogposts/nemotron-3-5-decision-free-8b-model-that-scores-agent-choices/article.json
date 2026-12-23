@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "48754335-53f0-40f5-877e-3f1d9df0bb01",
-    "version": 1
+    "version": 2
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-23T04:00:00.000Z",
-  "dateModified": "2026-12-23T04:00:00.000Z",
+  "dateModified": "2026-12-23T04:57:54.730Z",
   "image": "blogposts/nemotron-3-5-decision-free-8b-model-that-scores-agent-choices/images/cover.jpg",
   "thumbnail": "blogposts/nemotron-3-5-decision-free-8b-model-that-scores-agent-choices/images/cover.jpg",
   "imageAlt": "Conceptual illustration of an emerald processor core on a dark graphite board scoring three copper option cards with mint probability bars",
