@@ -1,0 +1,565 @@
+{
+  "slug": "nemotron-3-5-decision-free-8b-model-that-scores-agent-choices",
+  "publicSlug": "nemotron-3-5-decision-free-8b-model-that-scores-agent-choices",
+  "title": "Nemotron 3.5 Decision: free 8B model that scores agent choices",
+  "description": "Nemotron 3.5 Decision is a free open 8B model that scores agent choices in milliseconds. Students can self-host it plus learn threshold design.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Nemotron 3.5 Decision",
+    "NVIDIA decision model",
+    "open weight 8B model",
+    "AI agent routing",
+    "Decision Index benchmark",
+    "NVFP4 BF16 weights",
+    "agent safety checks",
+    "student AI agent"
+  ],
+  "takeaways": [
+    "Nemotron 3.5 Decision launched on 15 December 2026 as NVIDIA's first decision model with open weights [1][3].",
+    "The 8.49B model returns option probabilities as JSON instead of generating text [2][4].",
+    "NVIDIA reports about 18 milliseconds median latency per decision on one RTX PRO 6000 [1][5].",
+    "Benchmark scores of 66 plus 56.53 come from the NVFP4 checkpoint in throughput mode [2][3].",
+    "BF16 weights take about 17 GB while the NVFP4 export takes about 7.09 GB plus overhead [2][5].",
+    "Returned confidence is not a calibrated probability of correctness, so thresholds need local testing [2][3]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "48754335-53f0-40f5-877e-3f1d9df0bb01",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "48754335-53f0-40f5-877e-3f1d9df0bb01",
+    "version": 1
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-23T04:00:00.000Z",
+  "dateModified": "2026-12-23T04:00:00.000Z",
+  "image": "blogposts/nemotron-3-5-decision-free-8b-model-that-scores-agent-choices/images/cover.jpg",
+  "thumbnail": "blogposts/nemotron-3-5-decision-free-8b-model-that-scores-agent-choices/images/cover.jpg",
+  "imageAlt": "Conceptual illustration of an emerald processor core on a dark graphite board scoring three copper option cards with mint probability bars",
+  "imageCaption": "Conceptual illustration. Nemotron 3.5 Decision scores options instead of writing paragraphs. Image generated for TechnoGalaxy.",
+  "imageWidth": 1800,
+  "imageHeight": 1013,
+  "images": [
+    {
+      "src": "blogposts/nemotron-3-5-decision-free-8b-model-that-scores-agent-choices/images/inline-1.jpg",
+      "alt": "Conceptual illustration of glowing mint request cards flowing through a single copper decision gate on a graphite circuit board",
+      "caption": "Conceptual illustration. Routine agent choices pile up fast, so a small decision gate saves the large model for hard cases. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/nemotron-3-5-decision-free-8b-model-that-scores-agent-choices/images/inline-2.jpg",
+      "alt": "Conceptual illustration of mint evidence blocks plus copper option blocks linked by two-way glowing light paths inside a graphite transformer frame",
+      "caption": "Conceptual illustration. Bidirectional attention reads evidence plus options together, then scores answers in one forward pass. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/nemotron-3-5-decision-free-8b-model-that-scores-agent-choices/images/inline-3.jpg",
+      "alt": "Conceptual illustration of a copper confidence dial splitting mint light paths toward a small local chip plus a larger glowing core above",
+      "caption": "Conceptual illustration. Thresholds route uncertain decisions to a larger model or a person. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+      "publisher": "NVIDIA Technical Blog",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": 2,
+      "title": "nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Decision-8B-BF16",
+      "publisher": "Hugging Face",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": 3,
+      "title": "NVIDIA Releases Nemotron 3.5 Decision for Structured Agent Choices",
+      "url": "https://www.unite.ai/nvidia-releases-nemotron-3-5-decision-for-structured-agent-choices/",
+      "publisher": "Unite.AI",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": 4,
+      "title": "Nvidia says nearly 1/5 of AI agent decisions are simple enough to hand to its open Nemotron 3.5 Decision",
+      "url": "https://venturebeat.com/data/nvidia-says-nearly-1-5-of-ai-agent-decisions-are-simple-enough-to-hand-to-its-open-nemotron-3-5-decision",
+      "publisher": "VentureBeat",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": 5,
+      "title": "NVIDIA releases Nemotron 3.5 Decision 8B: an open 8B model that scores your agent's options in about 18 milliseconds — and never writes a word",
+      "url": "https://gpujournal.ai/story/nemotron-3-5-decision-open-weights-dec-15",
+      "publisher": "GPUJournal",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": 6,
+      "title": "NVIDIA Open-Sources Nemotron 3.5 Decision: An 8.49B Model That Returns Probabilities Instead of Text, ~18ms Median on One GPU (December 15, 2026)",
+      "url": "https://www.knowflowhub.com/en/content/news/2026-12-16/nvidia-nemotron-3-5-decision-open-weights-2026-12-15",
+      "publisher": "KnowFlowHub",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": 7,
+      "title": "Nvidia releases Nemotron 3.5 Decision with open weights for repeatable agent tasks",
+      "url": "https://logicfoundry.app/2026/12/15/nvidia-releases-nemotron-3-5-decision-with-open-weights-for-repeatable-agent-tasks/",
+      "publisher": "Logic Foundry",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": 8,
+      "title": "Nvidia releases Nemotron 3.5 Decision, an open-weight model developers can tune on their own data",
+      "url": "https://blockedge.org/2026/12/15/nvidia-releases-nemotron-3-5-decision-an-open-weight-model-developers-can-tune-on-their-own-data/",
+      "publisher": "BlockEdge",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": 9,
+      "title": "NVIDIA Nemotron 3.5 Decision: 66 on the Decision Index",
+      "url": "https://aiincontext.com/articles/66-on-decision-index-nvidia-puts-a-judge-model-in-every-agent-stack",
+      "publisher": "AI In Context",
+      "accessedAt": "2026-12-23"
+    },
+    {
+      "id": 10,
+      "title": "NVIDIA Nemotron 3.5 Decision: open-weight 8B model",
+      "url": "https://dotsbot.co/news/nvidia-nemotron-3-5-decision-open-weight-model",
+      "publisher": "DotsBot",
+      "accessedAt": "2026-12-23"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Start here: a model that answers without writing",
+      "paragraphs": [
+        {
+          "text": "NVIDIA released Nemotron 3.5 Decision on 15 December 2026 as its first decision model, with open weights on Hugging Face plus availability through its API catalog [1][3]. The model has 8.49 billion parameters before quantisation [2][4]. Instead of writing prose it returns a probability for every option you supply [1][5].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "That small change matters for students who build agents. Routing a request, choosing a tool plus checking whether an action looks safe are bounded choices with short answer lists [1][7]. Paying a large chat model to reason in paragraphs about each one wastes time plus tokens [4][8].",
+          "sourceIds": [
+            1,
+            4,
+            7,
+            8
+          ]
+        },
+        {
+          "text": "One boundary first. TechnoGalaxy has not run this model hands-on for this article. Every score, size plus setup detail below comes from NVIDIA or named reporting checked on 16 December 2026 with the source attached [1][3]. Treat launch numbers as claims to test on your own tasks.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "State, question, options: the whole interface",
+      "paragraphs": [
+        {
+          "text": "You give the model three things. The state is your evidence as plain text or JSON, the question states what needs deciding plus the options list the allowed answers [1][6]. A support ticket, a document, a proposed agent action or a stretch of reasoning trace can all serve as state [1][3].",
+          "sourceIds": [
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "The reply is structured JSON rather than generated text. Choice questions return a selected option with option probabilities, yes-or-no questions return a probability of true plus ordered rubric questions return level probabilities [2][3]. Results arrive together without streaming [2][9].",
+          "sourceIds": [
+            2,
+            3,
+            9
+          ]
+        },
+        {
+          "text": "Low-confidence calls are the point of the design. Your application can hand those cases to a larger model or a person while routine calls finish locally [1][7]. That escalation path is where student projects usually succeed or fail, so design it before you tune anything else.",
+          "sourceIds": [
+            1,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Two modes: fast reads plus accurate reads",
+      "paragraphs": [
+        {
+          "text": "Fast mode, also called throughput mode, reads the state once plus answers every question about it in the same pass [1][5]. That saves repeated processing when several questions share one long input [3][6]. One ticket can be judged for team, urgency plus severity in a single request [3][9].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            6,
+            9
+          ]
+        },
+        {
+          "text": "Accurate mode reads the state together with each question, so the evidence is interpreted in light of what is being asked [1][4]. NVIDIA says that pays off on long inputs where one passage can matter differently for different questions [1][6]. The default layout pairs the state with one question per read [2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "The trade is explicit in the model card. In throughput mode the state no longer attends to the questions, so predictions can change plus accuracy can decrease depending on the task [2][3]. Compare both layouts on your own workload before choosing a default [2][4].",
+          "sourceIds": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Inside the architecture, in plain words",
+      "paragraphs": [
+        {
+          "text": "The backbone is a Ministral 3 dense Transformer with bidirectional attention, developed from the Nemotron-Labs-Diffusion-8B checkpoint [2][3]. Bidirectional attention lets every token in a read see the rest of that read, which suits scoring evidence rather than continuing text [2][6].",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "Inference scores candidate answers at a readout token in one forward pass per read [2][3]. It does not use iterative diffusion decoding despite the name of its parent checkpoint [3][6]. Think classifier with a very large reading window rather than a chatbot with the writing switched off.",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "Decision post-training used more than 19 million rows from NVIDIA datasets, public datasets, reference corpora plus internally generated synthetic examples [2][3]. The mix spans English plus multilingual text across classification, tool selection, safety checks plus structured records [2][9]. NVIDIA says training sets were decontaminated against decision evaluation suites with exact plus 13-gram matching [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Context, options plus the limits around them",
+      "paragraphs": [
+        {
+          "text": "Maximum input is 131,072 tokens per model read, counting state, instructions, candidate options plus template tokens together [2][4]. Longer inputs are rejected rather than truncated [2][3]. Serving runtimes can impose lower limits, so the headline window is a ceiling rather than a promise [2][6].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "The configured limits allow up to 256 candidate options per choice or score question [2][4]. Shared-state reads allow up to 1,024 total candidate options plus 512 questions per request [2][6]. Most student agents need far fewer options, which keeps prompts short plus decisions auditable.",
+          "sourceIds": [
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Text plus JSON are the only inputs. The checkpoint is text-only, so image, screenshot or audio triage needs a different model in the stack [2][4]. VentureBeat notes rival decision models accept images while this release stays strictly text plus JSON [4][6]. Plan your pipeline around that boundary.",
+          "sourceIds": [
+            2,
+            4,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Speed claims, with the hardware named",
+      "paragraphs": [
+        {
+          "text": "NVIDIA reports a median latency of about 18 milliseconds per decision on one RTX PRO 6000 on the Hugging Face Decision Index [1][5]. It calls that the lowest latency of any model with 5 billion to 10 billion parameters on that board [1][6]. Higher-scoring models of similar size take longer per decision by the same account [1][10].",
+          "sourceIds": [
+            1,
+            5,
+            6,
+            10
+          ]
+        },
+        {
+          "text": "Hosted numbers look different because the setup differs. VentureBeat reports an average of 98 milliseconds per task on a pre-release DeepInfra endpoint serving NVFP4 weights [4][6]. Local single-GPU medians plus hosted averages measure different things, so never quote one as the other.",
+          "sourceIds": [
+            4,
+            6
+          ]
+        },
+        {
+          "text": "A labelled hypothetical shows why speed compounds. Suppose a study agent makes 200 routine decisions per task at the reported 18 millisecond median. The arithmetic gives about 3.6 seconds of decision time before network plus tool delays [1][5]. Your own hardware will differ, which is exactly why a local timing test belongs in week one.",
+          "sourceIds": [
+            1,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Benchmark scores, with the checkpoint named",
+      "paragraphs": [
+        {
+          "text": "The model card lists 66 on the Artificial Analysis Decision Index v2.1 plus a 56.53 Full score on Decision Index 0.4.1 [2][3]. Both results come from the NVFP4 checkpoint in throughput mode rather than the BF16 weights [2][9]. The Artificial Analysis result used a DeepInfra-hosted endpoint while the Decision Index result used one RTX PRO 6000 [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            9
+          ]
+        },
+        {
+          "text": "The two indexes are built differently. Artificial Analysis describes a weighted composite of six evaluations covering document decisions, tool calling plus decision invariance [3][4]. The Decision Index Full score weights private same-skill tests at 60 percent plus private new-domain tasks at 40 percent [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Read the exclusions as carefully as the scores. Maintainers excluded one private new-domain test after finding evidence of training-data overlap, then rescaled the remaining tests [2][3]. The card also states that no separate held-out testing dataset was used for this release [2][9]. Honest footnotes are part of the result.",
+          "sourceIds": [
+            2,
+            3,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Security, routing plus triage in real stacks",
+      "paragraphs": [
+        {
+          "text": "NVIDIA groups the uses into security checks, model or tool routing plus message or document triage [1][6]. Security examples include prompt-injection checks, sensitive-data checks plus review of a proposed tool call before it runs [1][2]. The model feeds existing guardrails rather than replacing dedicated safety models [2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "Partner results show the pattern without proving your case. Thoughtworks caught 59 of 66 hidden prompt injections plus 72 of 72 sensitive-data cases in a banking-assistant benchmark, with checks at 0.48 seconds per message against 14.2 seconds for a reasoning model [1][4]. Seven missed injections still matter, so keep a human path for high-stakes actions.",
+          "sourceIds": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "Routing is the quieter win. Pairing the model with NVIDIA NeMo Switchyard lets it act as the classifier that picks a model for each task [1][4]. Our 17 December 2026 piece titled AI agent permissions compared: what each assistant can read maps the access side of that choice. Cheap routing plus tight permissions belong in the same design review.",
+          "sourceIds": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Post-training: where the real gains appear",
+      "paragraphs": [
+        {
+          "text": "Because the weights are open, teams can post-train the model on their own labels, rubrics plus thresholds with NeMo AutoModel recipes [1][3]. LoRA adapter training runs on one GPU while backbone fine-tuning uses one eight-GPU node [3][6]. The rank-32 LoRA configuration trains about 1.04 percent of parameters [3][9].",
+          "sourceIds": [
+            1,
+            3,
+            6,
+            9
+          ]
+        },
+        {
+          "text": "Early-access results underline the value of local data. Docusign raised document-classification F1 from about 66 percent to 82 percent with a short LoRA run [1][5]. Plurai lifted its decision benchmark from 37.6 percent to 52.3 percent while WRITER reported a 17-point gain on lead scoring [1][4]. Each partner used its own data plus metric, so scores are not comparable across tasks [1][6].",
+          "sourceIds": [
+            1,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "CrowdStrike plus SAP show the same lesson in other domains. CrowdStrike reported a 15 percent relative accuracy improvement at about one-fifth of the compute for security triage [1][4]. SAP reported 98.7 percent correct on 4,062 held-out invoice decisions with business rules stated in the prompt [1][4]. Your labels are the product here.",
+          "sourceIds": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Free weights, licence plus student hardware maths",
+      "paragraphs": [
+        {
+          "text": "Both checkpoints carry the OpenMDW License Agreement version 1.1 for commercial plus non-commercial use [2][3]. The base checkpoint also carries NVIDIA Nemotron Open Model License terms while the underlying Ministral 3 model carries Apache 2.0 terms [2][6]. Read all three before a final-year project ships anything public.",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "Hardware maths decide whether local runs are realistic. BF16 weights take about 17 GB plus inference overhead on Ampere or newer GPUs, which fits a single 24 GB card with room for context [2][5]. The NVFP4 export takes about 7.09 GB plus overhead while targeting Blackwell GPUs for native FP4 execution [3][5].",
+          "sourceIds": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "Serving routes are broad for a launch-week model. NVIDIA names vLLM, SGLang, llama.cpp plus NVIDIA NIM for self-hosting, with hosted routes through OpenRouter plus several GPU clouds [1][5]. Our 21 December 2026 piece titled Cloudflare Clef 2: free decision AI students can build on covers a rival free route. Compare total cost per thousand decisions rather than headline prices.",
+          "sourceIds": [
+            1,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Confidence is not correctness: the safety lesson",
+      "paragraphs": [
+        {
+          "text": "The model card states plainly that confidence is not a calibrated probability of correctness [2][3]. A score of 0.95 does not mean the model is right 95 percent of the time [3][6]. Students must set escalation thresholds from their own labelled examples rather than trusting the raw number.",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "Calibration work is a strong coursework project by itself. Collect decisions where you know the right answer, bin them by returned confidence plus measure accuracy inside each bin [2][4]. Then choose thresholds that send uncertain cases upward. That table teaches more than any leaderboard screenshot.",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "Keep the guardrail boundary firm. NVIDIA says the model supplements rather than replaces dedicated safety or guardrail models [2][5]. Payment, compliance plus safety interception still need independent checks plus human escalation [3][6]. Our 16 December 2026 piece titled Canary prompts part two: eight answers and what to rotate shows why provider claims need dated windows plus rotation habits.",
+          "sourceIds": [
+            2,
+            3,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A student project plan plus who should wait",
+      "paragraphs": [
+        {
+          "text": "Start with a replay set from your own coursework. Pick fifty bounded decisions with known answers, such as routing lab questions, triaging issue reports plus flagging unsafe shell commands [1][7]. Run both modes, log latency plus accuracy, then set thresholds from the misses [2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        {
+          "text": "Then post-train only if the base model earns it. A short LoRA run on your labels mirrors the Docusign pattern at student scale [1][3]. Keep a held-out slice untouched until the final measurement. Otherwise you will grade your own homework plus learn nothing about generalisation.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Wait before trusting it with graded, medical, legal or financial decisions. Scores are checkpoint-specific, confidence is uncalibrated plus partner gains come from partner data [2][4]. The larger lesson outlives this release though. Agents are becoming systems of small judged choices, plus students who can measure thresholds, latency plus failure modes will judge every future model calmly.",
+          "sourceIds": [
+            2,
+            4
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Nemotron 3.5 Decision free for students?",
+      "answer": "The open weights are free to download under OpenMDW 1.1 for commercial plus non-commercial use [2][3]. Hosted routes may charge per call, so self-hosting or a small test budget keeps coursework costs predictable [1][5].",
+      "sourceIds": [
+        1,
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "question": "Can Nemotron 3.5 Decision run on a student GPU?",
+      "answer": "BF16 weights need about 17 GB plus overhead on an Ampere or newer GPU, which fits a 24 GB card [2][5]. The NVFP4 export needs about 7.09 GB plus overhead while targeting Blackwell hardware [3][5].",
+      "sourceIds": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "question": "What is a decision model in plain words?",
+      "answer": "It reads evidence, a question plus a short option list, then returns a probability for every option without writing prose [1][6]. Your code acts on the scores plus escalates low-confidence cases [1][7].",
+      "sourceIds": [
+        1,
+        6,
+        7
+      ]
+    },
+    {
+      "question": "How fast is Nemotron 3.5 Decision really?",
+      "answer": "NVIDIA reports about 18 milliseconds median per decision on one RTX PRO 6000 [1][5]. A hosted DeepInfra endpoint averaged 98 milliseconds per task in VentureBeat reporting, so setup changes the number [4][6].",
+      "sourceIds": [
+        1,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "question": "Does a 0.95 confidence score mean 95 percent correct?",
+      "answer": "No. The model card states that confidence is not a calibrated probability of correctness [2][3]. Measure accuracy by confidence bin on your own labelled examples before setting thresholds [3][6].",
+      "sourceIds": [
+        2,
+        3,
+        6
+      ]
+    },
+    {
+      "question": "Should students fine-tune Nemotron 3.5 Decision?",
+      "answer": "Only after a replay test shows the base model is close. LoRA post-training runs on one GPU plus partner gains came from local labels [1][3]. Keep a held-out slice for the final honest measurement.",
+      "sourceIds": [
+        1,
+        3
+      ]
+    }
+  ]
+}
