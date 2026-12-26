@@ -1,0 +1,556 @@
+{
+  "slug": "muse-glimmer-1-5-free-30b-coding-ai-for-one-gpu",
+  "publicSlug": "muse-glimmer-1-5-free-30b-coding-ai-for-one-gpu",
+  "title": "Muse Glimmer 1.5: free 30B coding AI for one GPU",
+  "description": "Meta freed a 30B coding model for one consumer GPU. Check true memory needs, benchmark limits plus a safe student test plan before downloading.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Muse Glimmer 1.5",
+    "Meta open weights",
+    "local coding agent",
+    "Apache 2.0 model",
+    "muse-inference",
+    "INT4 NVFP4 quantization",
+    "Artificial Analysis Intelligence Index",
+    "student AI project"
+  ],
+  "takeaways": [
+    "Meta released Muse Glimmer 1.5 free under Apache 2.0 on 18 December 2026 [1][2].",
+    "The 30B dense model targets coding plus agent work on one consumer GPU [1][5].",
+    "Artificial Analysis scored it 31 on Index v5.1, best open weights under 40B [2][4].",
+    "INT4 plus a 1M-token cache needs about 22.1 GiB before runtime buffers [1][4].",
+    "Knowledge is weak: 21 percent Omniscience accuracy with 51 percent refusals [2][4].",
+    "Students should test it on real coursework before trusting launch benchmarks [4][6]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "3a50d410-8b8f-4bf4-a9e3-fdd5493e8dc4",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "3a50d410-8b8f-4bf4-a9e3-fdd5493e8dc4",
+    "version": 3
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-26T04:00:00.000Z",
+  "dateModified": "2026-12-26T04:00:00.000Z",
+  "image": "blogposts/muse-glimmer-1-5-free-30b-coding-ai-for-one-gpu/images/cover.jpg",
+  "thumbnail": "blogposts/muse-glimmer-1-5-free-30b-coding-ai-for-one-gpu/images/cover.jpg",
+  "imageAlt": "Conceptual illustration of a glowing emerald model core seated on one graphite consumer GPU board with mint light threads plus copper traces",
+  "imageCaption": "Conceptual illustration. Glimmer 1.5 aims frontier coding scores at one consumer GPU. Image generated for TechnoGalaxy.",
+  "imageWidth": 1800,
+  "imageHeight": 1013,
+  "images": [
+    {
+      "src": "blogposts/muse-glimmer-1-5-free-30b-coding-ai-for-one-gpu/images/inline-1.jpg",
+      "alt": "Conceptual illustration of a compact emerald model core with mint speed trails passing larger graphite server towers in the distance",
+      "caption": "Conceptual illustration. Independent scores place the 30B model ahead of far larger open models. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/muse-glimmer-1-5-free-30b-coding-ai-for-one-gpu/images/inline-2.jpg",
+      "alt": "Conceptual illustration of compressed emerald memory blocks feeding a long mint context stream into a graphite processor with copper wiring",
+      "caption": "Conceptual illustration. Four-bit weights plus a compressed KV cache fit a million tokens locally. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/muse-glimmer-1-5-free-30b-coding-ai-for-one-gpu/images/inline-3.jpg",
+      "alt": "Conceptual illustration of a copper magnifying lens examining an emerald desktop workstation core on dark graphite circuitry",
+      "caption": "Conceptual illustration. Students should verify launch claims on their own coursework first. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Muse Glimmer 1.5: Pushing the Frontier of Local Agentic Models",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "publisher": "Meta",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": 2,
+      "title": "Muse Glimmer 1.5 is the highest scoring open weights model under 40B parameters",
+      "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5",
+      "publisher": "Artificial Analysis",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": 3,
+      "title": "meta-models/Muse-Glimmer-1.5-30B-INT4",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4",
+      "publisher": "Hugging Face",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": 4,
+      "title": "Meta's Muse Glimmer 1.5 is a 30B open model built to run agents on one consumer GPU",
+      "url": "https://aifrontierpost.com/articles/meta-muse-glimmer-1-5-local-agentic-model-dec18/",
+      "publisher": "AI Frontier Post",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": 5,
+      "title": "Meta releases Muse Glimmer 1.5 for local coding and agents",
+      "url": "https://www.testingcatalog.com/meta-releases-muse-glimmer-1-5-for-local-coding-and-ai-agents/",
+      "publisher": "TestingCatalog",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": 6,
+      "title": "Muse Glimmer 1.5 puts a real coding agent on one consumer GPU",
+      "url": "https://hol.org/blog/meta-muse-glimmer-1-5",
+      "publisher": "hol.org",
+      "accessedAt": "2026-12-26"
+    },
+    {
+      "id": 7,
+      "title": "Meta's 30B Muse Glimmer 1.5 runs on a single GPU",
+      "url": "https://siliconnoon.com/muse-glimmer-15-metas-30b-open-model-runs-on-a-single-gpu/",
+      "publisher": "Silicon Noon",
+      "accessedAt": "2026-12-26"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Start here: a coding agent for your own machine",
+      "paragraphs": [
+        {
+          "text": "Meta released Muse Glimmer 1.5 on 18 December 2026 as a free open-weights model under Apache 2.0 [1][2]. It holds about 30 billion parameters in a dense design with image plus video input [1][3]. Meta built it for coding plus multi-step agent work on a Mac or PC with one consumer GPU [1][5].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "The student promise is easy to state. Serious coding help usually means a monthly subscription or a per-token API bill [4][7]. A downloadable model removes the meter while keeping your files on your own machine [1][4]. That matters for coursework with private drafts plus long offline study sessions. It also matters where campus networks throttle large downloads during term time. A model already sitting on your drive keeps working through outages, travel plus deadline-week congestion. The trade-off is your own hardware limits rather than a provider quota.",
+          "sourceIds": [
+            1,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "One boundary first. TechnoGalaxy has not run Glimmer 1.5 hands-on for this article. Every score, memory figure plus hardware claim below comes from Meta, Artificial Analysis, the Hugging Face model card or named reporting checked on 19 December 2026 [1][2][3]. Treat launch numbers as claims to verify on your own assignments before trusting the model with a deadline.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What actually shipped on 18 December",
+      "paragraphs": [
+        {
+          "text": "The checkpoint totals roughly 29.6 billion parameters including a perception encoder near 1.8 billion parameters [3][7]. Text, image plus video go in while text comes out [1][3]. Context length reaches beyond one million tokens [3][4]. Knowledge cutoff sits at 28 February 2026 [3][7].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "Weights arrived in full BF16 precision plus two 4-bit variants named INT4 plus NVFP4 [1][3]. DFlash-2 speculative-decoding drafters ship with every checkpoint [1][5]. Downloads live on Hugging Face plus dev.meta.ai [1][5].",
+          "sourceIds": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "Meta also open-sourced muse-inference, a local inference package built on PyTorch, ExecuTorch plus Helion [1][4]. It starts a local HTTP server with tool calling plus multi-session support [1][3]. Existing apps can point at that server instead of a cloud endpoint [3][5].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Same shell, far stronger training",
+      "paragraphs": [
+        {
+          "text": "Glimmer 1.5 keeps the efficient architecture of Muse Glimmer 1.0 [1][2]. Meta says the gains came from training rather than scale [1][4]. The dense transformer uses 52 layers with grouped-query attention at a 16-to-1 ratio [3][7]. A repeating local plus global attention pattern helps long contexts stay affordable [3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "That design choice is the real lesson for engineering students. Parameter count stayed flat while capability jumped [2][4]. Post-training quality, reasoning traces plus tool-use data did work that raw size used to do [4][7]. Reading the model card beside the launch post shows exactly which parts changed [1][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "Reasoning effort stays controllable from low through xhigh [1][3]. The model card sets xhigh as the default while recommending high or xhigh for complex coding [3][5]. Lower settings should answer faster with shorter traces [1][3]. Students can measure that trade-off directly instead of guessing. A useful lab exercise is running one fixed bug-fix task at every effort level while logging time, tokens plus correctness. That single table teaches more about inference economics than a week of launch coverage. Keep the prompts identical so effort stays the only variable.",
+          "sourceIds": [
+            1,
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Independent scores, not only vendor scores",
+      "paragraphs": [
+        {
+          "text": "Artificial Analysis scored Glimmer 1.5 at 31 on Intelligence Index v5.1 [2][4]. That is the highest open-weights score under 40 billion parameters in its table [2][5]. Qwen4 35B A3B follows at 24 on the same index version [2][7].",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "text": "Size comparisons look startling. Artificial Analysis places Glimmer 1.5 ahead of MiMo-V2.6-Pro plus Mistral Large 4 near one trillion parameters each [2][4]. It sits four points behind Amazon Ergo at 1.1 trillion parameters [2][4]. Our 9 December Amazon Ergo explainer shows how much hardware that larger model needs.",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "Meta reports 34 on the older Index v5.0.2 suite using 88.65 million output tokens [1][6]. Version labels explain the gap between 34 plus 31 [2][6]. Always cite the index version beside any score you quote in coursework [2][3]. Mixing versions is a quiet way to mislead yourself.",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Coding plus agent results in detail",
+      "paragraphs": [
+        {
+          "text": "Meta reports DeepSWE v1.1 at 74.1 for Glimmer 1.5 at xhigh, up from 4.4 for Glimmer 1.0 [1][3]. Qwen4-35B-A3B scored 63.0 in the same table [1][6]. Inkling 2 Mini scored 48.2 [1][3]. Our 27 November Inkling 2 Mini piece covered that smaller rival.",
+          "sourceIds": [
+            1,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "Terminal-Bench 4.1 reached 34.9 in Meta reporting [1][3]. Artificial Analysis lists 34.8 for the same benchmark family [2][4]. FrontierCode-AA 2.0 reached 26.2 in both accounts [1][2]. Small rounding gaps like these are normal across harnesses.",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Agent measures moved sharply too. AutomationBench-AA reached 65.0 while Agents Last Exam reached 39.7 [1][3]. AA-Briefcase Elo reached 1,547 in Meta reporting [1][5]. These remain vendor-run or vendor-selected comparisons until independent reruns accumulate [4][6].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Token efficiency is the quiet headline",
+      "paragraphs": [
+        {
+          "text": "Glimmer 1.5 used about 66.2 thousand output tokens per task on the Index v5.0.2 suite [3][7]. Qwen4-35B-A3B used about 205.1 thousand per task in the same table [3][6]. Shorter reasoning traces plus fewer tool calls drive the saving [1][3].",
+          "sourceIds": [
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "Efficiency changes local economics. Fewer generated tokens mean less waiting plus less electricity per finished task [4][7]. A model that answers in one careful pass beats a cheaper model that loops through failed tool calls [1][4]. Measure finished tasks per hour rather than tokens per second alone.",
+          "sourceIds": [
+            1,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "There is a catch inside the efficiency story. Glimmer 1.0 used only 26.1 thousand tokens per task while scoring far lower [3][6]. Brevity alone proves nothing [3][7]. The useful claim is higher scores at moderate token spend [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Memory maths for student hardware",
+      "paragraphs": [
+        {
+          "text": "INT4 weights plus a one-million-token KV cache need about 22.1 GiB [1][4]. NVFP4 needs about 21.8 GiB for the same context [1][5]. Runtime buffers add roughly 2.5 to 3.5 GiB on top [1][4]. Budget for that extra space before downloading anything. Operating system, editor plus browser tabs compete for the same memory pool on unified-memory machines. Closing heavy apps before a long agent run is dull advice that prevents mysterious crashes. Watch actual memory pressure during the first run rather than trusting arithmetic alone.",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "A 32 GB Mac or an RTX 5090 class card can hold the full million-token context [1][4]. A 24 GiB card fits 512K context or the full million with the vision encoder offloaded to CPU [1][4]. Our 7 December GPU buyer guide explains why VRAM headroom matters more than headline speed.",
+          "sourceIds": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "Quantization costs a little accuracy. Meta measured 2.0 percent average degradation for INT4 plus 1.3 percent for NVFP4 across 16 benchmarks [1][3]. Quantization-aware distillation trained the small checkpoints to recover quality [3][7]. Students with 16 GB machines should expect smaller contexts or CPU offloading instead [1][4].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Which download fits which machine",
+      "paragraphs": [
+        {
+          "text": "INT4 targets Apple Silicon, pre-Blackwell NVIDIA cards, AMD plus Intel GPUs plus CPUs [1][3]. NVFP4 targets NVIDIA Blackwell hardware such as the RTX 50 series [1][3]. Picking the wrong variant wastes a large download [3][5]. Check your GPU generation first.",
+          "sourceIds": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "Runtime choice stays flexible. The model runs through llama.cpp plus ExecuTorch for local use [1][5]. vLLM plus SGLang serve it at scale while TorchTitan handles fine-tuning [1][4]. A GGUF build exists for llama.cpp users [3][5].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Setup through muse-inference takes three commands after environment creation [1][3]. Install the package, pull glimmer_1_5, then start the server [1][5]. Keep the server bound to localhost unless you understand the exposure [3][4]. A local agent with tool access deserves the same caution as any automation.",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The honest weakness: knowledge",
+      "paragraphs": [
+        {
+          "text": "Artificial Analysis flags knowledge as the weak spot [2][4]. AA-Omniscience accuracy fell to 21 percent, among the lowest compared [2][4]. The model declined to answer 51 percent of questions, up from 5 percent for its predecessor [2][4].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "That caution cuts hallucination from 84 percent to 34 percent in the same testing [2][4]. Meta reporting shows AA-Omniscience at minus 5.9, still negative territory [1][3]. Glimmer 1.5 knows limits better than it knows facts [2][7]. Use it to build plus debug rather than to recall.",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        {
+          "text": "Study workflow follows from that profile. Let the local model draft code, explain errors plus rehearse viva answers [4][7]. Verify factual claims against your textbook, lecture notes or primary documentation [2][3]. A February 2026 knowledge cutoff makes recent topics risky without sources [3][7].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Safety, licence plus control",
+      "paragraphs": [
+        {
+          "text": "Apache 2.0 licensing allows commercial use plus modification [1][2]. Meta is not serving the model on its own API at launch [2][4]. Hosted pricing therefore depends on third-party providers [2][5]. Local running avoids that uncertainty entirely.",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Meta says the model met release thresholds under its Superintelligence Scaling Framework [1][3]. The model card warns that fine-tuning can weaken refusal behaviour [3][7]. Published safety results apply to the released checkpoint rather than modified copies [3][6].",
+          "sourceIds": [
+            1,
+            3,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "Agent safety needs your own guardrails too. Meta reports strong prompt-injection resistance on Siren AgentDojo at 1.3 percent attack pass rate [3][6]. Still sandbox file writes, review shell commands plus keep backups [3][4]. Tool access turns a chatbot mistake into a filesystem mistake.",
+          "sourceIds": [
+            3,
+            4,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A free test plan students can run",
+      "paragraphs": [
+        {
+          "text": "Start with ten tasks from your own coursework. Mix debugging, refactoring, chart reading plus a short report draft [1][4]. Run each task at high plus xhigh effort while timing completion [3][5]. Record failures honestly beside successes.",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Next, test context with a real project folder. Load the codebase, ask for a module map, then check every claim against the files [1][4]. Compare a 512K setting against the full million where hardware allows [1][4]. Note where answers start dropping details.",
+          "sourceIds": [
+            1,
+            4
+          ]
+        },
+        {
+          "text": "Finally, compare against the hosted tool you already use. Score correctness, edits needed plus total minutes per finished task [2][7]. Our 11 December Qwen4-35B-A3B explainer gives a same-class rival for that bake-off. Keep whichever tool wins on your work rather than on launch charts. Write the results into a short lab note with dates, settings plus hardware details. That note becomes evidence for future project choices plus strong material for a portfolio. Re-run the same suite after any model update to see whether scores moved.",
+          "sourceIds": [
+            2,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What to watch next",
+      "paragraphs": [
+        {
+          "text": "Independent reproduction comes first. DeepSWE plus Terminal-Bench numbers need outside harnesses at the effort settings students actually run [4][6]. Early community builds already appeared within hours of release [4][5]. That scrutiny is a strength of open weights.",
+          "sourceIds": [
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Rivals will answer quickly. Qwen plus Mistral both shipped strong small models this month [4][7]. The under-40B crown is contested rather than settled [2][4]. Check dates before citing any ranking in an assignment.",
+          "sourceIds": [
+            2,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "The deeper shift matters most. Frontier labs now compete for the machine under your desk [4][7]. Permissive licences plus included serving stacks lower the cost of serious local agents [1][4]. For students, the winning skill is evaluation: measure the model on your tasks, your hardware plus your budget before believing any headline.",
+          "sourceIds": [
+            1,
+            4,
+            7
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Muse Glimmer 1.5 free for students?",
+      "answer": "Yes. Weights download free under Apache 2.0 [1][2]. You still need suitable hardware plus electricity for local running [1][4].",
+      "sourceIds": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "question": "What hardware runs Muse Glimmer 1.5?",
+      "answer": "INT4 plus a 1M-token cache needs about 22.1 GiB [1][4]. A 32 GB Mac fits the full context while a 24 GiB GPU fits 512K [1][4].",
+      "sourceIds": [
+        1,
+        4
+      ]
+    },
+    {
+      "question": "How good is Muse Glimmer 1.5 on independent tests?",
+      "answer": "Artificial Analysis scored it 31 on Intelligence Index v5.1, highest under 40B open weights [2][4]. Meta reports DeepSWE v1.1 at 74.1 [1][3].",
+      "sourceIds": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "Can Muse Glimmer 1.5 run offline?",
+      "answer": "Yes. Local running works with or without an internet connection [1][5]. muse-inference starts a local server with tool calling [1][3].",
+      "sourceIds": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "question": "What is Muse Glimmer 1.5 bad at?",
+      "answer": "Factual recall. Omniscience accuracy is 21 percent with refusals on 51 percent of questions [2][4]. Verify facts against primary sources [2][3].",
+      "sourceIds": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "INT4 or NVFP4: which download should I pick?",
+      "answer": "INT4 suits Apple Silicon plus pre-Blackwell GPUs [1][3]. NVFP4 suits NVIDIA Blackwell cards such as RTX 50 series [1][3].",
+      "sourceIds": [
+        1,
+        3
+      ]
+    }
+  ]
+}
