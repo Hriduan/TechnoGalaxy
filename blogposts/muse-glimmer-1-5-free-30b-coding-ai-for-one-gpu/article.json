@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "3a50d410-8b8f-4bf4-a9e3-fdd5493e8dc4",
-    "version": 3
+    "version": 4
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-26T04:00:00.000Z",
-  "dateModified": "2026-12-26T04:00:00.000Z",
+  "dateModified": "2026-12-26T04:58:26.800Z",
   "image": "blogposts/muse-glimmer-1-5-free-30b-coding-ai-for-one-gpu/images/cover.jpg",
   "thumbnail": "blogposts/muse-glimmer-1-5-free-30b-coding-ai-for-one-gpu/images/cover.jpg",
   "imageAlt": "Conceptual illustration of a glowing emerald model core seated on one graphite consumer GPU board with mint light threads plus copper traces",
