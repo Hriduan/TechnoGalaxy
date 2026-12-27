@@ -1,0 +1,557 @@
+{
+  "slug": "intellect-4-free-284b-agent-ai-students-can-study",
+  "publicSlug": "intellect-4-free-284b-agent-ai-students-can-study",
+  "title": "INTELLECT-4: free 284B agent AI students can study",
+  "description": "INTELLECT-4 frees a 284B agent model under MIT. Check hosted prices, the free-tier trace bargain plus a safe student study plan before trying it.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "INTELLECT-4",
+    "Prime Intellect",
+    "recursive language model",
+    "open weights MIT",
+    "Prime Agent",
+    "long-horizon agents",
+    "OpenRouter pricing",
+    "student AI project"
+  ],
+  "takeaways": [
+    "Prime Intellect released INTELLECT-4 open under MIT on 18 December 2026 [1][3].",
+    "The 284B mixture-of-experts model activates 13B parameters per token [1][2].",
+    "Free Prime Agent use collects traces to help train INTELLECT-4.1 [5][6].",
+    "OpenRouter charges $0.10 input plus $0.40 output per million tokens [5][6].",
+    "Lab benchmarks favour knowledge work at 62.0 percent mean score [1][8].",
+    "Self-hosting needs a multi-GPU node, so students should start hosted [2][6]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "eb3c08e3-2c8c-4904-8434-be8283c97a93",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "eb3c08e3-2c8c-4904-8434-be8283c97a93",
+    "version": 4
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-27T04:00:00.000Z",
+  "dateModified": "2026-12-27T04:00:00.000Z",
+  "image": "blogposts/intellect-4-free-284b-agent-ai-students-can-study/images/cover.jpg",
+  "thumbnail": "blogposts/intellect-4-free-284b-agent-ai-students-can-study/images/cover.jpg",
+  "imageAlt": "Conceptual illustration of a glowing emerald agent core sending mint light loops through nested graphite task rings with copper traces.",
+  "imageCaption": "Conceptual illustration. INTELLECT-4 loops through code, tools plus sub-agents on long jobs. Image generated for TechnoGalaxy.",
+  "imageWidth": 1476,
+  "imageHeight": 830,
+  "images": [
+    {
+      "src": "blogposts/intellect-4-free-284b-agent-ai-students-can-study/images/inline-1.jpg",
+      "alt": "Conceptual illustration of one emerald core directing smaller mint worker nodes orbiting across a dark graphite workspace.",
+      "caption": "Conceptual illustration. A lead agent delegates subtasks while holding the main thread. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/intellect-4-free-284b-agent-ai-students-can-study/images/inline-2.jpg",
+      "alt": "Conceptual illustration of a long mint context stream folding into compact emerald memory blocks above graphite circuitry.",
+      "caption": "Conceptual illustration. Context compaction lets long runs continue past one window. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/intellect-4-free-284b-agent-ai-students-can-study/images/inline-3.jpg",
+      "alt": "Conceptual illustration of a magnifying lens over an open emerald training blueprint with copper circuit paths on graphite.",
+      "caption": "Conceptual illustration. Open weights plus an open stack invite close student inspection. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "INTELLECT-4",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "publisher": "Prime Intellect",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": 2,
+      "title": "PrimeIntellect/INTELLECT-4",
+      "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+      "publisher": "Hugging Face",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": 3,
+      "title": "Prime Intellect releases INTELLECT-4: a 284B open-weight model trained to run agents for days, not minutes",
+      "url": "https://aifrontierpost.com/articles/prime-intellect-intellect-4-open-weights-284b-dec18/",
+      "publisher": "AI Frontier Post",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": 4,
+      "title": "Prime Intellect releases INTELLECT-4: a 284B open-weight model trained to work like a recursive agent",
+      "url": "https://gpujournal.ai/story/prime-intellect-intellect-4-open-weights-dec-19",
+      "publisher": "GPUJournal",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": 5,
+      "title": "Prime Intellect INTELLECT-4: 284B MIT Model at $0.10/M on OpenRouter",
+      "url": "https://i10x.ai/news/prime-intellect-intellect-4-284b-open-weights-openrouter-pricing",
+      "publisher": "i10X News",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": 6,
+      "title": "Prime Intellect INTELLECT-4 Is Live: 284B Open Model, 13B Active and the 10 Cent API Math",
+      "url": "https://dev.to/paullovelace/prime-intellect-intellect-4-is-live-284b-open-model-13b-active-and-the-10-cent-api-math-2k6m",
+      "publisher": "DEV Community",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": 7,
+      "title": "INTELLECT-4: 284B MIT Model Built for Long Agent Runs",
+      "url": "http://explainx.ai/blog/intellect-4-open-weight-rlm-284b-prime-intellect-december-2026",
+      "publisher": "explainx.ai",
+      "accessedAt": "2026-12-27"
+    },
+    {
+      "id": 8,
+      "title": "INTELLECT-4: 284B Open Weights, Own-Harness Scores",
+      "url": "https://alfw.ai/article/prime-intellect-intellect-4-own-harness-scores/",
+      "publisher": "alfw.ai",
+      "accessedAt": "2026-12-27"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Start here: a free agent with a privacy price tag",
+      "paragraphs": [
+        {
+          "text": "Prime Intellect released INTELLECT-4 on 18 December 2026 as open weights under the MIT licence [1][3]. The model totals 284 billion parameters with 13 billion active per token plus a one-million-token context window [1][2]. Its target is long-running agent work rather than short chat replies [1][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Students get three routes in. Use inside Prime Agent is free while traces help train the next version [5][6]. Hosted access on OpenRouter costs $0.10 per million input tokens plus $0.40 per million output tokens [5][6]. Downloadable weights suit teams with serious hardware [2][4].",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "One boundary first. TechnoGalaxy has not run INTELLECT-4 hands-on for this article. Scores, prices plus training figures below come from Prime Intellect, the Hugging Face model card, OpenRouter reporting plus named coverage checked on 20 December 2026 [1][2][5]. Treat launch numbers as claims to test on your own coursework.",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What actually shipped on 18 December",
+      "paragraphs": [
+        {
+          "text": "INTELLECT-4 is a mixture-of-experts model post-trained from DeepSeek-V4-Flash-Base [1][2]. Prime Intellect says it handled data generation, supervised fine-tuning, asynchronous reinforcement learning plus evaluation itself [1][3]. Our 22 December DeepSeek V4.1 Flash explainer covers the wider Flash family this base belongs to.",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Weights sit on Hugging Face in MXFP8 precision with a BF16 copy beside them [2][4]. Reasoning effort offers low, high plus max settings [2][5]. Input stays text only, so screenshots plus scanned pages need a separate extraction step first [2][7].",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "text": "The release goes wider than weights. Prime Intellect published prime-rl for training, verifiers for environments plus Prime Agent as the harness [1][2]. A technical report documents the recipe plus evaluation results [1][8]. That openness lets students read the method instead of trusting a launch chart.",
+          "sourceIds": [
+            1,
+            2,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Recursive language model, in plain words",
+      "paragraphs": [
+        {
+          "text": "A recursive language model treats a long job as code it can run, inspect plus revise [1][2]. Inside Prime Agent, INTELLECT-4 writes Python in a persistent kernel [1][4]. It calls tools from that code rather than emitting one tool request at a time [2][6].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Two habits extend its stamina. The model compacts its own context so work can continue past the context window [1][2]. It also delegates subtasks to sub-agents, then gathers their results [1][5]. Think of a lead researcher splitting a literature review across helpers while keeping one shared notebook.",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "text": "That design differs from a chat model wrapped in an external loop [5][7]. Training taught the model the harness habits directly, so planning, coding plus checking form one learned routine [1][4]. The skill being sold is duration with structure. Raw cleverness per token is only part of the pitch.",
+          "sourceIds": [
+            1,
+            4,
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why the harness matters as much as the model",
+      "paragraphs": [
+        {
+          "text": "Prime Intellect co-designed INTELLECT-4 for Prime Agent, its harness for multi-agent plus long-horizon work [1][2]. The model card recommends trying the pair together first [2][4]. Scores earned inside that pairing may not transfer unchanged to a generic chat window [3][8].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            8
+          ]
+        },
+        {
+          "text": "Students should read that as a general lesson. Agent results blend model quality, tool design, sandbox rules plus stopping criteria [3][7]. Change one layer plus the same weights can look smarter or dumber within an hour. Our 17 December agent permissions comparison shows how widely those layers vary across assistants.",
+          "sourceIds": [
+            3,
+            7
+          ]
+        },
+        {
+          "text": "Prime Agent also carries a safety warning worth respecting. Reporting on the install guide notes the harness executes model-generated Python plus project commands with your user permissions [6][8]. Run early experiments in a throwaway folder or a virtual machine. Keep coursework originals elsewhere until you trust the setup.",
+          "sourceIds": [
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The training recipe is part of the product",
+      "paragraphs": [
+        {
+          "text": "Training ran end to end on Model Factory, the lab post-training platform [1][3]. Reinforcement learning took 1,130 steps over 9.5 days on 456 B200 GPUs [1][4]. More than five million rollouts ran with over 20,000 in flight at once [1][6].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Each rollout sat in its own sandbox microVM, with more than 60,000 running at peak [1][3]. A single rollout could run for up to 48 hours [1][8]. That patience during training is the point. The model practised finishing long jobs rather than merely starting them well.",
+          "sourceIds": [
+            1,
+            3,
+            8
+          ]
+        },
+        {
+          "text": "Data came from Data Factory, a pipeline that proposes tasks, solves them, reviews solutions plus calibrates difficulty against a reference model [1][4]. It produced 5.2 million supervised sequences plus about 21,400 reinforcement tasks [1][3]. Domains spanned software engineering, terminal work, enterprise knowledge work plus science [1][8]. Students studying post-training get a rare public recipe at real scale.",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Benchmarks: strong knowledge work, lab-reported",
+      "paragraphs": [
+        {
+          "text": "Prime Intellect reports an overall mean of 54.3 percent across its benchmark set [1][5]. Knowledge work reached 62.0 percent while coding reached 43.2 percent [1][8]. AutomationBench scored 74.5 plus APEX-Agents scored 64.3 at pass@1 [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            5,
+            8
+          ]
+        },
+        {
+          "text": "Other headline rows include HLE-Diamond text-only at 68.3 plus PI-OfficeQA v2 at 76.3 [1][2]. Terminal-Bench 2.1 scored 81.0 [1][5]. DeepSWE 1.1 scored 58.0 [1][2]. These figures come from the lab table, so label them lab-reported in any coursework you write.",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "text": "Two caveats travel with every score. INTELLECT-4 ran in its co-designed recursive harness while rivals ran in production harnesses such as Claude Code [1][3]. Rival rows also use the higher of published scores plus Prime Intellect reruns [1][8]. Independent reproduction had not appeared in coverage checked on 20 December [7][8].",
+          "sourceIds": [
+            1,
+            3,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where INTELLECT-4 trails its rivals",
+      "paragraphs": [
+        {
+          "text": "DeepSWE shows the gap clearly. Inkling 2 Small scored 72.1 against 58.0 for INTELLECT-4 in the same lab table [1][2]. GLM-5.3 Flash reached 63.7 on that row [1][5]. Long stamina does not erase a coding deficit on that suite.",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        },
+        {
+          "text": "Terminal-Bench 2.1 also favours rivals. GLM-5.3 Flash scored 84.3 while DeepSeek-V4-Flash-0731 scored 82.7 against 81.0 for INTELLECT-4 [1][2]. GDP.pdf scored only 16.3, partly because a text-only model reads extracted PDF text rather than page layout [2][7]. Inkling 2 Small reached 25.2 there [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            7
+          ]
+        },
+        {
+          "text": "Reasoning effort adds a useful dial. During reinforcement learning, DeepSWE at max effort rose from 38.0 percent to 56.6 percent [1][4]. Low effort ended above the starting max score while using 33 percent fewer tokens [1][3]. Students can test whether low effort suffices for routine study tasks before paying for max.",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Price maths for a student budget",
+      "paragraphs": [
+        {
+          "text": "OpenRouter listed INTELLECT-4 on 19 December at $0.10 per million input tokens plus $0.40 per million output tokens [5][6]. Cached input costs $0.01 per million tokens [5][6]. Context reaches 1,048,576 tokens on that listing with 131,072 maximum completion tokens [5][8].",
+          "sourceIds": [
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "text": "Here is a labelled hypothetical. Suppose one study-agent session sends two million fresh input tokens, eight million cached input tokens plus 200,000 output tokens. Fresh input costs $0.20, cached input costs $0.08 plus output costs $0.08. The session totals about $0.36 before any platform fees. Your real bill depends on retries, tool output size plus effort setting [5][6].",
+          "sourceIds": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Cache pricing suits agent loops because the harness resends long context many times [6][8]. A 90 percent cache discount turns repetition from a budget threat into a manageable cost [5][6]. Log tokens per finished task in your own tests. Cost per correct result beats cost per token as a decision metric.",
+          "sourceIds": [
+            5,
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The free tier bargain needs clear eyes",
+      "paragraphs": [
+        {
+          "text": "Free use inside Prime Agent collects traces that help train INTELLECT-4.1 [5][6]. Prime Intellect states that bargain openly in launch material quoted across coverage [5][8]. OpenRouter also lists a free variant at $0 per million tokens [6][8].",
+          "sourceIds": [
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "text": "Traces from agent work can contain whole files, file paths plus command output [6][8]. Private repositories, unpublished research plus personal documents belong on a paid route or a self-hosted copy [5][6]. Public practice problems plus synthetic datasets suit the free route far better. Our 16 December canary prompts follow-up explains why leaked context deserves that caution.",
+          "sourceIds": [
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "text": "Paid access still needs term reading. One pricing guide labels the paid OpenRouter endpoint private while the free endpoint carries a trains label [8][6]. Check the label on the day you sign up since provider terms change. A screenshot of the terms beside your project notes prevents later confusion.",
+          "sourceIds": [
+            6,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Self-hosting reality: bring a small cluster",
+      "paragraphs": [
+        {
+          "text": "Active parameters describe compute per token rather than memory footprint [4][7]. MXFP8 weights for 284 billion parameters imply roughly 284 gigabytes before runtime overhead, by simple one-byte-per-parameter arithmetic [4][6]. BF16 arithmetic doubles that estimate. A student laptop cannot hold either copy.",
+          "sourceIds": [
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "The documented serving shape spreads the model across four GPUs with tensor parallelism [2][6]. Support sits on vLLM main with a release expected in vLLM 0.37.0, so nightly builds fill the gap meanwhile [2][4]. Required flags include the intellect4 tokenizer mode, reasoning parser plus tool-call parser [2][8].",
+          "sourceIds": [
+            2,
+            4,
+            6,
+            8
+          ]
+        },
+        {
+          "text": "Integration has one more trap. INTELLECT-4 ships a custom renderer with no Jinja chat template [2][5]. Drop-in wrappers need renderer integration to match benchmark behaviour [5][8]. Campus labs with a multi-GPU node could host a shared copy. Everyone else should start hosted, then decide with evidence.",
+          "sourceIds": [
+            2,
+            5,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A free study plan students can actually run",
+      "paragraphs": [
+        {
+          "text": "Start with reading rather than running. The technical report, model card plus open stack show how data, training plus evaluation fit together [1][2]. Map each claim in the launch post to a file or table you can inspect. That habit transfers to every model release you will meet this year.",
+          "sourceIds": [
+            1,
+            2
+          ]
+        },
+        {
+          "text": "Next, run one bounded replay project on the free route with synthetic material only. Give the agent a small public codebase, a written task list plus a fixed token budget. Score finished tasks, retries plus total tokens at low, high plus max effort [2][6]. Compare against a local model from our 26 December Muse Glimmer 1.5 explainer for the privacy-first baseline.",
+          "sourceIds": [
+            2,
+            6
+          ]
+        },
+        {
+          "text": "Finally, study verifiers plus nano-rlm as career material [2][4]. Evaluation design plus environment building are hiring skills across agent teams [3][8]. Write up failures honestly, including tasks the agent abandoned. A careful failure log teaches more than a highlight reel.",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Verdict: study the system, rent the model",
+      "paragraphs": [
+        {
+          "text": "INTELLECT-4 matters less as a chatbot upgrade than as a public lesson in agent engineering [3][8]. MIT weights, an open training stack plus a disclosed free-tier bargain make the whole system inspectable [1][5]. Few releases let students trace a score back to data plus harness choices this directly.",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            8
+          ]
+        },
+        {
+          "text": "Use the free route for public material, the paid route for private coursework plus self-hosting only where cluster access already exists [5][6]. Respect the sandbox warning, cap your token budget plus verify every output against primary sources [6][8]. Long-running agents reward supervision rather than blind trust.",
+          "sourceIds": [
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "text": "Watch two things next. Independent benchmark reruns will test whether lab scores survive outside the home harness [7][8]. INTELLECT-4.1 will show what free-tier traces actually taught the successor [5][6]. Until then, INTELLECT-4 earns a place on a student reading list plus a cautious trial list.",
+          "sourceIds": [
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is INTELLECT-4 free for students?",
+      "answer": "Use inside Prime Agent is free while traces help train INTELLECT-4.1 [5][6]. Weights also download free under MIT [1][2].",
+      "sourceIds": [
+        1,
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "question": "Can INTELLECT-4 run on a student laptop?",
+      "answer": "No. MXFP8 weights imply roughly 284 gigabytes before overhead [4][6]. The documented serving shape uses four GPUs [2][6].",
+      "sourceIds": [
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "question": "What does INTELLECT-4 cost on OpenRouter?",
+      "answer": "Pricing checked on 19 to 20 December was $0.10 per million input tokens plus $0.40 per million output tokens [5][6]. Cached input cost $0.01 per million [5][8].",
+      "sourceIds": [
+        5,
+        6,
+        8
+      ]
+    },
+    {
+      "question": "What is a recursive language model?",
+      "answer": "It writes Python in a persistent kernel, calls tools from code, compacts context plus delegates subtasks to sub-agents [1][2].",
+      "sourceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "question": "Are INTELLECT-4 benchmarks independent?",
+      "answer": "Scores so far are lab-reported with INTELLECT-4 in its home harness [1][3]. Independent reproduction had not appeared by 20 December [7][8].",
+      "sourceIds": [
+        1,
+        3,
+        7,
+        8
+      ]
+    },
+    {
+      "question": "Is the free tier safe for private code?",
+      "answer": "Keep private code off the free route since traces help train the successor [5][6]. Use paid access or self-hosting for confidential work [6][8].",
+      "sourceIds": [
+        5,
+        6,
+        8
+      ]
+    }
+  ]
+}
