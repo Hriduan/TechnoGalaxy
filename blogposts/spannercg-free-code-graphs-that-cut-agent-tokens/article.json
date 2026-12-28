@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "37ea1626-415c-405b-8807-808450c70a43",
-    "version": 1
+    "version": 2
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-28T04:00:00.000Z",
-  "dateModified": "2026-12-28T04:00:00.000Z",
+  "dateModified": "2026-12-28T04:59:02.172Z",
   "image": "blogposts/spannercg-free-code-graphs-that-cut-agent-tokens/images/cover.jpg",
   "thumbnail": "blogposts/spannercg-free-code-graphs-that-cut-agent-tokens/images/cover.jpg",
   "imageAlt": "Conceptual illustration of glowing emerald code graph clusters linked by mint paths plus copper traces across dark graphite",
