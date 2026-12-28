@@ -1,0 +1,541 @@
+{
+  "slug": "spannercg-free-code-graphs-that-cut-agent-tokens",
+  "publicSlug": "spannercg-free-code-graphs-that-cut-agent-tokens",
+  "title": "SpannerCG: free code graphs that cut agent tokens",
+  "description": "Google SpannerCG maps code so agents stop scanning files. Students can trial it free locally while team mode hides a steep database bill.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "SpannerCG",
+    "Google Cloud Spanner",
+    "code graph",
+    "MCP coding agents",
+    "Claude Code tokens",
+    "CodeGraph",
+    "Spanner Omni",
+    "student developer tools"
+  ],
+  "takeaways": [
+    "Google launched SpannerCG on 19 December 2026 as a free MIT code-graph tool [1][3].",
+    "Google claims up to 50 percent fewer tokens plus 65 percent fewer tool calls [1][4].",
+    "Team mode needs Spanner Enterprise from about $897.90 monthly per node [5][6].",
+    "A free local Omni route exists for non-commercial student experimentation [1][5].",
+    "SpannerCG derives from CodeGraph, the free local SQLite code-graph tool [2][5].",
+    "Measure savings on your own repository before trusting launch figures [3][8]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "37ea1626-415c-405b-8807-808450c70a43",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "37ea1626-415c-405b-8807-808450c70a43",
+    "version": 1
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-28T04:00:00.000Z",
+  "dateModified": "2026-12-28T04:00:00.000Z",
+  "image": "blogposts/spannercg-free-code-graphs-that-cut-agent-tokens/images/cover.jpg",
+  "thumbnail": "blogposts/spannercg-free-code-graphs-that-cut-agent-tokens/images/cover.jpg",
+  "imageAlt": "Conceptual illustration of glowing emerald code graph clusters linked by mint paths plus copper traces across dark graphite",
+  "imageCaption": "Conceptual illustration. SpannerCG maps symbols plus call paths so agents query a graph instead of scanning files. Image generated for TechnoGalaxy.",
+  "imageWidth": 1476,
+  "imageHeight": 830,
+  "images": [
+    {
+      "src": "blogposts/spannercg-free-code-graphs-that-cut-agent-tokens/images/inline-1.jpg",
+      "alt": "Conceptual illustration of scattered graphite file blocks funnelling into a clear emerald graph map with mint call paths",
+      "caption": "Conceptual illustration. A code graph replaces repeated file scans with one queryable map. Image generated for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1013,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/spannercg-free-code-graphs-that-cut-agent-tokens/images/inline-2.jpg",
+      "alt": "Conceptual illustration of a central emerald database cylinder linked by mint edges to smaller repository cubes on graphite",
+      "caption": "Conceptual illustration. One shared Spanner graph serves every repository a team indexes. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/spannercg-free-code-graphs-that-cut-agent-tokens/images/inline-3.jpg",
+      "alt": "Conceptual illustration of a copper balance scale weighing a small emerald cube against a glowing cloud database stack",
+      "caption": "Conceptual illustration. Free local trials plus paid team databases sit on opposite sides of the student decision. Image generated for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1013,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Cut AI coding agent token costs with code graphs on Spanner",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "publisher": "Google Cloud Blog",
+      "accessedAt": "2026-12-28"
+    },
+    {
+      "id": 2,
+      "title": "cloudspannerecosystem/spannercg",
+      "url": "https://github.com/cloudspannerecosystem/spannercg",
+      "publisher": "GitHub",
+      "accessedAt": "2026-12-28"
+    },
+    {
+      "id": 3,
+      "title": "Google introduces SpannerCG, an open-source code-graph indexer and MCP tool",
+      "url": "https://meerkatupdates.com/en/posts/spannercg-code-graph-ai-coding-agents/",
+      "publisher": "Meerkat Updates",
+      "accessedAt": "2026-12-28"
+    },
+    {
+      "id": 4,
+      "title": "SpannerCG: Google's code graph MCP tool to cut agent tokens",
+      "url": "https://www.codebeast.ai/blog/spannercg-code-graph-coding-agents",
+      "publisher": "CodeBeast",
+      "accessedAt": "2026-12-28"
+    },
+    {
+      "id": 5,
+      "title": "Google's SpannerCG Promises Up to 50% Fewer Coding-Agent Tokens",
+      "url": "https://www.aitrove.ai/blog/google-spannercg-code-graph-mcp-coding-agent-token-cost-spanner-pricing-2026",
+      "publisher": "AITrove",
+      "accessedAt": "2026-12-28"
+    },
+    {
+      "id": 6,
+      "title": "Google's Free Token-Saving Tool for Claude Code Needs an $898-a-Month Database",
+      "url": "https://thebenchmarque.com/articles/2026-12-20-google-spannercg-coding-agent-token-savings-spanner-cost-audit",
+      "publisher": "TheBenchmarque",
+      "accessedAt": "2026-12-28"
+    },
+    {
+      "id": 7,
+      "title": "SpannerCG or CodeGraph - Which code graph for your agents?",
+      "url": "https://korben.info/en/spannercg-or-codegraph-code-graph-agents.html",
+      "publisher": "Korben",
+      "accessedAt": "2026-12-28"
+    },
+    {
+      "id": 8,
+      "title": "Google SpannerCG: up to 50% fewer agent tokens, on a paid Spanner instance",
+      "url": "https://openagentd.dev/news/spannercg-google-code-graph-agent-tokens-spanner-cost/",
+      "publisher": "OpenAgentd",
+      "accessedAt": "2026-12-28"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Start here: a map instead of a pile of files",
+      "paragraphs": [
+        {
+          "text": "Google introduced SpannerCG on 19 December 2026 as an open-source code-graph indexer plus Model Context Protocol tool [1][3]. It indexes syntax structures, symbol definitions, call paths plus cross-repository dependencies into a queryable graph inside Spanner [1][4]. Coding agents then ask the graph where code lives instead of scanning files turn after turn [1][3].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The student angle is simple. The code is free under the MIT licence, a local trial route exists for individual developers, plus the underlying idea transfers to coursework on any large codebase [2][4]. Team mode is a different story with a database bill attached. Read the cost sections before you sign up for anything.",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "One boundary first. TechnoGalaxy has not installed SpannerCG hands-on for this article. Figures below come from Google, the public repository plus named coverage checked on 21 December 2026 [1][2][5]. Treat launch savings as claims to measure on your own projects.",
+          "sourceIds": [
+            1,
+            2,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why agents burn tokens just finding code",
+      "paragraphs": [
+        {
+          "text": "Google says agents pointed at production codebases often spend 40 to 60 percent of conversation turns plus token budgets only searching for code [1][3]. Traditional tools such as grep, find plus full-file reads force that exploration into the context window [1][4]. Small prototype repositories hide the problem because everything fits.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "The bill compounds across turns. Google gives the example of 50,000 tokens of raw files loaded early, then re-sent plus re-billed on every later turn of the task [1][5]. Students on free tiers feel this as quota vanishing mid-assignment. Teams feel it as a monthly invoice nobody budgeted for.",
+          "sourceIds": [
+            1,
+            5
+          ]
+        },
+        {
+          "text": "Context dilution is the quieter cost. Flooding the window with irrelevant files degrades reasoning while hiding the true blast radius of a change across services [1][3]. A map that answers who calls this function attacks all three problems at once. Our 17 December agent permissions comparison shows why tool design around a model matters this much.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What SpannerCG actually indexes",
+      "paragraphs": [
+        {
+          "text": "SpannerCG builds graphs from repository syntax structures, symbol definitions, call paths plus cross-repository dependencies [1][4]. Agents execute targeted queries to retrieve precise code slices, caller chains plus impact paths [1][3]. Deterministic search plus graph traversal replaces repeated exploratory scans.",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Coverage is broad on paper. Reporting on the repository lists more than 30 languages including TypeScript, JavaScript, Python, Go, Rust, Java, C plus C++ [4][8]. Structural extraction covers several dozen languages in one shared graph according to the project documentation summaries [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            8
+          ]
+        },
+        {
+          "text": "Accuracy improves with compiler help. Optional SCIP index files give compiler-verified references for languages including TypeScript, Python, Java, Go, Rust plus C++ [2][4]. Other languages fall back to best-effort name resolution, so dynamic calls can slip through [4][8]. Students should test the graph against code they already understand before trusting it on unfamiliar coursework.",
+          "sourceIds": [
+            2,
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The savings claim, read carefully",
+      "paragraphs": [
+        {
+          "text": "Google reports up to 50 percent fewer tokens plus up to 65 percent fewer tool calls in internal A/B tests across open-source repositories [1][3]. Savings varied by codebase structure, language, model reasoning effort plus harness output limits [1][4]. Up to is a ceiling rather than a promise.",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Independent scrutiny found gaps. Coverage notes the announcement names no repositories, no models plus no sample sizes, so outsiders cannot rerun the test yet [3][5]. No third-party benchmark numbers accompanied the launch coverage checked for this article [3][8]. The repository README also avoids repeating the savings figures [5][6].",
+          "sourceIds": [
+            3,
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "text": "That does not make the claim false. It makes the claim unfinished. A careful student treats 50 percent as a hypothesis, picks one familiar repository, then measures tokens per finished task with the graph on plus off. Our 12 December Interoperable Context explainer covers the wider agent-tooling standards this measurement habit belongs to.",
+          "sourceIds": [
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How setup splits into two roles",
+      "paragraphs": [
+        {
+          "text": "Platform teams index once. The documented flow installs the command line tool, provisions or verifies a Spanner instance, then runs census plus index for each repository [2][3]. Census classifies files plus excludes test fixtures that would degrade answer accuracy [2][8]. Incremental sync in continuous integration keeps the graph fresh as pull requests merge [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "text": "Individual engineers only connect. Plugins exist for Antigravity, Claude Code plus Codex, while other Model Context Protocol clients connect through the command line tool [1][2]. The installer also detects tools including Cursor, opencode, Gemini CLI plus Kiro according to repository summaries [2][5]. Nobody on the team indexes locally once the shared graph exists [2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "Small details show production thinking. The committed spannercg.json file carries only a repository identifier plus exclude patterns, never cloud coordinates [2][3]. Engineers who only read the graph need a database reader role rather than broad cloud access [2][4]. A Terraform template covers the instance, catalog database, identity rules plus scheduled sync [2][4].",
+          "sourceIds": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Privacy: metadata travels, source stays",
+      "paragraphs": [
+        {
+          "text": "Google stresses that source files remain inside your environment while structural graph metadata sits in your private Spanner instance [1][3]. Parsing happens locally or inside continuous integration pipelines [1][4]. Customer-managed encryption keys plus regional residency settings govern the stored metadata [1][3].",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Metadata still deserves respect. A graph of symbols, call paths plus dependencies is a structured inventory of a codebase, so access rules should mirror repository access [4][8]. One coverage note also flags an option that stores source text, which teams with strict rules should inspect before assuming only metadata leaves the machine [8][5]. Students should never index private coursework repositories into a shared instance they do not control.",
+          "sourceIds": [
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "text": "The local route changes the privacy maths. Running Spanner Omni in Docker on one machine keeps the graph on your own hardware for experimentation [2][4]. That suits a student trial far better than a cloud instance. Keep the experiment on public or personal code until the terms are clear.",
+          "sourceIds": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The team bill behind the free code",
+      "paragraphs": [
+        {
+          "text": "Here is the catch. Shared team mode runs on a Spanner Enterprise edition instance that autoscales between one plus three nodes [2][5]. Coverage pricing the recommended shape puts one on-demand node at $897.90 per month in one United States region, rising to $2,693.70 at three nodes before storage [5][6]. The announcement itself quotes no price [4][5].",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Break-even maths keeps everyone honest. At a 50 percent token saving, one node needs roughly $1,795.80 of monthly agent spend before the graph pays for itself, by arithmetic published in coverage of the launch [5][6]. Spread across fifty engineers the same node costs about $17.96 each [5][6]. Scale decides whether this is clever or costly.",
+          "sourceIds": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Flat-rate student plans change the equation again. Savings show up as preserved quota rather than cash, so a paid database has nothing to pay itself back from [5][7]. That is why the free local route matters for students. Paying enterprise database prices to protect a free tier makes no sense.",
+          "sourceIds": [
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The free local route plus its fine print",
+      "paragraphs": [
+        {
+          "text": "Google says individual developers can explore SpannerCG locally using the Spanner Omni Developer edition for 90 days [1][3]. Documentation summaries add nuance. A single server with four or fewer virtual CPUs does not expire, while larger setups stop accepting writes after 90 days [5][6]. The documented Docker command sits exactly at that four-CPU limit [5][8].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            6,
+            8
+          ]
+        },
+        {
+          "text": "Licence terms draw the real line. The Developer edition covers non-production plus non-commercial work, while production use needs a paid licence through Google sales [5][7]. Coursework experiments plus personal projects fit the free route. Indexing an employer codebase to ship paid features does not.",
+          "sourceIds": [
+            5,
+            7
+          ]
+        },
+        {
+          "text": "Setup stays modest for a trial. The tool needs Node.js 22.16 or later, installs from npm, then connects through a local backend flag for Omni [2][4]. Linux needs host networking for the container, while Docker Desktop on macOS needs host networking enabled [4][8]. Budget an afternoon rather than an hour for the first run.",
+          "sourceIds": [
+            2,
+            4,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "CodeGraph: the local tool underneath",
+      "paragraphs": [
+        {
+          "text": "SpannerCG did not start from zero. The repository states it is based on plus derived from CodeGraph by Colby Mchenry, originally released under the MIT licence, with both copyright notices preserved [2][5]. CodeGraph stores its graph in SQLite on your own machine with no external service required [5][7].",
+          "sourceIds": [
+            2,
+            5,
+            7
+          ]
+        },
+        {
+          "text": "The parent project publishes the benchmark Google skipped. Across seven real-world repositories in seven languages, CodeGraph reports 62 percent fewer tokens, 44 percent lower cost, 88 percent fewer tool calls plus 53 percent faster answers in its own re-measurement [5][6]. Those are still project-reported numbers. Named repositories plus a stated method make them easier to challenge, though.",
+          "sourceIds": [
+            5,
+            6
+          ]
+        },
+        {
+          "text": "One honest cost travels with graph answers. CodeGraph reporting notes retrieval context left resident can run about 80 percent higher by session end, with one example at 67,000 tokens against 18,000 [5][8]. Dense answers stay in the window while small file reads get evicted. Measure whole sessions rather than single questions.",
+          "sourceIds": [
+            5,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Which route should a student pick",
+      "paragraphs": [
+        {
+          "text": "Start local plus free. CodeGraph suits a solo student who wants a code map today with no cloud account, no database bill plus an MIT licence covering paid work [5][7]. SpannerCG local mode suits a student who specifically wants to learn the shared-graph workflow Google is pushing [2][4]. Either way, measure before believing.",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "text": "Pick SpannerCG team mode only with team-scale numbers. It earns its keep where many engineers plus many agents query many repositories, especially across services nobody has checked out [1][3]. Cross-repository navigation without local checkouts is the feature a local SQLite file cannot match [1][5]. A class project rarely reaches that scale.",
+          "sourceIds": [
+            1,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "Watch maturity signals too. The repository was created on 30 November 2026 plus reached version 0.1.19 by 16 December, so the backend still calls itself pre-release in places [3][5]. Coverage notes schema changes forced remote databases to be rebuilt rather than migrated in place [5][6]. Early tools reward curiosity plus punish dependence. Keep your coursework able to survive without it.",
+          "sourceIds": [
+            3,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A one-week student trial that proves something",
+      "paragraphs": [
+        {
+          "text": "Pick one repository you know well, ideally a past course project with tests. Write down five architecture questions with answers you can verify by hand. Record tokens, tool calls plus time for your agent answering cold, then repeat with the graph connected [4][8]. Same questions, same model, same day if possible.",
+          "sourceIds": [
+            4,
+            8
+          ]
+        },
+        {
+          "text": "Add one change task with a known blast radius. Ask which callers plus tests a small edit touches, then check the answer against the test suite [1][4]. Note every miss, especially dynamic calls in languages without compiler-verified references [4][8]. A short failure log is worth more than a screenshot of the best answer.",
+          "sourceIds": [
+            1,
+            4,
+            8
+          ]
+        },
+        {
+          "text": "Finish with the money question. Multiply your measured saving by your real monthly agent spend or quota use, then compare against the free local route plus the $897.90 team floor [5][6]. Write the verdict in your project notes with dates. That habit, checking a vendor claim against your own numbers, is the career skill hiding inside this launch. Our 13 December student AI offers comparison applies the same discipline to free plans.",
+          "sourceIds": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Verdict: learn the map, skip the database bill",
+      "paragraphs": [
+        {
+          "text": "SpannerCG is a genuinely useful idea wrapped around an enterprise database. The graph approach attacks real waste, since agents spending 40 to 60 percent of turns searching is a problem every heavy user recognises [1][3]. Open MIT code plus plugins for major agents make the idea easy to inspect [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Students should trial the free local route or CodeGraph, measure on familiar code, then keep the tool only if the numbers survive [5][7]. Teams with large multi-repository estates plus heavy agent spend should pilot one node plus demand their own per-repository results [5][6]. Nobody should buy the database on the strength of an up-to claim.",
+          "sourceIds": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "Watch for two things next. A published benchmark with named repositories would let outsiders verify the 50 percent ceiling [3][5]. A stable release with in-place migrations would signal production readiness beyond the 0.1.x line [5][6]. Until then, SpannerCG earns a place on a student experiment list rather than a shopping list.",
+          "sourceIds": [
+            3,
+            5,
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is SpannerCG free for students?",
+      "answer": "The code is MIT licensed plus a local Omni Developer route is free for non-commercial experimentation [1][5]. Team mode needs a paid Spanner Enterprise instance [2][5].",
+      "sourceIds": [
+        1,
+        5
+      ]
+    },
+    {
+      "question": "How much does SpannerCG cut token use?",
+      "answer": "Google claims up to 50 percent fewer tokens plus up to 65 percent fewer tool calls in internal tests [1][3]. No per-repository breakdown was published at launch [3][5].",
+      "sourceIds": [
+        1,
+        3,
+        5
+      ]
+    },
+    {
+      "question": "Does SpannerCG work with Claude Code?",
+      "answer": "Yes. Plugins cover Claude Code, Codex plus Antigravity, while other Model Context Protocol clients connect through the command line tool [1][2].",
+      "sourceIds": [
+        1,
+        2
+      ]
+    },
+    {
+      "question": "What is the difference between SpannerCG plus CodeGraph?",
+      "answer": "CodeGraph keeps its graph in local SQLite for one machine [5][7]. SpannerCG shares one graph from Spanner so a whole team queries repositories nobody cloned [1][2].",
+      "sourceIds": [
+        1,
+        2,
+        5,
+        7
+      ]
+    },
+    {
+      "question": "Can SpannerCG run without Google Cloud?",
+      "answer": "Local trials run Spanner Omni in Docker on one machine with no cloud project needed [2][4]. Shared team mode needs a Spanner Enterprise instance [2][5].",
+      "sourceIds": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "question": "Should students pay for Spanner to use SpannerCG?",
+      "answer": "Almost never. Savings on flat-rate plans return quota rather than cash, while one team node costs about $897.90 monthly [5][6]. Start with the free local route instead [5][7].",
+      "sourceIds": [
+        5,
+        6,
+        7
+      ]
+    }
+  ]
+}
