@@ -1,0 +1,556 @@
+{
+  "slug": "dory2-0-4b-free-looped-ai-that-thinks-up-to-four-times",
+  "publicSlug": "dory2-0-4b-free-looped-ai-that-thinks-up-to-four-times",
+  "title": "Dory2.0-4B: free looped AI that thinks up to four times",
+  "description": "Dory2.0-4B is a free 4B model that loops its middle layers up to four times. Students gain sharper reasoning from one small download.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Dory2.0-4B",
+    "NVIDIA Nemotron Labs",
+    "looped language model",
+    "Elastic Latent Recurrence",
+    "open weight AI",
+    "GGUF local AI",
+    "student AI tools",
+    "small reasoning model"
+  ],
+  "takeaways": [
+    "NVIDIA released Dory2.0-4B on 22 December 2026 with free open weights [1][3].",
+    "One checkpoint runs its shared 24-layer block one to four times per token [1][4].",
+    "NVIDIA reports AIME25 rising from 74.8 at one loop to 94.6 at four loops [1][2].",
+    "Two loops give most of the gain plus 34 percent fewer output tokens [1][4].",
+    "The BF16 GGUF file is 8.24 GB while NVFP4 weights take about 3.50 GB [3][4].",
+    "Runtime support still needs a branch build plus the model speaks English only [2][3]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "e75dffa8-2f74-4def-858c-2168f19ef150",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "e75dffa8-2f74-4def-858c-2168f19ef150",
+    "version": 3
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-30T04:00:00.000Z",
+  "dateModified": "2026-12-30T04:00:00.000Z",
+  "image": "blogposts/dory2-0-4b-free-looped-ai-that-thinks-up-to-four-times/images/cover.jpg",
+  "thumbnail": "blogposts/dory2-0-4b-free-looped-ai-that-thinks-up-to-four-times/images/cover.jpg",
+  "imageAlt": "Conceptual illustration of a glowing emerald loop circling a compact graphite model chip with copper traces.",
+  "imageCaption": "Conceptual illustration. Dory2.0-4B reuses one shared block up to four times per token. Image generated for TechnoGalaxy.",
+  "imageWidth": 1800,
+  "imageHeight": 1013,
+  "images": [
+    {
+      "src": "blogposts/dory2-0-4b-free-looped-ai-that-thinks-up-to-four-times/images/inline-1.jpg",
+      "alt": "Conceptual illustration of three stacked graphite blocks where the mint middle block forms a repeating ring.",
+      "caption": "Conceptual illustration. Input plus output blocks run once while the shared middle block repeats. Image generated for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1013,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/dory2-0-4b-free-looped-ai-that-thinks-up-to-four-times/images/inline-2.jpg",
+      "alt": "Conceptual illustration of four rising emerald loop paths above a dark circuit board with copper nodes.",
+      "caption": "Conceptual illustration. Extra loops trade slower tokens for stronger reasoning on hard tasks. Image generated for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1013,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/dory2-0-4b-free-looped-ai-that-thinks-up-to-four-times/images/inline-3.jpg",
+      "alt": "Conceptual illustration of a compact chip beside a long mint document stream on graphite.",
+      "caption": "Conceptual illustration. A 256K context window helps long English documents within memory limits. Image generated for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1013,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+      "url": "https://research.nvidia.com/labs/nemotron/dory2.0/",
+      "publisher": "NVIDIA Research",
+      "accessedAt": "2026-12-30"
+    },
+    {
+      "id": 2,
+      "title": "nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+      "publisher": "Hugging Face",
+      "accessedAt": "2026-12-30"
+    },
+    {
+      "id": 3,
+      "title": "Nemotron Dory2.0 4B: NVIDIA's looped model, run locally",
+      "url": "https://www.corewire.ai/blog/nemotron-dory2-4b",
+      "publisher": "Corewire",
+      "accessedAt": "2026-12-30"
+    },
+    {
+      "id": 4,
+      "title": "A 4B model that gets sharper by thinking twice: Nvidia open-sources Dory2.0",
+      "url": "https://www.jiazhuangai.com/articles/nvidia-dory2-4b-looped-model-20261222-en",
+      "publisher": "Jiazhuang AI",
+      "accessedAt": "2026-12-30"
+    },
+    {
+      "id": 5,
+      "title": "One Model to Loop Them All: Elastic Latent Recurrence for Language Models",
+      "url": "https://arxiv.org/abs/2610.12582",
+      "publisher": "arXiv",
+      "accessedAt": "2026-12-30"
+    },
+    {
+      "id": 6,
+      "title": "Nvidia releases Dory 2.0, a 4B looped language model",
+      "url": "https://tsunami-dev.primal.net/news/nvidia-releases-dory-2-0-a-4b-looped-language-model-2978534",
+      "publisher": "Primal",
+      "accessedAt": "2026-12-30"
+    },
+    {
+      "id": 7,
+      "title": "OpenMDW License Agreement, version 1.1",
+      "url": "https://openmdw.ai/license/1-1/",
+      "publisher": "OpenMDW",
+      "accessedAt": "2026-12-30"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Start here: one small model with a thinking dial",
+      "paragraphs": [
+        {
+          "text": "NVIDIA released Nemotron-Labs Dory2.0-4B on 22 December 2026 as a free open-weight language model [1][3]. The surprise sits in the dial. One 4B checkpoint can run its shared middle layers once for speed or up to four times for harder reasoning [1][4].",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "That design speaks directly to students with modest hardware. A single download can behave like a quick assistant for routine prompts plus a slower reasoner for maths, coding plus long documents [1][3]. You choose the trade-off per request instead of installing a second larger model [2][4]. That flexibility suits coursework rhythms, where quick summaries plus hard problem sets rarely deserve the same compute budget [1][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "One boundary first. TechnoGalaxy has not run Dory2.0-4B hands-on for this article. Every score, size plus setup detail below comes from NVIDIA or named reporting checked on 23 December 2026 [1][3]. Treat launch numbers as vendor claims to test on your own coursework.",
+          "sourceIds": [
+            1,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What actually launched on 22 December",
+      "paragraphs": [
+        {
+          "text": "Dory2.0-4B arrived with open weights in BF16, NVFP4 plus GGUF formats [1][2]. The model card dates the release to 22 December 2026 plus lists OpenMDW 1.1 as the licence [2][4]. NVIDIA describes the checkpoint as ready for commercial or non-commercial use [2][6].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "The release succeeds Dory1.0 from October 2026 [3][4]. Version two reworks the layer mix, the loop update plus the post-training recipe [1][4]. It also adds a 256K token context window plus native function calling for agent style work [3][4].",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Readers who followed our Nemotron 3.5 Decision guide on 23 December 2026 will recognise the pattern. NVIDIA keeps shipping small specialised checkpoints that students can inspect locally [2][3]. Dory2.0 pushes that idea toward general reasoning rather than bounded choices [1][6].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "How looping works without extra parameters",
+      "paragraphs": [
+        {
+          "text": "A normal model sends each token through its layers once. Dory2.0 splits 52 layers into a 14-layer input block, a shared 24-layer recurrent block plus a 14-layer output block [1][3]. The input plus output blocks run once while the middle block repeats [1][4].",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "At one loop a token passes through 52 layers. At four loops the same token passes through 124 layers because the middle 24 layers run four times [1][4]. Parameter count stays at 4B throughout since every loop reuses the same weights [1][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "Think of it as rereading your own working notes before writing the next word. The model refines a hidden state in latent space instead of printing longer reasoning text [1][4]. That hidden refinement is the core idea behind Elastic Latent Recurrence [5][6].",
+          "sourceIds": [
+            1,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The two ingredients that stop looping from wasting effort",
+      "paragraphs": [
+        {
+          "text": "Loop conditioning tells the shared block where it sits inside the requested budget [1][4]. The second pass of a two-loop request is the final step. The second pass of a four-loop request is only the halfway point [1][5]. Separate signals for progress plus total budget let one block behave differently in those two cases [1][5].",
+          "sourceIds": [
+            1,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "An adaptive-delta update decides how far each loop should move the hidden state [1][4]. A settled token can take a small step while a difficult token takes a large one [1][6]. The gate is learned per token plus per channel, so effort follows need rather than a fixed rule [1][5].",
+          "sourceIds": [
+            1,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "These details matter beyond one release. The October 2026 Elastic Latent Recurrence paper argues that gated updates, mixed loop counts plus conditioning remove the usual one-loop penalty [5][6]. Students studying model architecture get a readable case where training recipe plus inference dial were designed together [1][5].",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why the layer mix makes 256K context plausible",
+      "paragraphs": [
+        {
+          "text": "Dory2.0 mixes Gated DeltaProduct layers with full attention layers [1][2]. The 52 layers comprise 23 GDP layers, 6 attention layers plus 23 MLP layers [1][4]. GDP layers mix tokens through a fixed-size state whose cost plus memory do not grow with context length [1][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Only three attention layers sit inside the repeating block [1][4]. Most repeated work therefore runs in layers with steadier memory behaviour [1][6]. That balance helps explain how a 4B checkpoint can advertise contexts up to 256K tokens [2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "A long window still needs honest budgeting. The model card validates 256K context while advising smaller settings on memory-constrained machines [2][4]. Our GPU buyer guide from 7 December 2026 makes the same point for coursework hardware. Window size on a card never removes cache maths from your desk [2][3]. A sensible student default is the shortest context that holds the document plus the question, with headroom reserved for the answer [2][4].",
+          "sourceIds": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What the benchmark table really says",
+      "paragraphs": [
+        {
+          "text": "NVIDIA reports a 13-benchmark average rising from 43.3 at one loop to 55.0 at two, 57.8 at three plus 58.6 at four [1][4]. AIME25 moves from 74.8 to 94.6 across the same range [1][2]. SWE-bench Verified moves from 47.1 to 65.5 [1][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "The shape matters more than the headline. The second loop adds 11.7 average points while the move from three loops to four adds 0.8 points [1][4]. Students should read that curve as a budgeting lesson. The first extra pass buys most of the measured gain [3][4].",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Limits stay visible in the same table. Terminal-Bench 2.1 reaches 30.1 at four loops against 43.4 for Qwen3.6 35B-A3B in NVIDIA reporting [2][3]. GDPval reaches 943 against 987 for that larger rival [2][4]. Dory2.0 looks strong for its size without replacing every bigger coding model [3][6].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Shorter answers can offset slower tokens",
+      "paragraphs": [
+        {
+          "text": "Extra loops make each token more expensive. They also reduce how many tokens the model writes. NVIDIA reports 34 percent fewer output tokens at two loops plus 44 percent fewer at four loops, averaged across its benchmarks [1][3].",
+          "sourceIds": [
+            1,
+            3
+          ]
+        },
+        {
+          "text": "Cost per solved task combines output length, decode speed plus solve rate [1][2]. At two loops that cost falls below the one-loop baseline on 10 of 13 benchmarks [1][4]. At four loops it stays lower on six benchmarks, so maximum effort is not automatically the cheapest route [1][4].",
+          "sourceIds": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "text": "For student projects the lesson is practical. Measure solved tasks per hour on your own prompts instead of worshipping tokens per second [3][4]. A slower model that finishes a proof in fewer attempts can beat a fast model that needs three retries [1][6]. Electricity use follows the same logic, since total work depends on tokens written plus attempts needed rather than speed alone [1][4].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Depth distillation: the model teaches its faster self",
+      "paragraphs": [
+        {
+          "text": "After reinforcement learning, one-loop Dory2.0 trailed four-loop Dory2.0 by almost 20 average points [1][4]. Depth distillation closes part of that gap by letting the deeper setting teach the shallower one [1][6]. The reported one-loop average rises from 38.5 to 43.3 after this stage [1][4].",
+          "sourceIds": [
+            1,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "The teacher needs no separate checkpoint. The same weights run with more loops, score the student answers token by token plus push the shallow setting toward better choices [1][5]. No verifier, reward model or reference answer is required for that signal [1][6].",
+          "sourceIds": [
+            1,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Students can borrow the study pattern even without training a model. Solve a problem slowly with full working, then compress the method into a fast routine you can reuse under time pressure [1][4]. Dory2.0 simply builds that habit into post-training [5][6].",
+          "sourceIds": [
+            1,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Memory maths for student hardware",
+      "paragraphs": [
+        {
+          "text": "The official BF16 GGUF file takes 8.24 GB before cache space [3][4]. NVFP4 safetensors take about 3.50 GB on supported hardware [3][6]. Community GGUF quantisations appeared quickly, with one Q4_K_M build listed at 2.69 GB, though those uploads are not NVIDIA releases [3][4].",
+          "sourceIds": [
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "Cache settings can undo a careful download choice. Default per-loop caching uses 2.5 times the attention KV memory at four loops compared with one loop [2][3]. Last-loop caching keeps that footprint at the one-loop size while retaining most accuracy gains in NVIDIA tests [1][2].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "Start small on purpose. The llama.cpp example in the model card uses a 4096 token context with two loops [2][4]. Raise context only after the server runs stably, then test loop counts on prompts you already know how to mark [3][4].",
+          "sourceIds": [
+            2,
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The runtime catch students must know first",
+      "paragraphs": [
+        {
+          "text": "Dory2.0 does not yet run in stock tools. llama.cpp support sits in pull request 32766 while vLLM support sits under review in pull request 69214 [2][3]. Corewire found no Ollama entry as of 22 December 2026 [3][4].",
+          "sourceIds": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "The working routes need branch builds. NVIDIA gives llama.cpp recipes for Apple Silicon plus Linux with CUDA, pinned to a named revision [2][4]. The vLLM route installs a named branch that adds per-request loop counts, last-loop caching plus self-speculative decoding [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Branch software deserves sandbox habits. Build it in a separate folder, keep the server on localhost plus avoid exposing an unauthenticated endpoint to your network [2][3]. Students who prefer stable releases can study the paper now plus wait for upstream merges [3][5]. Checking the two pull requests weekly is a cheap habit, since a merge would turn a branch experiment into a routine install [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A one-week test plan that produces real evidence",
+      "paragraphs": [
+        {
+          "text": "Pick ten tasks with known answers. Mix two maths problems, two coding fixes, two long-document questions, two tool-calling prompts plus two ordinary study explanations [1][3]. Run every task at one, two plus four loops with the same prompt plus sampling settings [2][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Record four numbers per run. Note correctness, output tokens, wall-clock seconds plus peak memory where your tools expose it [1][3]. NVIDIA recommends temperature 1.0 with top-p 0.95 in its server examples, so keep settings fixed while loop count changes [2][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Then decide with your own curve. If two loops solve nearly everything four loops solve, keep two as your default [1][4]. Our Muse Glimmer 1.5 guide from 26 December 2026 used the same coursework test habit for a larger free coding model [3][6].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Limits, licence plus the honest verdict",
+      "paragraphs": [
+        {
+          "text": "English-only support is the clearest limit. The model card lists English as the supported language, so Bangla coursework needs a different tool [2][4]. Reasoning also stays on by default, with an explicit setting needed to switch it off [2][4].",
+          "sourceIds": [
+            2,
+            4
+          ]
+        },
+        {
+          "text": "The licence is generous. OpenMDW 1.1 governs the download plus NVIDIA describes the model as ready for commercial or non-commercial use [2][7]. Free weights still leave hardware, electricity plus maintenance on your side of the ledger [3][4].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "Dory2.0-4B earns attention because the dial is real, measured plus teachable. One small checkpoint trades speed for accuracy in public, with the gains plus the costs printed beside each other [1][3]. For students, that transparency may matter as much as any single benchmark score [5][6].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            6
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Dory2.0-4B free for students to use?",
+      "answer": "Yes. NVIDIA published the weights under OpenMDW 1.1 for commercial plus non-commercial use [2][4]. You still pay for your own hardware plus electricity when you self-host [3][4].",
+      "sourceIds": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "How much memory does Dory2.0-4B need?",
+      "answer": "The official BF16 GGUF file is 8.24 GB before cache space [3][4]. NVFP4 weights take about 3.50 GB on supported hardware [3][6]. Start with a short context plus two loops before raising either setting [2][3].",
+      "sourceIds": [
+        2,
+        3,
+        4,
+        6
+      ]
+    },
+    {
+      "question": "What does looping mean in Dory2.0-4B?",
+      "answer": "The shared 24-layer middle block runs one to four times for every token [1][4]. Extra loops add compute without adding parameters [1][5].",
+      "sourceIds": [
+        1,
+        4,
+        5
+      ]
+    },
+    {
+      "question": "Which loop count should students start with?",
+      "answer": "NVIDIA recommends two loops as the default balance [2][4]. Most measured gain arrives with the second loop while output length falls by 34 percent [1][3].",
+      "sourceIds": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "Can Dory2.0-4B run in Ollama today?",
+      "answer": "Corewire found no Ollama entry on 22 December 2026 [3][4]. Use the patched llama.cpp branch or the vLLM branch until support merges upstream [2][3].",
+      "sourceIds": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "Does Dory2.0-4B support Bangla or other languages?",
+      "answer": "The model card lists English as the supported language [2][4]. Students who need multilingual coursework should keep a second model for that work [3][4].",
+      "sourceIds": [
+        2,
+        3,
+        4
+      ]
+    }
+  ]
+}
