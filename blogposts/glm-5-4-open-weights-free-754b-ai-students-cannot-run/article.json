@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "1ac648be-2506-4414-b550-953a243737c5",
-    "version": 1
+    "version": 2
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2026-12-31T04:00:00.000Z",
-  "dateModified": "2026-12-31T04:00:00.000Z",
+  "dateModified": "2026-12-31T04:58:59.339Z",
   "image": "blogposts/glm-5-4-open-weights-free-754b-ai-students-cannot-run/images/cover.jpg",
   "thumbnail": "blogposts/glm-5-4-open-weights-free-754b-ai-students-cannot-run/images/cover.jpg",
   "imageAlt": "Conceptual illustration of a glowing emerald loop ring circling a tall graphite server stack with copper traces",
