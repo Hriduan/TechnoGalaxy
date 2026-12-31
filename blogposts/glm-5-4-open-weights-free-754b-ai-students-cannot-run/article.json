@@ -1,0 +1,575 @@
+{
+  "slug": "glm-5-4-open-weights-free-754b-ai-students-cannot-run",
+  "publicSlug": "glm-5-4-open-weights-free-754b-ai-students-cannot-run",
+  "title": "GLM-5.4 open weights: free 754B AI students cannot run",
+  "description": "GLM-5.4 weights are free to download at 780 GB. Students gain a licence lesson plus honest API maths instead of a local model.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "GLM-5.4 open weights",
+    "Z.ai GLM-5.4",
+    "Loop Transformer",
+    "open weight AI licence",
+    "vLLM GLM-5.4",
+    "AI API pricing",
+    "student AI tools",
+    "754B model"
+  ],
+  "takeaways": [
+    "Z.ai published GLM-5.4 open weights on 23 December 2026 [1][2].",
+    "The checkpoint holds about 754B parameters across 780 GB of files [2][3].",
+    "Its 28 middle layers run twice for 106 effective layers [1][7].",
+    "The smallest vLLM recipe needs four GB300 GPUs in one tray [4][3].",
+    "A licence clause tightened from $10 billion to $1 billion on day one [2][8].",
+    "Hosted access costs $1.40 input plus $4.40 output per million tokens [5][3]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "1ac648be-2506-4414-b550-953a243737c5",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "1ac648be-2506-4414-b550-953a243737c5",
+    "version": 1
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2026-12-31T04:00:00.000Z",
+  "dateModified": "2026-12-31T04:00:00.000Z",
+  "image": "blogposts/glm-5-4-open-weights-free-754b-ai-students-cannot-run/images/cover.jpg",
+  "thumbnail": "blogposts/glm-5-4-open-weights-free-754b-ai-students-cannot-run/images/cover.jpg",
+  "imageAlt": "Conceptual illustration of a glowing emerald loop ring circling a tall graphite server stack with copper traces",
+  "imageCaption": "Conceptual illustration. GLM-5.4 weights are public, yet the checkpoint belongs in a data centre. Image generated for TechnoGalaxy.",
+  "imageWidth": 1800,
+  "imageHeight": 1013,
+  "images": [
+    {
+      "src": "blogposts/glm-5-4-open-weights-free-754b-ai-students-cannot-run/images/inline-1.jpg",
+      "alt": "Conceptual illustration of three stacked graphite blocks where the mint middle block forms a repeating ring",
+      "caption": "Conceptual illustration. Prelude plus coda layers run once while the middle block runs twice. Image generated for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1013,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/glm-5-4-open-weights-free-754b-ai-students-cannot-run/images/inline-2.jpg",
+      "alt": "Conceptual illustration of four graphite server trays linked by mint light paths above a dark circuit floor",
+      "caption": "Conceptual illustration. The smallest documented recipe spreads one checkpoint across four large GPUs. Image generated for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1013,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/glm-5-4-open-weights-free-754b-ai-students-cannot-run/images/inline-3.jpg",
+      "alt": "Conceptual illustration of a small copper traced chip on graphite facing a distant emerald server wall",
+      "caption": "Conceptual illustration. Students meet GLM-5.4 through an API window rather than a local download. Image generated for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1013,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "publisher": "Hugging Face",
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": 2,
+      "title": "GLM-5.4 open weights land, with a tighter licence",
+      "url": "https://local-ai.net/news/glm-5-4-open-weights/",
+      "publisher": "Local AI",
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": 3,
+      "title": "Z.ai releases GLM-5.4's open weights: a 754B Loop Transformer in a 780 GB download, under a licence that tightened the same afternoon",
+      "url": "https://gpujournal.ai/story/z-ai-glm-5-4-open-weights-dec-23",
+      "publisher": "GPUJournal",
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": 4,
+      "title": "zai-org/GLM-5.4 | vLLM Recipes",
+      "url": "https://recipes.vllm.ai/zai-org/GLM-5.4",
+      "publisher": "vLLM Recipes",
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": 5,
+      "title": "Pricing - Overview - Z.AI DEVELOPER DOCUMENT",
+      "url": "https://docs.z.ai/guides/overview/pricing",
+      "publisher": "Z.ai Developer Docs",
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": 6,
+      "title": "GLM-5.4 Models - Intelligence, Performance & Price Comparison",
+      "url": "https://artificialanalysis.ai/models/glm-5-4?ref=tokenprat.no",
+      "publisher": "Artificial Analysis",
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": 7,
+      "title": "GLM-5.4 open weights: how looped layers work, the license, and hosting",
+      "url": "https://flaviocopes.com/glm-5-4/",
+      "publisher": "Flavio Copes",
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": 8,
+      "title": "Z.ai releases open weights for 754B GLM-5.4",
+      "url": "https://www.spectrumweb.co/news/zai-glm-5-4-open-weights-loop-transformer",
+      "publisher": "Spectrum Web Co",
+      "accessedAt": "2026-12-31"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Start here: free weights you still cannot run",
+      "paragraphs": [
+        {
+          "text": "Z.ai published the open weights of GLM-5.4 on Hugging Face on 23 December 2026 [1][2]. The download is genuinely free. It is also about 780 GB, so free describes the licence rather than the hardware bill [2][3].",
+          "sourceIds": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "text": "That gap is exactly why students should study this release. GLM-5.4 teaches three skills at once: reading a licence closely, sizing memory honestly plus pricing an API before a project depends on it [2][5]. Those habits protect coursework budgets far beyond one model launch [3][7].",
+          "sourceIds": [
+            2,
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "text": "One boundary first. TechnoGalaxy has not run GLM-5.4 hands-on for this article. Every size, score plus price below comes from Z.ai or named reporting checked on 24 December 2026 [1][3]. Treat vendor capability claims as claims to test, never as measured results [6][7].",
+          "sourceIds": [
+            1,
+            3,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What actually landed on 23 December",
+      "paragraphs": [
+        {
+          "text": "The model itself launched inside Z.ai products on 23 November 2026, with API access following in early December [2][3]. What changed on 23 December is access to the checkpoint itself: weights, configuration files plus licence text became downloadable by anyone [1][8].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "text": "The repository holds about 754 billion parameters, including a vision encoder [1][3]. The default MXFP8 checkpoint spreads roughly 780 GB across 282 files, while a BF16 sibling runs to about 1.5 TB [2][3]. Neither file set belongs on a student drive [4][7].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "Z.ai said the weights waited until safety hardening finished [2][8]. That delay matters for reading release calendars. A model announcement, an API launch plus an open weights drop are three separate events with three separate dates [3][7].",
+          "sourceIds": [
+            2,
+            3,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The Loop Transformer idea in plain terms",
+      "paragraphs": [
+        {
+          "text": "GLM-5.4 is Z.ai's first flagship built on a Loop Transformer design [1][8]. The checkpoint stores 78 physical decoder layers. Its 28 middle layers run twice, so each token passes through 106 effective layers [3][7].",
+          "sourceIds": [
+            1,
+            3,
+            7,
+            8
+          ]
+        },
+        {
+          "text": "The layout splits into 26 prelude layers, the 28 looped layers plus 24 coda layers [4][7]. Memory holds the stored layers once. Compute pays for the second pass every token, which is the honest trade behind the design [3][8].",
+          "sourceIds": [
+            3,
+            4,
+            7,
+            8
+          ]
+        },
+        {
+          "text": "Our Dory2.0-4B guide from 30 December 2026 covered the same looping idea at laptop scale. GLM-5.4 applies it at data centre scale instead [2][7]. Comparing the two releases shows how one architecture idea behaves at opposite ends of the hardware ladder [3][4].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why looping needs gates plus shared cache",
+      "paragraphs": [
+        {
+          "text": "Running one block twice sounds simple until memory enters the room. A second pass could double the key value cache, so GLM-5.4 shares the global cache from pass one plus keeps only a small 128 token sliding window of its own [3][7].",
+          "sourceIds": [
+            3,
+            7
+          ]
+        },
+        {
+          "text": "Per token gates control how much each pass writes back into the state [7][8]. Reporting describes pass one writing conservatively to build global context, with pass two opening the gates to refine the result [3][7]. Think of a first draft followed by a careful edit inside one forward pass [7][8].",
+          "sourceIds": [
+            3,
+            7,
+            8
+          ]
+        },
+        {
+          "text": "Z.ai claims the design reaches intelligence comparable to models with two to three trillion parameters [1][8]. That comparison is a vendor claim. Independent scores below tell a calmer story, so hold both numbers in view at once [6][7].",
+          "sourceIds": [
+            1,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Experts, vision plus a one million token window",
+      "paragraphs": [
+        {
+          "text": "Under the loop sits a mixture of experts design. Each sparse layer holds 256 routed experts, with eight routed experts plus one shared expert active per token [4][7]. About 32 billion parameters activate for each token despite the 754 billion total [3][4].",
+          "sourceIds": [
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "Context reaches 1,048,576 tokens with up to 128K output tokens [3][5]. Inputs cover text, images, video plus files through the hosted route [1][8]. A native vision encoder ships inside the same checkpoint [3][7].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            7,
+            8
+          ]
+        },
+        {
+          "text": "Students should read active parameters plus total parameters as different budgets. Active size hints at compute per token. Total size decides whether the weights fit in memory at all, which is where GLM-5.4 stops being a local option [4][7].",
+          "sourceIds": [
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The hardware floor, measured in trays",
+      "paragraphs": [
+        {
+          "text": "The vLLM recipe gives the smallest documented setup as one four GPU GB300 tray with 288 GB per GPU [4][3]. Alternatives run to an eight GPU B300 node or an eight GPU AMD MI350X node [4][7]. Every route is a server room purchase [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "Serving also needs day zero software. No released vLLM version supported the model at launch, so the recipe points to dedicated container images for NVIDIA plus AMD hardware [4][3]. The model card lists SGLang, vLLM, TokenSpeed plus Transformers as routes [1][8].",
+          "sourceIds": [
+            1,
+            3,
+            4,
+            8
+          ]
+        },
+        {
+          "text": "Local tools lag further behind. llama.cpp could not load the architecture when Local AI checked on 23 December 2026, with support sitting in an unmerged pull request [2][3]. Students waiting for a GGUF build should treat early uploads with suspicion [2][7]. Watch the official recipe pages weekly instead of chasing rumours, since a merged runtime plus a verified quantisation would change the local maths in public [4][3].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The licence clause that changed the same day",
+      "paragraphs": [
+        {
+          "text": "GLM-5.4 ships under its own licence rather than MIT or Apache 2.0 [1][2]. The terms read as MIT style for almost everyone: use, modify, fine tune, redistribute plus sell, with attribution kept [2][8].",
+          "sourceIds": [
+            1,
+            2,
+            8
+          ]
+        },
+        {
+          "text": "One condition targets giant resellers. A model as a service operator whose revenue with affiliates passes a threshold must pass a Z.ai security review before commercial use [2][3]. The first commit set that threshold at $10 billion. A licence update about four hours later cut it to $1 billion [3][8].",
+          "sourceIds": [
+            2,
+            3,
+            8
+          ]
+        },
+        {
+          "text": "No student project comes near either figure, so the practical effect today is small [2][7]. The lesson is bigger than the clause. Licence text can move on release day, which means serious builders pin the exact licence version they reviewed [3][8].",
+          "sourceIds": [
+            2,
+            3,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What independent measurement says so far",
+      "paragraphs": [
+        {
+          "text": "Artificial Analysis scores GLM-5.4 at 37 on its Intelligence Index v5.1 at maximum reasoning plus 27 at the lowest setting [6][2]. The same board places that maximum below the median for models in its price band [6][3].",
+          "sourceIds": [
+            2,
+            3,
+            6
+          ]
+        },
+        {
+          "text": "Speed carries its own warning. Artificial Analysis measured about 14.2 minutes per index task at maximum effort through the Z.ai API [6][7]. Thinking mode cannot switch off on the API, so long reasoning runs are part of the product rather than a setting you escape [2][7].",
+          "sourceIds": [
+            2,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "Read those numbers beside the vendor claim of two to three trillion parameter class intelligence [1][6]. The gap does not make GLM-5.4 useless. It makes effort setting plus task choice the real student skill, since maximum reasoning costs time on every prompt [6][3].",
+          "sourceIds": [
+            1,
+            3,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "API maths students can actually budget",
+      "paragraphs": [
+        {
+          "text": "Hosted access costs $1.40 per million input tokens plus $4.40 per million output tokens [5][3]. Cached input costs $0.26 per million tokens, with cached storage marked free for a limited time [5][2]. The rates match GLM-5.3 exactly [3][5].",
+          "sourceIds": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "Try a labelled hypothetical. A coursework helper reading 200,000 fresh input tokens, reusing 800,000 cached tokens plus writing 50,000 output tokens costs about $0.71 at list prices [5][3]. The same shape repeated daily for a month lands near $21 before any other tooling [5][7].",
+          "sourceIds": [
+            3,
+            5,
+            7
+          ]
+        },
+        {
+          "text": "Cache discipline decides whether that maths survives contact with reality. Stable system prompts plus shared course documents belong in the cached prefix. Fresh questions belong at the end, where they cannot invalidate everything before them [5][3]. Set a hard monthly cap before the first experiment, then review the invoice weekly while the project is young enough to change shape cheaply [5][7].",
+          "sourceIds": [
+            3,
+            5,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Safe download habits for a hyped release",
+      "paragraphs": [
+        {
+          "text": "Within hours of the release, more than a dozen third party repositories appeared, many promising uncensored builds or GGUF files the mainline tools could not yet load [2][3]. Hype plus a famous name is exactly the mix that spreads tampered weights [2][7].",
+          "sourceIds": [
+            2,
+            3,
+            7
+          ]
+        },
+        {
+          "text": "Start from the official zai-org repository or skip the download entirely [1][2]. Check the publisher history before trusting any quantisation, then verify file sizes against the official listing [2][3]. A 780 GB surprise helps nobody on a metered connection [3][7].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            7
+          ]
+        },
+        {
+          "text": "Our Muse Glimmer 1.5 guide from 26 December 2026 covered a free model that genuinely fits one student GPU. GLM-5.4 sits at the opposite pole [4][7]. Knowing which pole a release occupies saves a weekend of failed installs [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A study plan that uses the release well",
+      "paragraphs": [
+        {
+          "text": "Pick one coursework task with a known answer, such as a marked coding exercise or a checked derivation [6][7]. Run it through the API at low effort plus maximum effort with identical prompts. Record correctness, output tokens, seconds plus cost for both runs [5][6].",
+          "sourceIds": [
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "Then repeat the task on a small local model you already trust. The comparison that matters is solved tasks per dollar plus per hour, never a single leaderboard number [6][3]. Our GPU prices guide from 7 December 2026 used the same evidence habit for hardware choices [4][7].",
+          "sourceIds": [
+            3,
+            4,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "Write the licence clause into your project notes as well. Future you deserves to know which terms governed the weights, which threshold applied plus when you checked [2][8]. That one dated line turns a download into defensible coursework evidence [3][7]. Share the comparison table with your study group afterwards, since one careful measurement can save several classmates from repeating an expensive experiment [5][6].",
+          "sourceIds": [
+            2,
+            3,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Limits, open questions plus the honest verdict",
+      "paragraphs": [
+        {
+          "text": "The open questions are practical. Stable serving releases, merged local tool support plus independent scores for the public checkpoint all still sit ahead [2][4]. Community quantisations may shrink the footprint, yet every shrink trades quality in ways only measurement can price [3][7].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "For students, GLM-5.4 is a reading exercise with a price tag attached. The architecture is genuinely interesting, the licence rewards close reading plus the API maths is simple enough to budget honestly [5][8]. The weights themselves belong to labs with trays of accelerators [4][3].",
+          "sourceIds": [
+            3,
+            4,
+            5,
+            8
+          ]
+        },
+        {
+          "text": "Free weights still matter even when you cannot run them. They let researchers inspect, compare plus build serving support in public [1][7]. Your job as a student is narrower: know what open means for this release, then spend your own compute where it returns evidence [2][6]. Keep the dated licence note, the effort comparison plus the cost record together, since that small folder proves you evaluated the tool instead of merely admiring the announcement [3][8].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            6,
+            7,
+            8
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is GLM-5.4 free for students to use?",
+      "answer": "The weights download freely under the GLM-5.4 License [1][2]. Running them needs data centre hardware, so most students will use the paid API instead [3][4].",
+      "sourceIds": [
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "How much memory does GLM-5.4 need?",
+      "answer": "The MXFP8 files total about 780 GB before cache space [2][3]. The vLLM recipe starts at four GB300 GPUs with 288 GB each [4][7].",
+      "sourceIds": [
+        2,
+        3,
+        4,
+        7
+      ]
+    },
+    {
+      "question": "What is a Loop Transformer in GLM-5.4?",
+      "answer": "The model stores 78 physical layers plus runs its 28 middle layers twice [1][7]. Each token therefore passes through 106 effective layers [3][8].",
+      "sourceIds": [
+        1,
+        3,
+        7,
+        8
+      ]
+    },
+    {
+      "question": "Can GLM-5.4 run on a student laptop?",
+      "answer": "No official route fits a laptop today [2][4]. llama.cpp support was still an unmerged pull request when Local AI checked on 23 December 2026 [2][3].",
+      "sourceIds": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "What does the GLM-5.4 API cost?",
+      "answer": "Z.ai lists $1.40 per million input tokens plus $4.40 per million output tokens [5][3]. Cached input costs $0.26 per million tokens [5][2].",
+      "sourceIds": [
+        2,
+        3,
+        5
+      ]
+    },
+    {
+      "question": "Does the licence allow commercial use?",
+      "answer": "Yes for almost every reader, with attribution kept in place [2][8]. A model service business above $1 billion revenue must pass a Z.ai security review first [2][3].",
+      "sourceIds": [
+        2,
+        3,
+        8
+      ]
+    }
+  ]
+}
