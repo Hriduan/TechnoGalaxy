@@ -1,7 +1,7 @@
 {
   "slug": "progressive-web-apps-offline-with-limits",
   "title": "Progressive web apps: useful offline, honest about limits",
-  "description": "Learn how manifests, service workers and caches support app-like web experiences, and why offline availability needs deliberate design.",
+  "description": "Learn how manifests, service workers and caches support app-like web experiences and why offline availability needs deliberate design.",
   "category": "web",
   "keywords": [
     "progressive web app",

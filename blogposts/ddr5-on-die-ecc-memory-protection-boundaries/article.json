@@ -1,7 +1,7 @@
 {
   "slug": "ddr5-on-die-ecc-memory-protection-boundaries",
-  "title": "DDR5 on-die ECC: useful protection, but not the whole memory path",
-  "description": "Look inside DDR5 error correction, distinguish chip-internal protection from system-level ECC, and learn what scrubbing and repair features actually describe.",
+  "title": "DDR5 on-die ECC: useful protection but not the whole memory path",
+  "description": "Look inside DDR5 error correction, distinguish chip-internal protection from system-level ECC and learn what scrubbing and repair features actually describe.",
   "category": "computing",
   "keywords": [
     "DDR5",

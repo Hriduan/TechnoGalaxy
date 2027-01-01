@@ -1,7 +1,7 @@
 {
   "slug": "op-amp-negative-feedback-virtual-short-limits",
   "title": "Op-amp feedback: why a virtual short is not a real connection",
-  "description": "Understand how negative feedback brings op-amp input voltages close together, and why output limits and specifications still decide whether the circuit works.",
+  "description": "Understand how negative feedback brings op-amp input voltages close together and why output limits and specifications still decide whether the circuit works.",
   "category": "eee",
   "keywords": [
     "operational amplifier",

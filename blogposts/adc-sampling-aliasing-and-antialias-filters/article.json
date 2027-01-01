@@ -1,7 +1,7 @@
 {
   "slug": "adc-sampling-aliasing-and-antialias-filters",
   "title": "ADC sampling: why a clean waveform can still be wrong",
-  "description": "Explore sampling rate, aliasing and anti-alias filters, and learn why a plausible digital waveform is not proof that the analog signal was captured correctly.",
+  "description": "Explore sampling rate, aliasing and anti-alias filters and learn why a plausible digital waveform is not proof that the analog signal was captured correctly.",
   "category": "eee",
   "keywords": [
     "EEE",

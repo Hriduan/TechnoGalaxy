@@ -27,5 +27,5 @@ for(const p of bundles.filter(article=>article.redirectTo)){
  assert(!urls.includes(origin+'/blogposts/'+p.slug+'/'),p.slug+': redirect must not be in sitemap');
 }
 assert.equal(urls.filter(u=>u.startsWith(origin+'/blogposts/')).length,published.length);
-for(const route of ['/','/articles/','/updates/','/students/','/author/hriduan-omor-siam/','/about/','/editorial/','/contact/','/privacy/','/terms/'])assert(urls.includes(origin+route),route);
+for(const route of ['/','/articles/','/updates/','/students/','/author/hriduan-omor-siam/','/about/','/editorial/','/contact/','/privacy/','/terms/','/corrections/'])assert(urls.includes(origin+route),route);
 console.log(`PASS: ${htmlCount} HTML documents; ${redirects} preserved redirect documents; zero missing/duplicate/conflicting canonicals or duplicate titles/descriptions; ${articles} NewsArticle + BreadcrumbList pages; intrinsic image dimensions and priority covers; ${urls.length} sitemap URLs include exactly ${published.length} published articles.`);

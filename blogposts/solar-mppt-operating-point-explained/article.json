@@ -1,7 +1,7 @@
 {
   "slug": "solar-mppt-operating-point-explained",
   "title": "Solar MPPT: finding an operating point, not creating extra power",
-  "description": "Learn how maximum power point tracking uses panel voltage and current, why the best operating point moves, and where tracking algorithms face trade-offs.",
+  "description": "Learn how maximum power point tracking uses panel voltage and current, why the best operating point moves and where tracking algorithms face trade-offs.",
   "category": "eee",
   "keywords": [
     "EEE",

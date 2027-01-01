@@ -1,7 +1,7 @@
 {
   "slug": "avif-smaller-images-without-blind-tradeoffs",
   "title": "AVIF: smaller web images, with quality still in the frame",
-  "description": "Learn what AVIF offers, why compression claims need context, and how to evaluate image quality and compatibility before changing formats.",
+  "description": "Learn what AVIF offers, why compression claims need context and how to evaluate image quality and compatibility before changing formats.",
   "category": "web",
   "keywords": [
     "AVIF",

@@ -1,7 +1,7 @@
 {
   "slug": "passkeys-public-key-sign-in-explained",
   "title": "Passkeys explained, without the mystery",
-  "description": "A practical look at the key pair behind passkey sign-ins, where the private key stays, and why account recovery still deserves your attention.",
+  "description": "A practical look at the key pair behind passkey sign-ins, where the private key stays and why account recovery still deserves your attention.",
   "category": "security",
   "kind": "explainer",
   "datePublished": "2026-10-02T07:00:00+06:00",

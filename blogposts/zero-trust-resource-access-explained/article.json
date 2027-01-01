@@ -1,7 +1,7 @@
 {
   "slug": "zero-trust-resource-access-explained",
   "title": "Zero trust starts with the resource—not the office network",
-  "description": "Explore NIST’s zero-trust model, separate identity from permission, and understand why network location alone should not establish trust.",
+  "description": "Explore NIST’s zero-trust model, separate identity from permission and understand why network location alone should not establish trust.",
   "category": "security",
   "keywords": [
     "zero trust",

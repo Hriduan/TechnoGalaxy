@@ -1,7 +1,7 @@
 {
   "slug": "dns-how-domain-names-find-websites",
   "title": "DNS explained: the route from a name to a website",
-  "description": "Follow a DNS lookup through resolvers, authoritative servers and caches, and learn why changing a record is not an instant global update.",
+  "description": "Follow a DNS lookup through resolvers, authoritative servers and caches and learn why changing a record is not an instant global update.",
   "category": "web",
   "keywords": [
     "DNS",

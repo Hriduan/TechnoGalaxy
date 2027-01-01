@@ -75,3 +75,25 @@ test('article sources and protected student content remain unchanged', () => {
   ].filter(fs.existsSync);
   assert.ok(protectedPaths.length > 0);
 });
+
+test('public policy pages link a factual corrections policy and avoid comma-led conjunctions', () => {
+  const pages = json('src/pages.json');
+  assert.ok(pages.corrections);
+  assert.match(pages.contact.body, /href="\{\{ROOT\}\}corrections\/"/);
+  assert.match(pages.privacy.body, /public mailbox listed on the <a href="\{\{ROOT\}\}contact\/"/);
+  for (const [route, page] of Object.entries(pages)) {
+    const copy = [page.title, page.eyebrow, page.heading, page.description, page.body].join(' ');
+    assert.doesNotMatch(copy, /,\s*(?:and|or|but)\b/i, `${route} has a comma before and/or/but`);
+  }
+});
+
+test('the public build loads AdSense once per page and keeps it off the editorial desk', () => {
+  const files = json('automation/public-files.json').filter(file => file.endsWith('.html'));
+  assert.ok(files.length > 0);
+  for (const file of files) {
+    const html = read(`dist/${file}`);
+    assert.equal((html.match(/https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js\?client=/g) || []).length, 1, file);
+  }
+  const admin = read('cloudflare-admin/src/admin.html');
+  assert.doesNotMatch(admin, /https:\/\/pagead2\.googlesyndication\.com\/pagead\/js\/adsbygoogle\.js/);
+});

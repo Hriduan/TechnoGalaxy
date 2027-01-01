@@ -1,7 +1,7 @@
 {
   "slug": "ai-probability-calibration-confidence-reliability",
   "title": "AI confidence: when an 80% prediction should mean something",
-  "description": "Distinguish calibration from classification accuracy, read reliability diagrams carefully, and evaluate calibrated models without leaking training information.",
+  "description": "Distinguish calibration from classification accuracy, read reliability diagrams carefully and evaluate calibrated models without leaking training information.",
   "category": "ai",
   "keywords": [
     "probability calibration",

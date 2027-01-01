@@ -1,7 +1,7 @@
 {
   "slug": "content-security-policy-nonces-hashes-report-only",
   "title": "Content Security Policy: make script trust explicit",
-  "description": "Learn how CSP nonces, script hashes and report-only deployment work, why static sites need choices, and where a browser policy cannot replace secure code.",
+  "description": "Learn how CSP nonces, script hashes and report-only deployment work, why static sites need choices and where a browser policy cannot replace secure code.",
   "category": "security",
   "keywords": [
     "Content Security Policy",
