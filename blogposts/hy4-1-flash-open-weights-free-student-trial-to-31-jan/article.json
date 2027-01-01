@@ -1,0 +1,578 @@
+{
+  "slug": "hy4-1-flash-open-weights-free-student-trial-to-31-jan",
+  "publicSlug": "hy4-1-flash-open-weights-free-student-trial-to-31-jan",
+  "title": "Hy4.1 flash open weights: free student trial to 31 Jan",
+  "description": "Tencent Hy4.1 flash is free in WorkBuddy to 31 January with open weights beside it. Learn true API costs, hardware limits plus a safe student test plan.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Hy4.1 flash",
+    "Tencent Hy4.1 flash",
+    "open weight models",
+    "WorkBuddy free",
+    "computer use AI",
+    "OSWorld 2.1",
+    "AI API pricing",
+    "student AI tools"
+  ],
+  "takeaways": [
+    "Tencent released Hy4.1 flash open weights on 24 December 2026 [1][2].",
+    "The model holds 220B total parameters with about 12B active per token [1][3].",
+    "WorkBuddy access stays free until 31 January 2027 [2][4].",
+    "Tencent reports 74.9 percent on OSWorld 2.1 for computer use [2][5].",
+    "Hosted pricing stays at 0.07 dollars input plus 0.281 dollars output per million tokens [4][7].",
+    "Self hosting needs eight H200 GPUs in the verified vLLM recipe [5][6]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "acb55b47-f0aa-4d8b-8925-4fb6c763431d",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "acb55b47-f0aa-4d8b-8925-4fb6c763431d",
+    "version": 3
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2027-01-01T04:00:00.000Z",
+  "dateModified": "2027-01-01T04:00:00.000Z",
+  "image": "blogposts/hy4-1-flash-open-weights-free-student-trial-to-31-jan/images/cover.jpg",
+  "thumbnail": "blogposts/hy4-1-flash-open-weights-free-student-trial-to-31-jan/images/cover.jpg",
+  "imageAlt": "Conceptual illustration of a glowing emerald expert grid hovering above a graphite desktop surface with copper traces.",
+  "imageCaption": "Conceptual illustration. Hy4.1 flash aims at desktop work through a sparse expert design. Image generated for TechnoGalaxy.",
+  "imageWidth": 1800,
+  "imageHeight": 1013,
+  "images": [
+    {
+      "src": "blogposts/hy4-1-flash-open-weights-free-student-trial-to-31-jan/images/inline-1.jpg",
+      "alt": "Conceptual illustration of tall mint lookup tables standing beside sparse graphite expert blocks.",
+      "caption": "Conceptual illustration. Engram lookup tables sit beside the routed experts inside one checkpoint. Image generated for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1013,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/hy4-1-flash-open-weights-free-student-trial-to-31-jan/images/inline-2.jpg",
+      "alt": "Conceptual illustration of graphite server trays linked by mint light paths above a dark floor.",
+      "caption": "Conceptual illustration. The verified serving recipe spreads Hy4.1 flash across eight large GPUs. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/hy4-1-flash-open-weights-free-student-trial-to-31-jan/images/inline-3.jpg",
+      "alt": "Conceptual illustration of a small copper framed window on graphite facing a distant emerald server wall.",
+      "caption": "Conceptual illustration. Students meet Hy4.1 flash through a free app window rather than local hardware. Image generated for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1013,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "tencent/Hy4.1-flash",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "publisher": "Hugging Face",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "id": 2,
+      "title": "Tencent Hy4.1 flash AI Model Runs 25% Faster at Its Predecessor Price",
+      "url": "https://eastfrontier.com/2026/12/24/tencents-hy4-1-flash-ai-model-runs-25-faster-at-its-predecessors-price/",
+      "publisher": "EastFrontier",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "id": 3,
+      "title": "Tencent releases Hy4.1 flash as open weights",
+      "url": "https://techmeasured.com/ai/tencent-hy4-1-flash-open-weights-220b-12b-active-1m-context-what-it-needs-limits",
+      "publisher": "TechMeasured",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "id": 4,
+      "title": "Tencent Hy releases and open-sources Hy4.1 flash",
+      "url": "https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model/",
+      "publisher": "TestingCatalog",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "id": 5,
+      "title": "Tencent has released the open weights for Hy4.1 Flash",
+      "url": "https://meerkatupdates.com/en/posts/tencent-hy4-1-flash-open-weights/",
+      "publisher": "Meerkat Updates",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "id": 6,
+      "title": "Tencent Hy4.1 Flash Open Weights With vLLM Support",
+      "url": "https://tsnmedia.org/tencent-hy4-1-flash-open-weights/",
+      "publisher": "TSN",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "id": 7,
+      "title": "Hy4.1 Flash Review",
+      "url": "https://aicoreupdates.com/article/hy4-1-flash-review-0-07-api-open-weights-license-catch",
+      "publisher": "AI Core Updates",
+      "accessedAt": "2027-01-01"
+    },
+    {
+      "id": 8,
+      "title": "Daily AI Brief No. 56",
+      "url": "https://www.fulcruminsights.io/ai-news/2026-12-24",
+      "publisher": "Fulcrum Insights",
+      "accessedAt": "2027-01-01"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Start here: a free trial with open weights beside it",
+      "paragraphs": [
+        {
+          "text": "Tencent released Hy4.1 flash as open weights on 24 December 2026 [1][2]. The same model sits inside WorkBuddy free until 31 January 2027 [2][4]. That pairing gives students a rare clean test window with a known end date [4][7].",
+          "sourceIds": [
+            1,
+            2,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "The pitch targets everyday work rather than leaderboard theatre. Slides, documents, spreadsheets plus front end code headline the release notes [2][4]. Computer use joins that list through the WorkBuddy desktop agent [4][5].",
+          "sourceIds": [
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "One boundary first. TechnoGalaxy has not run Hy4.1 flash hands-on for this article. Every size, score plus price below comes from Tencent or named reporting checked on 25 December 2026 [1][3]. Treat vendor capability claims as claims to test on your own tasks [3][7]. The free window makes that testing cheap enough for a single afternoon with copied coursework files [2][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What actually landed on 24 December",
+      "paragraphs": [
+        {
+          "text": "Two checkpoints arrived together: full Hy4.1 flash plus a compressed INT4 sibling [1][6]. Both sit on Hugging Face, ModelScope plus AtomGit under the Tencent Hy License [4][6]. Day zero serving images came from vLLM plus SGLang [5][6].",
+          "sourceIds": [
+            1,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "The release follows Hy4 flash from 16 November 2026 by about five weeks [2][4]. Tencent describes Hy4.1 flash as scaled post-training rather than a fresh base model [2][7]. The WorkBuddy harness entered the reinforcement learning loop during that stage [4][5].",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "text": "Release dates need care here. Repositories were created on 22 December while public coverage dates the launch to 24 December [3][5]. Students citing the model should record both facts instead of picking the tidier one [5][6]. Careful dating also protects comparisons, since a two day gap matters when rival models ship weekly [3][7].",
+          "sourceIds": [
+            3,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "220B total, about 12B awake per token",
+      "paragraphs": [
+        {
+          "text": "Hy4.1 flash holds 220 billion parameters in total [1][3]. About 12 billion activate for each token, split near 11.3 billion for text plus 0.43 billion for vision [3][5]. Inputs cover text plus images while output stays text [1][6].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "The backbone runs 42 layers: one dense layer plus 41 mixture of experts layers [3][6]. Each token routes to 16 of 512 routed experts beside one shared expert [2][5]. Context reaches 1,048,576 tokens on the model card [1][3].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Read total size plus active size as separate budgets. Active size hints at compute per token. Total size decides memory, download time plus whether local serving is even plausible [3][6]. Our GLM-5.4 guide from 31 December 2026 used the same split at far larger scale [5][6].",
+          "sourceIds": [
+            3,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Engram: memory that looks things up",
+      "paragraphs": [
+        {
+          "text": "About 63.5 billion parameters live in Engram lookup tables [1][5]. The design stores learned bigram plus trigram representations retrieved through hash lookups [5][6]. Think of a vast phrase index sitting beside the reasoning layers [3][6].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "That index explains the headline gap. The language backbone holds near 155.5 billion parameters before Engram, vision plus drafter pieces join the count [5][6]. Sparse routing keeps compute low while storage stays stubbornly large [3][6].",
+          "sourceIds": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Students can study the idea without the checkpoint. A lookup table trades memory for speed on repeated patterns, much like a cache in systems coursework [5][6]. Hy4.1 flash simply pushes that trade to tens of billions of entries [1][5]. Whether lookup memory beats larger experts on your own tasks stays an empirical question worth one small experiment [3][6].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Hybrid attention plus a built in drafter",
+      "paragraphs": [
+        {
+          "text": "Attention alternates sparse selection with sliding window layers at a one to three ratio [5][6]. Twelve sparse layers select up to 2,048 tokens per group while thirty window layers watch 512 tokens [5][6]. Long context stays cheaper than full attention at every layer [3][6].",
+          "sourceIds": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "A five layer DFly2.1 drafter ships inside the checkpoint for speculative decoding [1][5]. The drafter reuses the main cache plus sparse indices, so draft tokens attend to about 2,000 keys at most [5][6]. Speed comes from guessing ahead then verifying in bulk [3][6].",
+          "sourceIds": [
+            1,
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Routed experts also work in a lower dimensional latent space under the LatentMoE design [5][6]. Each choice trims a different cost: attention, decoding or expert compute [3][6]. Together they explain how a 220B checkpoint can carry flash pricing [2][4].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Computer use: the 74.9 percent claim",
+      "paragraphs": [
+        {
+          "text": "Tencent reports 74.9 percent task success on OSWorld 2.1, up 6.8 points from Hy4 flash [2][5]. OSWorld tasks ask a model to operate desktop software through the screen [2][4]. Web navigation, form filling plus file organisation headline the examples [4][7].",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            7
+          ]
+        },
+        {
+          "text": "Beta feedback adds a softer claim beside the benchmark. Voluntary users described the model as about 25 percent faster with over 30 percent fewer tokens [2][4]. Self selected feedback flatters every launch, so weight it below measured runs [3][7].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "No independent reproduction had appeared at launch [3][7]. Tencent also admits multi app coordination plus specialised professional workflows remain active improvement areas [3][5]. Our agent permissions guide from 17 December 2026 maps the access side of this exact pattern [4][6].",
+          "sourceIds": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Office work gains, knowledge scores lag",
+      "paragraphs": [
+        {
+          "text": "Internal WorkBuddy evaluation gave a composite score 6.64 points above Hy4 flash with a 95.24 percent task pass rate [2][5]. Slide editing, document handling plus spreadsheet work improved most in Tencent reporting [2][4]. Front end generation reportedly passes the flagship Hy4 on SVG plus animation tasks [4][5].",
+          "sourceIds": [
+            2,
+            4,
+            5
+          ]
+        },
+        {
+          "text": "The base model table tells a calmer story. Hy4.1 flash base trails Hy4 base on MMLU at 88.7 against 91.6 plus SimpleQA at 37.5 against 57.2 [2][3]. Tencent warns synthetic instruction data may distort few shot answer formats [3][5].",
+          "sourceIds": [
+            2,
+            3,
+            5
+          ]
+        },
+        {
+          "text": "That split is the lesson. Post-training bought workflow skill while raw knowledge stayed behind the flagship base [2][6]. Students should pick models by task shape rather than by one blended score [3][7]. A spreadsheet editor plus a fact recall engine reward different training, even inside one model family [2][3].",
+          "sourceIds": [
+            2,
+            3,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The hardware floor stays in the server room",
+      "paragraphs": [
+        {
+          "text": "BF16 weights total about 440.53 GB across 132 shards [5][3]. The vLLM recipe lists minimum VRAM near 377 GB for BF16 plus 107 GB for INT4 [6][5]. Engram tables add 127 GB in host RAM for both variants [6][5].",
+          "sourceIds": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Verified setups use one eight H200 node or one four GB200 tray [5][6]. Serving needs a dedicated container image since no released vLLM wheel supported the model at launch [6][3]. Transformers support was still pending merge with a pull request route meanwhile [3][6].",
+          "sourceIds": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Community GGUF quantisations appeared within hours, with aggressive builds near 59 GB reported [3][5]. Quality loss rides along at that size, so treat early quants as experiments [3][7]. Our Hydra 1 Flash guide from 24 December 2026 covered the same free weights, heavy hardware pattern [5][6].",
+          "sourceIds": [
+            3,
+            5,
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Free routes plus honest API maths",
+      "paragraphs": [
+        {
+          "text": "WorkBuddy stays free until 31 January 2027, with the model also live in Yuanbao, ima, WeCom assistant, QQ, Marvis plus Tencent News [2][4]. API access runs through TokenHub, OpenRouter, OpenCode plus Hermes Agent [2][4]. A 50 percent OpenRouter launch discount was reported for two weeks [8][3].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            8
+          ]
+        },
+        {
+          "text": "List pricing holds at 0.5 yuan input plus 2 yuan output per million tokens, near 0.07 dollars plus 0.281 dollars [2][4]. Cached input sits near 0.02 yuan per million tokens [2][7]. Price per token stayed flat while tokens per task reportedly fell [2][4].",
+          "sourceIds": [
+            2,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "Try a labelled hypothetical. A coursework helper reading 500,000 fresh input tokens, reusing 1,000,000 cached tokens plus writing 100,000 output tokens costs about 0.066 dollars at list prices [4][7]. Daily repeats for a month land near two dollars before search fees or retries [2][7]. Set a hard cap first, then measure solved tasks per dollar [3][7]. Token prices look tiny until an agent loops, retries plus rereads the same long context many times [2][7].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The licence clause students should read",
+      "paragraphs": [
+        {
+          "text": "Weights ship under the Tencent Hy License version 1.0 rather than Apache 2.0 or MIT [1][6]. The text derives from Apache 2.0 with added commercial terms for large model service businesses [5][6]. It states plainly that it is not the Apache License 2.0 [6][7].",
+          "sourceIds": [
+            1,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "text": "Section 10 sets the trigger. A model as a service business above 50 million dollars worldwide revenue or a product above 100 million monthly users needs a separate written licence [2][5]. Internal use stays excluded from that requirement [6][5].",
+          "sourceIds": [
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "No student project nears either threshold, so daily coursework stays clear [2][6]. The habit still matters. Pin the licence version plus check date in project notes, since open weights with conditions are now the norm [5][6].",
+          "sourceIds": [
+            2,
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A safe test plan for the free window",
+      "paragraphs": [
+        {
+          "text": "Use the free WorkBuddy window on copies, never originals. Duplicate a slide deck, a spreadsheet plus a document, then ask for edits you can grade against a checklist [2][4]. Record success, minutes plus every wrong edit before trusting the agent with real files [3][7].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            7
+          ]
+        },
+        {
+          "text": "Computer use deserves a sandbox mindset. Keep coursework folders, keys plus private documents outside any agent workspace [4][6]. Form filling plus file organisation sound harmless until one wrong click lands in the wrong place [2][5].",
+          "sourceIds": [
+            2,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Finish with a comparison table against a model you already trust. Score solved tasks, cost per solved task plus correction time for both [3][7]. Share that table with your study group, since one careful measurement saves classmates from repeating a vague trial [4][7].",
+          "sourceIds": [
+            3,
+            4,
+            7
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Limits, open questions plus the honest verdict",
+      "paragraphs": [
+        {
+          "text": "Open questions stay practical. Independent OSWorld runs, merged Transformers support plus post trial WorkBuddy pricing all sit ahead [3][6]. Tencent plans fresh flash releases every two to three weeks, so this checkpoint may age quickly [2][4].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            6
+          ]
+        },
+        {
+          "text": "For students, the value is immediate plus bounded. A free desktop agent trial until 31 January, cheap API maths plus readable licence terms beat a 440 GB download you cannot serve [2][5]. The weights matter most to labs with eight GPU nodes [5][6].",
+          "sourceIds": [
+            2,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Use the window well. Test on copies, grade every edit, log tokens plus keep the licence note dated [4][6]. That small folder of evidence turns a launch announcement into a tool you actually understand [3][7]. When the next flash release lands weeks later, the same test set will show real progress instead of fresh marketing [2][4].",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            6,
+            7
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Hy4.1 flash free for students?",
+      "answer": "WorkBuddy access is free until 31 January 2027 [2][4]. The weights also download freely under the Tencent Hy License, while hosted API use stays paid [1][6].",
+      "sourceIds": [
+        1,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "question": "Can Hy4.1 flash run on a student laptop?",
+      "answer": "No official route fits a laptop today [3][6]. The verified vLLM recipe uses eight H200 GPUs or four GB200 GPUs [5][6].",
+      "sourceIds": [
+        3,
+        5,
+        6
+      ]
+    },
+    {
+      "question": "What does the Hy4.1 flash API cost?",
+      "answer": "Reporting lists 0.07 dollars per million input tokens plus 0.281 dollars per million output tokens [4][7]. Cached input sits near 0.003 dollars per million tokens [4][2].",
+      "sourceIds": [
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "question": "How good is Hy4.1 flash at computer use?",
+      "answer": "Tencent reports 74.9 percent task success on OSWorld 2.1 [2][5]. No independent reproduction had appeared at launch, so treat the score as a vendor claim [3][7].",
+      "sourceIds": [
+        2,
+        3,
+        5,
+        7
+      ]
+    },
+    {
+      "question": "What is Engram in Hy4.1 flash?",
+      "answer": "Engram adds learned bigram plus trigram lookup tables beside the experts [5][6]. Those tables hold about 63.5B parameters inside the 220B total [1][5].",
+      "sourceIds": [
+        1,
+        5,
+        6
+      ]
+    },
+    {
+      "question": "Does the licence allow commercial use?",
+      "answer": "Standard use stays permitted under the Tencent Hy License [1][6]. A model service business above 50 million dollars revenue needs a separate written licence first [2][5].",
+      "sourceIds": [
+        1,
+        2,
+        5,
+        6
+      ]
+    }
+  ]
+}
