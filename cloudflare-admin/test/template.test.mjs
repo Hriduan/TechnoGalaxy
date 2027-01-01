@@ -29,7 +29,7 @@ test('Admin-authored stories use the unchanged public template and stay out of a
     for (const item of ['src', 'blogposts']) if (fs.existsSync(path.join(source, item))) fs.cpSync(path.join(source, item), path.join(dir, item), { recursive: true });
     fs.mkdirSync(path.join(dir, 'automation'));
     fs.mkdirSync(path.join(dir,'cloudflare-admin/src'),{recursive:true});
-    fs.copyFileSync(path.join(source,'cloudflare-admin/src/discovery.mjs'),path.join(dir,'cloudflare-admin/src/discovery.mjs'));
+    for (const file of ['admin.html', 'discovery.mjs']) fs.copyFileSync(path.join(source, 'cloudflare-admin/src', file), path.join(dir, 'cloudflare-admin/src', file));
     for (const file of ['build.mjs', 'author-image.mjs', 'convert-profile.py', 'check.mjs', 'stage-public.mjs', 'prune-public.mjs', 'site-policy.mjs', 'sitemap.mjs', 'validate-source.mjs']) fs.copyFileSync(path.join(source, 'automation', file), path.join(dir, 'automation', file));
     const input = fixture(); input.title = 'Example <script>alert("unsafe")</script> story';
     input.sources = Array.from({ length: 100 }, (_, i) => ({ title: 'Reference ' + (i + 1), url: 'https://example.com/ref-' + i, publisher: 'Example documentation' }));
