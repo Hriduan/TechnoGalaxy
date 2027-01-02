@@ -36,7 +36,7 @@
   },
   "deskRevision": {
     "postId": "756ae79b-fc5f-4d2b-8eb4-1fef6129134d",
-    "version": 1
+    "version": 2
   },
   "editorial": {
     "status": "editor-authored",
@@ -44,7 +44,7 @@
     "assistance": "Written through the restricted editorial desk."
   },
   "datePublished": "2027-01-02T04:00:00.000Z",
-  "dateModified": "2027-01-02T04:00:00.000Z",
+  "dateModified": "2027-01-02T04:56:58.351Z",
   "image": "blogposts/kaggle-free-gpus-run-open-ai-without-building-a-server/images/cover.jpg",
   "thumbnail": "blogposts/kaggle-free-gpus-run-open-ai-without-building-a-server/images/cover.jpg",
   "imageAlt": "Conceptual illustration of two graphite data-centre GPU cards with emerald circuitry beside a mint quantised model cube",
