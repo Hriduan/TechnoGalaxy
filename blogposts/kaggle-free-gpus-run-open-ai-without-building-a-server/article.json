@@ -1,0 +1,627 @@
+{
+  "slug": "kaggle-free-gpus-run-open-ai-without-building-a-server",
+  "publicSlug": "kaggle-free-gpus-run-open-ai-without-building-a-server",
+  "title": "Kaggle free GPUs: run open AI without building a server",
+  "description": "Kaggle gives students two free T4 GPUs for open-model experiments. Quota, phone checks, setup time plus policy limits decide whether it helps.",
+  "category": "ai",
+  "byline": {
+    "name": "Hriduan Omor Siam",
+    "organization": "TechnoGalaxy",
+    "explicit": true
+  },
+  "keywords": [
+    "Kaggle free GPU",
+    "run open AI model",
+    "Kaggle T4 x2",
+    "llama.cpp GGUF",
+    "free GPU for students",
+    "quantised LLM",
+    "abliterated model",
+    "Kaggle quota"
+  ],
+  "takeaways": [
+    "Kaggle notebooks document a T4 x2 option with two Tesla T4 GPUs plus 29 gigabytes of RAM [1][3].",
+    "The weekly GPU quota is 30 hours or sometimes higher depending on demand plus resources [2][3].",
+    "Each T4 carries 16 gigabytes of GDDR6 memory, so two cards still need model splitting plus context room [5][3].",
+    "Quantisation near four bits per weight is what lets large open models fit modest hardware [14][15].",
+    "Kaggle bans server farming plus staff warn LLM endpoints may be stopped or trigger account action [7][8].",
+    "Refusal removal changes willingness without proving higher capability, so uncensored is not a quality badge [12][13]."
+  ],
+  "kind": "explainer",
+  "author": "TechnoGalaxy contributor",
+  "publicationChannel": "restricted-admin",
+  "adminOrigin": {
+    "postId": "756ae79b-fc5f-4d2b-8eb4-1fef6129134d",
+    "ownerId": "editor_primary"
+  },
+  "deskRevision": {
+    "postId": "756ae79b-fc5f-4d2b-8eb4-1fef6129134d",
+    "version": 1
+  },
+  "editorial": {
+    "status": "editor-authored",
+    "humanReviewed": true,
+    "assistance": "Written through the restricted editorial desk."
+  },
+  "datePublished": "2027-01-02T04:00:00.000Z",
+  "dateModified": "2027-01-02T04:00:00.000Z",
+  "image": "blogposts/kaggle-free-gpus-run-open-ai-without-building-a-server/images/cover.jpg",
+  "thumbnail": "blogposts/kaggle-free-gpus-run-open-ai-without-building-a-server/images/cover.jpg",
+  "imageAlt": "Conceptual illustration of two graphite data-centre GPU cards with emerald circuitry beside a mint quantised model cube",
+  "imageCaption": "Conceptual illustration. Kaggle pairs two T4 cards inside a temporary notebook session. Image generated for TechnoGalaxy.",
+  "imageWidth": 1800,
+  "imageHeight": 1013,
+  "images": [
+    {
+      "src": "blogposts/kaggle-free-gpus-run-open-ai-without-building-a-server/images/inline-1.jpg",
+      "alt": "Conceptual illustration of a graphite laptop linked by mint light paths to a floating cloud notebook panel",
+      "caption": "Conceptual illustration. The notebook session is borrowed compute with a weekly quota clock. Image generated for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1013,
+      "afterSection": 3,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/kaggle-free-gpus-run-open-ai-without-building-a-server/images/inline-2.jpg",
+      "alt": "Conceptual illustration of stacked model layers splitting across two emerald GPU memory pools with a copper context reserve",
+      "caption": "Conceptual illustration. Quantised layers split across separate card memory plus context space. Image generated for TechnoGalaxy.",
+      "width": 1476,
+      "height": 830,
+      "afterSection": 6,
+      "kind": "editor-upload"
+    },
+    {
+      "src": "blogposts/kaggle-free-gpus-run-open-ai-without-building-a-server/images/inline-3.jpg",
+      "alt": "Conceptual illustration of a mint policy gate separating a notebook experiment bench from a graphite always-on server tower",
+      "caption": "Conceptual illustration. Notebook experiments fit Kaggle policy while server hosting does not. Image generated for TechnoGalaxy.",
+      "width": 1800,
+      "height": 1013,
+      "afterSection": 10,
+      "kind": "editor-upload"
+    }
+  ],
+  "sources": [
+    {
+      "id": 1,
+      "title": "Getting Started on Kaggle: Notebooks documentation",
+      "url": "https://www.kaggle.com/docs/notebooks",
+      "publisher": "Kaggle",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 2,
+      "title": "Efficient GPU Usage",
+      "url": "https://www.kaggle.com/docs/efficient-gpu-usage",
+      "publisher": "Kaggle",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 3,
+      "title": "Free Kaggle GPU: 2x NVIDIA T4, 16 GB Each (2026)",
+      "url": "https://gabrubuilds.com/guides/kaggle-free-gpu/",
+      "publisher": "Gabru Builds",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 4,
+      "title": "Kaggle GPU Free Limit: What You Get and How to Use It",
+      "url": "https://dev.to/amrendra_singh_c700783152/kaggle-gpu-free-limit-what-you-get-and-how-to-use-it-f8i",
+      "publisher": "DEV Community",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 5,
+      "title": "NVIDIA T4 Tensor Core GPU for AI Inference",
+      "url": "https://www.nvidia.com/en-gb/data-center/tesla-t4",
+      "publisher": "NVIDIA",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 6,
+      "title": "NVIDIA T4 Specs",
+      "url": "https://computetoday.com/gpu-specs/t4",
+      "publisher": "ComputeToday",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 7,
+      "title": "Acceptable Use Policy",
+      "url": "https://www.kaggle.com/aup",
+      "publisher": "Kaggle",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 8,
+      "title": "Kaggle staff discussion on compute demand plus acceptable use",
+      "url": "https://www.kaggle.com/herbison/discussion",
+      "publisher": "Kaggle",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 9,
+      "title": "Kaggle free GPU quota: weekly reset, limits and terms",
+      "url": "https://www.maborak.com/blog/kaggle-free-gpu-ai-server",
+      "publisher": "Maborak",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 10,
+      "title": "Google Colab Frequently Asked Questions",
+      "url": "https://research.google.com/colaboratory/faq.html",
+      "publisher": "Google Research",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 11,
+      "title": "Free GPUs for learning AI: Google Colab vs Kaggle notebooks",
+      "url": "https://mizanstack.com/guides/colab-kaggle-free-gpus",
+      "publisher": "MizanStack",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 12,
+      "title": "Willing but Unable: Separating Refusal from Capability in Code LLMs via Abliteration",
+      "url": "https://arxiv.org/html/2606.05396",
+      "publisher": "arXiv",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 13,
+      "title": "One Pass to Break Them All: Empirical Analysis of Activation-Space Abliteration",
+      "url": "https://go.alice.io/hubfs/alice-abliteration-report-april2026.pdf?utm_source=promptquorum.com&utm_medium=referral&utm_campaign=in-text&utm_content=power-local-llm-uncensored-llm-models_zh",
+      "publisher": "Alice",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 14,
+      "title": "llama.cpp GGUF Guide: Quantization Explained",
+      "url": "http://ralpberry-labs.github.io/llama-cpp-gguf-guide/",
+      "publisher": "Ralpberry Labs",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 15,
+      "title": "How to Convert LLM Models to GGUF Format with llama.cpp Quantization",
+      "url": "https://itnotes.dev/how-to-convert-llm-models-to-gguf-format-with-llama-cpp-quantization/",
+      "publisher": "ITNotes",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 16,
+      "title": "Kaggle's Free GPUs for AI Experiments: What You Actually Get",
+      "url": "https://nandigamharikrishna.substack.com/p/kaggles-free-gpus-for-ai-experiments",
+      "publisher": "Substack",
+      "accessedAt": "2027-01-02"
+    },
+    {
+      "id": 17,
+      "title": "Free GPU for ComfyUI on Kaggle (2026): Rules, Setup, Speeds",
+      "url": "https://furkangozukara.com/guides/free-gpu-for-comfyui-kaggle/",
+      "publisher": "Furkan Gozukara",
+      "accessedAt": "2027-01-02"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Start here: free GPUs with a clear boundary",
+      "paragraphs": [
+        {
+          "text": "Can a student run a large open model without buying a graphics card? Kaggle notebooks make the answer a qualified yes. The documented GPU option pairs two NVIDIA Tesla T4 cards with four CPU cores plus 29 gigabytes of system memory [1][3]. That hardware sits inside a temporary notebook session rather than on a desk at home [1][4].",
+          "sourceIds": [
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "The boundary matters as much as the hardware. Kaggle gives about 30 GPU hours each week with sessions capped near 12 hours [1][2][3]. Its acceptable use policy also bans server farming plus activity unrelated to machine learning data science [7][9]. Treat the notebook as a laboratory bench for bounded experiments. Do not treat it as a private always-on assistant.",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            7,
+            9
+          ]
+        },
+        {
+          "text": "One honesty note before the detail. TechnoGalaxy has not run this Kaggle route hands-on for this article. Every quota, hardware figure plus policy line below comes from Kaggle documentation, NVIDIA specifications or named independent guides checked on 26 December 2026 [1][5][3]. Where guides disagree with primary pages, this article says so plainly.",
+          "sourceIds": [
+            1,
+            3,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What Kaggle actually gives you",
+      "paragraphs": [
+        {
+          "text": "Kaggle notebook documentation lists a T4 x2 specification with two Tesla T4 GPUs, four CPU cores plus 29 gigabytes of RAM [1][16]. Independent guides checked in late November 2026 describe the same pairing as the current free GPU option after the older P100 option retired on 15 September 2026 [3][16]. Older Kaggle pages still mention the P100, so read the accelerator name inside your own notebook before planning around it [2][4].",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4,
+            16
+          ]
+        },
+        {
+          "text": "Storage follows the same temporary pattern. Kaggle saves up to 20 gigabytes in the working folder for reuse across notebooks [1][9]. Scratch space outside that folder disappears when the session ends [1][16]. Save code, prompts plus results outside the session early. A clever experiment that only exists inside a dead session teaches very little.",
+          "sourceIds": [
+            1,
+            9,
+            16
+          ]
+        },
+        {
+          "text": "Access has a verification gate. Independent guides report that GPU options stay unavailable until the account completes phone verification [3][4]. Kaggle staff statements quoted by those guides say every GPU needs a verified phone number [16][3]. Students who cannot or will not verify a phone should choose another route instead of hunting for a workaround.",
+          "sourceIds": [
+            3,
+            4,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The quota maths students should do first",
+      "paragraphs": [
+        {
+          "text": "Kaggle states a weekly GPU quota of 30 hours or sometimes higher depending on demand plus resources [2][3]. One session can run for 12 hours on CPU or GPU hardware according to the notebook documentation [1][4]. Those two numbers set the real budget. A single long run can consume a large share of one week before any result appears.",
+          "sourceIds": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Idle time still costs quota. Kaggle warns that interactive sessions remain active until a 60 minute idle timeout unless the user stops them first [2][3]. Closing a browser tab therefore does not equal stopping the meter [2][4]. Stop the session deliberately after each experiment. That one habit protects more free hours than any clever prompt trick.",
+          "sourceIds": [
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "text": "Demand can also delay the start. Kaggle staff said demand doubled within a few months during December 2026 plus sessions may sit queued while waiting for a free machine [8][17]. Plan coursework around that uncertainty. A deadline tomorrow morning needs a smaller local model or a hosted free tier as backup.",
+          "sourceIds": [
+            8,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Why two older T4 cards still matter",
+      "paragraphs": [
+        {
+          "text": "Each Tesla T4 carries 16 gigabytes of GDDR6 memory with bandwidth above 320 gigabytes per second [5][6]. NVIDIA rates the card at 70 watts with 2,560 CUDA cores plus 320 Turing tensor cores [5][6]. Those figures explain the appeal. Two cards offer serious memory for inference even though the architecture dates from 2018 [6][3].",
+          "sourceIds": [
+            3,
+            5,
+            6
+          ]
+        },
+        {
+          "text": "Two cards do not merge into one simple 32 gigabyte pool. Guides describe the pair as two separate 16 gigabyte cards rather than one pooled card [3][17]. Model layers must split across both devices plus context memory needs room beside the weights [14][15]. A file that looks small enough on paper can still fail once prompts grow long.",
+          "sourceIds": [
+            3,
+            14,
+            15,
+            17
+          ]
+        },
+        {
+          "text": "Age brings limits worth naming. The T4 predates newer low precision formats that recent data centre cards handle in hardware [6][5]. Students should therefore test speed on their own prompt set instead of trusting a headline parameter count. Memory decides whether a model loads. Bandwidth plus precision support decide whether answers arrive at a useful pace.",
+          "sourceIds": [
+            5,
+            6
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Quantisation is the real enabler",
+      "paragraphs": [
+        {
+          "text": "Quantisation stores model weights at lower precision so the file plus memory footprint shrink [14][15]. A 16-bit weight uses two bytes while a roughly 4-bit scheme uses near half a byte before overhead [15][14]. That arithmetic is why a model far beyond laptop memory can fit across two T4 cards at reduced precision [3][14].",
+          "sourceIds": [
+            3,
+            14,
+            15
+          ]
+        },
+        {
+          "text": "GGUF is the file format most local runners meet first. Guides describe GGUF as a single file bundling weights, tokenizer data plus model metadata for llama.cpp style runtimes [14][15]. Common labels such as Q4_K_M signal roughly four bits per weight with quality usually close to the original for everyday tasks [14][15]. Q8_0 keeps more fidelity while demanding roughly double the space of Q4 choices [15][14].",
+          "sourceIds": [
+            14,
+            15
+          ]
+        },
+        {
+          "text": "Leave room for context. The key value cache grows with prompt length plus generated tokens, so a weights file filling every gigabyte leaves nothing for the conversation [14][15]. A practical student test compares two quantisation levels on identical prompts plus records memory, speed plus answer quality. That measured comparison beats copying a stranger's favourite setting.",
+          "sourceIds": [
+            14,
+            15
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The setup tax nobody puts in the headline",
+      "paragraphs": [
+        {
+          "text": "Free hours start burning before the first token appears. Downloading a large model file, installing runtime packages plus loading weights across two cards all consume session time [3][4]. A failed load can repeat that cost inside the same quota week [4][16]. Budget setup as part of the experiment rather than treating it as free preparation.",
+          "sourceIds": [
+            3,
+            4,
+            16
+          ]
+        },
+        {
+          "text": "Small rehearsals save the week. Load a tiny model first to prove the accelerator, internet switch plus storage path work before fetching a multi-gigabyte checkpoint [4][3]. Kaggle guidance also advises turning the GPU on only when code can actually use GPU libraries [2][16]. Editing text cells for an hour on a GPU session wastes the scarcest resource in the account.",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            16
+          ]
+        },
+        {
+          "text": "Reproducibility needs deliberate notes. Record the accelerator name, model publisher, file name, quantisation label, context length plus prompt set for every run [14][3]. Save those notes outside Kaggle with the outputs. Without that record, a surprising answer cannot be checked later plus a good result cannot be repeated for coursework.",
+          "sourceIds": [
+            3,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "What uncensored really means",
+      "paragraphs": [
+        {
+          "text": "Videos often sell refusal removal as a capability upgrade. Research describes abliteration as a weight edit that projects out a refusal direction inside the model [12][13]. One study on code models found refusal fell to zero or near zero across three sizes after the edit [12][13]. That result shows willingness changed. It does not prove reasoning improved.",
+          "sourceIds": [
+            12,
+            13
+          ]
+        },
+        {
+          "text": "Capability stayed tied to scale in that same study. Successful task completion remained capacity bound with a wide gap between smaller plus larger models even after refusal disappeared [12][13]. Another evaluation found safety trained models complied with most harmful requests after abliteration [13][12]. Read those findings together. The edit removes a brake. It does not add an engine.",
+          "sourceIds": [
+            12,
+            13
+          ]
+        },
+        {
+          "text": "For student work, the brake sometimes protects the grade. A model that agrees with every request can produce unsafe code, copied text or confident nonsense without pausing [12][9]. Ordinary open models from trusted publishers give a cleaner baseline for coursework. Judge any modified checkpoint by measured task quality plus provenance rather than by the word uncensored.",
+          "sourceIds": [
+            9,
+            12
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Provenance checks before any download",
+      "paragraphs": [
+        {
+          "text": "Modified checkpoints add a supply chain question. The uploader may differ from the original model publisher plus the licence may travel with conditions [9][14]. Check the publisher name, licence text, file size plus quantisation label before a large download consumes quota [14][15]. A mismatch between the model card plus the file name is a reason to stop.",
+          "sourceIds": [
+            9,
+            14,
+            15
+          ]
+        },
+        {
+          "text": "Kaggle policy also reaches the content itself. The acceptable use policy bans creation of harmful or offensive content plus malicious tools on its resources [7][9]. Staff guidance repeats that non-data-science workloads may be stopped or lead to account action [8][17]. A private notebook does not make prohibited use acceptable.",
+          "sourceIds": [
+            7,
+            8,
+            9,
+            17
+          ]
+        },
+        {
+          "text": "Keep personal data out of the experiment. Coursework files with names, grades or private code belong in storage the student controls [10][11]. Use copied sample prompts with invented data for model comparisons. That habit protects classmates plus keeps the experiment easy to share with a teacher.",
+          "sourceIds": [
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "The policy line in plain language",
+      "paragraphs": [
+        {
+          "text": "Kaggle names server farming inside its list of resource abuse [7][9]. The same list includes cryptomining, denial of service attacks plus activity unrelated to machine learning data science [7][16]. Staff later named general service hosting, LLM endpoints plus compute farming as poor fits for no-cost compute [8][17]. Those examples draw the line clearly enough for planning.",
+          "sourceIds": [
+            7,
+            8,
+            9,
+            16,
+            17
+          ]
+        },
+        {
+          "text": "Tunnelled endpoints sit on the wrong side of that line. Kaggle staff answers quoted in December 2026 say serving or tunnelling an external LLM endpoint from a notebook violates acceptable use even with an API key plus quota remaining [8][17]. This article therefore gives no tunnel instructions. The legitimate pattern keeps inference inside notebook cells for a defined machine learning task [9][8].",
+          "sourceIds": [
+            8,
+            9,
+            17
+          ]
+        },
+        {
+          "text": "Account risk is the practical cost. Kaggle warns that abuse or misuse of GPU resources may result in suspension or termination of the account [1][9]. Losing the account also loses saved notebooks, competition history plus future quota. No free coding assistant is worth that trade for a student building a portfolio.",
+          "sourceIds": [
+            1,
+            9
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Legitimate experiments that fit the quota",
+      "paragraphs": [
+        {
+          "text": "Start with a quantisation comparison. Run one trusted open model at two precision levels on the same twenty prompts plus record load time, memory per card, tokens per second plus a simple quality score [14][15]. That single experiment teaches memory maths, evaluation discipline plus honest reporting in one afternoon [3][14]. Our Qwen4-35B-A3B student explainer from 11 December 2026 gives a model class worth sizing on paper first.",
+          "sourceIds": [
+            3,
+            14,
+            15
+          ]
+        },
+        {
+          "text": "Context length makes a second clean test. Repeat one long document question at several context settings plus note where memory pressure or slowdown appears [14][15]. Keep the document synthetic so privacy stays simple [10][11]. The result shows why headline context windows shrink on modest hardware.",
+          "sourceIds": [
+            10,
+            11,
+            14,
+            15
+          ]
+        },
+        {
+          "text": "Small fine-tuning plus evaluation projects also fit. Kaggle notebooks support Python or R with shared datasets plus community notebooks for reference [1][16]. Compare a base model against a lightly tuned variant on held-out questions from your own course notes. Publish the method plus failures honestly. Employers value that evidence more than a screenshot of a huge model loading once.",
+          "sourceIds": [
+            1,
+            16
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Kaggle beside Colab plus local hardware",
+      "paragraphs": [
+        {
+          "text": "Google Colab offers free GPU access inside hosted notebooks with no setup [10][11]. Google also states that free resources are not guaranteed, limits fluctuate plus GPU access stays heavily restricted on the free tier [10][11]. Colab suits quick class exercises. Kaggle suits planned sessions where a named T4 x2 option plus a visible weekly quota help scheduling [1][3].",
+          "sourceIds": [
+            1,
+            3,
+            10,
+            11
+          ]
+        },
+        {
+          "text": "Local hardware flips the trade. A modest owned GPU has no weekly quota plus private files never leave the desk [14][15]. The cost is purchase price plus electricity plus a smaller memory ceiling [6][14]. Our GPU prices guide from 7 December 2026 works through that buying maths for students. Quantised small models often cover daily study while Kaggle handles occasional large tests.",
+          "sourceIds": [
+            6,
+            14,
+            15
+          ]
+        },
+        {
+          "text": "Hosted free tiers remove setup almost entirely. The trade is account limits, changing model menus plus data leaving the laptop [10][11]. Our student AI offers comparison from 13 December 2026 dates those terms for checking. Choose per task rather than by loyalty. Privacy, deadline pressure plus model size should decide the route each time.",
+          "sourceIds": [
+            10,
+            11
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "A safe decision checklist for students",
+      "paragraphs": [
+        {
+          "text": "Ask four questions before starting a session. Is the task a defined machine learning experiment inside the notebook [7][8]? Does the model come from a trusted publisher with a clear licence [14][9]? Can the result be saved outside Kaggle before the session ends [1][16]? Would losing the account hurt more than the experiment helps [1][9]? Any weak answer means redesign the test.",
+          "sourceIds": [
+            1,
+            7,
+            8,
+            9,
+            14,
+            16
+          ]
+        },
+        {
+          "text": "Then shrink the first run. Prove the pipeline with a small model, measure setup time plus only then scale up [3][4]. Stop the session manually to avoid the idle timeout charge [2][3]. Keep prompts synthetic plus keep the endpoint inside the notebook [8][17]. Those habits turn free compute into reliable learning instead of account risk.",
+          "sourceIds": [
+            2,
+            3,
+            4,
+            8,
+            17
+          ]
+        },
+        {
+          "text": "The honest summary is encouraging. Two free T4 cards plus quantisation let students study model classes that once needed a server budget [1][14]. Quota, verification, setup time plus policy limits decide whether that gift helps [2][7]. Use Kaggle as a laboratory with a clock on the wall. That mindset protects the account plus produces results worth showing.",
+          "sourceIds": [
+            1,
+            2,
+            7,
+            14
+          ]
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can Kaggle run a large open model for free?",
+      "answer": "Yes for bounded notebook experiments. Kaggle documents two Tesla T4 GPUs in the T4 x2 option plus independent guides report quantised large models fitting across the pair [1][3]. Quota plus policy limits still apply [2][7].",
+      "sourceIds": [
+        1,
+        2,
+        3,
+        7
+      ]
+    },
+    {
+      "question": "Does two T4 GPUs mean 32 GB of usable model memory?",
+      "answer": "No. Each card holds 16 gigabytes of GDDR6 memory as a separate pool [5][3]. Model layers split across cards plus context memory needs space beside the weights [14][15].",
+      "sourceIds": [
+        3,
+        5,
+        14,
+        15
+      ]
+    },
+    {
+      "question": "Why does Kaggle ask for phone verification?",
+      "answer": "Independent guides report GPU options stay unavailable until phone verification completes [3][4]. Kaggle staff statements quoted by guides say every GPU needs a verified phone number [16][3].",
+      "sourceIds": [
+        3,
+        4,
+        16
+      ]
+    },
+    {
+      "question": "Can I connect Kaggle to my coding assistant through a tunnel?",
+      "answer": "No. Kaggle staff say serving or tunnelling an external LLM endpoint from a notebook violates acceptable use even inside quota [8][17]. Keep inference inside notebook cells for a defined machine learning task [9][8].",
+      "sourceIds": [
+        8,
+        9,
+        17
+      ]
+    },
+    {
+      "question": "Is an uncensored model better for programming?",
+      "answer": "Research shows abliteration removes refusal while task capability stays tied to model scale [12][13]. Willingness rises without proof of better reasoning or safer code [12][9].",
+      "sourceIds": [
+        9,
+        12,
+        13
+      ]
+    },
+    {
+      "question": "What happens when the weekly GPU quota ends?",
+      "answer": "GPU sessions wait for the weekly reset. Kaggle states the quota resets weekly at 30 hours or sometimes higher depending on demand plus resources [2][3]. Idle sessions can also burn up to 60 minutes before timeout [2][4].",
+      "sourceIds": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "question": "Which route should a student choose first?",
+      "answer": "Use hosted free tiers for quick questions, local quantised models for private daily study plus Kaggle for planned large experiments [10][14]. Colab free resources are not guaranteed, so deadline work needs a backup route [10][11].",
+      "sourceIds": [
+        10,
+        11,
+        14
+      ]
+    }
+  ]
+}
